@@ -205,6 +205,7 @@ def test_a_contested_slug_goes_to_the_live_address(tmp_path):
     assert resolve_slug("Café Olé!", "9") == "cafe-ole", "folded to ASCII, joined by hyphens"
     assert resolve_slug("", "42") == "42", "the post id where nothing survives"
     assert resolve_slug("%%%", "7") == "7", "the post id where nothing survives"
+    assert resolve_slug("%d0%bf%d1%80%d0%b8", "9") == "при", "another alphabet kept (PRESS-0175)"
 
     # The page comes first in the export, so document order cannot be what
     # decides: the live address has to win on rank.

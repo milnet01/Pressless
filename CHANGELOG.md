@@ -14,6 +14,12 @@ The `[Unreleased]` block stays at the top, always, even when empty.
 
 ### Added
 
+- **Web addresses in your own alphabet** (PRESS-0175)
+  A new entry titled "Привет мир" gets the address `привет-мир`, where
+  it used to get "untitled". Bringing in a blog written in Cyrillic,
+  Greek, Chinese, Arabic or Hebrew keeps each post's address, so links
+  to it keep working. Addresses in the Latin alphabet are unchanged.
+
 - **Pressless in Chinese, Japanese and Korean** (PRESS-0499)
   The screens, the manual and its video captions, in Simplified
   Chinese, Traditional Chinese, Japanese and Korean, with dates as each

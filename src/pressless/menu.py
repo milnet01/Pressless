@@ -164,7 +164,8 @@ def rename(text: str, old: str, new: str, old_words: tuple[str, ...],
 # ------------------------------------------------- the menu view (PRESS-0216) --
 
 _HOME = "{{UP}}index.html"
-_PAGE = re.compile(r"\{\{UP\}\}pages/([a-z0-9-]+)\.html")
+# Any name the Store may hold, another alphabet's included (PRESS-0175).
+_PAGE = re.compile(r"\{\{UP\}\}pages/([^/\"'<>\s.]+)\.html")
 _NAV = re.compile(r"""\s+data-nav\s*=\s*(?:"[^"]*"|'[^']*')""", re.IGNORECASE)
 
 

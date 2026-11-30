@@ -122,11 +122,10 @@ def register(face: Face, folder: Path) -> None: ...
 `face.SENTENCES` when it is imported.** It imports the Face, so `face.py`
 cannot import it back.
 
-**`address_for`** removes control and format characters (Unicode categories
-`Cc` and `Cf`), folds to ASCII with NFKD, lowers the case, and joins what is
-left with hyphens: every run of characters outside `a-z` and `0-9` becomes one
-`-`. It cuts the result to `LONGEST_ADDRESS` characters and strips hyphens from
-both ends. Where nothing is left it returns `UNTITLED`.
+**`address_for`** is `store.fold_name` (PRESS-0005 §3 decision 4), which
+keeps another alphabet's letters (PRESS-0175). It cuts the result to
+`LONGEST_ADDRESS` characters and strips hyphens from both ends. Where
+nothing is left it returns `UNTITLED`.
 
 **`name_address`** applies the same rule to a category or tag, and returns
 `""` where nothing is left (PRESS-0148).

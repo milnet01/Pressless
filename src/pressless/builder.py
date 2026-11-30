@@ -1705,7 +1705,8 @@ class _Build:
         urls += [(f"{address}/{entry_path(entry)}/index.html", _iso_day(entry.date))
                  for entry in shown]
         lines = "\n".join(
-            f"  <url><loc>{html.escape(loc, quote=False)}</loc>"
+            # A URI: an address in another alphabet is percent-encoded (PRESS-0175).
+            f"  <url><loc>{html.escape(quote(loc, safe=':/%'), quote=False)}</loc>"
             + (f"<lastmod>{lastmod}</lastmod>" if lastmod else "")
             + "</url>"
             for loc, lastmod in urls)

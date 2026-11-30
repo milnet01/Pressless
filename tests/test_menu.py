@@ -228,6 +228,7 @@ def test_a_page_address_reads_back_as_its_page():
     assert menu.address("about") == "{{UP}}pages/about.html"
     assert menu._nav(menu.address("index")) == "Home"
     assert menu._nav(menu.address("about")) == "about"
+    assert menu._nav(menu.address("о-нас")) == "о-нас", "another alphabet (PRESS-0175)"
 
 
 def test_a_journal_link_carries_the_journal_marker():

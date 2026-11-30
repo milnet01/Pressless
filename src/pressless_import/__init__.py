@@ -138,14 +138,10 @@ _NAV = re.compile(r'[ \t]*<nav class="primary.*?</nav>\r?\n', re.S)
 
 
 def resolve_slug(raw: str, post_id: str) -> str:
-    """PRESS-0005 §3 decision 4's rule, re-homed from today's generator:
-    decode percent-encoding, drop marks and control characters, fold to ASCII
-    lower case, join the rest with hyphens -- and the post id where nothing
-    survives (§4.4)."""
-    text = unquote(raw or "")
-    text = "".join(ch for ch in text if unicodedata.category(ch) not in ("Cc", "Cf"))
-    text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode("ascii").lower()
-    return re.sub(r"[^a-z0-9]+", "-", text).strip("-") or post_id
+    """PRESS-0005 §3 decision 4's rule: percent-encoding decoded, then
+    store.fold_name, which keeps another alphabet's letters (PRESS-0175) --
+    and the post id where nothing survives (§4.4)."""
+    return store.fold_name(unquote(raw or "")) or post_id
 
 
 # -------------------------------------------------------- reading (§4.2) ----

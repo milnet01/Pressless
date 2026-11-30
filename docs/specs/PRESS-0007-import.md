@@ -270,11 +270,11 @@ Every difference, allowed or not, is listed in `Report.dropped`.
 
 ### 4.4 Slugs
 
-`resolve_slug` is PRESS-0005 §3 decision 4's rule, re-homed from today's
-generator: decode percent-encoding, drop marks and control characters, fold
-to ASCII lower case, join the rest with hyphens, and fall back to the post
-id where nothing survives. It lives here because Import is the one caller
-that resolves a WordPress slug.
+`resolve_slug` is PRESS-0005 §3 decision 4's rule: decode
+percent-encoding, then `store.fold_name`, and fall back to the post id
+where nothing survives. It lives here because Import is the one caller
+that resolves a WordPress slug. Another alphabet's letters are kept
+(PRESS-0175), so a Cyrillic post keeps the address its readers link to.
 
 **A slug the Store refuses** — one of PRESS-0005 §4.2's device names — is
 treated as lost, as decision 5 treats a collision. Import asks the Store's
@@ -398,8 +398,10 @@ that `INTO/<PREVIEW_ASSETS>/` holds what `assets/` holds. A live site with no
   Nothing written is ever written over.
   *Test:* `tests/test_importer.py::test_a_contested_slug_goes_to_the_live_address`
   — a published post and a draft wanting one slug, and a page wanting it
-  too. `tests/test_importer_archive.py::test_slugs_match_the_live_rule` —
-  `resolve_slug` equals today's generator on every item of the archive.
+  too, and `resolve_slug("%d0%bf%d1%80%d0%b8", "9")` is `при` (PRESS-0175).
+  `tests/test_importer_archive.py::test_slugs_match_the_live_rule` —
+  `resolve_slug` equals today's generator on every item of the archive,
+  which is Latin.
   *Breaks when:* the draft keeps the slug and the published address moves,
   or the second write replaces the first.
 

@@ -1834,3 +1834,12 @@ def test_a_view_copy_is_remade_when_the_original_is_newer(tmp_path, monkeypatch)
     assert view.read_bytes()[8:12] == b"WEBP"
     assert editor.photograph_file(folder, "seaside.jpg") == store.photograph_path_for(
         folder, "seaside.jpg")
+
+
+def test_an_address_keeps_its_own_alphabet():
+    """PRESS-0012 § 4.1 (PRESS-0175): a title in another alphabet gives an
+    address in it, not UNTITLED. Breaks when address_for folds to ASCII."""
+    from pressless import editor as editor_module
+    assert editor_module.address_for("Привет мир") == "привет-мир"
+    assert editor_module.name_address("Ελληνικά") == "ελληνικά"
+    assert editor_module.address_for("Café Olé!") == "cafe-ole"

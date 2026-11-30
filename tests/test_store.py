@@ -1734,6 +1734,8 @@ def test_exists_folds_the_whole_name(tmp_path):
     assert exists(tmp_path, "seaside"), "a renamed draft left its address free"
     assert exists(tmp_path, "harbour"), "a renamed published entry left its address free"
     assert not exists(tmp_path, "kelvin"), "a look-alike outside A-Z took the address"
+    (drafts / f"Привет{_SUFFIX}").write_text("another alphabet's own file")
+    assert exists(tmp_path, "привет"), "a renamed Cyrillic draft left its address free"
 
 
 def test_a_byte_order_mark_is_not_part_of_the_header(tmp_path):
@@ -2193,3 +2195,21 @@ def test_the_mark_changes_with_any_file_a_press_reads(tmp_path):
     grown = store_module.mark(tmp_path, settings_file)
     settings_file.write_text('{"a": 1}', encoding="utf-8")
     assert store_module.mark(tmp_path, settings_file) != grown
+
+
+def test_a_name_keeps_its_own_alphabet(tmp_path):
+    """PRESS-0005 INV-17 (PRESS-0175): fold_name keeps another alphabet's
+    letters and folds a Latin name as safe_slug does, and every name it
+    returns is a legal slug. Breaks when a Cyrillic letter is dropped, a
+    final sigma is kept, or path_for admits an upper-case or NFD name."""
+    folded = {"Привет, мир!": "привет-мир", "Λόγος": "λόγοσ", "你好，世界": "你好-世界",
+              "Café Olé!": "cafe-ole", "—": "", "a" + chr(9) + "b": "ab", "Ｓｅａ ２": "sea-2"}
+    assert {text: store_module.fold_name(text) for text in folded} == folded
+    for name in (name for name in folded.values() if name):
+        store_module.path_for(tmp_path, name, draft=True)
+    breve, kelvin = chr(0x306), chr(0x212A)
+    for refused in ("Привет", "и" + breve, "é", "a/b", kelvin + "elvin"):
+        with pytest.raises(StoreError):
+            store_module.path_for(tmp_path, refused, draft=True)
+    assert store_module.own_letter("п") and store_module.own_letter("你")
+    assert not any(map(store_module.own_letter, ("é", "ａ", kelvin, "/", ".", "-")))

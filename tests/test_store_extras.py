@@ -830,7 +830,7 @@ _PRESS_0005_SURFACE = {
     "Entry", "RECOGNISED_FIELDS", "LIST_SEPARATOR", "FILE_SUFFIX",
     "PUBLISHED_FOLDER", "DRAFTS_FOLDER", "BIN_FOLDER",
     "path_for", "exists", "list_slugs", "read", "write", "publish", "unpublish",
-    "move_to_bin",
+    "move_to_bin", "own_letter", "fold_name",   # PRESS-0175
     "StoreError", "EntryNotFound", "SlugInUse", "StoreNotice",
 }
 _PRESS_0006_SURFACE = {

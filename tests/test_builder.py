@@ -2440,7 +2440,7 @@ def test_a_device_name_tag_is_refused_for_its_own_reason(tmp_path):
     with pytest.raises(BuildStopped, match="seaside.*'con'.*Windows reserves"):
         build(folder, _settings(), tmp_path / "site")
     store.write(folder, _entry("seaside", tags=("No",)), draft=False)
-    with pytest.raises(BuildStopped, match="'No'.*a-z, 0-9 and '-'"):
+    with pytest.raises(BuildStopped, match="'No'.*a-z, 0-9, '-'"):
         build(folder, _settings(), tmp_path / "site")
 
 
@@ -2696,3 +2696,17 @@ def test_jpeg_xl_keeps_its_colour_profile_and_alpha(tmp_path, monkeypatch):
         assert web.info.get("icc_profile") == profile
         assert web.getpixel((100, 400))[3] == 255
         assert abs(web.getpixel((1500, 400))[3] - 128) <= 2
+
+
+def test_a_sitemap_address_in_another_alphabet_is_percent_encoded(tmp_path):
+    """PRESS-0175: a sitemap's <loc> is a URI, so an own-letter address is
+    percent-encoded there. Breaks when the slug is written raw."""
+    folder = _store(tmp_path, pages={"index": "<p>h</p>\n", "о-нас": "<p>a</p>\n"})
+    store.write(folder, _entry("привет", "2020-11-12 00:00:00"), draft=False)
+    into = tmp_path / "site"
+    build(folder, _settings(site_address="https://example.org/"), into)
+    sitemap = (into / "sitemap.xml").read_text(encoding="utf-8")
+    entry = "/blog/2020/11/12/%D0%BF%D1%80%D0%B8%D0%B2%D0%B5%D1%82/index.html"
+    assert f"https://example.org{entry}" in sitemap
+    assert "https://example.org/pages/%D0%BE-%D0%BD%D0%B0%D1%81.html" in sitemap
+    assert sitemap.isascii()

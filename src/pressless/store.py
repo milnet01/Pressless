@@ -22,6 +22,7 @@ import json
 import os
 import re
 import stat
+import unicodedata
 from dataclasses import dataclass, fields
 from datetime import datetime
 from pathlib import Path
@@ -60,7 +61,7 @@ _DATE_FORMAT = "%Y-%m-%d %H:%M:%S"
 # Pinned because the slug becomes a file name -- unpinned it admits "/", "\"
 # and "..", which write outside the handed folder, and admits two slugs
 # differing only in case, which are one file on Windows and two on Linux.
-_LEGAL_SLUG = re.compile(r"\A[a-z0-9-]+\Z")
+_ASCII_SLUG = frozenset("abcdefghijklmnopqrstuvwxyz0123456789-")
 
 # PRESS-0211 § 4.2: an Entry.extra field, so the format does not change. The
 # key reaches a published page and a Firestore address, and a hand-edited field
@@ -86,7 +87,7 @@ def vote_key(entry: Entry) -> str | None:
 # what makes an entry that saves on one machine save on the other (PRESS-0067).
 #
 # The list and its rule are safe_write's, which the Publisher shares. A slug
-# is tested against the list whole: _LEGAL_SLUG has already refused dots,
+# is tested against the list whole: _legal has already refused dots,
 # capitals, `$` and the superscripts.
 
 
@@ -210,8 +211,50 @@ _A_TO_Z = str.maketrans("ABCDEFGHIJKLMNOPQRSTUVWXYZ", "abcdefghijklmnopqrstuvwxy
 
 
 def _folded(name: str) -> str:
-    """`name` with A-Z folded to a-z, as Windows compares a file name."""
-    return name.translate(_A_TO_Z)
+    """`name` with A-Z folded to a-z and each own letter case-folded, as
+    Windows compares a file name (INV-15). Not `casefold` throughout: it
+    turns the Kelvin sign into k."""
+    return "".join(ch.casefold() if own_letter(ch) else ch for ch in name.translate(_A_TO_Z))
+
+
+def own_letter(ch: str) -> bool:
+    """§ 4.2 (PRESS-0175): a letter, mark or decimal digit of an alphabet
+    other than Latin. None is one a Latin name folds to, so none is a
+    look-alike of a-z or 0-9, and none is a separator."""
+    category = unicodedata.category(ch)
+    return ((category[0] in "LM" or category == "Nd")
+            and "LATIN" not in unicodedata.name(ch, "")
+            and not any(part.isascii() for part in unicodedata.normalize("NFKD", ch)))
+
+
+def fold_name(text: str) -> str:
+    """§3 decision 4's rule: control and format characters dropped; then, in
+    NFKD, an ASCII letter or digit kept lower-cased, any other ASCII
+    character a hyphen, an own letter kept case-folded with the marks that
+    follow it, and anything else dropped, as `safe_slug` drops it. Each run
+    of hyphens is one, none at either end, and the whole in NFC. "" where
+    nothing survives."""
+    kept: list[str] = []
+    after_own = False
+    plain = "".join(ch for ch in text if unicodedata.category(ch) not in ("Cc", "Cf"))
+    for ch in unicodedata.normalize("NFKD", plain):
+        mark = unicodedata.category(ch)[0] == "M"
+        if ch.isascii():
+            kept.append(ch.lower() if ch.isalnum() else "-")
+            after_own = False
+        elif own_letter(ch) and (after_own or not mark):
+            kept.append(ch.casefold())
+            after_own = True
+        elif not mark:
+            after_own = False
+    return re.sub(r"-+", "-", unicodedata.normalize("NFC", "".join(kept))).strip("-")
+
+
+def _legal(name: str) -> bool:
+    """§ 4.2's name rule but the device names."""
+    return (bool(name) and unicodedata.normalize("NFC", name) == name
+            and name.casefold() == name
+            and all(ch in _ASCII_SLUG or own_letter(ch) for ch in name))
 
 
 def read(path: Path) -> Entry:
@@ -1552,10 +1595,10 @@ def _refuse_illegal_slug(name: str, what: str) -> None:
     thing here that decides where a write lands -- so it is guarded once,
     where the name becomes a path, rather than in each caller (INV-3).
     """
-    if not _LEGAL_SLUG.match(name):
+    if not _legal(name):
         raise StoreError(
-            f"{name!r} is not {what}: one or more of a-z, 0-9 and '-', "
-            f"and nothing else"
+            f"{name!r} is not {what}: one or more of a-z, 0-9, '-' and another "
+            f"alphabet's lower-case letters, and nothing else"
         )
     if name in safe_write.WINDOWS_DEVICES:
         raise StoreError(
