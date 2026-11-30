@@ -10267,6 +10267,11 @@ A site can be published to a free host other than GitHub Pages.
   (amended in d168a0a): words.PLURALS, forms objects on a counted many
   key, and sayCount in the page scripts. Left: Russian, Polish and
   Ukrainian themselves.
+  2026-11-30: ru, pl and uk written and registered (3d041f2), with
+  date.of month forms (a7b03cb) and forms stamping (ca9eeb1). Layout
+  check clean; box check only the 18 known send-log boxes; gate green.
+  Owed before shipping: the Gemini second opinion, which also settles
+  the Google service labels (uk mixes English and guessed Ukrainian).
   **Layman:** Pressless can be used in Russian, Polish and Ukrainian, and counts things correctly in them.
   Kind: feature.
   Source: user-request-2026-11-30.
