@@ -10105,7 +10105,7 @@ A site can be published to a free host other than GitHub Pages.
   Kind: feature.
   Source: user-request-2026-11-13.
 
-- 📋 [PRESS-0175] **A blog whose slugs are in Cyrillic, Greek or CJK gets every published address changed on import.**
+- ✅ [PRESS-0175] **A blog whose slugs are in Cyrillic, Greek or CJK gets every published address changed on import.**
   pressless_import.resolve_slug folds a slug to ASCII and falls back to
   the post id where nothing survives, as PRESS-0005 3 decision 4 and
   PRESS-0007 4.4 require. For a non-Latin blog every address therefore
@@ -10123,6 +10123,11 @@ A site can be published to a free host other than GitHub Pages.
   safe_slug), which must still match for a Latin site. The path-safety
   checks must hold for any Unicode slug. Wanted with PRESS-0498-0500's
   languages.
+  2026-11-30: shipped in 371bc52. store.fold_name keeps another
+  alphabet's letters, so a non-Latin address is kept as it is and new
+  entries get addresses in their own alphabet; Latin still folds as the
+  live rule does (archive tests pass). Specs amended: PRESS-0005
+  decision 4, §4.2, INV-15, INV-17; PRESS-0007 §4.4; PRESS-0012 §4.1.
   **Layman:** For a blog written in a non-Latin alphabet, importing would change every post's web address.
   Kind: enhancement.
   Source: review-code 2026-09-26 PRESS-0135 lane Import, Low (PRESS-0162 L10.8).
@@ -10313,6 +10318,10 @@ A site can be published to a free host other than GitHub Pages.
   words.html_lang puts dir="rtl" on Arabic and Hebrew pages, the Face's
   styles name no side, and Meadow and the voting block mirror on a
   right-to-left site. Left: Arabic and Hebrew themselves.
+  2026-11-30: ar and he written and registered (e00fb91): Arabic's six
+  counting forms, Hebrew's three, arrows turned. Layout check clean; box
+  check only the 18 known send-log boxes; screenshots mirrored; gate
+  green. Owed before shipping: Gemini's second opinion.
   **Layman:** Pressless can be used in Arabic and Hebrew, with its screens laid out right to left.
   Kind: feature.
   Source: user-request-2026-11-30.
