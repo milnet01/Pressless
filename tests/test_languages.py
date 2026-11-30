@@ -189,8 +189,8 @@ def test_stale_or_missing_shows_english(tmp_path, monkeypatch) -> None:
     ({"LANGUAGE": "af:en", "LANG": "en_GB.UTF-8"}, "af"),
     ({"LC_ALL": "de_DE.UTF-8", "LANG": "fr_FR.UTF-8"}, "de"),
     ({"LC_MESSAGES": "fr_FR", "LANG": "en_GB"}, "fr"),
-    ({"LANGUAGE": "pt_BR:fr", "LANG": "en_GB.UTF-8"}, "fr"),     # the first Pressless has
-    ({"LANGUAGE": "pt_BR", "LANG": "en_GB.UTF-8"}, "pt"),        # none it has: the first
+    ({"LANGUAGE": "sv_SE:fr", "LANG": "en_GB.UTF-8"}, "fr"),     # the first Pressless has
+    ({"LANGUAGE": "sv_SE", "LANG": "en_GB.UTF-8"}, "sv"),        # none it has: the first
     ({"LANGUAGE": ":fr", "LANG": "en_GB.UTF-8"}, "fr"),
     ({"LANGUAGE": "C", "LANG": "de_DE.UTF-8"}, None),            # set, and says nothing
     ({"LANG": "C.UTF-8"}, None),

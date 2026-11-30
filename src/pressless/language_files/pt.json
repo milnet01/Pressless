@@ -1,0 +1,7250 @@
+{
+ "name": "Português",
+ "one": [
+  0,
+  1
+ ],
+ "thousands": ".",
+ "words": {
+  "about.independent": [
+   "db462f93",
+   "O Pressless é um projeto independente. Ele não é feito, nem é afiliado ou endossado, pelo GitHub, pelo Google ou pelo WordPress. Você é responsável pelo que publica e por seguir os termos de uso do GitHub Pages, que hospeda o seu site."
+  ],
+  "about.licence": [
+   "1a5d3feb",
+   "Ele é livre para usar, mudar e compartilhar, sob a licença MIT. O código-fonte dele está na <a href=\"{address}\" target=\"_blank\" rel=\"noopener noreferrer\">página do Pressless no GitHub</a>."
+  ],
+  "about.version": [
+   "1505db47",
+   "Este é o Pressless {version}."
+  ],
+  "assistant.about": [
+   "832ce931",
+   "Um app de IA deste computador, como o Claude, pode escrever e editar o seu site por meio do Pressless. Nada é publicado, desfeito ou jogado na lixeira até você clicar em Sim, faça isso no Pressless. Ele não acessa as suas chaves, as suas configurações nem o código de nenhuma página."
+  ],
+  "assistant.app.claude_code": [
+   "246ef8c1",
+   "Claude Code"
+  ],
+  "assistant.app.claude_desktop": [
+   "6a7fb117",
+   "Claude Desktop"
+  ],
+  "assistant.app.other": [
+   "3ff585c5",
+   "Outro app de IA"
+  ],
+  "assistant.bad_call": [
+   "12d8e751",
+   "Essa chamada não pode ser executada: {why}."
+  ],
+  "assistant.bad_data": [
+   "e221e284",
+   "Os dados do arquivo não estão em base64."
+  ],
+  "assistant.block": [
+   "773d603f",
+   "Ou, quando o app pede as configurações dele em forma de texto:"
+  ],
+  "assistant.box.bin": [
+   "ba43bdf3",
+   "Jogar “{name}” na lixeira."
+  ],
+  "assistant.box.discard": [
+   "aa257907",
+   "Descartar as alterações que esperam em “{name}”."
+  ],
+  "assistant.box.remove": [
+   "0843c732",
+   "Remover agora a página “{name}” do seu site."
+  ],
+  "assistant.box.rename": [
+   "bfda25ea",
+   "Renomear agora a página “{name}” para “{to}”."
+  ],
+  "assistant.box.undo": [
+   "7d062601",
+   "Recolocar o seu site como estava antes da última publicação."
+  ],
+  "assistant.connect": [
+   "87973d1d",
+   "Conectar um app de IA"
+  ],
+  "assistant.connect.about": [
+   "e6023283",
+   "O Pressless pode conectar o Claude Desktop para você. O botão adiciona o Pressless ao arquivo de configurações do Claude Desktop e mantém todo o resto que há nele. Uma cópia do arquivo como era fica guardada ao lado dele."
+  ],
+  "assistant.connect.button": [
+   "e91e2794",
+   "Conectar o Claude Desktop"
+  ],
+  "assistant.connect.done": [
+   "f6e3aaf4",
+   "O Claude Desktop está conectado. Saia por completo do Claude Desktop e inicie-o de novo. Fechar a janela pode deixá-lo em execução."
+  ],
+  "assistant.connect.not_found": [
+   "76f5992b",
+   "O Pressless não encontrou o Claude Desktop neste computador, então não mudou nada. Instale o Claude Desktop, abra-o uma vez e clique no botão de novo."
+  ],
+  "assistant.connect.unreadable": [
+   "5b0e5bde",
+   "O Pressless não conseguiu ler nem alterar o arquivo de configurações do Claude Desktop, então ele continua como estava. Siga os passos abaixo."
+  ],
+  "assistant.copy": [
+   "e21f935f",
+   "Copiar"
+  ],
+  "assistant.entry_or_page": [
+   "5c0632b3",
+   "Cite uma entrada ou uma página, e não as duas."
+  ],
+  "assistant.links_owed": [
+   "6d59398a",
+   "A navegação recebe links, e não seções."
+  ],
+  "assistant.locked_section": [
+   "38507359",
+   "Essa alteração adiciona, muda, move ou remove uma seção de script, estilo ou código, o que o assistente de IA não pode fazer. Mantenha cada seção bloqueada como está, no lugar dela."
+  ],
+  "assistant.log": [
+   "b0fae8b7",
+   "O registro do Pressless ({file}, na pasta Pressless-data ao lado do programa)"
+  ],
+  "assistant.next.again": [
+   "e8a50681",
+   "Tente de novo. Se continuar acontecendo, quem escreve pode enviar {log} para quem ajuda essa pessoa."
+  ],
+  "assistant.next.again_later": [
+   "ee3f6ee1",
+   "Tente de novo mais tarde. Se continuar acontecendo, quem escreve pode enviar {log} para quem ajuda essa pessoa."
+  ],
+  "assistant.next.build_stopped": [
+   "ec717dc2",
+   "{log} cita o arquivo. Quem escreve pode conferi-lo e depois pedir de novo. Se continuar acontecendo, pode enviar o registro para quem ajuda essa pessoa."
+  ],
+  "assistant.next.credential": [
+   "f4d3d78f",
+   "Se o chaveiro de quem escreve estiver bloqueado, a pessoa o desbloqueia e depois peça de novo; se não, informa isso de novo nas Configurações do Pressless. Se continuar acontecendo, pode enviar {log} para quem ajuda essa pessoa."
+  ],
+  "assistant.next.nothing_to_publish": [
+   "69522758",
+   "Publique uma entrada primeiro, ou quem escreve desativa o diário na tela Diário do Pressless. Se entradas sumiram, a pessoa pode enviar {log} para quem ajuda essa pessoa."
+  ],
+  "assistant.next.send_log": [
+   "cd499ccb",
+   "Quem escreve pode enviar {log} para quem ajuda essa pessoa."
+  ],
+  "assistant.next.settings": [
+   "f5f673f5",
+   "O Pressless não mudou nada nelas. Quem escreve pode enviar {log} para quem ajuda essa pessoa."
+  ],
+  "assistant.next.takeover": [
+   "46936a2b",
+   "Quem escreve clica em Publicar no Pressless e segue Passar o seu site para o Pressless, que diz primeiro o que muda; depois peça para publicar de novo."
+  ],
+  "assistant.next.too_large": [
+   "c4293322",
+   "Se um arquivo grande foi adicionado, remova-o ou diminua-o e tente de novo. Se continuar acontecendo, quem escreve pode enviar {log} para quem ajuda essa pessoa."
+  ],
+  "assistant.next.unfetchable": [
+   "befb1dc5",
+   "{log} cita o arquivo. Quem escreve muda o nome dele no site e publica; depois peça de novo."
+  ],
+  "assistant.next.unforeseen": [
+   "09842849",
+   "Tente de novo, e quem escreve pode enviar {log} para quem ajuda essa pessoa."
+  ],
+  "assistant.next.would_replace": [
+   "992dcafe",
+   "Se quem escreve quer mesmo substituí-lo, clica em Publicar no Pressless e escolhe Substituir o site no GitHub; depois peça para publicar de novo."
+  ],
+  "assistant.no_program": [
+   "663b312e",
+   "O Pressless não sabe dizer onde está o programa dele, então não há nada para um app de IA iniciar. Se o Pressless foi movido ou removido enquanto estava aberto, inicie-o de novo a partir de onde ele está agora."
+  ],
+  "assistant.not_json": [
+   "46e57d27",
+   "Essa chamada não pode ser executada: não é um objeto JSON."
+  ],
+  "assistant.off": [
+   "0d2ca6ca",
+   "Desativado: nenhum app de IA pode se conectar."
+  ],
+  "assistant.on": [
+   "f6d08087",
+   "Ativado: um app de IA pode se conectar enquanto o Pressless estiver aberto."
+  ],
+  "assistant.one_waiting": [
+   "3feee57b",
+   "Já há um pedido esperando a resposta de quem escreve. Consulte request_status até ele ser respondido."
+  ],
+  "assistant.open_pressless": [
+   "997d09a2",
+   "O Pressless não está aberto, ou o assistente de IA dele está desativado. Peça a quem escreve que abra o Pressless e ative o Assistente de IA, e tente de novo."
+  ],
+  "assistant.own_stylesheets": [
+   "65e7dc90",
+   "Este site usa as próprias folhas de estilo, então a aparência dele é mudada na tela Aparência do Pressless, e não pelo assistente de IA."
+  ],
+  "assistant.program": [
+   "586765bd",
+   "O app de IA inicia este programa, com este argumento:"
+  ],
+  "assistant.restart_app": [
+   "e39dbe99",
+   "O Pressless foi atualizado depois que este app de IA iniciou o seu assistente. Reinicie o app de IA."
+  ],
+  "assistant.sections_owed": [
+   "33c841df",
+   "Informe as seções da página."
+  ],
+  "assistant.status.done": [
+   "ed251864",
+   "Concluído."
+  ],
+  "assistant.status.expired": [
+   "078ba92d",
+   "Ninguém respondeu em 30 minutos. Nada mudou."
+  ],
+  "assistant.status.failed": [
+   "e478d55d",
+   "Não terminou."
+  ],
+  "assistant.status.refused": [
+   "b6688763",
+   "Quem escreve disse que ainda não. Nada mudou."
+  ],
+  "assistant.status.running": [
+   "a6f05661",
+   "Em andamento."
+  ],
+  "assistant.status.unknown": [
+   "4d86c1cb",
+   "O Pressless não conhece esse pedido. Ele pode ter sido reiniciado desde então."
+  ],
+  "assistant.status.waiting": [
+   "c3801da7",
+   "Esperando a resposta de quem escreve na janela do próprio Pressless. Avise quem escreve e pergunte de novo quando a pessoa disser que respondeu. Ele espera até 30 minutos."
+  ],
+  "assistant.steps.claude_code": [
+   "30ef7965",
+   "Copie esta linha, cole em um terminal e tecle Enter. Assim o Claude Code encontra o Pressless em qualquer pasta em que for iniciado."
+  ],
+  "assistant.steps.claude_desktop": [
+   "162c7571",
+   "Para fazer isso à mão: abra Settings e depois Desktop app. No fim dessa página, clique em Manage ao lado de Extensions e depois em Edit config. Uma pasta abre com um arquivo selecionado: abra esse arquivo em um editor de texto. Cole nele o texto acima, mantendo o que já está lá, salve e inicie o Claude Desktop de novo."
+  ],
+  "assistant.steps.other": [
+   "91903512",
+   "Um app que consiga iniciar um servidor MCP local também pode funcionar: dê a ele o programa e o argumento acima. O Pressless só é testado com os dois apps citados aqui."
+  ],
+  "assistant.still_working": [
+   "38bd395c",
+   "O Pressless demorou demais para responder e pode ainda estar fazendo isso. Confira com site_overview, ou com request_status para um pedido, antes de tentar de novo."
+  ],
+  "assistant.switch_off": [
+   "73b18d52",
+   "Desativar"
+  ],
+  "assistant.switch_on": [
+   "6d30f572",
+   "Ativar"
+  ],
+  "assistant.title": [
+   "c22bf759",
+   "Assistente de IA"
+  ],
+  "assistant.unopened": [
+   "ad8af321",
+   "O Pressless não conseguiu gravar, na própria pasta, o arquivo pelo qual um app de IA o encontra, então nenhum app de IA pode se conectar. Confira se a pasta aceita gravação e ative o assistente de novo."
+  ],
+  "assistant.why.items": [
+   "e72f0c6e",
+   "cada item de {argument} deve ser {type}"
+  ],
+  "assistant.why.needs": [
+   "5748723a",
+   "{tool} precisa de {argument}"
+  ],
+  "assistant.why.no_tool": [
+   "994fa304",
+   "não existe a ferramenta {tool}"
+  ],
+  "assistant.why.not_object": [
+   "3d81c78c",
+   "os argumentos não são um objeto"
+  ],
+  "assistant.why.one_of": [
+   "b66196ca",
+   "{argument} deve ser um de {choices}"
+  ],
+  "assistant.why.takes_no": [
+   "45e29d26",
+   "{tool} não aceita {argument}"
+  ],
+  "assistant.why.type": [
+   "6b88340d",
+   "{argument} deve ser {type}"
+  ],
+  "assistant.why.whole_number": [
+   "c5a752f6",
+   "{argument} deve ser um número inteiro"
+  ],
+  "backups.trouble": [
+   "0bf0fd99",
+   "A última cópia de segurança não pôde ser feita na pasta {folder}: {reason}."
+  ],
+  "cheatsheet.does": [
+   "c74ea9dc",
+   "O que isso faz"
+  ],
+  "cheatsheet.panel": [
+   "92850bf5",
+   "Guia rápido: como dar estilo às suas palavras"
+  ],
+  "cheatsheet.print": [
+   "8d32967d",
+   "Uma página para imprimir"
+  ],
+  "cheatsheet.title": [
+   "0a5c8a6c",
+   "Guia rápido do Pressless"
+  ],
+  "cheatsheet.where": [
+   "ee932aa4",
+   "Digite isto na caixa em que você escreve uma entrada."
+  ],
+  "cheatsheet.you_type": [
+   "327280db",
+   "Você digita"
+  ],
+  "checklist.count": [
+   "79e658a3",
+   "Concluído: {done} de {total}."
+  ],
+  "checklist.describe": [
+   "7413d26e",
+   "Descreva o seu site em uma frase"
+  ],
+  "checklist.done": [
+   "11a6767d",
+   "Feito"
+  ],
+  "checklist.home": [
+   "b437ac50",
+   "Deixe a página Início com a sua cara"
+  ],
+  "checklist.icon": [
+   "b70602ac",
+   "Escolha o ícone do seu site"
+  ],
+  "checklist.menu": [
+   "ffa34423",
+   "Configurar o menu"
+  ],
+  "checklist.publish": [
+   "72c582e7",
+   "Colocar o seu site na web"
+  ],
+  "checklist.title": [
+   "51eb40d7",
+   "Concluir a configuração"
+  ],
+  "checklist.to_do": [
+   "be2d4e04",
+   "Falta fazer"
+  ],
+  "country.AD": [
+   "3e340be4",
+   "Andorra"
+  ],
+  "country.AE": [
+   "dd64913c",
+   "Emirados Árabes Unidos"
+  ],
+  "country.AF": [
+   "5dbddf91",
+   "Afeganistão"
+  ],
+  "country.AG": [
+   "100c4768",
+   "Antígua e Barbuda"
+  ],
+  "country.AI": [
+   "a4a0c7e7",
+   "Anguila"
+  ],
+  "country.AL": [
+   "1af00b87",
+   "Albânia"
+  ],
+  "country.AM": [
+   "2ddc5634",
+   "Armênia"
+  ],
+  "country.AO": [
+   "22b96532",
+   "Angola"
+  ],
+  "country.AQ": [
+   "c43f33f0",
+   "Antártida"
+  ],
+  "country.AR": [
+   "ea0b937e",
+   "Argentina"
+  ],
+  "country.AS": [
+   "1eb48c03",
+   "Samoa Americana"
+  ],
+  "country.AT": [
+   "c9cab023",
+   "Áustria"
+  ],
+  "country.AU": [
+   "c1ef40ce",
+   "Austrália"
+  ],
+  "country.AW": [
+   "b566255e",
+   "Aruba"
+  ],
+  "country.AX": [
+   "6fc656b1",
+   "Ilhas Åland"
+  ],
+  "country.AZ": [
+   "efa9150a",
+   "Azerbaijão"
+  ],
+  "country.BA": [
+   "b0772b9c",
+   "Bósnia e Herzegovina"
+  ],
+  "country.BB": [
+   "8e8dfae9",
+   "Barbados"
+  ],
+  "country.BD": [
+   "2f1d47eb",
+   "Bangladesh"
+  ],
+  "country.BE": [
+   "348841ef",
+   "Bélgica"
+  ],
+  "country.BF": [
+   "a564371a",
+   "Burquina Faso"
+  ],
+  "country.BG": [
+   "66b86bf0",
+   "Bulgária"
+  ],
+  "country.BH": [
+   "94b2859b",
+   "Barein"
+  ],
+  "country.BI": [
+   "c835bd1c",
+   "Burundi"
+  ],
+  "country.BJ": [
+   "69d0a7b8",
+   "Benin"
+  ],
+  "country.BL": [
+   "d47eb13f",
+   "São Bartolomeu"
+  ],
+  "country.BM": [
+   "79c89fd4",
+   "Bermudas"
+  ],
+  "country.BN": [
+   "f196e55e",
+   "Brunei"
+  ],
+  "country.BO": [
+   "9621c073",
+   "Bolívia"
+  ],
+  "country.BQ": [
+   "c90faa11",
+   "Bonaire, Santo Eustáquio e Saba"
+  ],
+  "country.BR": [
+   "07f62b02",
+   "Brasil"
+  ],
+  "country.BS": [
+   "58f91a2a",
+   "Bahamas"
+  ],
+  "country.BT": [
+   "d889e217",
+   "Butão"
+  ],
+  "country.BV": [
+   "f6b5c9fb",
+   "Ilha Bouvet"
+  ],
+  "country.BW": [
+   "1672f60c",
+   "Botsuana"
+  ],
+  "country.BY": [
+   "4bef16df",
+   "Bielorrússia"
+  ],
+  "country.BZ": [
+   "71dc81f1",
+   "Belize"
+  ],
+  "country.CA": [
+   "be55ef3f",
+   "Canadá"
+  ],
+  "country.CC": [
+   "b8e56e41",
+   "Ilhas Cocos (Keeling)"
+  ],
+  "country.CD": [
+   "098c6424",
+   "República Democrática do Congo"
+  ],
+  "country.CF": [
+   "e509cda4",
+   "República Centro-Africana"
+  ],
+  "country.CG": [
+   "7491ff18",
+   "República do Congo"
+  ],
+  "country.CH": [
+   "22755831",
+   "Suíça"
+  ],
+  "country.CI": [
+   "95ffc51d",
+   "Costa do Marfim"
+  ],
+  "country.CK": [
+   "56850f3e",
+   "Ilhas Cook"
+  ],
+  "country.CL": [
+   "f5273e23",
+   "Chile"
+  ],
+  "country.CM": [
+   "085807f2",
+   "Camarões"
+  ],
+  "country.CN": [
+   "10436829",
+   "China"
+  ],
+  "country.CO": [
+   "6b615adb",
+   "Colômbia"
+  ],
+  "country.CP": [
+   "51814bd9",
+   "Ilha de Clipperton"
+  ],
+  "country.CR": [
+   "e26742d7",
+   "Costa Rica"
+  ],
+  "country.CU": [
+   "0d0b4e41",
+   "Cuba"
+  ],
+  "country.CV": [
+   "881f7fcc",
+   "Cabo Verde"
+  ],
+  "country.CW": [
+   "9b1d93b3",
+   "Curaçao"
+  ],
+  "country.CX": [
+   "10d025c2",
+   "Ilha Christmas"
+  ],
+  "country.CY": [
+   "5f1162c5",
+   "Chipre"
+  ],
+  "country.CZ": [
+   "1c769ecb",
+   "Tchéquia"
+  ],
+  "country.DE": [
+   "80db4ccd",
+   "Alemanha"
+  ],
+  "country.DG": [
+   "409d610c",
+   "Diego Garcia"
+  ],
+  "country.DJ": [
+   "4678a57b",
+   "Djibuti"
+  ],
+  "country.DK": [
+   "c5270975",
+   "Dinamarca"
+  ],
+  "country.DM": [
+   "be2a7f56",
+   "Dominica"
+  ],
+  "country.DO": [
+   "81e884cb",
+   "República Dominicana"
+  ],
+  "country.DZ": [
+   "30e23022",
+   "Argélia"
+  ],
+  "country.EC": [
+   "2ca26c60",
+   "Equador"
+  ],
+  "country.EE": [
+   "10aeba69",
+   "Estônia"
+  ],
+  "country.EG": [
+   "557c1599",
+   "Egito"
+  ],
+  "country.EH": [
+   "89b94e52",
+   "Saara Ocidental"
+  ],
+  "country.ER": [
+   "01bc4009",
+   "Eritreia"
+  ],
+  "country.ES": [
+   "8ef41e6f",
+   "Espanha"
+  ],
+  "country.ET": [
+   "7d94977e",
+   "Etiópia"
+  ],
+  "country.EU": [
+   "e595f45d",
+   "Europa"
+  ],
+  "country.FI": [
+   "aed8f531",
+   "Finlândia"
+  ],
+  "country.FJ": [
+   "679c02dc",
+   "Fiji"
+  ],
+  "country.FK": [
+   "c387e2d5",
+   "Ilhas Malvinas"
+  ],
+  "country.FM": [
+   "14d55e84",
+   "Estados Federados da Micronésia"
+  ],
+  "country.FO": [
+   "773ca4d6",
+   "Ilhas Faroé"
+  ],
+  "country.FR": [
+   "7a1ca4ef",
+   "França"
+  ],
+  "country.GA": [
+   "7e222a78",
+   "Gabão"
+  ],
+  "country.GB": [
+   "8d23a6e3",
+   "Reino Unido"
+  ],
+  "country.GD": [
+   "0593aa0c",
+   "Granada"
+  ],
+  "country.GE": [
+   "46914921",
+   "Geórgia"
+  ],
+  "country.GF": [
+   "2b457cd8",
+   "Guiana Francesa"
+  ],
+  "country.GG": [
+   "b9c48cb1",
+   "Guernsey"
+  ],
+  "country.GH": [
+   "583201c1",
+   "Gana"
+  ],
+  "country.GI": [
+   "097ced58",
+   "Gibraltar"
+  ],
+  "country.GL": [
+   "48e10296",
+   "Groenlândia"
+  ],
+  "country.GM": [
+   "c6e681b1",
+   "Gâmbia"
+  ],
+  "country.GN": [
+   "dd591d77",
+   "Guiné"
+  ],
+  "country.GP": [
+   "35c9de3c",
+   "Guadalupe"
+  ],
+  "country.GQ": [
+   "89946878",
+   "Guiné Equatorial"
+  ],
+  "country.GR": [
+   "9c93ad43",
+   "Grécia"
+  ],
+  "country.GS": [
+   "baf802b2",
+   "Ilhas Geórgia do Sul e Sandwich do Sul"
+  ],
+  "country.GT": [
+   "45a15a24",
+   "Guatemala"
+  ],
+  "country.GU": [
+   "5c4b321e",
+   "Guam"
+  ],
+  "country.GW": [
+   "75e8f462",
+   "Guiné-Bissau"
+  ],
+  "country.GY": [
+   "ea3bfc26",
+   "Guiana"
+  ],
+  "country.HK": [
+   "1ed8c7e5",
+   "Hong Kong"
+  ],
+  "country.HM": [
+   "e3a00ae6",
+   "Ilhas Heard e McDonald"
+  ],
+  "country.HN": [
+   "b79b5f97",
+   "Honduras"
+  ],
+  "country.HR": [
+   "7328d3f8",
+   "Croácia"
+  ],
+  "country.HT": [
+   "d090b87e",
+   "Haiti"
+  ],
+  "country.HU": [
+   "504be308",
+   "Hungria"
+  ],
+  "country.IC": [
+   "a03ef3b6",
+   "Ilhas Canárias"
+  ],
+  "country.ID": [
+   "dbc74a36",
+   "Indonésia"
+  ],
+  "country.IE": [
+   "02bf1dfa",
+   "Irlanda"
+  ],
+  "country.IL": [
+   "3552ac0c",
+   "Israel"
+  ],
+  "country.IM": [
+   "34096f96",
+   "Ilha de Man"
+  ],
+  "country.IN": [
+   "abd14921",
+   "Índia"
+  ],
+  "country.IO": [
+   "397d494b",
+   "Território Britânico do Oceano Índico"
+  ],
+  "country.IQ": [
+   "de5008d1",
+   "Iraque"
+  ],
+  "country.IR": [
+   "18d4e170",
+   "Irã"
+  ],
+  "country.IS": [
+   "595d6d91",
+   "Islândia"
+  ],
+  "country.IT": [
+   "5a9cf672",
+   "Itália"
+  ],
+  "country.JE": [
+   "764a8c04",
+   "Jersey"
+  ],
+  "country.JM": [
+   "42c298ba",
+   "Jamaica"
+  ],
+  "country.JO": [
+   "e8bfe1ed",
+   "Jordânia"
+  ],
+  "country.JP": [
+   "64729438",
+   "Japão"
+  ],
+  "country.KE": [
+   "74e1891d",
+   "Quênia"
+  ],
+  "country.KG": [
+   "6f189bf0",
+   "Quirguistão"
+  ],
+  "country.KH": [
+   "0c2cb01a",
+   "Camboja"
+  ],
+  "country.KI": [
+   "81912314",
+   "Quiribati"
+  ],
+  "country.KM": [
+   "e814fdb4",
+   "Comores"
+  ],
+  "country.KN": [
+   "0e89123f",
+   "São Cristóvão e Névis"
+  ],
+  "country.KP": [
+   "ae6175f1",
+   "Coreia do Norte"
+  ],
+  "country.KR": [
+   "c85329e3",
+   "Coreia do Sul"
+  ],
+  "country.KW": [
+   "10c3c2e2",
+   "Kuwait"
+  ],
+  "country.KY": [
+   "83f2b333",
+   "Ilhas Cayman"
+  ],
+  "country.KZ": [
+   "75c02b8d",
+   "Cazaquistão"
+  ],
+  "country.LA": [
+   "98e18f46",
+   "Laos"
+  ],
+  "country.LB": [
+   "e34dd616",
+   "Líbano"
+  ],
+  "country.LC": [
+   "abe06aae",
+   "Santa Lúcia"
+  ],
+  "country.LI": [
+   "6ff080c0",
+   "Liechtenstein"
+  ],
+  "country.LK": [
+   "07f8d114",
+   "Sri Lanka"
+  ],
+  "country.LR": [
+   "c9d2604d",
+   "Libéria"
+  ],
+  "country.LS": [
+   "5c2e4745",
+   "Lesoto"
+  ],
+  "country.LT": [
+   "5c83a631",
+   "Lituânia"
+  ],
+  "country.LU": [
+   "ed76f191",
+   "Luxemburgo"
+  ],
+  "country.LV": [
+   "988c8160",
+   "Letônia"
+  ],
+  "country.LY": [
+   "2aa2fcef",
+   "Líbia"
+  ],
+  "country.MA": [
+   "b675f5df",
+   "Marrocos"
+  ],
+  "country.MC": [
+   "935018cc",
+   "Mônaco"
+  ],
+  "country.MD": [
+   "14ad63a1",
+   "Moldávia"
+  ],
+  "country.ME": [
+   "7ab597e1",
+   "Montenegro"
+  ],
+  "country.MF": [
+   "00d7cbfb",
+   "São Martinho"
+  ],
+  "country.MG": [
+   "d6804464",
+   "Madagascar"
+  ],
+  "country.MH": [
+   "fe33c925",
+   "Ilhas Marshall"
+  ],
+  "country.MK": [
+   "cd847226",
+   "Macedônia do Norte"
+  ],
+  "country.ML": [
+   "ee5721a5",
+   "Mali"
+  ],
+  "country.MM": [
+   "ba2039a4",
+   "Mianmar"
+  ],
+  "country.MN": [
+   "99a7c065",
+   "Mongólia"
+  ],
+  "country.MO": [
+   "a5e28dc5",
+   "Macau"
+  ],
+  "country.MP": [
+   "66545d35",
+   "Ilhas Marianas do Norte"
+  ],
+  "country.MQ": [
+   "c65906dc",
+   "Martinica"
+  ],
+  "country.MR": [
+   "bfb0c8d3",
+   "Mauritânia"
+  ],
+  "country.MS": [
+   "127bcfe9",
+   "Montserrat"
+  ],
+  "country.MT": [
+   "71e9eb10",
+   "Malta"
+  ],
+  "country.MU": [
+   "aa8057ec",
+   "Maurício"
+  ],
+  "country.MV": [
+   "8fb54471",
+   "Maldivas"
+  ],
+  "country.MW": [
+   "611025cd",
+   "Malaui"
+  ],
+  "country.MX": [
+   "a7d355b2",
+   "México"
+  ],
+  "country.MY": [
+   "08450416",
+   "Malásia"
+  ],
+  "country.MZ": [
+   "c9054826",
+   "Moçambique"
+  ],
+  "country.NA": [
+   "ea5bd398",
+   "Namíbia"
+  ],
+  "country.NC": [
+   "be60011f",
+   "Nova Caledônia"
+  ],
+  "country.NE": [
+   "2cbebc54",
+   "Níger"
+  ],
+  "country.NF": [
+   "4d0dfb87",
+   "Ilha Norfolk"
+  ],
+  "country.NG": [
+   "04952a0f",
+   "Nigéria"
+  ],
+  "country.NI": [
+   "94e6bd57",
+   "Nicarágua"
+  ],
+  "country.NL": [
+   "3a386c13",
+   "Países Baixos"
+  ],
+  "country.NO": [
+   "bea54a34",
+   "Noruega"
+  ],
+  "country.NP": [
+   "e15a18aa",
+   "Nepal"
+  ],
+  "country.NR": [
+   "57e90088",
+   "Nauru"
+  ],
+  "country.NU": [
+   "4956c209",
+   "Niue"
+  ],
+  "country.NZ": [
+   "2898e16d",
+   "Nova Zelândia"
+  ],
+  "country.OM": [
+   "c3ce4bf8",
+   "Omã"
+  ],
+  "country.PA": [
+   "c3668f58",
+   "Panamá"
+  ],
+  "country.PC": [
+   "27b6b867",
+   "Comunidade do Pacífico"
+  ],
+  "country.PE": [
+   "508731a3",
+   "Peru"
+  ],
+  "country.PF": [
+   "0b6e276f",
+   "Polinésia Francesa"
+  ],
+  "country.PG": [
+   "c65742ce",
+   "Papua-Nova Guiné"
+  ],
+  "country.PH": [
+   "c3782c86",
+   "Filipinas"
+  ],
+  "country.PK": [
+   "e2567312",
+   "Paquistão"
+  ],
+  "country.PL": [
+   "7f69649a",
+   "Polônia"
+  ],
+  "country.PM": [
+   "0d7ea61e",
+   "São Pedro e Miquelão"
+  ],
+  "country.PN": [
+   "0f8a1e6a",
+   "Ilhas Pitcairn"
+  ],
+  "country.PR": [
+   "d9aa43ea",
+   "Porto Rico"
+  ],
+  "country.PS": [
+   "1d13389b",
+   "Palestina"
+  ],
+  "country.PT": [
+   "4c7de2c3",
+   "Portugal"
+  ],
+  "country.PW": [
+   "7fa64773",
+   "Palau"
+  ],
+  "country.PY": [
+   "7fb4d179",
+   "Paraguai"
+  ],
+  "country.QA": [
+   "55ccc501",
+   "Catar"
+  ],
+  "country.RE": [
+   "7cdf573b",
+   "Reunião"
+  ],
+  "country.RO": [
+   "ea23726d",
+   "Romênia"
+  ],
+  "country.RS": [
+   "e8739c83",
+   "Sérvia"
+  ],
+  "country.RU": [
+   "33a3d8ed",
+   "Rússia"
+  ],
+  "country.RW": [
+   "12c8f8f4",
+   "Ruanda"
+  ],
+  "country.SA": [
+   "ed9ad136",
+   "Arábia Saudita"
+  ],
+  "country.SB": [
+   "cff4c58d",
+   "Ilhas Salomão"
+  ],
+  "country.SC": [
+   "d1d63320",
+   "Seicheles"
+  ],
+  "country.SD": [
+   "ed68d4de",
+   "Sudão"
+  ],
+  "country.SE": [
+   "85363713",
+   "Suécia"
+  ],
+  "country.SG": [
+   "c96dd81d",
+   "Singapura"
+  ],
+  "country.SH": [
+   "7a80d902",
+   "Santa Helena, Ascensão e Tristão da Cunha"
+  ],
+  "country.SI": [
+   "56059e7f",
+   "Eslovênia"
+  ],
+  "country.SJ": [
+   "4bfb49f1",
+   "Svalbard e Jan Mayen"
+  ],
+  "country.SK": [
+   "a2ea3384",
+   "Eslováquia"
+  ],
+  "country.SL": [
+   "f405b98d",
+   "Serra Leoa"
+  ],
+  "country.SM": [
+   "230450a2",
+   "San Marino"
+  ],
+  "country.SN": [
+   "364e5f65",
+   "Senegal"
+  ],
+  "country.SO": [
+   "bd05d324",
+   "Somália"
+  ],
+  "country.SR": [
+   "b1cb8eac",
+   "Suriname"
+  ],
+  "country.SS": [
+   "8fe5a931",
+   "Sudão do Sul"
+  ],
+  "country.ST": [
+   "82204175",
+   "São Tomé e Príncipe"
+  ],
+  "country.SV": [
+   "c408d26c",
+   "El Salvador"
+  ],
+  "country.SX": [
+   "bba28b08",
+   "Sint Maarten"
+  ],
+  "country.SY": [
+   "cf6ac29b",
+   "Síria"
+  ],
+  "country.SZ": [
+   "e0568e4c",
+   "Essuatíni"
+  ],
+  "country.TC": [
+   "8cef06ec",
+   "Ilhas Turcas e Caicos"
+  ],
+  "country.TD": [
+   "4256e512",
+   "Chade"
+  ],
+  "country.TF": [
+   "e0591152",
+   "Territórios Franceses do Sul"
+  ],
+  "country.TG": [
+   "4080343e",
+   "Togo"
+  ],
+  "country.TH": [
+   "6e49e650",
+   "Tailândia"
+  ],
+  "country.TJ": [
+   "066b0213",
+   "Tadjiquistão"
+  ],
+  "country.TK": [
+   "39fc1503",
+   "Tokelau"
+  ],
+  "country.TL": [
+   "6303e847",
+   "Timor-Leste"
+  ],
+  "country.TM": [
+   "b3dfc850",
+   "Turcomenistão"
+  ],
+  "country.TN": [
+   "4609682a",
+   "Tunísia"
+  ],
+  "country.TO": [
+   "310bc325",
+   "Tonga"
+  ],
+  "country.TR": [
+   "d15b2145",
+   "Turquia"
+  ],
+  "country.TT": [
+   "0c0177b5",
+   "Trinidad e Tobago"
+  ],
+  "country.TV": [
+   "30b1ff9a",
+   "Tuvalu"
+  ],
+  "country.TW": [
+   "dd76af19",
+   "Taiwan"
+  ],
+  "country.TZ": [
+   "9555664f",
+   "Tanzânia"
+  ],
+  "country.UA": [
+   "580eedc6",
+   "Ucrânia"
+  ],
+  "country.UG": [
+   "893d5385",
+   "Uganda"
+  ],
+  "country.UM": [
+   "6691c798",
+   "Ilhas Menores Distantes dos Estados Unidos"
+  ],
+  "country.UN": [
+   "c3c27cfe",
+   "Nações Unidas"
+  ],
+  "country.US": [
+   "dbab4112",
+   "Estados Unidos"
+  ],
+  "country.UY": [
+   "fe2403f2",
+   "Uruguai"
+  ],
+  "country.UZ": [
+   "4bc2f1c2",
+   "Uzbequistão"
+  ],
+  "country.VA": [
+   "5683fdbf",
+   "Vaticano"
+  ],
+  "country.VC": [
+   "b225fd33",
+   "São Vicente e Granadinas"
+  ],
+  "country.VE": [
+   "020e438b",
+   "Venezuela"
+  ],
+  "country.VG": [
+   "9695b367",
+   "Ilhas Virgens Britânicas"
+  ],
+  "country.VI": [
+   "d407b5fa",
+   "Ilhas Virgens Americanas"
+  ],
+  "country.VN": [
+   "2e5e8106",
+   "Vietnã"
+  ],
+  "country.VU": [
+   "c5b2a6de",
+   "Vanuatu"
+  ],
+  "country.WF": [
+   "a9f21d07",
+   "Wallis e Futuna"
+  ],
+  "country.WS": [
+   "0ea781cd",
+   "Samoa"
+  ],
+  "country.XK": [
+   "4a867424",
+   "Kosovo"
+  ],
+  "country.XX": [
+   "b764cdc0",
+   "Desconhecido"
+  ],
+  "country.YE": [
+   "21c1903a",
+   "Iêmen"
+  ],
+  "country.YT": [
+   "d08b4a0f",
+   "Mayotte"
+  ],
+  "country.ZA": [
+   "3e049d78",
+   "África do Sul"
+  ],
+  "country.ZM": [
+   "b5f9221a",
+   "Zâmbia"
+  ],
+  "country.ZW": [
+   "c72199a8",
+   "Zimbábue"
+  ],
+  "dashboard.came_from": [
+   "9cf1e825",
+   "Veio de"
+  ],
+  "dashboard.channel.direct": [
+   "55728b07",
+   "Digitou o endereço ou usou um favorito"
+  ],
+  "dashboard.channel.email": [
+   "427a953c",
+   "Um e-mail"
+  ],
+  "dashboard.channel.organic_search": [
+   "fbc631bc",
+   "Um buscador"
+  ],
+  "dashboard.channel.organic_social": [
+   "b904a771",
+   "Redes sociais"
+  ],
+  "dashboard.channel.organic_video": [
+   "4d718f6a",
+   "Um site de vídeos"
+  ],
+  "dashboard.channel.paid_search": [
+   "32af1487",
+   "Um anúncio em buscador"
+  ],
+  "dashboard.channel.paid_social": [
+   "24dc027d",
+   "Um anúncio em rede social"
+  ],
+  "dashboard.channel.referral": [
+   "a49859b9",
+   "Um link em outro site"
+  ],
+  "dashboard.channel.unassigned": [
+   "bb76b66a",
+   "O Google não soube dizer"
+  ],
+  "dashboard.count.many": [
+   "b7692abe",
+   "<b>{count}</b> <span>pessoas leram o seu site {window}.</span>"
+  ],
+  "dashboard.count.none": [
+   "4bfdbbf9",
+   "Ninguém leu o seu site {window}, até onde o Google consegue saber."
+  ],
+  "dashboard.count.one": [
+   "473234ed",
+   "<b>{count}</b> <span>pessoa leu o seu site {window}.</span>"
+  ],
+  "dashboard.country": [
+   "701d021d",
+   "País"
+  ],
+  "dashboard.day": [
+   "89d27939",
+   "{day}: {people}"
+  ],
+  "dashboard.each_day": [
+   "3ec85e36",
+   "Pessoas por dia"
+  ],
+  "dashboard.each_month": [
+   "4db23579",
+   "Pessoas por mês"
+  ],
+  "dashboard.how": [
+   "e7e003e8",
+   "Como elas encontraram você"
+  ],
+  "dashboard.minutes": [
+   "c4521614",
+   "{minutes}min {seconds}s"
+  ],
+  "dashboard.nobody": [
+   "6382b3cc",
+   "ninguém"
+  ],
+  "dashboard.off": [
+   "49409ef6",
+   "Os números de visitantes estão desativados. O Pressless pode lê-los do Google Analytics se você entrar com o Google: <a href=\"{page}\">ative os números de visitantes</a>."
+  ],
+  "dashboard.page": [
+   "0a30a815",
+   "Página"
+  ],
+  "dashboard.people": [
+   "7db20897",
+   "Pessoas"
+  ],
+  "dashboard.people.many": [
+   "7dbd74fb",
+   "{count} pessoas"
+  ],
+  "dashboard.people.one": [
+   "7af98524",
+   "{count} pessoa"
+  ],
+  "dashboard.region": [
+   "7db4aedb",
+   "Estado ou província"
+  ],
+  "dashboard.seconds": [
+   "5307d20d",
+   "{seconds}s"
+  ],
+  "dashboard.sign_in_again": [
+   "621c7620",
+   "Se o Google não aceitar mais a entrada, <a href=\"{page}\">entre de novo</a>."
+  ],
+  "dashboard.stale": [
+   "83994e7d",
+   "O Google não deu números novos agora, então estes são os números de {when}."
+  ],
+  "dashboard.time_on_page": [
+   "b0a87c6b",
+   "Tempo na página"
+  ],
+  "dashboard.title": [
+   "ea6d49cb",
+   "Quem está lendo"
+  ],
+  "dashboard.unknown_country": [
+   "6460bed6",
+   "Algum lugar que o Google não soube dizer"
+  ],
+  "dashboard.updated": [
+   "ac49c7bf",
+   "Última atualização: {when}."
+  ],
+  "dashboard.views": [
+   "69c40459",
+   "Visualizações"
+  ],
+  "dashboard.visits": [
+   "f514c310",
+   "Visitas"
+  ],
+  "dashboard.what": [
+   "9eec6ba2",
+   "O que elas leram"
+  ],
+  "dashboard.when": [
+   "71b4bbae",
+   "{date} às {clock}"
+  ],
+  "dashboard.where": [
+   "a8609d48",
+   "Onde elas estão"
+  ],
+  "dashboard.where_within": [
+   "83dcd42c",
+   "Qual estado ou província"
+  ],
+  "dashboard.window.28": [
+   "91914158",
+   "Últimas 4 semanas"
+  ],
+  "dashboard.window.28.phrase": [
+   "ae673a5d",
+   "nas últimas 4 semanas"
+  ],
+  "dashboard.window.365": [
+   "b77eef69",
+   "Últimos 12 meses"
+  ],
+  "dashboard.window.365.phrase": [
+   "2ac8091b",
+   "nos últimos 12 meses"
+  ],
+  "dashboard.window.7": [
+   "0603deca",
+   "Últimos 7 dias"
+  ],
+  "dashboard.window.7.phrase": [
+   "0485c747",
+   "nos últimos 7 dias"
+  ],
+  "date.day.0": [
+   "f40d7f51",
+   "seg"
+  ],
+  "date.day.1": [
+   "d1eb39b0",
+   "ter"
+  ],
+  "date.day.2": [
+   "58339f45",
+   "qua"
+  ],
+  "date.day.3": [
+   "7da11212",
+   "qui"
+  ],
+  "date.day.4": [
+   "66dab40c",
+   "sex"
+  ],
+  "date.day.5": [
+   "fdeb71b5",
+   "sáb"
+  ],
+  "date.day.6": [
+   "db18f17f",
+   "dom"
+  ],
+  "date.long": [
+   "ade39ee8",
+   "{day} de {month} de {year}"
+  ],
+  "date.medium": [
+   "70fba1e6",
+   "{day} {mon} {year}"
+  ],
+  "date.mon.1": [
+   "5c5db120",
+   "jan"
+  ],
+  "date.mon.10": [
+   "6877e849",
+   "out"
+  ],
+  "date.mon.11": [
+   "3e630d29",
+   "nov"
+  ],
+  "date.mon.12": [
+   "f2a0cfbc",
+   "dez"
+  ],
+  "date.mon.2": [
+   "caf71b3f",
+   "fev"
+  ],
+  "date.mon.3": [
+   "b4b7d381",
+   "mar"
+  ],
+  "date.mon.4": [
+   "617531b4",
+   "abr"
+  ],
+  "date.mon.5": [
+   "8c78fe5b",
+   "mai"
+  ],
+  "date.mon.6": [
+   "b27fd46e",
+   "jun"
+  ],
+  "date.mon.7": [
+   "c43f56b9",
+   "jul"
+  ],
+  "date.mon.8": [
+   "41e1d82a",
+   "ago"
+  ],
+  "date.mon.9": [
+   "451e2b71",
+   "set"
+  ],
+  "date.mon_year": [
+   "d5ea3a95",
+   "{mon} {year}"
+  ],
+  "date.month.1": [
+   "37082e68",
+   "janeiro"
+  ],
+  "date.month.10": [
+   "fdd79178",
+   "outubro"
+  ],
+  "date.month.11": [
+   "9de6fe1d",
+   "novembro"
+  ],
+  "date.month.12": [
+   "8fb204ca",
+   "dezembro"
+  ],
+  "date.month.2": [
+   "c877c6ff",
+   "fevereiro"
+  ],
+  "date.month.3": [
+   "9d95a2cf",
+   "março"
+  ],
+  "date.month.4": [
+   "4afe6ea1",
+   "abril"
+  ],
+  "date.month.5": [
+   "8c78fe5b",
+   "maio"
+  ],
+  "date.month.6": [
+   "d5808c0e",
+   "junho"
+  ],
+  "date.month.7": [
+   "e9cf7a1c",
+   "julho"
+  ],
+  "date.month.8": [
+   "a66d8970",
+   "agosto"
+  ],
+  "date.month.9": [
+   "cd559ea0",
+   "setembro"
+  ],
+  "date.month_year": [
+   "d2d73eec",
+   "{month} de {year}"
+  ],
+  "date.short": [
+   "13346039",
+   "{day} {mon}"
+  ],
+  "date.weekday": [
+   "4cb90d35",
+   "{weekday}, {day} {mon}"
+  ],
+  "domain.change": [
+   "38804fcf",
+   "Ao clicar em Avançar, estas coisas mudam no GitHub:"
+  ],
+  "domain.change.address": [
+   "c3689a57",
+   "O endereço do seu site passa a ser {domain}."
+  ],
+  "domain.change.file": [
+   "3b037137",
+   "O Pressless adiciona um arquivo, CNAME, com {domain}. Ele fica no histórico do repositório."
+  ],
+  "domain.change.gap": [
+   "4ff78d25",
+   "O seu endereço antigo vai redirecionar para {domain}. Até quem vendeu o seu domínio ter os registros abaixo, o seu site não pode ser acessado, então deixe-os prontos para digitar logo em seguida."
+  ],
+  "domain.change.next": [
+   "9cedfcec",
+   "Clique em Avançar quando estiver pronto."
+  ],
+  "domain.change.ready": [
+   "7c32b914",
+   "Isto é o que você vai digitar onde comprou o domínio:"
+  ],
+  "domain.change.verify": [
+   "5cbbe037",
+   "O GitHub recomenda verificar antes o nome com o GitHub, para que nenhuma outra conta possa reivindicá-lo. É opcional e é feito nas configurações de Pages da sua conta do GitHub."
+  ],
+  "domain.done": [
+   "f788fa26",
+   "O endereço do seu site agora é {link}, e ele abre com segurança."
+  ],
+  "domain.done.heading": [
+   "e849d39d",
+   "O seu site tem o próprio nome de domínio"
+  ],
+  "domain.done.publish": [
+   "5228064b",
+   "Publique mais uma vez, para que o mapa do seu site para os buscadores e os redirecionamentos levem o novo endereço."
+  ],
+  "domain.done.remove": [
+   "feae9791",
+   "Para deixar de usar este nome, remova-o nas configurações de Pages do seu repositório no GitHub e depois mude o endereço do seu site nas Configurações."
+  ],
+  "domain.field": [
+   "4cbcc019",
+   "O seu nome de domínio"
+  ],
+  "domain.hint.alphabet": [
+   "50e36ff0",
+   "O Pressless ainda não consegue conferir um nome neste alfabeto. Digite-o como quem vendeu o seu domínio o mostra, nas letras de a a z, na forma que começa com xn--."
+  ],
+  "domain.hint.certificate_failed": [
+   "bcb86cb8",
+   "O GitHub não conseguiu criar o certificado. Confira se quem vendeu o seu domínio tem só os registros mostrados no passo anterior, espere e clique em Avançar de novo."
+  ],
+  "domain.hint.certificate_wait": [
+   "10f9fd83",
+   "O certificado ainda não está pronto. Não há nada errado, e você pode sair e voltar depois. O GitHub diz que pode levar até 24 horas."
+  ],
+  "domain.hint.name": [
+   "6689b686",
+   "Digite o nome que você comprou, como example.com."
+  ],
+  "domain.hint.not_serving": [
+   "8bdd65e1",
+   "O GitHub Pages não está servindo a pasta principal deste repositório, então um nome de domínio não chegaria ao seu site. Publique primeiro o seu site e depois volte."
+  ],
+  "domain.hint.takeover": [
+   "b4dce39b",
+   "O seu site ainda é montado pelo GitHub Actions. Passe-o primeiro para o Pressless, publicando, e depois volte."
+  ],
+  "domain.intro": [
+   "6b2d1229",
+   "Se você comprou um endereço da web, como example.com, o seu site pode aparecer nele. Digite-o abaixo. Nada muda ainda."
+  ],
+  "domain.leave": [
+   "b1c80427",
+   "Você pode fechar isto e voltar depois. Configurações, depois Usar o seu próprio nome de domínio, abre este passo de novo. Clique em Avançar quando o nome levar ao GitHub."
+  ],
+  "domain.records.name": [
+   "c7e114e7",
+   "Nome ou host"
+  ],
+  "domain.records.part": [
+   "bdabd056",
+   "{domain} é uma parte de {bought}. Entre onde você comprou {bought}, abra as configurações de DNS e adicione este. Remova qualquer outro registro com o nome {part}, porque ele pode impedir o endereço seguro de funcionar:"
+  ],
+  "domain.records.type": [
+   "baaddf70",
+   "Tipo"
+  ],
+  "domain.records.value": [
+   "99fad8cf",
+   "Valor ou aponta para"
+  ],
+  "domain.records.whole": [
+   "a0fcce1a",
+   "Entre onde você comprou {domain}, abra as configurações de DNS e adicione cada um destes. Remova qualquer outro registro A ou AAAA com o nome @, porque ele pode impedir o endereço seguro de funcionar:"
+  ],
+  "domain.records.www": [
+   "4ecab56c",
+   "Você comprou {bought} e quer {domain}. Entre onde você o comprou, abra as configurações de DNS e adicione cada um destes. Remova qualquer outro registro com o mesmo nome, porque ele pode impedir o endereço seguro de funcionar:"
+  ],
+  "domain.secure": [
+   "d79b33df",
+   "Agora o GitHub cria um certificado de segurança para {domain}, que permite abri-lo com https. Pode levar um tempo depois que o nome levar ao GitHub. Clique em Avançar para conferir. Se estiver pronto, o Pressless ativa o endereço seguro."
+  ],
+  "domain.set": [
+   "a2ed1d0a",
+   "Agora o GitHub sabe que o seu site pertence a {domain}. Digite agora estes registros onde você comprou o domínio:"
+  ],
+  "domain.settings_link": [
+   "9d3805b8",
+   "Usar o seu próprio nome de domínio"
+  ],
+  "domain.state.elsewhere": [
+   "229832ad",
+   "O nome leva a outro lugar que não é o GitHub. Procure outro registro, a menos que você use um serviço como o Cloudflare na frente do seu site."
+  ],
+  "domain.state.not_yet": [
+   "ca5b2e5d",
+   "Este computador ainda não encontra o nome. Depois que você digitar os registros, pode levar até 24 horas para chegar a toda parte."
+  ],
+  "domain.state.ready": [
+   "ecd13fe9",
+   "Agora o nome leva ao GitHub, até onde este computador consegue ver."
+  ],
+  "domain.step.change": [
+   "6eb4bc42",
+   "O que vai mudar"
+  ],
+  "domain.step.name": [
+   "ce3be6a7",
+   "O seu próprio nome de domínio"
+  ],
+  "domain.step.records": [
+   "2dc2a535",
+   "Avise quem vendeu o seu domínio"
+  ],
+  "domain.step.secure": [
+   "5ad14205",
+   "O endereço seguro"
+  ],
+  "editor.add_photograph": [
+   "c1bab482",
+   "Adicionar uma foto"
+  ],
+  "editor.address": [
+   "56ef8f20",
+   "Endereço"
+  ],
+  "editor.bin_proof": [
+   "21858b04",
+   "Descartar esta prova"
+  ],
+  "editor.categories": [
+   "b8b1d894",
+   "Categorias"
+  ],
+  "editor.change_address": [
+   "924eb001",
+   "Mudar o endereço"
+  ],
+  "editor.hint.bad_address": [
+   "f5d480f3",
+   "Um endereço usa só as letras de a a z, os dígitos de 0 a 9 e -."
+  ],
+  "editor.hint.forwarded": [
+   "5d0c22a4",
+   "O endereço antigo de outra entrada redireciona para lá."
+  ],
+  "editor.hint.gone": [
+   "879ba4ad",
+   "Esta entrada não existe mais."
+  ],
+  "editor.hint.proof": [
+   "d3e0e4ad",
+   "O endereço de uma prova não pode ser mudado."
+  ],
+  "editor.hint.proof_waiting": [
+   "afef866f",
+   "Publique as suas alterações no seu site ou descarte esta prova e depois mude o endereço."
+  ],
+  "editor.hint.taken": [
+   "17e5d79d",
+   "Outra entrada já usa esse endereço."
+  ],
+  "editor.journal.kept_off": [
+   "8afafd72",
+   "Estas entradas ficam guardadas aqui e não aparecem no seu site enquanto o diário estiver desativado."
+  ],
+  "editor.journal.off": [
+   "8b8f6a27",
+   "O seu diário está desativado. Um diário é a parte de um site organizada por datas, como um blog: cada entrada ganha uma página própria, e o diário as lista, da mais nova para a mais antiga. Enquanto estiver desativado, as suas entradas ficam aqui e não aparecem no seu site. Se o seu menu tem um link para o diário, esse link continua até você removê-lo do cabeçalho ou da navegação, na tela Páginas."
+  ],
+  "editor.journal.on": [
+   "d5265f93",
+   "O seu diário está ativado: cada entrada publicada tem uma página própria no seu site, e o diário as lista, da mais nova para a mais antiga."
+  ],
+  "editor.journal.on_published": [
+   "7c42bf2e",
+   "Desativá-lo tira as suas entradas publicadas do seu site na próxima publicação; ao ativá-lo de novo, elas voltam."
+  ],
+  "editor.journal.turn_off": [
+   "96578d8e",
+   "Desativar o diário"
+  ],
+  "editor.journal.turn_on": [
+   "a0e2064c",
+   "Ativar o diário"
+  ],
+  "editor.list.add_home": [
+   "5deea97c",
+   "Adicionar uma página Início"
+  ],
+  "editor.list.add_menu": [
+   "e949e9be",
+   "Adicionar um menu"
+  ],
+  "editor.list.blank": [
+   "ccb49471",
+   "Uma entrada em branco"
+  ],
+  "editor.list.carry_on": [
+   "134be546",
+   "Continuar com:"
+  ],
+  "editor.list.changed": [
+   "766017a2",
+   "alterações que ainda não estão no seu site"
+  ],
+  "editor.list.drafts": [
+   "f592e6a4",
+   "Rascunhos"
+  ],
+  "editor.list.later_changes": [
+   "dc04a91e",
+   "as suas alterações posteriores"
+  ],
+  "editor.list.new": [
+   "a62a7c03",
+   "Nova entrada"
+  ],
+  "editor.list.new_page": [
+   "40126b0e",
+   "Nova página"
+  ],
+  "editor.list.none": [
+   "bd3ce633",
+   "Nenhuma ainda."
+  ],
+  "editor.list.on_site": [
+   "c9050e71",
+   "No seu site"
+  ],
+  "editor.list.page_name": [
+   "25f322d1",
+   "Nome da página"
+  ],
+  "editor.list.pages": [
+   "a14fbf2a",
+   "As suas páginas"
+  ],
+  "editor.list.pages_unreadable": [
+   "f4cecabb",
+   "O Pressless não consegue abrir a sua pasta de páginas."
+  ],
+  "editor.list.parts": [
+   "fd83f20a",
+   "Partes de todas as páginas"
+  ],
+  "editor.list.parts_note": [
+   "dc883e5f",
+   "Uma alteração em uma destas partes aparece em todas as páginas do seu site."
+  ],
+  "editor.list.start_from": [
+   "eb3f51dc",
+   "Começar a partir de"
+  ],
+  "editor.list.undone": [
+   "b15b95cc",
+   "tirada do seu site por Desfazer"
+  ],
+  "editor.list.unreadable": [
+   "bdfcabe9",
+   "O Pressless não consegue abrir este arquivo"
+  ],
+  "editor.list.untitled": [
+   "630c74b2",
+   "sem título"
+  ],
+  "editor.pages.footer": [
+   "26c87bb5",
+   "Rodapé"
+  ],
+  "editor.pages.header": [
+   "ba5caa42",
+   "Cabeçalho"
+  ],
+  "editor.pages.home": [
+   "3a786953",
+   "Início"
+  ],
+  "editor.pages.navigation": [
+   "3db65f8c",
+   "Navegação"
+  ],
+  "editor.panel.add": [
+   "f552a1e7",
+   "Adicionar:"
+  ],
+  "editor.panel.add_button": [
+   "9fd728c6",
+   "Adicionar"
+  ],
+  "editor.panel.bold": [
+   "94fee62e",
+   "Negrito"
+  ],
+  "editor.panel.caption": [
+   "7e6568d1",
+   "Legenda, se houver"
+  ],
+  "editor.panel.choose": [
+   "29afaa1f",
+   "Escolher uma foto"
+  ],
+  "editor.panel.colour.accent": [
+   "4caf506b",
+   "O destaque do seu site"
+  ],
+  "editor.panel.colour.muted": [
+   "00bc622b",
+   "O texto mais suave do seu site"
+  ],
+  "editor.panel.colour.picked": [
+   "b0043728",
+   "Qualquer cor:"
+  ],
+  "editor.panel.colour.use": [
+   "a2b26ff7",
+   "Usar esta cor"
+  ],
+  "editor.panel.italic": [
+   "9bf37cb5",
+   "Itálico"
+  ],
+  "editor.panel.link": [
+   "a6a32dbc",
+   "Link"
+  ],
+  "editor.panel.marks": [
+   "f9b91c22",
+   "As marcações dela"
+  ],
+  "editor.panel.marks_note": [
+   "098cc6aa",
+   "Esta parte usa marcações que a página não consegue mostrar enquanto você digita, como letras em arco-íris ou um número de anos calculado para você. Mude as marcações dela aqui."
+  ],
+  "editor.panel.move_down": [
+   "40bb50da",
+   "Descer"
+  ],
+  "editor.panel.move_up": [
+   "c66feb5e",
+   "Subir"
+  ],
+  "editor.panel.photograph": [
+   "bb1de972",
+   "Foto"
+  ],
+  "editor.panel.remove": [
+   "c3812fc4",
+   "Remover"
+  ],
+  "editor.panel.title": [
+   "b03b2a01",
+   "Esta seção"
+  ],
+  "editor.press": [
+   "b277e095",
+   "Publicar no site"
+  ],
+  "editor.proof_title": [
+   "70b2a0d1",
+   "Prova (prévia)"
+  ],
+  "editor.show_marks": [
+   "7371b65a",
+   "Mostrar as marcações"
+  ],
+  "editor.show_visual": [
+   "a49757bd",
+   "Ver o editor"
+  ],
+  "editor.site_line": [
+   "36c6c8e2",
+   "Editando <b>{name}</b> em {address}"
+  ],
+  "editor.site_line.unnamed": [
+   "5af93124",
+   "Seu site"
+  ],
+  "editor.standing.draft": [
+   "47021a76",
+   "Um rascunho. Ele não está no seu site."
+  ],
+  "editor.standing.published": [
+   "b0a3405c",
+   "Esta entrada está no seu site. As suas alterações ficam neste computador até você publicá-la."
+  ],
+  "editor.standing.waiting": [
+   "05e9b3fa",
+   "Estas alterações ainda não estão no seu site."
+  ],
+  "editor.tags": [
+   "1331275b",
+   "Etiquetas"
+  ],
+  "editor.throw_draft": [
+   "02c6fc6a",
+   "Descartar este rascunho"
+  ],
+  "editor.title": [
+   "7e8cd205",
+   "Título"
+  ],
+  "editor.undo": [
+   "99607c29",
+   "Desfazer a última publicação"
+  ],
+  "face.about": [
+   "4efca0d1",
+   "Sobre"
+  ],
+  "face.after_setup": [
+   "4ca59375",
+   "Pronto quando a configuração terminar"
+  ],
+  "face.files": [
+   "abc7e989",
+   "Arquivos"
+  ],
+  "face.forbidden": [
+   "78342a09",
+   "Proibido"
+  ],
+  "face.help": [
+   "b79cac92",
+   "Ajuda"
+  ],
+  "face.journal": [
+   "43b7c75d",
+   "Diário"
+  ],
+  "face.link_spent": [
+   "ea6f3577",
+   "Este link já foi usado. Feche esta aba e inicie o Pressless de novo."
+  ],
+  "face.look": [
+   "a0de5719",
+   "Aparência"
+  ],
+  "face.message.ok": [
+   "565339bc",
+   "OK"
+  ],
+  "face.more": [
+   "d47d7cb0",
+   "Mais"
+  ],
+  "face.not_found": [
+   "e3ebaa16",
+   "Não encontrado"
+  ],
+  "face.pages": [
+   "9046da16",
+   "Páginas"
+  ],
+  "face.report": [
+   "f9154cd7",
+   "Sugerir ou relatar um problema"
+  ],
+  "face.running": [
+   "3011c9a3",
+   "O Pressless está em execução."
+  ],
+  "face.settings": [
+   "74a883a0",
+   "Configurações"
+  ],
+  "face.sites": [
+   "9d769093",
+   "Sites"
+  ],
+  "face.true_colours": [
+   "971d676a",
+   "Mostrar a prévia nas cores verdadeiras"
+  ],
+  "face.usage": [
+   "accbe5ad",
+   "Relatórios de uso"
+  ],
+  "face.view_site": [
+   "155a64f0",
+   "Ver o seu site"
+  ],
+  "face.visitors": [
+   "68f7d7fb",
+   "Visitantes"
+  ],
+  "face.your_site": [
+   "5af93124",
+   "Seu site"
+  ],
+  "failure.again": [
+   "aa3090fa",
+   "Tente de novo. Se continuar acontecendo, envie os detalhes abaixo para quem ajuda você."
+  ],
+  "failure.assistant.Refused.next": [
+   "874ab5c8",
+   "Nada mudou."
+  ],
+  "failure.assistant.Refused.what": [
+   "98146f33",
+   "{said}"
+  ],
+  "failure.blocks.SectionRefused.what": [
+   "8f76a556",
+   "O Pressless não conseguiu escrever essa parte da sua página."
+  ],
+  "failure.builder.BuildStopped.next": [
+   "24708dc0",
+   "Confira o arquivo citado nos detalhes abaixo e tente de novo. Se continuar acontecendo, envie os detalhes para quem ajuda você."
+  ],
+  "failure.builder.BuildStopped.what": [
+   "8b31515d",
+   "O Pressless não conseguiu montar o seu site a partir de um dos seus arquivos."
+  ],
+  "failure.builder.SiteFolderUnusable.what": [
+   "950cabe7",
+   "O Pressless não conseguiu gravar a pasta onde o seu site é montado."
+  ],
+  "failure.copy_location": [
+   "83bb108f",
+   "Copiar local"
+  ],
+  "failure.credentials.CredentialError.next": [
+   "b9d9e5ef",
+   "Se o seu chaveiro estiver bloqueado, desbloqueie-o e tente de novo; se não, informe isso de novo nas Configurações. Se continuar acontecendo, envie os detalhes abaixo para quem ajuda você."
+  ],
+  "failure.credentials.CredentialError.what": [
+   "60275a96",
+   "O Pressless não conseguiu acessar {secret} com segurança no chaveiro deste computador."
+  ],
+  "failure.credentials.NoStore.next": [
+   "12d27946",
+   "Envie os detalhes abaixo para quem ajuda você."
+  ],
+  "failure.credentials.NoStore.what": [
+   "83315ee8",
+   "O Pressless não encontrou, neste computador, um lugar seguro para guardar {secret}."
+  ],
+  "failure.credentials.NotStored.next": [
+   "8dcf995c",
+   "Informe isso de novo nas Configurações."
+  ],
+  "failure.credentials.NotStored.what": [
+   "c16ff192",
+   "O Pressless ainda não tem {secret}."
+  ],
+  "failure.editor.AddressRefused.next": [
+   "c47a6c9f",
+   "Escolha outro endereço ou mantenha o que a entrada já tem."
+  ],
+  "failure.editor.AddressRefused.what": [
+   "e8231168",
+   "{hint}"
+  ],
+  "failure.editor.BlocksUnreadable.next": [
+   "17fb3548",
+   "Abra esta entrada de novo para continuar ou use Mostrar as marcações."
+  ],
+  "failure.editor.BlocksUnreadable.what": [
+   "8761ef49",
+   "Não salvo: o Pressless não conseguiu guardar os parágrafos da sua entrada do jeito que você os deixou."
+  ],
+  "failure.editor.ChangedElsewhere.next": [
+   "0fc7bebf",
+   "Copie o que você digitou desde então e abra a entrada de novo no Diário."
+  ],
+  "failure.editor.ChangedElsewhere.what": [
+   "c16d3e94",
+   "Esta entrada foi alterada em outra janela ou fora do Pressless, então o Pressless não salvou por cima dela."
+  ],
+  "failure.editor.TooManyCopies.next": [
+   "67292a1b",
+   "Abra a sua pasta Pressless-data, fique com um desses rascunhos e tire os outros da pasta de rascunhos."
+  ],
+  "failure.editor.TooManyCopies.what": [
+   "624d68b1",
+   "Mais de um rascunho guarda alterações não publicadas desta entrada, então o Pressless não a abriu."
+  ],
+  "failure.face.FolderNotOpened.next": [
+   "984dbe3d",
+   "Use Copiar local e cole no seu gerenciador de arquivos."
+  ],
+  "failure.face.FolderNotOpened.what": [
+   "ac17c864",
+   "O Pressless não conseguiu abrir a pasta."
+  ],
+  "failure.face.NoRoom.next": [
+   "09cd5804",
+   "Libere espaço no disco deste computador e envie o arquivo de novo."
+  ],
+  "failure.face.NoRoom.what": [
+   "b7bce042",
+   "O disco deste computador tem pouco espaço livre para receber esse arquivo."
+  ],
+  "failure.files.NotAllowed.next": [
+   "b8c81905",
+   "Escolha um arquivo MP3, Ogg, WAV, M4A, MP4, WebM, PDF, ZIP ou de texto simples, com o nome terminando na extensão do seu tipo."
+  ],
+  "failure.files.NotAllowed.what": [
+   "8bb26fa2",
+   "Esse arquivo não é de um tipo que o Pressless possa colocar no seu site, ou o nome dele não combina com o que há dentro, então não foi adicionado."
+  ],
+  "failure.files.TooLarge.next": [
+   "549bb90a",
+   "Diminua o arquivo ou coloque-o em outro lugar e digite o endereço dele."
+  ],
+  "failure.files.TooLarge.what": [
+   "e1d6166f",
+   "Esse arquivo é maior que {mib} MiB (cerca de {mb} MB), então não foi adicionado."
+  ],
+  "failure.files_screen.FileInUse.next": [
+   "328ea32a",
+   "Primeiro tire-o dessas páginas, publicando ou descartando qualquer página que ainda esteja sendo editada, e depois remova-o."
+  ],
+  "failure.files_screen.FileInUse.what": [
+   "3b0a0c8f",
+   "Esse arquivo é usado em {pages}, então não foi removido."
+  ],
+  "failure.github_signin.Declined.next": [
+   "21bc03fd",
+   "Entre no GitHub de novo a partir das Configurações quando quiser."
+  ],
+  "failure.github_signin.Declined.what": [
+   "27af435a",
+   "A entrada foi cancelada no GitHub."
+  ],
+  "failure.github_signin.Expired.next": [
+   "8ef472f6",
+   "Entre no GitHub de novo a partir das Configurações."
+  ],
+  "failure.github_signin.Expired.what": [
+   "e815cc08",
+   "O código para entrar no GitHub expirou."
+  ],
+  "failure.github_signin.Pending.next": [
+   "9e9fd091",
+   "Digite o código na página do GitHub, clique em Authorize e tente de novo."
+  ],
+  "failure.github_signin.Pending.what": [
+   "56f5cf02",
+   "O GitHub ainda não recebeu uma resposta sua."
+  ],
+  "failure.github_signin.SignedOut.link": [
+   "2e5f7935",
+   "Entrar no GitHub de novo"
+  ],
+  "failure.github_signin.SignedOut.next": [
+   "af9a7566",
+   "Entre no GitHub de novo nas Configurações e tente outra vez."
+  ],
+  "failure.github_signin.SignedOut.what": [
+   "5d4e3573",
+   "O GitHub desconectou o Pressless."
+  ],
+  "failure.google_signin.Declined.next": [
+   "4eda45a3",
+   "Entre com o Google nas Configurações quando quiser."
+  ],
+  "failure.google_signin.Declined.what": [
+   "4bdf3691",
+   "Você escolheu não deixar o Pressless ler os seus números de visitantes."
+  ],
+  "failure.google_signin.Expired.next": [
+   "3a295ead",
+   "Entre com o Google de novo nas Configurações."
+  ],
+  "failure.google_signin.Expired.what": [
+   "0330fd79",
+   "A entrada com o Google demorou demais."
+  ],
+  "failure.insights.InsightsError.next": [
+   "43f14899",
+   "Tente de novo mais tarde. Se continuar acontecendo, envie os detalhes abaixo para quem ajuda você."
+  ],
+  "failure.insights.InsightsError.what": [
+   "6cd49fb1",
+   "O Google enviou uma resposta que o Pressless não conseguiu usar."
+  ],
+  "failure.insights.NotConfigured.next": [
+   "bf1da4d7",
+   "Configure o painel em Configurações se quiser vê-los."
+  ],
+  "failure.insights.NotConfigured.what": [
+   "78e4e2f2",
+   "Os números de visitantes não estão configurados."
+  ],
+  "failure.insights.RateLimited.next": [
+   "ef7fbdb0",
+   "Tente de novo mais tarde."
+  ],
+  "failure.insights.RateLimited.what": [
+   "b511ced8",
+   "O Google pediu que o Pressless esperasse antes de perguntar de novo."
+  ],
+  "failure.insights.Refused.next": [
+   "1d81187f",
+   "Entre de novo no Google a partir das Configurações."
+  ],
+  "failure.insights.Refused.what": [
+   "7b8142da",
+   "O Google não deixou o Pressless ler os seus números de visitantes."
+  ],
+  "failure.insights.Unreachable.next": [
+   "176afd02",
+   "Confira a sua conexão com a internet e tente de novo."
+  ],
+  "failure.insights.Unreachable.what": [
+   "c9bce398",
+   "O Pressless não conseguiu falar com o Google."
+  ],
+  "failure.installer.InstallFailed.next": [
+   "43f14899",
+   "Tente de novo mais tarde. Se continuar acontecendo, envie os detalhes abaixo para quem ajuda você."
+  ],
+  "failure.installer.InstallFailed.what": [
+   "53de59ca",
+   "O Pressless não conseguiu colocar a nova versão no lugar. Esta versão continua instalada."
+  ],
+  "failure.installer.UpdateError.next": [
+   "0081b8ae",
+   "Continue usando esta versão e tente de novo mais tarde."
+  ],
+  "failure.installer.UpdateError.what": [
+   "6ddd6d70",
+   "O Pressless não conseguiu se atualizar."
+  ],
+  "failure.jpegxl.NotInstalled.next": [
+   "10d8e131",
+   "Primeiro adicione o suporte a JPEG XL nas Configurações."
+  ],
+  "failure.jpegxl.NotInstalled.what": [
+   "a88c9a6e",
+   "Esta é uma foto JPEG XL."
+  ],
+  "failure.log": [
+   "f9dbf2f5",
+   "O registro é {log}, e a parte mais antiga dele é {old}, na pasta Pressless-data, ao lado do programa."
+  ],
+  "failure.look.LookUnreadable.next": [
+   "3cebd3fa",
+   "O seu site continua com a aparência atual. Se o arquivo look/choices.json, na pasta do próprio Pressless, foi editado à mão, recoloque a cópia anterior que está na lixeira."
+  ],
+  "failure.look.LookUnreadable.what": [
+   "dfdee5ac",
+   "O Pressless não conseguiu ler as configurações de que a aparência do seu site é feita, então não mudou nada."
+  ],
+  "failure.look_screen.LookRefused.next": [
+   "61ccabad",
+   "Abra a tela Aparência de novo e escolha outra vez."
+  ],
+  "failure.look_screen.LookRefused.what": [
+   "17d11667",
+   "Uma das escolhas da aparência não é oferecida pelo Pressless, então nada foi salvo."
+  ],
+  "failure.main.PortHeld.next": [
+   "de9b2831",
+   "Feche esse programa ou inicie o Pressless sem {name}."
+  ],
+  "failure.main.PortHeld.what": [
+   "6c330b98",
+   "O Pressless não conseguiu iniciar na porta {port}, que {name} pede: outro programa está usando essa porta."
+  ],
+  "failure.manual.ManualMissing.next": [
+   "7757150f",
+   "Todo o resto continua funcionando. Baixe o Pressless de novo para recuperar o manual."
+  ],
+  "failure.manual.ManualMissing.what": [
+   "7cd26e5c",
+   "O Pressless não encontrou o seu manual, então esta cópia do Pressless pode estar danificada."
+  ],
+  "failure.marks.Unwritable.next": [
+   "952eae21",
+   "Tire o estilo dessas palavras ou use Mostrar as marcações para vê-las."
+  ],
+  "failure.marks.Unwritable.what": [
+   "4261755a",
+   "Não salvo: o Pressless não consegue guardar esse estilo nas marcações da sua entrada."
+  ],
+  "failure.menu.Refused.next": [
+   "af80b8df",
+   "Abra o menu de novo para continuar ou use Mostrar o código."
+  ],
+  "failure.menu.Refused.what": [
+   "138dff01",
+   "Não salvo: o Pressless não conseguiu guardar os links do seu menu do jeito que você os deixou."
+  ],
+  "failure.menu.Unusual.next": [
+   "31818ced",
+   "Mude o link no código da Navegação."
+  ],
+  "failure.menu.Unusual.what": [
+   "af84b27c",
+   "O Pressless não edita um menu organizado como o seu."
+  ],
+  "failure.open_folder": [
+   "6a908402",
+   "Abrir pasta"
+  ],
+  "failure.page_editor.NameRefused.next": [
+   "9e1a5957",
+   "Escolha outro nome ou deixe a página como está."
+  ],
+  "failure.page_editor.NameRefused.what": [
+   "e8231168",
+   "{hint}"
+  ],
+  "failure.page_editor.SectionsUnreadable.next": [
+   "73a1edd3",
+   "Abra esta página de novo para continuar ou use Mostrar o código."
+  ],
+  "failure.page_editor.SectionsUnreadable.what": [
+   "1793b273",
+   "Não salvo: o Pressless não conseguiu guardar as seções da sua página do jeito que você as deixou."
+  ],
+  "failure.paths.FolderUnusable.next": [
+   "5953cce2",
+   "Mova o Pressless para uma pasta onde você possa salvar arquivos e abra-o de novo."
+  ],
+  "failure.paths.FolderUnusable.what": [
+   "315082f2",
+   "O Pressless não conseguiu criar nem gravar a pasta Pressless-data."
+  ],
+  "failure.paths.NotPackaged.next": [
+   "7ce1618e",
+   "Abra o Pressless com um clique duplo no arquivo que você baixou."
+  ],
+  "failure.paths.NotPackaged.what": [
+   "c9e38700",
+   "O Pressless não conseguiu saber de onde está sendo executado."
+  ],
+  "failure.photographs.NotAPhotograph.next": [
+   "8f81cdce",
+   "Escolha uma foto JPEG, PNG, WebP, GIF, AVIF ou JPEG XL."
+  ],
+  "failure.photographs.NotAPhotograph.what": [
+   "51719a92",
+   "Esse arquivo não é uma imagem que o Pressless possa colocar no seu site, então não foi adicionado."
+  ],
+  "failure.pressless_import.ImportStopped.next": [
+   "ff3c92cb",
+   "Os detalhes abaixo dizem o motivo. Se continuar acontecendo, envie-os para quem ajuda você."
+  ],
+  "failure.pressless_import.ImportStopped.what": [
+   "2a198a6a",
+   "O Pressless não conseguiu trazer o seu site."
+  ],
+  "failure.publisher.Conflict.next": [
+   "a0c2cc13",
+   "Tente de novo."
+  ],
+  "failure.publisher.Conflict.what": [
+   "4c8f2731",
+   "O seu site no GitHub mudou enquanto o Pressless publicava."
+  ],
+  "failure.publisher.FetchNotWritten.next": [
+   "1cb6acfa",
+   "Libere espaço no disco deste computador e tente de novo."
+  ],
+  "failure.publisher.FetchNotWritten.what": [
+   "85fde611",
+   "O Pressless não conseguiu salvar neste computador a versão anterior do seu site."
+  ],
+  "failure.publisher.NoPreviousState.next": [
+   "6755356e",
+   "Não há nada para desfazer."
+  ],
+  "failure.publisher.NoPreviousState.what": [
+   "3c441739",
+   "Não há uma versão anterior do seu site para a qual voltar."
+  ],
+  "failure.publisher.OutcomeUnknown.next": [
+   "c2711176",
+   "Confira a sua conexão com a internet e clique em Publicar no site de novo. Publicar outra vez é seguro e resolve a dúvida."
+  ],
+  "failure.publisher.OutcomeUnknown.what": [
+   "68259b15",
+   "A resposta do GitHub não disse se o seu site foi atualizado."
+  ],
+  "failure.publisher.PublishError.what": [
+   "20bf4b5a",
+   "O GitHub respondeu de um jeito que o Pressless não esperava."
+  ],
+  "failure.publisher.RateLimited.next": [
+   "2c75cedd",
+   "Espere um pouco e tente de novo."
+  ],
+  "failure.publisher.RateLimited.what": [
+   "0b19c178",
+   "O GitHub pediu que o Pressless fosse mais devagar."
+  ],
+  "failure.publisher.Refused.next": [
+   "f0962cd9",
+   "Informe a sua chave de publicação de novo nas Configurações e tente outra vez."
+  ],
+  "failure.publisher.Refused.what": [
+   "4783f1a5",
+   "O GitHub não aceitou a sua chave de publicação."
+  ],
+  "failure.publisher.RemoteStateMissing.next": [
+   "a0c2cc13",
+   "Tente de novo."
+  ],
+  "failure.publisher.RemoteStateMissing.what": [
+   "a49acd0b",
+   "Algo de que o Pressless precisava no GitHub não estava lá."
+  ],
+  "failure.publisher.RepositoryMissing.next": [
+   "fd060be7",
+   "Confira o nome do repositório nas Configurações e clique em Publicar no site de novo."
+  ],
+  "failure.publisher.RepositoryMissing.what": [
+   "6fcb0f62",
+   "O GitHub não encontrou o repositório do seu site."
+  ],
+  "failure.publisher.RepositoryMoved.next": [
+   "dc4e8915",
+   "Informe o novo nome nas Configurações e clique em Publicar no site de novo."
+  ],
+  "failure.publisher.RepositoryMoved.what": [
+   "10c7bf8a",
+   "O GitHub diz que o repositório do seu site mudou de nome ou de lugar."
+  ],
+  "failure.publisher.SignInRefused.link": [
+   "2e5f7935",
+   "Entrar no GitHub de novo"
+  ],
+  "failure.publisher.SignInRefused.next": [
+   "af9a7566",
+   "Entre no GitHub de novo nas Configurações e tente outra vez."
+  ],
+  "failure.publisher.SignInRefused.what": [
+   "ceb97be0",
+   "O GitHub não aceitou a entrada do Pressless."
+  ],
+  "failure.publisher.SiteFolderMissing.next": [
+   "167dbc4d",
+   "Monte o seu site de novo e clique em Publicar no site outra vez. Se continuar acontecendo, envie os detalhes abaixo para quem ajuda você."
+  ],
+  "failure.publisher.SiteFolderMissing.what": [
+   "67f565b5",
+   "O Pressless não encontrou a pasta onde o seu site é montado."
+  ],
+  "failure.publisher.SiteWouldBeEmptied.next": [
+   "026bd2f4",
+   "Monte o seu site de novo e clique em Publicar no site outra vez."
+  ],
+  "failure.publisher.SiteWouldBeEmptied.what": [
+   "6eb52f00",
+   "Publicar agora deixaria o seu site vazio, então o Pressless parou."
+  ],
+  "failure.publisher.StrayFile.next": [
+   "927f5f8e",
+   "Tire esse arquivo da pasta do seu site e clique em Publicar no site de novo."
+  ],
+  "failure.publisher.StrayFile.what": [
+   "75614c06",
+   "A pasta do seu site tem um arquivo que o Pressless não fez."
+  ],
+  "failure.publisher.TooLarge.next": [
+   "6cbc925f",
+   "Se você adicionou um arquivo grande, remova-o ou diminua-o. Depois tente de novo e, se continuar acontecendo, envie os detalhes abaixo para quem ajuda você."
+  ],
+  "failure.publisher.TooLarge.what": [
+   "bcfe21c5",
+   "Algo que você está publicando é maior do que o GitHub aceita."
+  ],
+  "failure.publisher.UnfetchablePath.next": [
+   "fab9c9ab",
+   "Mude o nome do arquivo citado abaixo no seu site, publique e tente de novo."
+  ],
+  "failure.publisher.UnfetchablePath.what": [
+   "bd4cd389",
+   "A versão anterior do seu site tem um arquivo com um nome que este computador não consegue guardar."
+  ],
+  "failure.publisher.Unreachable.next": [
+   "176afd02",
+   "Confira a sua conexão com a internet e tente de novo."
+  ],
+  "failure.publisher.Unreachable.what": [
+   "611332c7",
+   "O Pressless não conseguiu falar com o GitHub."
+  ],
+  "failure.publishing.JournalOff.next": [
+   "29c2c049",
+   "Ative o diário na tela Diário e publique esta entrada de novo."
+  ],
+  "failure.publishing.JournalOff.what": [
+   "378794e6",
+   "O seu diário está desativado, então as entradas não estão no seu site. Esta entrada continua salva como rascunho."
+  ],
+  "failure.publishing.KeptFolderBuilt.next": [
+   "8aefb81c",
+   "Mude o nome ou o lugar de {folder} no seu repositório no GitHub, salve a página de Configurações de novo e publique."
+  ],
+  "failure.publishing.KeptFolderBuilt.what": [
+   "306da5a1",
+   "O seu site agora cria {folder}, e as Configurações mantêm {folder} no GitHub como está, então publicar deixaria de fora os seus arquivos novos."
+  ],
+  "failure.publishing.NothingToPublish.next": [
+   "7e324b55",
+   "Publique uma entrada primeiro ou clique em Desativar o diário na tela Diário. Se entradas suas sumiram, envie os detalhes abaixo para quem ajuda você."
+  ],
+  "failure.publishing.NothingToPublish.what": [
+   "6dd87fa3",
+   "Publicar agora deixaria o seu site sem entradas, então o Pressless parou."
+  ],
+  "failure.publishing.TakeoverOwed.next": [
+   "b1442736",
+   "Siga o link abaixo para passá-lo para o Pressless. Antes, você fica sabendo o que vai mudar."
+  ],
+  "failure.publishing.TakeoverOwed.what": [
+   "bb3a951a",
+   "O seu site ainda é montado pelo GitHub Actions, então nada foi publicado."
+  ],
+  "failure.publishing.WouldReplaceASite.next": [
+   "2c432687",
+   "Se você quer mesmo substituí-lo, escolha Substituir o site no GitHub abaixo e publique de novo."
+  ],
+  "failure.publishing.WouldReplaceASite.what": [
+   "66b01a4b",
+   "O seu repositório no GitHub já tem um site, e publicar o seu site inicial o substituiria, então o Pressless parou."
+  ],
+  "failure.secret.github_sign_in": [
+   "8feb3d43",
+   "a sua entrada no GitHub"
+  ],
+  "failure.secret.google_sign_in": [
+   "31e7ed82",
+   "a sua entrada no Google"
+  ],
+  "failure.secret.publishing_key": [
+   "fb417fb1",
+   "a sua chave de publicação"
+  ],
+  "failure.secret.youtube_key": [
+   "b91874e7",
+   "a sua chave do YouTube"
+  ],
+  "failure.sendlog.LogNotSent.next": [
+   "5bc3df77",
+   "Confira se este computador está conectado à internet e tente de novo em alguns minutos."
+  ],
+  "failure.sendlog.LogNotSent.what": [
+   "293f0c8a",
+   "O seu registro não foi enviado."
+  ],
+  "failure.settings.NotSetUp.next": [
+   "e625bb8c",
+   "Faça primeiro a configuração inicial."
+  ],
+  "failure.settings.NotSetUp.what": [
+   "c9bc0ce4",
+   "O Pressless ainda não está configurado."
+  ],
+  "failure.settings.SettingsError.next": [
+   "e48c19c8",
+   "O Pressless não mudou nada nelas. Envie os detalhes abaixo para quem ajuda você."
+  ],
+  "failure.settings.SettingsError.what": [
+   "a8a38f0a",
+   "O Pressless não conseguiu ler nem salvar as suas configurações."
+  ],
+  "failure.shortcuts.ShortcutError.what": [
+   "a0f1bcf8",
+   "O Pressless não conseguiu mudar o seu atalho no menu ou na área de trabalho."
+  ],
+  "failure.show_details": [
+   "1af77ee2",
+   "Mostrar detalhes"
+  ],
+  "failure.sitefile.Refused.next": [
+   "ce1f0a68",
+   "Escolha um arquivo que o Pressless salvou e abra de novo."
+  ],
+  "failure.sitefile.Refused.what": [
+   "376d86f5",
+   "O Pressless não conseguiu abrir esse arquivo como um site."
+  ],
+  "failure.store.DanglingReply.next": [
+   "12d27946",
+   "Envie os detalhes abaixo para quem ajuda você."
+  ],
+  "failure.store.DanglingReply.what": [
+   "37fd8092",
+   "Uma resposta aponta para um comentário que não existe, então nada foi salvo."
+  ],
+  "failure.store.EntryNotFound.next": [
+   "ee32bee4",
+   "Volte ao Diário e escolha a entrada de novo."
+  ],
+  "failure.store.EntryNotFound.what": [
+   "439a6745",
+   "O Pressless não encontrou essa entrada."
+  ],
+  "failure.store.SlugInUse.next": [
+   "75d7eb6e",
+   "Escolha outro endereço e salve de novo."
+  ],
+  "failure.store.SlugInUse.what": [
+   "7bb388ea",
+   "Outra entrada já usa esse endereço, então nada foi movido."
+  ],
+  "failure.store.StoreError.what": [
+   "8715fc6e",
+   "O Pressless não conseguiu usar um dos seus arquivos."
+  ],
+  "failure.takein.TakeInStopped.next": [
+   "bd568bcf",
+   "Nada foi alterado. Abra aquele site em Sites ou configure este em uma pasta nova."
+  ],
+  "failure.takein.TakeInStopped.what": [
+   "0cd23c6d",
+   "O Pressless já guarda um site neste computador, então não copiou este para dentro."
+  ],
+  "failure.undo.FetchAreaInUse.next": [
+   "dd117890",
+   "Outro programa pode estar com um arquivo aberto na pasta do próprio Pressless. Feche-o e tente de novo."
+  ],
+  "failure.undo.FetchAreaInUse.what": [
+   "04add40c",
+   "O Pressless não conseguiu limpar a sua própria pasta de trabalho, então não mudou nada."
+  ],
+  "failure.undo.NothingToUndo.next": [
+   "3c441739",
+   "Não há uma versão anterior do seu site para a qual voltar."
+  ],
+  "failure.undo.NothingToUndo.what": [
+   "d42ccd28",
+   "O Pressless não consegue desfazer a sua primeira publicação."
+  ],
+  "failure.unforeseen.next": [
+   "1cfd21ff",
+   "Tente de novo e envie os detalhes abaixo para quem ajuda você."
+  ],
+  "failure.unforeseen.what": [
+   "3a35733a",
+   "Algo deu errado e o Pressless não esperava."
+  ],
+  "failure.unnamed_secret": [
+   "dca0d328",
+   "esse segredo"
+  ],
+  "failure.updater.DiskFull.next": [
+   "fef6cb29",
+   "Libere espaço neste computador e clique em Atualizar agora de novo."
+  ],
+  "failure.updater.DiskFull.what": [
+   "66e6055a",
+   "Não há espaço suficiente neste computador para baixar a nova versão."
+  ],
+  "failure.updater.DownloadEndedEarly.next": [
+   "00746f37",
+   "Clique em Atualizar agora de novo."
+  ],
+  "failure.updater.DownloadEndedEarly.what": [
+   "56b98f51",
+   "O download parou antes de terminar."
+  ],
+  "failure.updater.DownloadFailed.next": [
+   "8704c9b4",
+   "Confira a sua conexão com a internet e clique em Atualizar agora de novo."
+  ],
+  "failure.updater.DownloadFailed.what": [
+   "e0e68c42",
+   "O Pressless não conseguiu baixar a nova versão."
+  ],
+  "failure.updater.NotWritable.next": [
+   "701c1207",
+   "Peça a quem cuida deste computador que deixe você alterar essa pasta e clique em Atualizar agora de novo."
+  ],
+  "failure.updater.NotWritable.what": [
+   "1d081379",
+   "O Pressless não consegue salvar a nova versão, porque talvez não possa alterar a pasta de onde é executado."
+  ],
+  "failure.updater.UpdateRejected.next": [
+   "4c1823b8",
+   "Continue usando esta versão e envie os detalhes abaixo para quem ajuda você."
+  ],
+  "failure.updater.UpdateRejected.what": [
+   "785916d9",
+   "O download não provou que veio do Pressless, então nada foi instalado."
+  ],
+  "failure.youtube.ChannelNotFound.next": [
+   "0e55d9a8",
+   "Confira o endereço do canal na configuração do YouTube."
+  ],
+  "failure.youtube.ChannelNotFound.what": [
+   "553c3a2f",
+   "O YouTube não conhece nenhum canal com esse nome."
+  ],
+  "failure.youtube.RateLimited.next": [
+   "46b96bda",
+   "Tente de novo amanhã."
+  ],
+  "failure.youtube.RateLimited.what": [
+   "94be8ad5",
+   "A sua chave já usou o limite de hoje."
+  ],
+  "failure.youtube.Refused.next": [
+   "bb0a0036",
+   "Confira a chave na configuração do YouTube. Mostrar detalhes tem as palavras do YouTube."
+  ],
+  "failure.youtube.Refused.what": [
+   "848dc37c",
+   "O YouTube não aceitou a sua chave."
+  ],
+  "failure.youtube.Unreachable.next": [
+   "176afd02",
+   "Confira a sua conexão com a internet e tente de novo."
+  ],
+  "failure.youtube.Unreachable.what": [
+   "08536e4d",
+   "O Pressless não conseguiu falar com o YouTube."
+  ],
+  "failure.youtube.YouTubeError.next": [
+   "4e983278",
+   "Tente de novo mais tarde. Mostrar detalhes tem as palavras do YouTube."
+  ],
+  "failure.youtube.YouTubeError.what": [
+   "af01c083",
+   "O YouTube respondeu de um jeito que o Pressless não esperava."
+  ],
+  "files_screen.about": [
+   "c7dc8fdd",
+   "As músicas, os vídeos, os PDFs, os arquivos ZIP e os arquivos de texto que você enviou. Um arquivo vai para o seu site quando uma página o usa."
+  ],
+  "files_screen.bytes": [
+   "0d2a0d3c",
+   "{n} bytes"
+  ],
+  "files_screen.footer": [
+   "5bd1ea30",
+   "o rodapé"
+  ],
+  "files_screen.header": [
+   "ea0d8b25",
+   "o cabeçalho"
+  ],
+  "files_screen.kb": [
+   "eb236725",
+   "{n} KB"
+  ],
+  "files_screen.look": [
+   "5e5076e7",
+   "a aparência"
+  ],
+  "files_screen.mb": [
+   "47bee220",
+   "{n} MB"
+  ],
+  "files_screen.name": [
+   "50009ce1",
+   "Arquivo"
+  ],
+  "files_screen.navigation": [
+   "b24ccab7",
+   "o menu"
+  ],
+  "files_screen.none": [
+   "9998d7de",
+   "Você ainda não enviou nenhum arquivo. Envie um a partir de uma seção de vídeo, música ou download em uma página."
+  ],
+  "files_screen.remove": [
+   "c3812fc4",
+   "Remover"
+  ],
+  "files_screen.removed": [
+   "6771fb4c",
+   "O arquivo foi movido para a lixeira."
+  ],
+  "files_screen.size": [
+   "1af85190",
+   "Tamanho"
+  ],
+  "files_screen.title": [
+   "a2b8baaa",
+   "Os seus arquivos"
+  ],
+  "files_screen.unused": [
+   "bd1ead47",
+   "Nenhuma página"
+  ],
+  "files_screen.used_by": [
+   "d5b46b2b",
+   "Usado em"
+  ],
+  "github_setup.cancelled": [
+   "69deb0d4",
+   "A entrada foi cancelada no GitHub. Clique em Avançar para recomeçar."
+  ],
+  "github_setup.cannot_write": [
+   "cc7b5b24",
+   "Você entrou no GitHub como {signed_in}, e essa conta não pode alterar {repository}. Nada foi guardado, então a sua entrada anterior continua funcionando. Para usar outra conta, mude para ela em github.com e clique em Avançar para entrar de novo."
+  ],
+  "github_setup.code": [
+   "eeba8207",
+   "O seu código: <strong>{code}</strong>"
+  ],
+  "github_setup.how": [
+   "7e8447e8",
+   "O Pressless entra no GitHub com um código curto, e não com a sua senha."
+  ],
+  "github_setup.how.1": [
+   "d25e27d7",
+   "Clique em <b>Avançar</b>. O Pressless mostra um código e um link para o GitHub."
+  ],
+  "github_setup.how.2": [
+   "0510dd85",
+   "Abra o link, entre no GitHub se ele pedir e digite o código."
+  ],
+  "github_setup.how.3": [
+   "53fb70b5",
+   "Clique em <b>Authorize</b> na página do GitHub."
+  ],
+  "github_setup.how.4": [
+   "ab21827c",
+   "Volte para cá e clique em <b>Avançar</b> de novo."
+  ],
+  "github_setup.not_heard": [
+   "4348ebc1",
+   "O GitHub ainda não recebeu uma resposta sua. Digite o código na página do GitHub, clique em Authorize e depois clique em Avançar aqui."
+  ],
+  "github_setup.title": [
+   "47e9895d",
+   "Entrar no GitHub"
+  ],
+  "github_setup.type_at": [
+   "85e49155",
+   "Digite-o em {link}"
+  ],
+  "github_setup.type_it": [
+   "832b672d",
+   "Digite este código na página do GitHub, clique em Authorize e depois clique em Avançar aqui."
+  ],
+  "github_setup.unavailable": [
+   "f1e70b95",
+   "Esta cópia do Pressless não consegue entrar no GitHub. Cole uma chave de publicação nas Configurações."
+  ],
+  "google_setup.choose_hint": [
+   "0aa2b0d0",
+   "Escolha um dos sites da lista."
+  ],
+  "google_setup.choose_other": [
+   "73a89b89",
+   "Escolher outro site"
+  ],
+  "google_setup.continue": [
+   "31fbef16",
+   "Continuar"
+  ],
+  "google_setup.counting.also": [
+   "c0b6e864",
+   "O Google também lista {ids} para este site."
+  ],
+  "google_setup.counting.failed": [
+   "95f74f14",
+   "O Pressless não conseguiu ler do Google o código de contagem deste site, então a contagem continua desativada. Você pode digitar o ID de medição na página de Configurações."
+  ],
+  "google_setup.counting.failed_kept": [
+   "9ccadac8",
+   "O Pressless não conseguiu ler do Google o código de contagem deste site, então a contagem continua ativada com {id}. Você pode mudá-lo na página de Configurações."
+  ],
+  "google_setup.counting.found": [
+   "21e98d91",
+   "O Pressless encontrou o código de contagem deste site ({id}) e vai colocá-lo em todas as páginas que você publicar."
+  ],
+  "google_setup.counting.kept": [
+   "88d1f426",
+   "A contagem continua ativada com {id}."
+  ],
+  "google_setup.counting.none": [
+   "536bd3ba",
+   "Este site ainda não tem nenhum fluxo da web no Google Analytics, então a contagem está desativada. No Google Analytics, abra Admin, depois Data streams, depois Add stream, escolha Web e digite o endereço do seu site. Depois digite, na página de Configurações, o ID de medição que ele mostrar."
+  ],
+  "google_setup.counting.removed": [
+   "da6716e9",
+   "O Pressless removeu {id}, o código de contagem do site anterior."
+  ],
+  "google_setup.counting.several": [
+   "348268f3",
+   "O Google lista vários fluxos da web para este site: {ids}. Digite o ID de medição certo na página de Configurações para começar a contar."
+  ],
+  "google_setup.list_expired": [
+   "a205914c",
+   "Essa lista de sites expirou, então nada foi alterado. Peça uma lista nova abaixo."
+  ],
+  "google_setup.none_found": [
+   "8ec6329f",
+   "Esta conta do Google não vê nenhuma propriedade do Google Analytics. Entre com a conta que vê."
+  ],
+  "google_setup.none_found.title": [
+   "58ad4b86",
+   "Nenhum site do Analytics encontrado"
+  ],
+  "google_setup.not_forgotten": [
+   "bdf3c5b3",
+   "O Pressless não conseguiu apagar deste computador os números de visitantes da última propriedade, então o painel pode mostrá-los como se fossem desta até perguntar ao Google de novo."
+  ],
+  "google_setup.not_removed": [
+   "e86972b4",
+   "O Pressless não conseguiu remover a chave do Google nem os números de visitantes, então eles ainda podem estar neste computador."
+  ],
+  "google_setup.not_told": [
+   "92e357ae",
+   "O Pressless não conseguiu pedir ao Google que esquecesse a permissão dele. Você mesmo pode removê-la em {link}."
+  ],
+  "google_setup.off": [
+   "401edb07",
+   "Os números de visitantes estão desativados."
+  ],
+  "google_setup.offer": [
+   "3e12a457",
+   "O Pressless pode mostrar quantas pessoas leem o seu site, e de quais países, lendo esses dados do Google Analytics. Isso é opcional: sem isso, só faltam os números de visitantes."
+  ],
+  "google_setup.privacy": [
+   "b5190c41",
+   "<a href=\"{url}\" target=\"_blank\" rel=\"noopener\">Privacidade: como o Pressless trata os seus dados do Google</a>"
+  ],
+  "google_setup.privacy_failed": [
+   "92435822",
+   "A contagem de visitantes está ativada, mas a página Privacidade ou o link para ela não pôde ser adicionado. Salvar as Configurações tenta mais uma vez."
+  ],
+  "google_setup.reading": [
+   "a6e97bd0",
+   "O Pressless lê os números de visitantes da propriedade {property} do Analytics."
+  ],
+  "google_setup.ready": [
+   "f8b7cb95",
+   "Os números de visitantes estão prontos."
+  ],
+  "google_setup.sign_in": [
+   "1dbcee68",
+   "Entrar com o Google"
+  ],
+  "google_setup.sign_in_again": [
+   "51fbe1dc",
+   "Entrar de novo"
+  ],
+  "google_setup.signed_in": [
+   "5cc04d1e",
+   "Você entrou no Google."
+  ],
+  "google_setup.title": [
+   "a2768400",
+   "Números de visitantes"
+  ],
+  "google_setup.turn_off": [
+   "e7df10ea",
+   "Desativar os números de visitantes"
+  ],
+  "google_setup.unavailable": [
+   "8330b6b8",
+   "Esta cópia do Pressless não consegue se conectar ao Google, então não pode mostrar os seus números de visitantes."
+  ],
+  "google_setup.unverified": [
+   "64e8c90d",
+   "O Google ainda está verificando o Pressless, então vai dizer que não verificou este app. O Pressless só lê os seus números de visitantes. Para continuar, clique em <strong>Advanced</strong> e depois em <strong>Go to Pressless</strong>."
+  ],
+  "google_setup.use": [
+   "f86b5282",
+   "Usar este site"
+  ],
+  "google_setup.which": [
+   "9e6e2b7f",
+   "Para qual site o Pressless deve mostrar números?"
+  ],
+  "import.bring": [
+   "8f23e6f7",
+   "Clique em Avançar para trazer o seu site. Ele é gravado de uma vez, e nada vai para a web até você publicá-lo."
+  ],
+  "import.count.comments.many": [
+   "3af8a7b7",
+   "{count} comentários"
+  ],
+  "import.count.comments.one": [
+   "e9791dd3",
+   "{count} comentário"
+  ],
+  "import.count.drafts.many": [
+   "edbc8a6d",
+   "{count} rascunhos"
+  ],
+  "import.count.drafts.one": [
+   "c18593b2",
+   "{count} rascunho"
+  ],
+  "import.count.files.many": [
+   "63352fdc",
+   "{count} arquivos"
+  ],
+  "import.count.files.one": [
+   "0358ab76",
+   "{count} arquivo"
+  ],
+  "import.count.held.many": [
+   "085f5ad3",
+   "{count} fotos e arquivos"
+  ],
+  "import.count.held.one": [
+   "af2d7ecf",
+   "{count} foto ou arquivo"
+  ],
+  "import.count.pages.many": [
+   "d46e57d6",
+   "{count} páginas"
+  ],
+  "import.count.pages.one": [
+   "49bd2f7a",
+   "{count} página"
+  ],
+  "import.count.photographs.many": [
+   "f2b1e954",
+   "{count} fotos"
+  ],
+  "import.count.photographs.one": [
+   "ddd8b519",
+   "{count} foto"
+  ],
+  "import.count.posts.many": [
+   "c778d9da",
+   "{count} posts"
+  ],
+  "import.count.posts.one": [
+   "dccc847f",
+   "{count} post"
+  ],
+  "import.count.published.many": [
+   "9afb20e3",
+   "{count} entradas publicadas"
+  ],
+  "import.count.published.one": [
+   "4f879548",
+   "{count} entrada publicada"
+  ],
+  "import.export.1": [
+   "90374d51",
+   "Escolha <b>Ferramentas</b> (Tools) e depois <b>Exportar</b> (Export)."
+  ],
+  "import.export.2": [
+   "1ebc2690",
+   "Escolha <b>Todo o conteúdo</b> (All content)."
+  ],
+  "import.export.3": [
+   "59d8bd83",
+   "Clique em <b>Baixar arquivo de exportação</b> (Download Export File). O seu navegador salva um arquivo que termina em .xml."
+  ],
+  "import.export.choose": [
+   "1e8f4771",
+   "Escolher o arquivo de exportação"
+  ],
+  "import.export.held": [
+   "56822729",
+   "O Pressless tem a sua exportação. Clique em Avançar."
+  ],
+  "import.export.how": [
+   "cfda5952",
+   "O Pressless lê o arquivo que o WordPress faz do seu site inteiro. Para criá-lo, entre no seu site WordPress e:"
+  ],
+  "import.export.none": [
+   "3ca6e74c",
+   "Primeiro escolha o arquivo de exportação do seu WordPress."
+  ],
+  "import.export.refused": [
+   "d9b0aec7",
+   "Esse arquivo não é uma exportação do WordPress que o Pressless consiga ler, então não foi guardado. Escolha o arquivo .xml que o WordPress fez."
+  ],
+  "import.export.too_large": [
+   "da5e2ab9",
+   "Esse arquivo é maior que qualquer exportação do WordPress que o Pressless lê, então não foi guardado."
+  ],
+  "import.fetch.why.answered": [
+   "e87f1b57",
+   "o site antigo respondeu {status}"
+  ],
+  "import.fetch.why.connection": [
+   "154bb526",
+   "a conexão falhou ({what})"
+  ],
+  "import.fetch.why.cut_short": [
+   "d4619ed2",
+   "o site antigo parou de enviar antes do fim"
+  ],
+  "import.fetch.why.inside": [
+   "1dfb87e9",
+   "o endereço dele leva para dentro deste computador ou da rede dele"
+  ],
+  "import.fetch.why.moved_nowhere": [
+   "4cd4c85c",
+   "o site antigo respondeu {status} e não indicou nenhum endereço"
+  ],
+  "import.fetch.why.no_room": [
+   "4de57391",
+   "não havia mais espaço neste disco"
+  ],
+  "import.fetch.why.not_found": [
+   "842ad00e",
+   "o nome do site antigo não foi encontrado"
+  ],
+  "import.fetch.why.not_web": [
+   "86aaf4e2",
+   "o endereço dele não é um endereço da web"
+  ],
+  "import.fetch.why.out_of_the_site": [
+   "d7921a10",
+   "ele redirecionou para fora do site"
+  ],
+  "import.fetch.why.parent": [
+   "57b5e5e9",
+   "o endereço dele sai do site"
+  ],
+  "import.fetch.why.port": [
+   "86292a9f",
+   "o endereço dele cita uma porta que o Pressless não pode usar"
+  ],
+  "import.fetch.why.redirects": [
+   "c32123bd",
+   "o site antigo o redirecionou mais de {most} vezes"
+  ],
+  "import.fetch.why.silent": [
+   "df9cb956",
+   "o site antigo não enviou nada por {seconds} segundos"
+  ],
+  "import.fetch.why.too_many": [
+   "2a24a50b",
+   "o site tem arquivos demais para trazer por inteiro"
+  ],
+  "import.fetch.why.too_slow": [
+   "c1037c24",
+   "ele ainda estava chegando depois de {minutes} minutos"
+  ],
+  "import.folder.base": [
+   "6cd52d56",
+   "ele tem um elemento base, que muda o significado dos links dele, então eles foram deixados como estavam escritos"
+  ],
+  "import.folder.built": [
+   "dd3eb83b",
+   "Esta pasta tem o que uma ferramenta usa para montar um site, e não as páginas da web do site. Monte o site com essa ferramenta e depois escolha a pasta de páginas que ela cria."
+  ],
+  "import.folder.carried_link": [
+   "4be8d77e",
+   "um link para {path}, que veio só dentro das páginas que o usam, e não como um arquivo que um link consiga alcançar"
+  ],
+  "import.folder.choose": [
+   "3edeb529",
+   "Escolher um arquivo ZIP"
+  ],
+  "import.folder.choose_folder": [
+   "10471dd3",
+   "Escolher a pasta"
+  ],
+  "import.folder.counts": [
+   "3d4857a9",
+   "O Pressless encontrou {pages}, {photographs} e {files}."
+  ],
+  "import.folder.current_marks": [
+   "573c5d29",
+   "Agora o Pressless marca o link atual com aria-current, então a regra do próprio site para a classe ativa, atual ou selecionada deixa de valer"
+  ],
+  "import.folder.front": [
+   "ae6d9a46",
+   "sem uma página de índice, {path} virou a página inicial"
+  ],
+  "import.folder.held": [
+   "930feb46",
+   "O Pressless tem a sua pasta. Clique em Avançar."
+  ],
+  "import.folder.how": [
+   "3785612a",
+   "Escolha a pasta do seu site. Se ela já estiver em um arquivo ZIP, escolha esse arquivo."
+  ],
+  "import.folder.left": [
+   "d6714dd9",
+   "Estes não virão:"
+  ],
+  "import.folder.linux": [
+   "33108959",
+   "No Linux, clique com o botão direito na pasta no seu gerenciador de arquivos e escolha <b>Compactar</b>, com <b>.zip</b> como tipo."
+  ],
+  "import.folder.look": [
+   "feb5fef5",
+   "O seu site mantém a própria aparência. As folhas de estilo dele viram o código de estilo do site, que você pode mudar depois."
+  ],
+  "import.folder.make_zip": [
+   "4337c9ec",
+   "Como criar um arquivo ZIP"
+  ],
+  "import.folder.marks": [
+   "b7d46752",
+   "ele tinha marcações que o próprio Pressless usa, e elas foram removidas"
+  ],
+  "import.folder.menu_stays": [
+   "5eec02f2",
+   "o menu fica em cada página, então a tela Menu não muda nada do que o site mostra"
+  ],
+  "import.folder.menu_unusual": [
+   "5d4d5d6c",
+   "este menu é mantido como foi escrito, então uma página nova não entrará nele sozinha"
+  ],
+  "import.folder.no_footer": [
+   "40f1fa1a",
+   "as páginas não compartilham um rodapé, então nenhum foi separado"
+  ],
+  "import.folder.no_header": [
+   "cd9b8841",
+   "as páginas não compartilham um cabeçalho, então nenhum foi separado"
+  ],
+  "import.folder.no_main": [
+   "8fe5dc2a",
+   "não foi possível demarcar o conteúdo principal dele, então o editor visual não consegue alcançá-lo"
+  ],
+  "import.folder.no_menu": [
+   "91dd0aec",
+   "as páginas não compartilham um menu, então a tela Menu não muda nada do que é mostrado"
+  ],
+  "import.folder.no_page": [
+   "914dc77d",
+   "Esse arquivo ZIP ou essa pasta não tem nenhuma página da web, então nada foi guardado."
+  ],
+  "import.folder.none": [
+   "fe39b0e2",
+   "Primeiro escolha a pasta do seu site."
+  ],
+  "import.folder.not_carried": [
+   "cac9e024",
+   "um link para {path}, que não veio"
+  ],
+  "import.folder.older": [
+   "34901c38",
+   "ele estava em uma codificação mais antiga e agora está em UTF-8"
+  ],
+  "import.folder.own_footer": [
+   "38f5be2c",
+   "ele mantém o próprio rodapé"
+  ],
+  "import.folder.own_header": [
+   "e1f065e3",
+   "ele mantém o próprio cabeçalho"
+  ],
+  "import.folder.own_menu": [
+   "90670c30",
+   "ele mantém o próprio menu, que a tela Menu não muda"
+  ],
+  "import.folder.refused": [
+   "7fa4d4aa",
+   "O Pressless não conseguiu ler esse arquivo ZIP ou essa pasta, ou não conseguiu colocá-los neste disco, ou eles citam um arquivo fora da pasta. Nada foi guardado."
+  ],
+  "import.folder.unnamed": [
+   "b0c4c598",
+   "nada cita este arquivo, então ele é mantido, mas não publicado"
+  ],
+  "import.folder.up": [
+   "5db71ae7",
+   "ele tem as palavras {{{{UP}}}}, que o Pressless preenche com o caminho de volta até a raiz do site"
+  ],
+  "import.folder.why.cname": [
+   "01f497cc",
+   "ele diz qual endereço da web o GitHub serve e fica no GitHub"
+  ],
+  "import.folder.why.deep": [
+   "71bd5cbb",
+   "ele só é alcançado por mais de {most} folhas de estilo, cada uma importando a seguinte"
+  ],
+  "import.folder.why.dot": [
+   "90b99ce2",
+   "o nome dele começa com um ponto, que marca um arquivo que não é para o site"
+  ],
+  "import.folder.why.kind": [
+   "b07ad1ff",
+   "ele não é um tipo de arquivo que o Pressless guarda"
+  ],
+  "import.folder.why.large": [
+   "3187c5a1",
+   "ele é maior que os {mib} MiB que o Pressless guarda"
+  ],
+  "import.folder.why.long": [
+   "6155c9d9",
+   "um nome no caminho dele é maior do que o Linux consegue guardar"
+  ],
+  "import.folder.why.lost": [
+   "49f54f84",
+   "o GitHub o serviria em todo endereço que não existe, e o redirecionamento de um endereço antigo ficaria recarregando para sempre"
+  ],
+  "import.folder.why.script": [
+   "3f26aa83",
+   "nenhuma página usa este script de um jeito que o Pressless consiga levar para dentro da página"
+  ],
+  "import.folder.why.segment": [
+   "403b1edc",
+   "o Windows não consegue guardar um nome no caminho dele"
+  ],
+  "import.folder.why.sheet": [
+   "39b94d10",
+   "nenhuma página tem link para esta folha de estilo"
+  ],
+  "import.folder.why.svg": [
+   "25d2e9f8",
+   "o Pressless guarda um SVG só como uma imagem pequena que uma página mostra, e este não é uma"
+  ],
+  "import.folder.why.too_long": [
+   "b3faceea",
+   "o caminho inteiro dele é maior do que este computador consegue guardar"
+  ],
+  "import.folder.why.twin": [
+   "2414e117",
+   "outro arquivo tem o mesmo nome, diferindo só nas letras maiúsculas"
+  ],
+  "import.folder.why.twin_folder": [
+   "475aeb5d",
+   "uma pasta no caminho dele tem o mesmo nome de outra, diferindo só nas letras maiúsculas"
+  ],
+  "import.folder.why.unwritable": [
+   "174f1c23",
+   "este computador não conseguiu gravá-lo ali ({why})"
+  ],
+  "import.folder.why.verification": [
+   "fa79a2f4",
+   "ele prova a um buscador que o site é seu"
+  ],
+  "import.folder.windows": [
+   "542703ba",
+   "No Windows, clique com o botão direito na pasta no Explorador de Arquivos, escolha <b>Enviar para</b> e depois <b>Pasta compactada</b>. No Windows 11, escolha primeiro <b>Mostrar mais opções</b>."
+  ],
+  "import.gaps.choose": [
+   "d4d9d3c5",
+   "Escolher o arquivo ZIP"
+  ],
+  "import.gaps.damaged": [
+   "393e8288",
+   "Esse arquivo ZIP está danificado no meio, então o Pressless parou de tirar arquivos dele. Os que ele tirou foram mantidos."
+  ],
+  "import.gaps.filled.many": [
+   "4ca9a647",
+   "{count} foram tirados do arquivo ZIP."
+  ],
+  "import.gaps.filled.one": [
+   "34ef5956",
+   "{count} foi tirado do arquivo ZIP."
+  ],
+  "import.gaps.how": [
+   "dc8a1199",
+   "Se puder, baixe do seu provedor de hospedagem a pasta <b>wp-content/uploads</b> como um único arquivo ZIP: o Gerenciador de Arquivos da maioria dos provedores consegue compactar uma pasta e baixá-la. Depois escolha esse ZIP aqui, e o Pressless pega nele o que está faltando. Ou clique em Avançar para seguir sem eles; cada um é listado no fim."
+  ],
+  "import.gaps.list.many": [
+   "a43304cc",
+   "Estes {count} não puderam ser copiados do seu site antigo:"
+  ],
+  "import.gaps.list.one": [
+   "0c1288f4",
+   "{count} não pôde ser copiado do seu site antigo:"
+  ],
+  "import.gaps.none": [
+   "c0d48da8",
+   "Não falta nada. Clique em Avançar."
+  ],
+  "import.gaps.refused": [
+   "319be7f2",
+   "Esse arquivo não pôde ser usado. Escolha um arquivo ZIP da pasta uploads."
+  ],
+  "import.gaps.unwritten": [
+   "64ef27d2",
+   "O Pressless não conseguiu salvar neste computador todos os arquivos desse ZIP: {why}. Os que ele salvou foram mantidos."
+  ],
+  "import.look": [
+   "67434d3f",
+   "O seu tema do WordPress não vem, então escolha como o seu site vai ficar. Você pode mudar isso depois, na tela Aparência."
+  ],
+  "import.look.choose": [
+   "7411e643",
+   "Escolha uma das aparências."
+  ],
+  "import.media.counts": [
+   "0b20c718",
+   "A sua exportação tem {posts}, {pages} e {files}."
+  ],
+  "import.media.done": [
+   "5f99519b",
+   "Todas as fotos e arquivos vieram. Clique em Avançar."
+  ],
+  "import.media.fetching": [
+   "d06e32f7",
+   "O Pressless está copiando esses itens do seu site antigo: {done} de {total} até agora. Deixe esta página aberta; se o Pressless fechar, ele continua daqui na próxima vez."
+  ],
+  "import.media.missing": [
+   "5aef11ef",
+   "{count} não puderam ser copiados do seu site antigo. Clique em Avançar para ver quais."
+  ],
+  "import.media.retry": [
+   "fb63b71f",
+   "Clique em Avançar para tentar copiá-los de novo."
+  ],
+  "import.media.wait": [
+   "dde03850",
+   "O Pressless ainda está copiando. Espere até ele dizer que terminou."
+  ],
+  "import.offer": [
+   "94356e3e",
+   "Tem um site WordPress? <a href=\"{link}\">Traga-o para o Pressless</a>: os posts, as páginas, o menu, os comentários, as fotos e os arquivos dele."
+  ],
+  "import.offer.folder": [
+   "77aa4a88",
+   "O seu site é uma pasta de páginas da web? <a href=\"{link}\">Traga essa pasta em vez disso</a>: ela mantém a aparência e os endereços."
+  ],
+  "import.report.about": [
+   "7edf5467",
+   "Isto é o que veio e tudo o que não veio como estava escrito. Também fica guardado na pasta de importação, como report.txt."
+  ],
+  "import.report.counts": [
+   "d60f6022",
+   "{published}, {drafts}, {comments}, {photographs} e {files}."
+  ],
+  "import.report.counts.folder": [
+   "885f596d",
+   "{photographs} e {files}."
+  ],
+  "import.report.dropped": [
+   "7b407092",
+   "{where}: {what}."
+  ],
+  "import.report.inside": [
+   "a2d5be15",
+   "{path} agora faz parte de cada página que o usava. Confira se algum script ainda funciona: um que cita um arquivo pelo endereço antigo não o encontrará."
+  ],
+  "import.report.menu": [
+   "2686a43e",
+   "O menu veio de {menu}."
+  ],
+  "import.report.moved": [
+   "da71dcaf",
+   "{path} agora é a página {name}. O endereço antigo dela redireciona para ela."
+  ],
+  "import.report.other_menus": [
+   "92a1b068",
+   "Outros menus, que não foram trazidos: {menus}."
+  ],
+  "import.report.other_type.many": [
+   "3c06ea61",
+   "{count} itens do tipo {kind} não foram trazidos."
+  ],
+  "import.report.other_type.one": [
+   "0f26d13c",
+   "{count} item do tipo {kind} não foi trazido."
+  ],
+  "import.report.pages": [
+   "d36f7d8d",
+   "Páginas: {pages}."
+  ],
+  "import.report.renamed": [
+   "812d7e68",
+   "{wanted} já estava em uso, então agora é {given}."
+  ],
+  "import.report.renamed_file": [
+   "b964c619",
+   "{place} tinha o mesmo nome de outro, então agora é {name}."
+  ],
+  "import.report.review": [
+   "e83e7e06",
+   "{slug} chegou como rascunho: estava esperando revisão."
+  ],
+  "import.report.scheduled": [
+   "e81370f7",
+   "{slug} chegou como rascunho: estava agendado para {date}."
+  ],
+  "import.report.sheet_for_some": [
+   "49622ea1",
+   "{path} era usado só por algumas páginas. As regras dele agora valem para todas as páginas."
+  ],
+  "import.report.title": [
+   "1776f776",
+   "O seu site está no Pressless"
+  ],
+  "import.report.unfetched": [
+   "e35892ce",
+   "{place} não veio: {why}."
+  ],
+  "import.step.bring": [
+   "321f12cb",
+   "Trazer o site"
+  ],
+  "import.step.export": [
+   "6f0ef038",
+   "A sua exportação do WordPress"
+  ],
+  "import.step.folder": [
+   "ecf42c87",
+   "A sua pasta de páginas da web"
+  ],
+  "import.step.found": [
+   "89853bc6",
+   "O que vai vir"
+  ],
+  "import.step.gaps": [
+   "a8b1908a",
+   "O que está faltando"
+  ],
+  "import.step.look": [
+   "d130118b",
+   "Uma aparência"
+  ],
+  "import.step.media": [
+   "09a4ac0b",
+   "As suas fotos e arquivos"
+  ],
+  "jpegxl.add": [
+   "dd145d3e",
+   "Adicionar suporte a JPEG XL ({size} MB)"
+  ],
+  "jpegxl.disk_full": [
+   "fcb76801",
+   "Não há espaço suficiente neste computador para o suporte a JPEG XL. Libere espaço e tente de novo."
+  ],
+  "jpegxl.line": [
+   "334e81e8",
+   "Fotos JPEG XL: ainda não adicionado."
+  ],
+  "jpegxl.no_connection": [
+   "ad13ac93",
+   "Não foi possível baixar o suporte a JPEG XL. Confira a sua conexão com a internet e tente de novo."
+  ],
+  "jpegxl.no_decoder": [
+   "5d310a82",
+   "Fotos JPEG XL não podem ser lidas neste computador. O decodificador do Pressless funciona no Windows e, no Linux, em Intel ou AMD de 64 bits."
+  ],
+  "jpegxl.not_writable": [
+   "7c1f60df",
+   "Não foi possível salvar o suporte a JPEG XL, porque o Pressless talvez não possa alterar a pasta de onde é executado."
+  ],
+  "jpegxl.ready": [
+   "15422327",
+   "Fotos JPEG XL: pronto."
+  ],
+  "jpegxl.rejected": [
+   "1481ac92",
+   "O download não era o arquivo esperado, então foi descartado."
+  ],
+  "languages.follow": [
+   "e2332d2a",
+   "Seguir o computador"
+  ],
+  "languages.label": [
+   "a4fe6526",
+   "Idioma"
+  ],
+  "languages.offer": [
+   "dd7d8951",
+   "O Pressless não conseguiu saber o idioma do seu computador. Escolha um:"
+  ],
+  "look.extra_note": [
+   "c283ab80",
+   "O seu próprio CSS, da caixa no fim da tela Aparência."
+  ],
+  "look.journal_note": [
+   "9d714014",
+   "As páginas do diário, caso você o ative."
+  ],
+  "look.style_note": [
+   "c9e85910",
+   "A aparência do seu site, feita pela tela Aparência do Pressless. Mude-a lá: uma mudança feita aqui à mão é substituída no próximo salvamento, e uma cópia fica guardada na lixeira."
+  ],
+  "look_screen.about": [
+   "b4bb3417",
+   "Mude uma escolha e a prévia ao lado a mostra na hora. Salvar a guarda aqui, e o seu site a mostra depois que você publicar a aparência no seu site."
+  ],
+  "look_screen.back": [
+   "a008eb46",
+   "Publicar isto no seu site recoloca as folhas de estilo próprias dele. O Pressless guarda na lixeira uma cópia do código de estilo atual."
+  ],
+  "look_screen.bin": [
+   "b3893164",
+   "Descartar esta aparência"
+  ],
+  "look_screen.body_font": [
+   "b39fa052",
+   "Fonte do texto"
+  ],
+  "look_screen.colour.accent": [
+   "7c97e7df",
+   "Marcador do menu"
+  ],
+  "look_screen.colour.band": [
+   "488d5d16",
+   "Fundo do cabeçalho"
+  ],
+  "look_screen.colour.band-soft": [
+   "3bb2865a",
+   "Descrição do cabeçalho"
+  ],
+  "look_screen.colour.foot": [
+   "a750600f",
+   "Fundo do rodapé"
+  ],
+  "look_screen.colour.foot-link": [
+   "b8e78ad4",
+   "Links do rodapé"
+  ],
+  "look_screen.colour.heading": [
+   "a3e7821c",
+   "Títulos"
+  ],
+  "look_screen.colour.ink": [
+   "71988c4d",
+   "Texto"
+  ],
+  "look_screen.colour.line": [
+   "3b26a542",
+   "Linhas"
+  ],
+  "look_screen.colour.link": [
+   "9024c197",
+   "Links"
+  ],
+  "look_screen.colour.on-band": [
+   "a16987ba",
+   "Texto do cabeçalho"
+  ],
+  "look_screen.colour.on-foot": [
+   "0b02725a",
+   "Texto do rodapé"
+  ],
+  "look_screen.colour.paper": [
+   "54962022",
+   "Fundo da página"
+  ],
+  "look_screen.colour.soft": [
+   "4ef09d1d",
+   "Texto mais suave"
+  ],
+  "look_screen.colours": [
+   "88f20221",
+   "Cores"
+  ],
+  "look_screen.colours.about": [
+   "b314f30c",
+   "O claro é usado quando o computador do visitante está no modo claro, e o escuro quando está no modo escuro."
+  ],
+  "look_screen.colours_kept": [
+   "15250786",
+   "Escolher outro layout mantém as suas cores."
+  ],
+  "look_screen.effect.lift": [
+   "197eaec4",
+   "As imagens se erguem um pouco sob o ponteiro"
+  ],
+  "look_screen.effect.reveal": [
+   "540695d2",
+   "Cada parte de uma página aparece aos poucos ao entrar na tela"
+  ],
+  "look_screen.effect.smooth": [
+   "3a0ef598",
+   "Os links dentro de uma página deslizam em vez de pular"
+  ],
+  "look_screen.effects": [
+   "358511c8",
+   "Efeitos"
+  ],
+  "look_screen.effects.about": [
+   "84859946",
+   "Um visitante que pediu ao computador menos movimento não vê nenhum destes."
+  ],
+  "look_screen.extra": [
+   "7551db76",
+   "O seu próprio CSS"
+  ],
+  "look_screen.extra.about": [
+   "7b9a3fe8",
+   "Para quem conhece CSS: ele é adicionado por último, depois de tudo o que está acima."
+  ],
+  "look_screen.extra.own_about": [
+   "4755b1e0",
+   "Para quem conhece CSS: ele é adicionado depois das folhas de estilo do seu site."
+  ],
+  "look_screen.font.humanist": [
+   "679370d4",
+   "Arredondada e amigável"
+  ],
+  "look_screen.font.mono": [
+   "b15b792b",
+   "Máquina de escrever"
+  ],
+  "look_screen.font.serif": [
+   "0aac3dba",
+   "Clássica, com serifa"
+  ],
+  "look_screen.font.system": [
+   "1bd1b9ff",
+   "A própria do computador do visitante"
+  ],
+  "look_screen.heading_font": [
+   "070d746c",
+   "Fonte dos títulos"
+  ],
+  "look_screen.layout": [
+   "a5119091",
+   "Layout"
+  ],
+  "look_screen.live": [
+   "18237b48",
+   "Esta é a aparência do seu site. As suas alterações ficam neste computador até você publicar a aparência no seu site."
+  ],
+  "look_screen.own_colours": [
+   "eac98611",
+   "Usar as cores próprias deste layout"
+  ],
+  "look_screen.preview_title": [
+   "d00c21c9",
+   "A sua página inicial com esta aparência"
+  ],
+  "look_screen.replaces": [
+   "d05dc3a7",
+   "Publicar isto no seu site substitui o código de estilo atual dele por um feito a partir destas escolhas. O Pressless guarda na lixeira uma cópia do atual."
+  ],
+  "look_screen.restart": [
+   "b1cbeef3",
+   "Escolher um layout aqui recomeça a partir das cores e fontes dele."
+  ],
+  "look_screen.route": [
+   "df81de8b",
+   "Como o seu site recebe estilo"
+  ],
+  "look_screen.route.own": [
+   "813b0220",
+   "Manter as próprias folhas de estilo e acrescentar CSS por cima"
+  ],
+  "look_screen.route.pressless": [
+   "b0545604",
+   "Usar um design do Pressless"
+  ],
+  "look_screen.save": [
+   "1509f561",
+   "Salvar"
+  ],
+  "look_screen.saved": [
+   "39d4e96b",
+   "Salvo. O seu site mantém a aparência atual até você publicar esta no seu site."
+  ],
+  "look_screen.size.large": [
+   "ab80540d",
+   "Grande"
+  ],
+  "look_screen.size.larger": [
+   "b05e2520",
+   "Maior"
+  ],
+  "look_screen.size.normal": [
+   "a7248eeb",
+   "Normal"
+  ],
+  "look_screen.style.coral": [
+   "56ac628a",
+   "Coral"
+  ],
+  "look_screen.style.coral.about": [
+   "ab93e345",
+   "uma família ou um grupo de crianças"
+  ],
+  "look_screen.style.harbour": [
+   "d712d28b",
+   "Porto"
+  ],
+  "look_screen.style.harbour.about": [
+   "b89a4307",
+   "notícias ou um boletim"
+  ],
+  "look_screen.style.ink": [
+   "f089d622",
+   "Tinta"
+  ],
+  "look_screen.style.ink.about": [
+   "94b4e64f",
+   "qualquer site, o mais fácil de ler"
+  ],
+  "look_screen.style.meadow": [
+   "02957438",
+   "Campo"
+  ],
+  "look_screen.style.meadow.about": [
+   "baaed471",
+   "escrita, como poemas ou histórias"
+  ],
+  "look_screen.style.night": [
+   "4e9f8db8",
+   "Noite"
+  ],
+  "look_screen.style.night.about": [
+   "f477b3c2",
+   "uma banda ou um evento noturno"
+  ],
+  "look_screen.style.plum": [
+   "c8b2fae9",
+   "Ameixa"
+  ],
+  "look_screen.style.plum.about": [
+   "8ddf1b92",
+   "um artista ou um artesão"
+  ],
+  "look_screen.style.sand": [
+   "82855c11",
+   "Areia"
+  ],
+  "look_screen.style.sand.about": [
+   "dacc7088",
+   "um café, uma loja ou um artesanato"
+  ],
+  "look_screen.style.sky": [
+   "b72804af",
+   "Céu"
+  ],
+  "look_screen.style.sky.about": [
+   "a600c739",
+   "uma escola ou um grupo da comunidade"
+  ],
+  "look_screen.style.slate": [
+   "10ad4c38",
+   "Ardósia"
+  ],
+  "look_screen.style.slate.about": [
+   "96339945",
+   "uma empresa ou um serviço"
+  ],
+  "look_screen.style.sunrise": [
+   "9c7c53e8",
+   "Amanhecer"
+  ],
+  "look_screen.style.sunrise.about": [
+   "6829eb08",
+   "um site pessoal ou um diário"
+  ],
+  "look_screen.style.teal": [
+   "fa15a5c1",
+   "Verde-azulado"
+  ],
+  "look_screen.style.teal.about": [
+   "f0b585ef",
+   "saúde ou bem-estar"
+  ],
+  "look_screen.styles": [
+   "296ebb48",
+   "Estilos de cor"
+  ],
+  "look_screen.styles.about": [
+   "7263bc04",
+   "Escolher um preenche as caixas de cor abaixo. Você pode mudar qualquer cor depois."
+  ],
+  "look_screen.text_size": [
+   "d68761cc",
+   "Tamanho do texto"
+  ],
+  "look_screen.title": [
+   "517f6627",
+   "A aparência do seu site"
+  ],
+  "look_screen.type": [
+   "38ecfc9a",
+   "Texto e largura"
+  ],
+  "look_screen.waiting": [
+   "22516bb0",
+   "Esta aparência ainda não está no seu site."
+  ],
+  "look_screen.width": [
+   "217fbef1",
+   "Largura da página"
+  ],
+  "look_screen.width.medium": [
+   "07b6af29",
+   "A própria do layout"
+  ],
+  "look_screen.width.narrow": [
+   "ba227109",
+   "Estreita"
+  ],
+  "look_screen.width.wide": [
+   "147170e7",
+   "Larga"
+  ],
+  "main.already": [
+   "b4dff8ff",
+   "O Pressless já está em execução. Use a aba do navegador que ele abriu ou feche a janela dele e inicie-o de novo."
+  ],
+  "main.could_not_start": [
+   "f2983d0b",
+   "O Pressless não conseguiu iniciar ({kind}). Feche esta janela e inicie o Pressless de novo. Se continuar acontecendo, envie esse nome para quem ajuda você."
+  ],
+  "main.moving_in": [
+   "75b96938",
+   "O Pressless não conseguiu mover o seu site para a pasta de sites dentro da pasta {folder} dele: {reason}. Nada foi perdido. Feche o que estiver usando essa pasta e inicie o Pressless de novo."
+  ],
+  "main.open_link": [
+   "b07fafb2",
+   "Abra este link no seu navegador: {link}"
+  ],
+  "main.port_unusable": [
+   "343ea1db",
+   "{name} deve ser um número de porta de 1 a 65535, mas é {value}. Corrija-o ou inicie o Pressless sem {name}."
+  ],
+  "main.running": [
+   "c37fe663",
+   "O Pressless está em execução. Deixe esta janela aberta enquanto o usa e feche-a para parar o Pressless."
+  ],
+  "manual.search": [
+   "34259ab4",
+   "Buscar no manual"
+  ],
+  "manual.title": [
+   "754d8e78",
+   "Manual do Pressless"
+  ],
+  "mark.accent": [
+   "65483a56",
+   "A cor de destaque do próprio site."
+  ],
+  "mark.accent.example": [
+   "b529bbbe",
+   "{{accent}}his own name{{/}}"
+  ],
+  "mark.bold": [
+   "6141b6af",
+   "Negrito, para uma palavra que você quer mais forte."
+  ],
+  "mark.bold.example": [
+   "19877635",
+   "**said out loud**"
+  ],
+  "mark.colour": [
+   "19ccb079",
+   "Qualquer cor que você escolher, escrita como uma cerquilha e o código hexadecimal dela."
+  ],
+  "mark.colour.example": [
+   "8e1e21d0",
+   "{{#c0453a}}the red line{{/}}"
+  ],
+  "mark.italic": [
+   "f27a25b6",
+   "Itálico, para uma palavra inclinada em relação ao resto."
+  ],
+  "mark.italic.example": [
+   "2007e7f6",
+   "*whispered*"
+  ],
+  "mark.link": [
+   "9bfb74bd",
+   "Um link: o endereço e depois as palavras em que o leitor clica."
+  ],
+  "mark.link.example": [
+   "7a42826e",
+   "{{link: https://example.org}}the words{{/}}"
+  ],
+  "mark.muted": [
+   "0f5519f8",
+   "A tinta mais suave do próprio site, para uma linha que fica em segundo plano."
+  ],
+  "mark.muted.example": [
+   "0fbc2df8",
+   "{{muted}}a quieter aside{{/}}"
+  ],
+  "mark.photo": [
+   "5023f781",
+   "Uma foto em uma linha só dela, com uma legenda se você quiser."
+  ],
+  "mark.photo.example": [
+   "7e40d8ea",
+   "{{photo: seaside.jpg | Late light}}"
+  ],
+  "mark.quote": [
+   "3e49953a",
+   "Uma citação: comece cada linha dela com >. Uma linha em branco a encerra."
+  ],
+  "mark.quote.example": [
+   "04352220",
+   "> a line someone else wrote"
+  ],
+  "mark.rainbow": [
+   "087840aa",
+   "Cada letra de uma cor diferente. As marcações dentro dela ficam como foram digitadas."
+  ],
+  "mark.rainbow.example": [
+   "c02e1315",
+   "{{rainbow}}every colour at once{{/}}"
+  ],
+  "mark.years_since": [
+   "c8c6cebe",
+   "Quantos anos completos se passaram desde uma data, calculado a cada vez que você publica."
+  ],
+  "mark.years_since.example": [
+   "0388bfb8",
+   "{{years_since: 2010-01-01}}"
+  ],
+  "notice.editor.left_out.categories": [
+   "316ba6c1",
+   "“{name}” ficou fora das categorias: o Pressless não consegue torná-lo parte de um endereço da web. Dê outro nome."
+  ],
+  "notice.editor.left_out.tags": [
+   "ba2839a2",
+   "“{name}” ficou fora das etiquetas: o Pressless não consegue torná-lo parte de um endereço da web. Dê outro nome."
+  ],
+  "notice.look_screen.kept": [
+   "b05c6afb",
+   "A sua aparência foi publicada, mas a cópia em espera dela ficou no lugar. Você pode jogá-la na lixeira."
+  ],
+  "notice.look_screen.kept_unknown": [
+   "b5f4fc6b",
+   "O Pressless não sabe dizer se a sua aparência foi publicada, e a cópia em espera dela ficou no lugar. Você pode jogá-la na lixeira."
+  ],
+  "notice.next": [
+   "913ee744",
+   "Nada foi perdido. Envie isto para quem ajuda você se não era esperado."
+  ],
+  "notice.page_editor.code_only": [
+   "883f03e3",
+   "O Pressless não encontra a parte principal desta página para editar na própria página, então ela abre como código."
+  ],
+  "notice.page_editor.furniture_code_only": [
+   "f8d01dc5",
+   "O Pressless não encontra onde esta parte do seu site começa e termina, então ela abre como código."
+  ],
+  "notice.page_editor.kept_copy": [
+   "11f4425e",
+   "As suas alterações foram publicadas, mas a cópia em espera delas ficou no lugar. Você pode descartá-la."
+  ],
+  "notice.page_editor.kept_copy_unknown": [
+   "33d1142b",
+   "O Pressless não sabe dizer se as suas alterações foram publicadas, e a cópia em espera delas ficou no lugar. Você pode descartá-la."
+  ],
+  "notice.page_editor.menu_code_only": [
+   "b52a0c7c",
+   "O Pressless edita um menu que é uma só lista de links. O seu está organizado de outro jeito, então abre como código."
+  ],
+  "notice.page_editor.stray": [
+   "59086b9c",
+   "O texto que você colocou entre as marcas do cabeçalho ou do rodapé será substituído pelo do Cabeçalho ou do Rodapé únicos quando o seu site for montado. Edite o Cabeçalho ou o Rodapé."
+  ],
+  "notice.pages.menu_unusual": [
+   "6303364a",
+   "O seu menu está organizado de um jeito que o Pressless não edita, então foi deixado como está. Mude o link para esta página no código da Navegação."
+  ],
+  "notice.pages.no_link": [
+   "6afda825",
+   "O Pressless não encontrou no seu menu nenhum link para esta página. Confira o código da Navegação."
+  ],
+  "notice.pages.other_links": [
+   "65333654",
+   "O seu cabeçalho ou rodapé ainda tem um link para esta página. Remova esse link no código dele."
+  ],
+  "notice.publishing.import_kept": [
+   "c7aba2f0",
+   "O Pressless não conseguiu anotar que o seu site já está publicado, então Concluir a configuração ainda lista a colocação no ar até a sua próxima publicação."
+  ],
+  "notice.publishing.kept_copy": [
+   "5b858eb6",
+   "Um rascunho em espera desta publicação ficou no lugar depois de publicar. Você pode descartá-lo."
+  ],
+  "notice.publishing.kept_copy_unknown": [
+   "8b5b0692",
+   "O Pressless não sabe dizer se as suas alterações foram publicadas, e um rascunho em espera desta publicação ficou no lugar. Você pode descartá-lo."
+  ],
+  "notice.publishing.starter_kept": [
+   "448962aa",
+   "O Pressless não conseguiu anotar que o seu site inicial já está publicado, então a sua próxima publicação vai perguntar mais uma vez antes de substituir um site."
+  ],
+  "notice.publishing.takeover_kept": [
+   "ab9b83b0",
+   "O Pressless não conseguiu anotar que a saída do GitHub Actions está concluída, então a sua próxima publicação leva você de volta a ela. Clique lá mais uma vez para terminar."
+  ],
+  "notice.settings.not_private": [
+   "9827a6cb",
+   "o arquivo de configurações não pôde ser tornado privado: este sistema de arquivos concedeu o modo {mode} em vez de só para o dono, então outras pessoas com conta neste computador podem lê-lo"
+  ],
+  "notice.store.not_private": [
+   "da4be8e5",
+   "{file} não pôde ser tornado privado: este sistema de arquivos concedeu o modo {mode} em vez de só para o dono, então outras pessoas com conta neste computador podem lê-lo"
+  ],
+  "notice.store.passed_over": [
+   "7ba27a7c",
+   "{file} foi ignorado: {reason}"
+  ],
+  "notice.store.twin": [
+   "d1a4edf9",
+   "{twin} indica a mesma entrada que {target} e não é o arquivo que o Pressless lê; depois desta mudança a pasta guarda os dois, e {twin} só pode ser alcançado se for renomeado"
+  ],
+  "notice.undo.look_kept": [
+   "9440d3d3",
+   "A aparência no estado para o qual você voltou não pôde ser lida, então o seu site continua com a aparência atual; todo o resto foi recuperado"
+  ],
+  "overview.drafts.many": [
+   "edbc8a6d",
+   "{count} rascunhos"
+  ],
+  "overview.drafts.one": [
+   "c18593b2",
+   "{count} rascunho"
+  ],
+  "overview.files.many": [
+   "3a8e322e",
+   "{count} arquivos."
+  ],
+  "overview.files.one": [
+   "b8f4c600",
+   "{count} arquivo."
+  ],
+  "overview.journal.figures": [
+   "231f47fc",
+   "{published} no seu site, {drafts}."
+  ],
+  "overview.journal.off": [
+   "c1fc792d",
+   "Desativado."
+  ],
+  "overview.open_files": [
+   "433fa20d",
+   "Abrir os seus arquivos"
+  ],
+  "overview.open_journal": [
+   "d2fb3b68",
+   "Abrir o seu diário"
+  ],
+  "overview.open_look": [
+   "5b28e28a",
+   "Mudar a aparência"
+  ],
+  "overview.open_pages": [
+   "7320e4c5",
+   "Abrir as suas páginas"
+  ],
+  "overview.open_visitors": [
+   "37a424fe",
+   "Ver quem está lendo"
+  ],
+  "overview.parts": [
+   "b5c74681",
+   "Menu, cabeçalho e rodapé"
+  ],
+  "overview.parts.none": [
+   "a833973d",
+   "Ainda não configurado."
+  ],
+  "overview.publish": [
+   "859390eb",
+   "Publicar"
+  ],
+  "overview.publish.nothing.many": [
+   "de5c4903",
+   "Nada no seu site mudaria. {count} alterações ainda não estão nele: {kinds}. Cada uma sai pelo próprio Publicar no site, não por Publicar."
+  ],
+  "overview.publish.nothing.one": [
+   "4d4075d7",
+   "Nada no seu site mudaria. {count} alteração ainda não está nele: {kinds}. Ela sai pelo próprio Publicar no site, não por Publicar."
+  ],
+  "overview.visitors.none_yet": [
+   "8f22773e",
+   "Ainda sem números."
+  ],
+  "overview.visitors.not_set_up": [
+   "a833973d",
+   "Ainda não configurado."
+  ],
+  "overview.visitors.read": [
+   "05085723",
+   "Quem leu o seu site {window}: {people}."
+  ],
+  "overview.waiting.entries.many": [
+   "e5e8e1c7",
+   "{count} entradas do diário"
+  ],
+  "overview.waiting.entries.one": [
+   "fdb3e667",
+   "{count} entrada do diário"
+  ],
+  "overview.waiting.look": [
+   "5e5076e7",
+   "a aparência"
+  ],
+  "overview.waiting.many": [
+   "20f7e292",
+   "{count} alterações ainda não estão no seu site: {kinds}. Cada uma sai pelo próprio Publicar no site."
+  ],
+  "overview.waiting.one": [
+   "0c5488d8",
+   "{count} alteração ainda não está no seu site: {kinds}. Ela sai pelo próprio Publicar no site."
+  ],
+  "overview.waiting.pages.many": [
+   "d46e57d6",
+   "{count} páginas"
+  ],
+  "overview.waiting.pages.one": [
+   "49bd2f7a",
+   "{count} página"
+  ],
+  "overview.waiting.parts.many": [
+   "1e920871",
+   "{count} partes de todas as páginas"
+  ],
+  "overview.waiting.parts.one": [
+   "0af6f024",
+   "{count} parte de todas as páginas"
+  ],
+  "page_editor.drag": [
+   "442e96ec",
+   "Arrastar"
+  ],
+  "page_editor.menu.add": [
+   "b1109578",
+   "Adicionar um link"
+  ],
+  "page_editor.menu.address": [
+   "c485e60e",
+   "Vai para"
+  ],
+  "page_editor.menu.title": [
+   "5dcb3d37",
+   "Os links do menu"
+  ],
+  "page_editor.menu.words": [
+   "0a8be89a",
+   "Texto"
+  ],
+  "page_editor.newest": [
+   "7de8a7df",
+   "A sua entrada mais recente"
+  ],
+  "page_editor.panel.add": [
+   "f552a1e7",
+   "Adicionar:"
+  ],
+  "page_editor.panel.add_button": [
+   "9fd728c6",
+   "Adicionar"
+  ],
+  "page_editor.panel.add_file": [
+   "e44f3a85",
+   "Enviar um arquivo"
+  ],
+  "page_editor.panel.add_picture": [
+   "4058365d",
+   "Adicionar uma imagem"
+  ],
+  "page_editor.panel.add_question": [
+   "8d62c67a",
+   "Adicionar uma pergunta"
+  ],
+  "page_editor.panel.add_to_column": [
+   "f6aec72a",
+   "Adicionar à coluna {number}"
+  ],
+  "page_editor.panel.address": [
+   "56ef8f20",
+   "Endereço"
+  ],
+  "page_editor.panel.alt": [
+   "2a65964d",
+   "Palavras que o descrevem"
+  ],
+  "page_editor.panel.bold": [
+   "94fee62e",
+   "Negrito"
+  ],
+  "page_editor.panel.caption": [
+   "7e6568d1",
+   "Legenda, se houver"
+  ],
+  "page_editor.panel.code": [
+   "4395a602",
+   "O código dele"
+  ],
+  "page_editor.panel.columns": [
+   "7cf5c34b",
+   "Quantas colunas"
+  ],
+  "page_editor.panel.ends": [
+   "866e3f08",
+   "Quando termina"
+  ],
+  "page_editor.panel.italic": [
+   "9bf37cb5",
+   "Itálico"
+  ],
+  "page_editor.panel.label": [
+   "bf27dd42",
+   "O texto nele"
+  ],
+  "page_editor.panel.level": [
+   "18720478",
+   "Tamanho do título, 1 é o maior"
+  ],
+  "page_editor.panel.link": [
+   "a6a32dbc",
+   "Link"
+  ],
+  "page_editor.panel.move": [
+   "6ecc3df6",
+   "Mover"
+  ],
+  "page_editor.panel.move_down": [
+   "40bb50da",
+   "Descer"
+  ],
+  "page_editor.panel.move_to": [
+   "beb8194b",
+   "Mover para"
+  ],
+  "page_editor.panel.move_up": [
+   "c66feb5e",
+   "Subir"
+  ],
+  "page_editor.panel.photograph": [
+   "d377becb",
+   "Uma foto que você tem, ou um endereço"
+  ],
+  "page_editor.panel.remove": [
+   "c3812fc4",
+   "Remover"
+  ],
+  "page_editor.panel.style_note": [
+   "f80c0b0f",
+   "Ele dá estilo à página inteira em que está ou, se estiver no cabeçalho ou no rodapé, a todas as páginas. Imagens e fontes de outros sites aparecem no seu site publicado, não aqui."
+  ],
+  "page_editor.panel.title": [
+   "b03b2a01",
+   "Esta seção"
+  ],
+  "page_editor.remove": [
+   "1ec1e329",
+   "Remover esta página"
+  ],
+  "page_editor.rename": [
+   "1d8a5510",
+   "Renomear esta página"
+  ],
+  "page_editor.show_code": [
+   "76a1de59",
+   "Mostrar o código"
+  ],
+  "page_editor.show_on": [
+   "eae20d52",
+   "Mostrar em:"
+  ],
+  "page_editor.show_visual": [
+   "a49757bd",
+   "Ver o editor"
+  ],
+  "page_editor.standing": [
+   "541b7167",
+   "As suas alterações ficam neste computador até você publicar esta página."
+  ],
+  "page_editor.video_title": [
+   "4d78938a",
+   "Vídeo do YouTube"
+  ],
+  "page_hint.changes": [
+   "0ee20088",
+   "Publique as suas alterações no seu site ou descarte-as e depois renomeie esta página."
+  ],
+  "page_hint.empty": [
+   "5a0e0f80",
+   "Dê à página um nome com pelo menos uma letra ou um número."
+  ],
+  "page_hint.forwarded": [
+   "f24e9067",
+   "O endereço antigo de uma página renomeada redireciona para lá. Escolha outro nome."
+  ],
+  "page_hint.home": [
+   "e4233998",
+   "A página Início não pode ser removida nem renomeada."
+  ],
+  "page_hint.menu_empty": [
+   "2a98e168",
+   "O menu liga as páginas do seu site. Crie uma página e publique-a no seu site; depois adicione o menu."
+  ],
+  "page_hint.not_on_site": [
+   "0b77c7e9",
+   "Esta página ainda não está no seu site. Descarte as alterações dela para removê-la."
+  ],
+  "page_hint.privacy_remove": [
+   "03b0bd55",
+   "A página Privacidade fica enquanto o seu site conta visitantes ou tem botões de Curtir e Não curtir."
+  ],
+  "page_hint.privacy_rename": [
+   "7b088b06",
+   "A página Privacidade mantém o nome: o Pressless a procura por esse nome."
+  ],
+  "page_hint.taken": [
+   "0b818bf4",
+   "Você já tem uma página com esse nome."
+  ],
+  "page_hint.unusable": [
+   "7be6636a",
+   "Esse nome não pode ser o endereço de uma página. Escolha outro nome."
+  ],
+  "progress.bare": [
+   "b21944cb",
+   "{what}."
+  ],
+  "progress.bringing": [
+   "34c2391a",
+   "Trazendo o seu site"
+  ],
+  "progress.building": [
+   "5062673c",
+   "Montando as suas páginas"
+  ],
+  "progress.checking": [
+   "979ee491",
+   "Conferindo quais arquivos mudaram"
+  ],
+  "progress.downloading": [
+   "becedb76",
+   "Baixando o seu site"
+  ],
+  "progress.line": [
+   "db0373f5",
+   "{what}: {parts}."
+  ],
+  "progress.of": [
+   "305d3a3d",
+   "{done} de {total} arquivos"
+  ],
+  "progress.packing": [
+   "d706dcd8",
+   "Empacotando o arquivo do site"
+  ],
+  "progress.photographs": [
+   "1b76bb3b",
+   "Preparando as suas fotos para a web"
+  ],
+  "progress.sending": [
+   "cacd2f5e",
+   "Enviando o seu site para o GitHub"
+  ],
+  "progress.size_of": [
+   "a8168903",
+   "{size} de {whole}"
+  ],
+  "progress.so_far": [
+   "bf528546",
+   "{done} arquivos até agora"
+  ],
+  "progress.unpacking": [
+   "b017713c",
+   "Desempacotando o arquivo do site"
+  ],
+  "progress.updating": [
+   "8de06159",
+   "Baixando a nova versão"
+  ],
+  "progress.waiting": [
+   "090cb4fd",
+   "O limite por hora do GitHub acabou; continuando em {left}."
+  ],
+  "publishing.hint": [
+   "9567d670",
+   "Digite o nome do repositório exatamente como aparece acima."
+  ],
+  "publishing.keep": [
+   "3efb0275",
+   "O Pressless não mexe nestes. Desmarque o que do site antigo deve sair:"
+  ],
+  "publishing.keep_none": [
+   "5c37018b",
+   "Nada nele está marcado para ficar intocado."
+  ],
+  "publishing.nothing": [
+   "f7494b96",
+   "O seu site já foi publicado."
+  ],
+  "publishing.nothing.heading": [
+   "c7a8ce9a",
+   "Nada para substituir"
+  ],
+  "publishing.ready": [
+   "a134c216",
+   "Agora publique de novo de onde você estava. O seu site inicial vai substituir o site em {repository}."
+  ],
+  "publishing.ready.heading": [
+   "5e14676a",
+   "Pronto para substituir o seu site"
+  ],
+  "publishing.replace": [
+   "e1fbba80",
+   "Substituir o site no GitHub"
+  ],
+  "publishing.replace.button": [
+   "7485abff",
+   "Substituir"
+  ],
+  "publishing.replace.confirm": [
+   "3bdb95cf",
+   "Digite <strong>{repository}</strong> para confirmar"
+  ],
+  "publishing.replace.intro": [
+   "baaf948a",
+   "O seu repositório, {repository}, já tem um site. Publicar o seu site inicial substitui as páginas dele pelas suas."
+  ],
+  "publishing.takeover": [
+   "3471ff25",
+   "Passar o seu site para o Pressless"
+  ],
+  "publishing.takeover.already.elsewhere": [
+   "5c77340c",
+   "O GitHub Pages já foi alterado e agora serve outra pasta ou branch, então o que o Pressless publicar não chegará à web até você mudar isso de volta."
+  ],
+  "publishing.takeover.already.off": [
+   "df092691",
+   "O GitHub Pages já foi alterado e agora está desativado, então o que o Pressless publicar não chegará à web até você ativá-lo."
+  ],
+  "publishing.takeover.already.root": [
+   "adb40c6f",
+   "O GitHub Pages já foi alterado e agora serve a pasta principal deste repositório. A partir de agora o Pressless publicará lá."
+  ],
+  "publishing.takeover.button": [
+   "c771c27e",
+   "Publicar e passar para o Pressless"
+  ],
+  "publishing.takeover.delete": [
+   "ea357dfe",
+   "Remover {file} no GitHub"
+  ],
+  "publishing.takeover.done.added": [
+   "79ded52e",
+   "O Pressless adicionou um arquivo vazio, .nojekyll."
+  ],
+  "publishing.takeover.done.added_domain": [
+   "702f68e4",
+   "O Pressless garantiu que um arquivo, CNAME, tenha esse domínio."
+  ],
+  "publishing.takeover.done.address": [
+   "0f9f32ba",
+   "O seu site manteve o endereço, {address}."
+  ],
+  "publishing.takeover.done.branch": [
+   "bd1298dc",
+   "O branch {branch} continua no repositório, e o GitHub Pages não o serve mais."
+  ],
+  "publishing.takeover.done.counts": [
+   "4dd3d07c",
+   "{uploaded}, e {removed}. Tudo isso continua no histórico do repositório."
+  ],
+  "publishing.takeover.done.domain": [
+   "6d5f2f68",
+   "O seu site manteve o domínio próprio, {domain}."
+  ],
+  "publishing.takeover.done.earlier": [
+   "bbf100ac",
+   "Uma publicação anterior já publicou o site."
+  ],
+  "publishing.takeover.done.file": [
+   "a0b4d87f",
+   "{file} saiu, e continua no histórico do repositório."
+  ],
+  "publishing.takeover.done.heading": [
+   "ecce9eac",
+   "Agora o seu site é publicado pelo Pressless"
+  ],
+  "publishing.takeover.done.pages": [
+   "d2781d2d",
+   "O GitHub Pages passou a servir o que o Pressless publica."
+  ],
+  "publishing.takeover.done.removed.many": [
+   "7b37e3b6",
+   "{count} foram removidos"
+  ],
+  "publishing.takeover.done.removed.one": [
+   "83be9a5a",
+   "{count} foi removido"
+  ],
+  "publishing.takeover.done.stale": [
+   "610ee8cf",
+   "O Pressless removeu um arquivo, CNAME, que citava um domínio que este site não usa."
+  ],
+  "publishing.takeover.done.uploaded.many": [
+   "4912dda6",
+   "{count} arquivos foram enviados ou alterados"
+  ],
+  "publishing.takeover.done.uploaded.one": [
+   "b3b2f3e4",
+   "{count} arquivo foi enviado ou alterado"
+  ],
+  "publishing.takeover.done.wait": [
+   "d27310c9",
+   "O GitHub leva alguns minutos para montar o site na primeira vez, então o site antigo pode continuar aparecendo até lá."
+  ],
+  "publishing.takeover.intro": [
+   "6c1f862c",
+   "O seu site na web ainda vem do que o GitHub Actions monta em {repository}. Passá-lo para o Pressless muda isto:"
+  ],
+  "publishing.takeover.not_switched": [
+   "6a9a7a18",
+   "O seu novo site está no GitHub, mas ainda não está na web, porque o GitHub Pages não mudou. O seu site antigo continua no ar. Clique no botão de novo."
+  ],
+  "publishing.takeover.removed": [
+   "a5b82e3f",
+   "O arquivo de montagem saiu do repositório, então está tudo pronto."
+  ],
+  "publishing.takeover.steps": [
+   "022b8a72",
+   "Primeiro, remova você mesmo o arquivo de montagem, porque o Pressless não tem permissão para alterá-lo. Clique em cada link abaixo. Ele abre o GitHub em uma nova aba. Clique em Commit changes lá e volte para cá."
+  ],
+  "publishing.takeover.still_there": [
+   "385d298e",
+   "O arquivo de montagem ainda está no repositório. Remova-o primeiro no GitHub. Nada foi alterado."
+  ],
+  "report.log": [
+   "3e2038c6",
+   "Algo deu errado? Envie também o seu registro, para o desenvolvedor ver o que aconteceu."
+  ],
+  "report.open": [
+   "cdf87d16",
+   "<a href=\"{address}\" target=\"_blank\" rel=\"noopener noreferrer\">Abrir o relato no GitHub</a>"
+  ],
+  "report.public": [
+   "cb233f0a",
+   "<strong>Um relato é público</strong>: qualquer pessoa pode lê-lo. Deixe de fora o endereço do seu site, os seus textos e a sua chave de publicação."
+  ],
+  "report.security": [
+   "6e122766",
+   "Encontrou um problema de segurança? Por favor, não o relate aqui. Use o <a href=\"{address}\" target=\"_blank\" rel=\"noopener noreferrer\">relato privado</a> do GitHub."
+  ],
+  "report.what": [
+   "b5ef92b1",
+   "Isto abre um novo relato na página do Pressless no GitHub, com um formulário curto já preenchido: qual Pressless você tem, o sistema em que ele roda e três perguntas para você responder. Nada mais é enviado, e você pode ler e mudar tudo antes de enviar."
+  ],
+  "restarting.ask": [
+   "6d878e2f",
+   "O Pressless vai fechar e abrir de novo. As abas do Pressless abertas agora continuam quando ele voltar, mas o que você digitou em outra aba e não salvou se perde, então salve antes."
+  ],
+  "restarting.ask.title": [
+   "bcdf11e1",
+   "Reiniciar o Pressless?"
+  ],
+  "restarting.back": [
+   "be7700e4",
+   "Voltar às Configurações"
+  ],
+  "restarting.going": [
+   "cd0a86e9",
+   "Esta aba continua sozinha quando o Pressless voltar. Se uma aba nova abrir no lugar, use essa."
+  ],
+  "restarting.going.title": [
+   "56281953",
+   "O Pressless está reiniciando."
+  ],
+  "restarting.link": [
+   "510b6dc6",
+   "Reiniciar o Pressless"
+  ],
+  "restarting.restart": [
+   "6b983a81",
+   "Reiniciar"
+  ],
+  "script.assistant.go": [
+   "8d7dd5ec",
+   "Sim, faça isso"
+  ],
+  "script.assistant.title": [
+   "76730b3b",
+   "O seu assistente de IA pede para mudar o seu site"
+  ],
+  "script.assistant.wait": [
+   "a9549d7d",
+   "Ainda não"
+  ],
+  "script.editor.adding_file": [
+   "cc95c83a",
+   "Adicionando o arquivo…"
+  ],
+  "script.editor.adding_photograph": [
+   "5788f365",
+   "Adicionando a foto…"
+  ],
+  "script.editor.confirm_address": [
+   "4f36dc2c",
+   "Mudar o endereço desta entrada? Ele muda agora na sua pasta Pressless-data e, no seu site, na próxima vez que você publicar. Os links para o endereço antigo continuarão chegando a ela."
+  ],
+  "script.editor.confirm_throw_draft": [
+   "e8e53920",
+   "Descartar este rascunho? Ele vai para a lixeira, na sua pasta Pressless-data."
+  ],
+  "script.editor.confirm_throw_entry": [
+   "ad76485e",
+   "Descartar esta entrada? Ela vai agora para a lixeira, na sua pasta Pressless-data, e sai do seu site na próxima vez que você publicar. Desfazer a última publicação pode trazê-la de volta depois disso."
+  ],
+  "script.editor.missing_many": [
+   "fc2de995",
+   "Fotos faltando: {names}. Adicione cada uma com Adicionar uma foto ou corrija os nomes antes de publicar."
+  ],
+  "script.editor.missing_one": [
+   "c81fdd69",
+   "Foto faltando: {names}. Adicione-a com Adicionar uma foto ou corrija o nome dela antes de publicar."
+  ],
+  "script.editor.not_saved": [
+   "22b3467c",
+   "Não salvo"
+  ],
+  "script.editor.photograph_added": [
+   "a73d8b5a",
+   "{name} adicionado."
+  ],
+  "script.editor.saved": [
+   "b5c120b3",
+   "Salvo"
+  ],
+  "script.editor.saving": [
+   "096b7362",
+   "Salvando"
+  ],
+  "script.editor.throw_entry": [
+   "9ef7fd7e",
+   "Descartar esta entrada"
+  ],
+  "script.entry.below": [
+   "5ca94fe2",
+   "Ele vai abaixo da parte que você escolheu."
+  ],
+  "script.entry.end": [
+   "97ee0fe2",
+   "Ele vai no fim da sua entrada."
+  ],
+  "script.entry.kind.paragraph": [
+   "c3b03dd2",
+   "Parágrafo"
+  ],
+  "script.entry.kind.photo": [
+   "bb1de972",
+   "Foto"
+  ],
+  "script.entry.kind.quote": [
+   "0d0c6df9",
+   "Citação"
+  ],
+  "script.entry.link_refused": [
+   "233e03c6",
+   "Um link em uma entrada precisa de um endereço que comece com https:// ou http://."
+  ],
+  "script.entry.nothing": [
+   "162851ff",
+   "Clique em um parágrafo, uma foto ou uma citação para mudá-lo."
+  ],
+  "script.entry.unpaired": [
+   "7936f3df",
+   "O Pressless não encontrou os parágrafos da sua entrada na página, então mostra as marcações no lugar deles."
+  ],
+  "script.file_box.sending_folder": [
+   "e1c27aa7",
+   "Enviando a pasta…"
+  ],
+  "script.file_box.too_large": [
+   "db7ad1af",
+   "Essa pasta é grande demais para ser enviada de uma vez, então nada foi enviado. Coloque-a em um arquivo ZIP e escolha esse."
+  ],
+  "script.file_box.unreachable": [
+   "ca9944b0",
+   "O Pressless não conseguiu falar consigo mesmo, então o arquivo não foi enviado. Nada mudou. Confira se o Pressless ainda está em execução e tente de novo."
+  ],
+  "script.file_box.unreadable": [
+   "e72cc64e",
+   "O Pressless não conseguiu ler um arquivo dessa pasta, então nada foi enviado. Confira se a pasta ainda está lá e tente de novo."
+  ],
+  "script.look.dark": [
+   "60acc53f",
+   "Escuro"
+  ],
+  "script.look.light": [
+   "dbcd5e7b",
+   "Claro"
+  ],
+  "script.look.no_preview": [
+   "d2f46949",
+   "A prévia não conseguiu mostrar a sua última alteração. As suas escolhas continuam aqui; Salvar as mantém."
+  ],
+  "script.look.warning": [
+   "4d9e62a6",
+   "Difícil de ler no modo {scheme}: {text} sobre {background} tem {ratio}:1, abaixo de 4.5:1."
+  ],
+  "script.manual.found": [
+   "0f76bd3e",
+   "{count} tarefas correspondem."
+  ],
+  "script.manual.found_one": [
+   "a29bee0f",
+   "{count} tarefa corresponde."
+  ],
+  "script.manual.none": [
+   "1cbdd43e",
+   "Nenhuma tarefa corresponde. Tente menos palavras."
+  ],
+  "script.message.ok": [
+   "565339bc",
+   "OK"
+  ],
+  "script.opening": [
+   "c926c2c5",
+   "Abrindo…"
+  ],
+  "script.page.unreachable": [
+   "e852d035",
+   "O Pressless não respondeu, então esta página parou de salvar. Confira se o Pressless ainda está em execução e abra a página de novo."
+  ],
+  "script.pages.ask_rename": [
+   "a36a0f29",
+   "Qual deve ser o nome desta página? O seu site muda agora, e o endereço antigo continuará chegando à página."
+  ],
+  "script.pages.confirm_remove": [
+   "a9f578f4",
+   "Remover esta página? Ela vai para a lixeira, na sua pasta Pressless-data, junto com as alterações que você não publicou. Ela sai agora do seu site e do seu menu."
+  ],
+  "script.plan.added": [
+   "8fe2f752",
+   "{count} outros arquivos serão adicionados ou alterados."
+  ],
+  "script.plan.added_one": [
+   "b0b4a9d0",
+   "{count} outro arquivo será adicionado ou alterado."
+  ],
+  "script.plan.go": [
+   "bf74ddc5",
+   "Publicar agora"
+  ],
+  "script.plan.nothing": [
+   "ea6ac433",
+   "Nada no seu site mudaria."
+  ],
+  "script.plan.pages": [
+   "89ec71ff",
+   "Estas páginas vão mudar:"
+  ],
+  "script.plan.removed": [
+   "0a1e9a88",
+   "{count} arquivos serão removidos."
+  ],
+  "script.plan.removed_one": [
+   "cda6069c",
+   "{count} arquivo será removido."
+  ],
+  "script.plan.title": [
+   "8c9c9b01",
+   "Antes de o seu site mudar"
+  ],
+  "script.plan.wait": [
+   "a9549d7d",
+   "Ainda não"
+  ],
+  "script.press.checking": [
+   "d5331b91",
+   "Conferindo o que vai mudar no seu site…"
+  ],
+  "script.press.not_published": [
+   "a2223bc0",
+   "Não publicado. O motivo está abaixo."
+  ],
+  "script.press.not_undone": [
+   "e4fedb6b",
+   "O seu site não foi recolocado como estava. O motivo está abaixo."
+  ],
+  "script.press.published": [
+   "3b1e53b9",
+   "Publicado. O seu site mostra isso em alguns minutos."
+  ],
+  "script.press.publishing": [
+   "8689979a",
+   "Publicando… na primeira vez isso pode levar alguns minutos."
+  ],
+  "script.press.undoing": [
+   "7c922372",
+   "Recolocando o seu site… pode levar alguns minutos."
+  ],
+  "script.press.undone": [
+   "99bc4b8f",
+   "O seu site foi recolocado como estava."
+  ],
+  "script.press.unreachable": [
+   "79b80f2b",
+   "O Pressless não conseguiu falar consigo mesmo, então esta página não sabe como a publicação terminou. Confira se o Pressless ainda está em execução."
+  ],
+  "script.sendlog.unreachable": [
+   "25bb1978",
+   "O Pressless não conseguiu falar consigo mesmo. O seu registro não foi enviado."
+  ],
+  "script.sites.opening": [
+   "c926c2c5",
+   "Abrindo…"
+  ],
+  "script.standing.changes": [
+   "007d0282",
+   "Alterações ainda não publicadas"
+  ],
+  "script.standing.off_site": [
+   "57163c8f",
+   "Ainda não está no seu site"
+  ],
+  "script.standing.on_site": [
+   "c9050e71",
+   "No seu site"
+  ],
+  "script.undo.back": [
+   "78cc4f9e",
+   "Voltar ao Seu site"
+  ],
+  "script.undo.unreachable": [
+   "478fff3b",
+   "O Pressless não conseguiu falar consigo mesmo. O seu site não foi alterado."
+  ],
+  "script.visual.ask_link": [
+   "4127c879",
+   "O endereço para onde o link vai:"
+  ],
+  "script.visual.below": [
+   "fb30d1a5",
+   "Ele vai abaixo da seção que você escolheu."
+  ],
+  "script.visual.caption_linked": [
+   "d44678b2",
+   "Esta legenda tem um link. Mude-a na visão de código, para o link ser mantido."
+  ],
+  "script.visual.end": [
+   "941ec19a",
+   "Ele vai no fim da página."
+  ],
+  "script.visual.fewer_columns": [
+   "733b3608",
+   "Primeiro mova ou remova o que está na última coluna."
+  ],
+  "script.visual.file_too_large": [
+   "9094961b",
+   "Esse arquivo é maior que {mib} MiB (cerca de {mb} MB), então não foi enviado."
+  ],
+  "script.visual.kind.button": [
+   "707eab0c",
+   "Botão"
+  ],
+  "script.visual.kind.code": [
+   "340f4630",
+   "Código"
+  ],
+  "script.visual.kind.columns": [
+   "53aade77",
+   "Colunas"
+  ],
+  "script.visual.kind.countdown": [
+   "a9b7f3f1",
+   "Contagem regressiva"
+  ],
+  "script.visual.kind.download": [
+   "d6eafe82",
+   "Download"
+  ],
+  "script.visual.kind.enlarge": [
+   "236ca859",
+   "Imagem que amplia"
+  ],
+  "script.visual.kind.heading": [
+   "b34f17f0",
+   "Título"
+  ],
+  "script.visual.kind.music": [
+   "6eb00b4b",
+   "Música"
+  ],
+  "script.visual.kind.picture": [
+   "9a1c54f5",
+   "Imagem"
+  ],
+  "script.visual.kind.pictures": [
+   "385434f2",
+   "Fileira de imagens"
+  ],
+  "script.visual.kind.questions": [
+   "402ad619",
+   "Perguntas que se abrem"
+  ],
+  "script.visual.kind.script": [
+   "382b5dc6",
+   "O seu próprio script"
+  ],
+  "script.visual.kind.slideshow": [
+   "dee52690",
+   "Apresentação de imagens"
+  ],
+  "script.visual.kind.style": [
+   "7551db76",
+   "O seu próprio CSS"
+  ],
+  "script.visual.kind.text": [
+   "c3b03dd2",
+   "Parágrafo"
+  ],
+  "script.visual.kind.top": [
+   "b05d95c6",
+   "Voltar ao topo"
+  ],
+  "script.visual.kind.video": [
+   "d534be82",
+   "Vídeo"
+  ],
+  "script.visual.link_refused": [
+   "9a39afe8",
+   "Um link não pode ir para esse endereço. Use um que comece com https://, http:// ou mailto:."
+  ],
+  "script.visual.move.below": [
+   "ad9341ca",
+   "Abaixo das colunas"
+  ],
+  "script.visual.move.column": [
+   "e9a03bca",
+   "Coluna {number}"
+  ],
+  "script.visual.move.nowhere": [
+   "67d34be5",
+   "Nenhum outro lugar"
+  ],
+  "script.visual.needs_address": [
+   "243ea7f3",
+   "Digite primeiro o endereço dele."
+  ],
+  "script.visual.nothing": [
+   "7ef07750",
+   "Clique em um título, parágrafo ou qualquer seção da página para mudá-lo."
+  ],
+  "script.visual.picked": [
+   "fcb745d7",
+   "Mudando: {kind}"
+  ],
+  "script.visual.top_label": [
+   "b05d95c6",
+   "Voltar ao topo"
+  ],
+  "script.working": [
+   "b3abb348",
+   "Trabalhando nisso… pode levar alguns minutos. Deixe esta página aberta."
+  ],
+  "sendlog.button": [
+   "1b42f5b6",
+   "Enviar o meu registro"
+  ],
+  "sendlog.holds": [
+   "ee8a8fe5",
+   "O registro diz o que o Pressless fez e o que deu errado. Ele cita o seu site, as páginas e os arquivos dele. É escrito para deixar de fora as suas chaves, senhas, nomes de conta e caminhos completos. Se o Google recusou um pedido, ele guarda a própria mensagem curta de erro do Google, que pode citar a sua propriedade do Analytics ou o seu canal do YouTube."
+  ],
+  "sendlog.not_now": [
+   "a0e63d7c",
+   "Agora não"
+  ],
+  "sendlog.send": [
+   "f6f4688f",
+   "Enviar"
+  ],
+  "sendlog.sent": [
+   "dc0e7de1",
+   "Enviado. Obrigado. Se você escrever ao desenvolvedor sobre isso, cite a referência <strong>{reference}</strong>."
+  ],
+  "sendlog.what": [
+   "36a0c73b",
+   "Isto envia os dois arquivos de registro do Pressless para o desenvolvedor, com a sua versão do Pressless e o nome do seu sistema."
+  ],
+  "sendlog.where": [
+   "0cf316ab",
+   "Ele vai em particular para o desenvolvedor, pelo Cloudflare e pelo GitHub, e fica guardado onde só o desenvolvedor pode lê-lo."
+  ],
+  "setup.account.have": [
+   "535869e2",
+   "Se você já tem uma conta do GitHub, digite o nome dela abaixo."
+  ],
+  "setup.account.make": [
+   "16ab0ad1",
+   "Se não, crie uma:"
+  ],
+  "setup.account.need": [
+   "047d4fd4",
+   "Você precisa de uma conta do GitHub. Se ainda não tem uma, crie agora:"
+  ],
+  "setup.back": [
+   "ea37ec29",
+   "Voltar às Configurações"
+  ],
+  "setup.bringin": [
+   "917d90cb",
+   "Este repositório tem um site feito de páginas da web, que o Pressless não fez. O Pressless pode trazê-lo, com a aparência e os endereços dele. Ele encontrou:"
+  ],
+  "setup.bringin.gone": [
+   "4e4715ac",
+   "Entre eles, estes não virão, então essa publicação os substitui ou os remove:"
+  ],
+  "setup.bringin.kept": [
+   "813a6bbb",
+   "Entre eles, estes não virão para o Pressless:"
+  ],
+  "setup.bringin.link": [
+   "dd55503b",
+   "{page} tem um link para {path}, então esse link deixará de funcionar."
+  ],
+  "setup.bringin.not_kept": [
+   "7b69093f",
+   "Estes não virão para o Pressless:"
+  ],
+  "setup.bringin.publish": [
+   "46f25722",
+   "Então a sua próxima publicação vai mudar estes itens no GitHub. As páginas antigas viram redirecionamentos para os novos endereços, e todo o resto que está aqui é substituído ou removido. Tudo isso continua no histórico do repositório:"
+  ],
+  "setup.bringin.stays": [
+   "ad43d80d",
+   "Estes ficam no GitHub, e o Pressless não vai mexer neles:"
+  ],
+  "setup.cannot_finish": [
+   "52812e2c",
+   "A configuração não consegue terminar neste computador."
+  ],
+  "setup.done": [
+   "d5a378c4",
+   "A configuração está concluída."
+  ],
+  "setup.done.address": [
+   "c90b949f",
+   "O endereço do seu site é {link}."
+  ],
+  "setup.done.brought": [
+   "a514cc23",
+   "O seu site chegou. Isto é o que veio:"
+  ],
+  "setup.done.in_a_file": [
+   "fce09c97",
+   "Não foi encontrado nenhum chaveiro neste computador, então isso fica em um arquivo que só a sua conta pode ler, na pasta Pressless-data."
+  ],
+  "setup.done.kept_key": [
+   "291dca5b",
+   "A sua chave de publicação está guardada em {store}."
+  ],
+  "setup.done.kept_sign_in": [
+   "657cea78",
+   "A sua entrada no GitHub está guardada em {store}."
+  ],
+  "setup.done.left_alone": [
+   "e1932b2a",
+   "O Pressless não vai mexer nestes itens no seu site:"
+  ],
+  "setup.done.nothing_left_alone": [
+   "6368d046",
+   "O Pressless não encontrou nada no seu site em que não deva mexer."
+  ],
+  "setup.done.starter": [
+   "ec2b499e",
+   "O seu site inicial está pronto. Ele não está na web até você publicá-lo."
+  ],
+  "setup.done.take_over": [
+   "7115c440",
+   "O seu site na web não mudou. Primeiro dê uma olhada nas suas páginas aqui. A sua primeira publicação vai pedir que você remova o arquivo de montagem e depois passa o site para o Pressless."
+  ],
+  "setup.done.taken_in": [
+   "c638685b",
+   "O seu site veio do GitHub. Agora o Pressless guarda:"
+  ],
+  "setup.field.account": [
+   "2f6afca6",
+   "O nome da sua conta do GitHub"
+  ],
+  "setup.field.daily_prompt_filter": [
+   "f0faec9c",
+   "Deixar de fora as entradas com uma etiqueta que combine com (opcional, por exemplo dailyprompt-*)"
+  ],
+  "setup.field.home_name": [
+   "80be9928",
+   "O nome dele"
+  ],
+  "setup.field.key": [
+   "5eea8cc6",
+   "A sua chave de publicação"
+  ],
+  "setup.field.measurement_id": [
+   "33131be3",
+   "O ID de medição do Google, para contar os seus visitantes (opcional, começa com G-)"
+  ],
+  "setup.field.paste_key": [
+   "e2ef3c9c",
+   "Cole a chave aqui"
+  ],
+  "setup.field.repository": [
+   "197019fd",
+   "O repositório do seu site no GitHub (dono/nome)"
+  ],
+  "setup.field.repository_name": [
+   "c201b15b",
+   "O nome do repositório"
+  ],
+  "setup.field.site_address": [
+   "a1143188",
+   "O endereço do seu site"
+  ],
+  "setup.field.site_description": [
+   "704e2ae9",
+   "Uma descrição curta do seu site (opcional)"
+  ],
+  "setup.field.site_icon": [
+   "0f8bf84f",
+   "O ícone do seu site (opcional)"
+  ],
+  "setup.field.site_language": [
+   "e35b28cd",
+   "Idioma do site"
+  ],
+  "setup.field.site_name": [
+   "9f3726d0",
+   "O nome do seu site"
+  ],
+  "setup.field.site_picture": [
+   "b8efe721",
+   "A imagem de compartilhamento do seu site (opcional)"
+  ],
+  "setup.first": [
+   "3c5ad849",
+   "Configure primeiro o Pressless, <a href=\"/setup\">na página de configuração</a>."
+  ],
+  "setup.google.offer": [
+   "229c3d44",
+   "Opcional: <a href=\"/setup/google\">veja quantas pessoas leem o seu site</a>, pelo Google Analytics."
+  ],
+  "setup.google.on": [
+   "07b16a0e",
+   "Os números de visitantes estão ativados: <a href=\"/setup/google\">mude o site ou desative-os</a>."
+  ],
+  "setup.help.daily_prompt_filter": [
+   "6c89385c",
+   "O Pressless deixa fora do seu site toda entrada com uma etiqueta que combine com isto. Um <b>*</b> vale por quaisquer letras, então <b>dailyprompt-*</b> combina com dailyprompt-1 e dailyprompt-2024. As letras maiúsculas também precisam combinar."
+  ],
+  "setup.help.daily_prompt_filter.empty": [
+   "cbecb753",
+   "Deixe vazio para manter todas as entradas."
+  ],
+  "setup.help.key": [
+   "ae329dc4",
+   "A chave deixa o Pressless alterar o repositório do seu site e as configurações dele, e nenhum outro repositório. Deixe a caixa vazia para manter a chave que o Pressless já tem. Para criar uma nova:"
+  ],
+  "setup.help.measurement_id": [
+   "b5787eb4",
+   "Ele diz ao Google Analytics em qual contador os seus visitantes são contados. Deixe vazio e o Pressless não adiciona nenhum código de contagem ao seu site. Para achá-lo:"
+  ],
+  "setup.help.measurement_id.1": [
+   "1b5db3bc",
+   "Abra <a href=\"https://analytics.google.com\" target=\"_blank\" rel=\"noopener\">analytics.google.com</a> e entre."
+  ],
+  "setup.help.measurement_id.2": [
+   "79104a28",
+   "Clique em <b>Admin</b>, a engrenagem no canto inferior esquerdo."
+  ],
+  "setup.help.measurement_id.3": [
+   "34eb63d7",
+   "Em <b>Data collection and modification</b>, clique em <b>Data streams</b> e depois no fluxo do seu site. Se não houver nenhum, clique em <b>Add stream</b>, depois em <b>Web</b> e digite o endereço do seu site."
+  ],
+  "setup.help.measurement_id.4": [
+   "e70ce3b9",
+   "Copie o <b>Measurement ID</b>. Ele começa com G-."
+  ],
+  "setup.help.repository": [
+   "79cec522",
+   "Digite o dono e o nome do repositório com uma barra entre eles, como o GitHub os mostra no alto da página do repositório: <b>dono/nome</b>. Eles também são o fim do endereço dessa página, depois de github.com/."
+  ],
+  "setup.help.repository.new": [
+   "0806c9e0",
+   "Para criar um repositório novo:"
+  ],
+  "setup.help.site_address": [
+   "1a26d74f",
+   "O endereço que as pessoas digitam para chegar ao seu site, começando com https://. No GitHub, abra o repositório do seu site e clique em <b>Settings</b> e depois em <b>Pages</b>: quando o site estiver no ar, o endereço dele aparece lá."
+  ],
+  "setup.help.site_address.named": [
+   "0ff3494b",
+   "Um repositório chamado <b>seu-nome.github.io</b> fica em https://seu-nome.github.io. Qualquer outro nome fica em https://seu-nome.github.io/<i>o-nome</i>/. Se você deu ao seu site um domínio próprio em <b>Custom domain</b> nessa página, digite esse no lugar."
+  ],
+  "setup.help.site_description": [
+   "50d940f5",
+   "Uma linha sobre o seu site, com as suas palavras. O Pressless a coloca onde o cabeçalho e o rodapé do seu site têm lugar para ela. Deixe vazio se não quiser uma."
+  ],
+  "setup.help.site_icon": [
+   "e23d01dd",
+   "A imagenzinha na aba do navegador, ao lado do nome do seu site. O Pressless corta o meio da sua imagem em um quadrado, então funciona melhor uma imagem com o assunto no meio."
+  ],
+  "setup.help.site_language": [
+   "8be30159",
+   "O idioma das palavras que o Pressless escreve no seu site, como as datas e “Mais antigas →”. Estas telas mantêm o idioma próprio delas, escolhido em Mais."
+  ],
+  "setup.help.site_name": [
+   "5194ca7e",
+   "É você quem escolhe. O Pressless o coloca onde o cabeçalho e o rodapé do seu site têm lugar para o nome do site."
+  ],
+  "setup.help.site_picture": [
+   "4cddcb86",
+   "A imagem que as pessoas veem ao lado de um link para o seu site quando ele é compartilhado, por exemplo no Facebook. Uma imagem larga funciona melhor. Uma página que já indica a própria imagem de compartilhamento a mantém."
+  ],
+  "setup.hint.add_to_app": [
+   "f73a10d7",
+   "O Pressless criou o repositório, mas o app Pressless ainda não consegue acessá-lo. No GitHub, clique na sua foto, depois em Settings e depois em Applications. Clique em Configure ao lado de Pressless App, clique em Select repositories, selecione {repository} e clique em Save. Depois clique em Avançar de novo."
+  ],
+  "setup.hint.app_cannot_reach": [
+   "ed150a81",
+   "O app Pressless não consegue acessar este repositório. No GitHub, clique na sua foto, depois em Settings e depois em Applications, e confira se a instalação do Pressless App o inclui. Depois clique em Avançar de novo."
+  ],
+  "setup.hint.elsewhere": [
+   "6ce5b053",
+   "Este repositório já coloca um site na web de outro jeito, então o Pressless não consegue publicar nele. Clique em Voltar e escolha outro repositório, novo. Deixe como estão as configurações do GitHub Pages deste: mudá-las tiraria do ar o site que já está lá."
+  ],
+  "setup.hint.key_malformed": [
+   "48b5bf5b",
+   "Uma chave de publicação não tem espaços nem quebras de linha. Cole-a de novo."
+  ],
+  "setup.hint.key_missing": [
+   "a6d5102c",
+   "Cole a sua chave de publicação."
+  ],
+  "setup.hint.key_not_granted": [
+   "9be0608c",
+   "Esta chave não acessa esse repositório. No GitHub, edite a chave e escolha o repositório do seu site em Repository access."
+  ],
+  "setup.hint.made_elsewhere": [
+   "1bce5cca",
+   "Este repositório tem o que uma ferramenta usa para montar um site, e não as páginas da web do site, e o Pressless ainda não consegue trazer isso. Clique em Voltar e escolha outro repositório."
+  ],
+  "setup.hint.measurement_id": [
+   "800be4bf",
+   "Digite o ID de medição como o Google o mostra: G- e depois letras maiúsculas e números, ou deixe vazio."
+  ],
+  "setup.hint.name_alone": [
+   "dc6f333b",
+   "Digite só o nome do repositório, como o GitHub o mostra depois do nome da sua conta."
+  ],
+  "setup.hint.no_account": [
+   "4d954191",
+   "O GitHub não tem nenhuma conta com esse nome. Confira a grafia ou termine de criá-la primeiro."
+  ],
+  "setup.hint.no_pages_read": [
+   "8019e313",
+   "Esta chave não enxerga o GitHub Pages. No GitHub, edite a chave e defina Pages como Read and write em Repository permissions."
+  ],
+  "setup.hint.no_pages_write": [
+   "05f5ce77",
+   "Esta chave não consegue ativar o GitHub Pages. No GitHub, edite a chave e defina Pages e Administration como Read and write em Repository permissions e depois clique em Avançar de novo."
+  ],
+  "setup.hint.no_such_repository": [
+   "8fe6ccf9",
+   "O GitHub não tem nenhum repositório com esse nome que esta chave consiga acessar."
+  ],
+  "setup.hint.not_installed": [
+   "d861b927",
+   "O GitHub ainda não mostra nenhum app Pressless instalado na sua conta. Siga os passos acima e depois clique em Avançar de novo."
+  ],
+  "setup.hint.not_public": [
+   "18a10e42",
+   "O GitHub não mostra nenhum repositório público com esse nome. Confira a grafia e se você escolheu Public ao criá-lo."
+  ],
+  "setup.hint.other_account": [
+   "942815db",
+   "Você entrou no GitHub como {signed_in}, e não como {typed}. Para usar {typed}, mude para ela em github.com ou corrija o nome acima. Depois clique em Avançar para entrar de novo."
+  ],
+  "setup.hint.repository": [
+   "6b113953",
+   "Digite no formato dono/nome, como o GitHub mostra."
+  ],
+  "setup.hint.sign_in_gone": [
+   "16636b4d",
+   "Essa entrada não está mais neste computador. Entre como outra pessoa, abaixo."
+  ],
+  "setup.hint.site_address": [
+   "b257ed1d",
+   "Digite o endereço completo do site, começando com https://."
+  ],
+  "setup.hint.site_description": [
+   "aee6cfa0",
+   "Escreva a descrição em uma linha ou deixe vazio."
+  ],
+  "setup.hint.site_icon": [
+   "bfd99683",
+   "Escolha a imagem de novo ou remova-a."
+  ],
+  "setup.hint.site_language": [
+   "08376646",
+   "Escolha um dos idiomas oferecidos."
+  ],
+  "setup.hint.site_name": [
+   "7dd593dd",
+   "Digite o nome do site em uma linha."
+  ],
+  "setup.hint.site_picture": [
+   "bfd99683",
+   "Escolha a imagem de novo ou remova-a."
+  ],
+  "setup.hint.site_unreadable": [
+   "d1b6e116",
+   "O GitHub Actions monta o site deste repositório, mas o Pressless não conseguiu ler a página inicial dele no endereço do site. Confira se o site abre no seu navegador e clique em Avançar de novo. Se não abrir, clique em Voltar e escolha outro repositório. Nada foi alterado."
+  ],
+  "setup.hint.taken": [
+   "e0d73217",
+   "Já existe na sua conta um repositório com esse nome. Escolha outro nome."
+  ],
+  "setup.hint.type_account": [
+   "a7a0a5f3",
+   "Digite o nome da sua conta do GitHub, como o GitHub o mostra."
+  ],
+  "setup.install": [
+   "2bccb307",
+   "O seu site vai ficar no GitHub, que o hospeda de graça. Dê ao Pressless permissão para colocá-lo lá:"
+  ],
+  "setup.install.1": [
+   "6057c012",
+   "Abra {link}."
+  ],
+  "setup.install.2": [
+   "83eadfbb",
+   "Se o GitHub pedir para você selecionar um usuário, clique em <b>Continue</b> ao lado de <b>{account}</b>."
+  ],
+  "setup.install.3": [
+   "ac4ea87e",
+   "Em <b>for these repositories</b>, deixe <b>All repositories</b> escolhido. O Pressless restringe isso no fim."
+  ],
+  "setup.install.4": [
+   "4d18a292",
+   "Clique em <b>Install</b>, volte para cá e clique em <b>Avançar</b>."
+  ],
+  "setup.install.already": [
+   "758303b8",
+   "Se o GitHub mostrar configurações em vez disso, sem um botão <b>Install</b>, o Pressless já tem permissão. Volte para cá e clique em <b>Avançar</b>."
+  ],
+  "setup.install.happening": [
+   "a77c1b3c",
+   "O Pressless trabalha por meio de um app próprio no GitHub, o Pressless App, que só acessa os repositórios que você permitir. Um repositório é a pasta no GitHub em que um site fica. O Pressless cria em seguida o repositório do seu site e, no fim, diz como deixar o app acessar só esse."
+  ],
+  "setup.key": [
+   "5b5a0c9e",
+   "O Pressless precisa de uma chave que acesse o repositório do seu site e nenhum outro. Crie uma:"
+  ],
+  "setup.key.kept": [
+   "55a05d66",
+   "O Pressless já tem a chave que você deu. Deixe a caixa vazia para mantê-la ou cole uma nova."
+  ],
+  "setup.key.safe": [
+   "d1680310",
+   "O Pressless guarda a chave no cofre do próprio computador, nunca em um arquivo que ele mostre a alguém."
+  ],
+  "setup.key_kept": [
+   "a8bb39cc",
+   "Deixe a caixa da chave vazia para manter a chave que o Pressless já tem."
+  ],
+  "setup.look.commons": [
+   "6aa9f1a4",
+   "Praça"
+  ],
+  "setup.look.commons.about": [
+   "eb83496f",
+   "um clube ou uma comunidade"
+  ],
+  "setup.look.harbour": [
+   "d712d28b",
+   "Porto"
+  ],
+  "setup.look.harbour.about": [
+   "b89a4307",
+   "notícias ou um boletim"
+  ],
+  "setup.look.letter": [
+   "1bf163f2",
+   "Carta"
+  ],
+  "setup.look.letter.about": [
+   "d0b465c6",
+   "um documento simples"
+  ],
+  "setup.look.market": [
+   "5238d9bd",
+   "Mercado"
+  ],
+  "setup.look.market.about": [
+   "4ca6b44b",
+   "um pequeno negócio"
+  ],
+  "setup.look.meadow": [
+   "02957438",
+   "Campo"
+  ],
+  "setup.look.meadow.about": [
+   "baaed471",
+   "escrita, como poemas ou histórias"
+  ],
+  "setup.look.stage": [
+   "de838855",
+   "Palco"
+  ],
+  "setup.look.stage.about": [
+   "d27c3b28",
+   "um músico ou uma banda"
+  ],
+  "setup.look.studio": [
+   "0aa91af2",
+   "Ateliê"
+  ],
+  "setup.look.studio.about": [
+   "a9b0755b",
+   "um portfólio"
+  ],
+  "setup.look.sunrise": [
+   "9c7c53e8",
+   "Amanhecer"
+  ],
+  "setup.look.sunrise.about": [
+   "6829eb08",
+   "um site pessoal ou um diário"
+  ],
+  "setup.name_not_moved": [
+   "4c459c5c",
+   "O Pressless não conseguiu mover o nome do seu site para os arquivos do próprio site e vai tentar de novo na próxima vez que iniciar: {reason}"
+  ],
+  "setup.narrow": [
+   "22dac239",
+   "O app Pressless pode acessar todos os repositórios da sua conta. Para deixá-lo acessar só o do seu site: no GitHub, clique na sua foto, depois em <b>Settings</b> e depois em <b>Applications</b>. Clique em <b>Configure</b> ao lado de <b>Pressless App</b>, escolha <b>Only select repositories</b>, selecione <b>{repository}</b> e clique em <b>Save</b>."
+  ],
+  "setup.new_key.1": [
+   "e7612ac1",
+   "No GitHub, clique na sua foto no alto à direita e depois em <b>Settings</b>."
+  ],
+  "setup.new_key.2": [
+   "1ff5c047",
+   "No fim da lista à esquerda, clique em <b>Developer settings</b>, depois em <b>Personal access tokens</b> e depois em <b>Fine-grained tokens</b>."
+  ],
+  "setup.new_key.3": [
+   "0e2c490e",
+   "Clique em <b>Generate new token</b>. Dê a ele o nome <b>Pressless</b> e escolha quanto tempo ele dura. Quando acabar, crie outro do mesmo jeito e cole nas Configurações."
+  ],
+  "setup.new_key.4": [
+   "0cc91817",
+   "Em <b>Repository access</b>, escolha <b>Only select repositories</b> e depois o repositório do seu site."
+  ],
+  "setup.new_key.5": [
+   "a2b102d9",
+   "Em <b>Repository permissions</b>, defina <b>Contents</b>, <b>Pages</b> e <b>Administration</b>, cada um, como <b>Read and write</b>. O Pressless precisa de Administration para colocar o seu site no ar."
+  ],
+  "setup.new_key.6": [
+   "a2d8db20",
+   "Clique em <b>Generate token</b> e copie a chave. O GitHub só a mostra uma vez."
+  ],
+  "setup.new_repository": [
+   "5a37d17f",
+   "Agora o Pressless cria um lar para o seu site no GitHub. O nome dele define o endereço do seu site."
+  ],
+  "setup.new_repository.1": [
+   "696c612a",
+   "Abra <a href=\"https://github.com/new\" target=\"_blank\" rel=\"noopener\">github.com/new</a>. Ou, no GitHub, clique no <b>+</b> no alto à direita e depois em <b>New repository</b>."
+  ],
+  "setup.new_repository.2": [
+   "9c107e11",
+   "Em <b>Repository name</b>, digite <b>{account}.github.io</b>. O endereço do seu site passa a ser https://{account}.github.io. Qualquer outro nome também funciona e dá https://{account}.github.io/<i>o-nome</i>/."
+  ],
+  "setup.new_repository.3": [
+   "fa131e81",
+   "Escolha <b>Public</b>. O GitHub só hospeda sites de graça a partir de repositórios públicos."
+  ],
+  "setup.new_repository.4": [
+   "bad217a0",
+   "Clique em <b>Create repository</b>. Deixe todo o resto como está."
+  ],
+  "setup.new_repository.happening": [
+   "cc93ef31",
+   "O lar é um repositório: a pasta no GitHub em que o seu site fica. O Pressless o cria como Público, porque o GitHub só hospeda sites de graça a partir de repositórios públicos."
+  ],
+  "setup.new_repository.named": [
+   "39156c52",
+   "Com o nome <b>{account}.github.io</b>, o endereço do seu site é https://{account}.github.io. Qualquer outro nome também funciona e dá https://{account}.github.io/<i>o-nome</i>/."
+  ],
+  "setup.onward": [
+   "8b7290b0",
+   "Ir para o seu site"
+  ],
+  "setup.pages": [
+   "49266583",
+   "Clique em Avançar, e o Pressless confere o seu site com o GitHub. Se ele ainda não estiver na web, o Pressless o coloca no ar, e tudo o que já estiver no lar do seu site também vai para a web. Um site que já está na web continua como está."
+  ],
+  "setup.pages.happening": [
+   "5719890f",
+   "O GitHub Pages é o que coloca o seu repositório na web. O Pressless confere e o ativa se estiver desativado."
+  ],
+  "setup.pages.nojekyll": [
+   "df70a052",
+   "Ele também adiciona ao seu repositório um arquivo vazio chamado .nojekyll, que diz ao GitHub para mostrar os arquivos do seu site exatamente como o Pressless os faz."
+  ],
+  "setup.pick.new": [
+   "82f142a5",
+   "Criar um novo"
+  ],
+  "setup.pick.unlisted": [
+   "fb0e4c75",
+   "O Pressless não conseguiu listar os sites que já estão na sua conta do GitHub. Para usar um deles, digite o nome dele abaixo."
+  ],
+  "setup.pick.which": [
+   "a1d08a70",
+   "A sua conta do GitHub já tem estes sites. Escolha um para trazer para o Pressless ou crie um novo."
+  ],
+  "setup.picture.choose": [
+   "2132f604",
+   "Escolher uma imagem"
+  ],
+  "setup.picture.remove": [
+   "c3812fc4",
+   "Remover"
+  ],
+  "setup.privacy.failed": [
+   "04c085ed",
+   "As suas configurações foram salvas, mas a página Privacidade ou o link para ela não pôde ser adicionado. Salvar de novo tenta mais uma vez."
+  ],
+  "setup.privacy.link": [
+   "2a059c6a",
+   "Agora o seu rodapé tem um link para a página Privacidade."
+  ],
+  "setup.privacy.page": [
+   "bed484e7",
+   "Agora o seu site tem uma página Privacidade que diz o que ele registra sobre os visitantes. Abra-a em As suas páginas e acrescente como as pessoas podem falar com você."
+  ],
+  "setup.repository": [
+   "ac7eb37f",
+   "Um repositório é a pasta no GitHub em que o seu site fica. Crie um:"
+  ],
+  "setup.save": [
+   "bd10af12",
+   "Conferir o repositório de novo e salvar"
+  ],
+  "setup.section.address": [
+   "a1143188",
+   "O endereço do seu site"
+  ],
+  "setup.section.address.holds": [
+   "ca8aed93",
+   "Onde o seu site está na web e o seu próprio nome de domínio."
+  ],
+  "setup.section.assistant": [
+   "c22bf759",
+   "Assistente de IA"
+  ],
+  "setup.section.assistant.holds": [
+   "f9d558c0",
+   "Deixar um app de IA deste computador trabalhar no seu site."
+  ],
+  "setup.section.computer": [
+   "26f9f95a",
+   "Este computador"
+  ],
+  "setup.section.computer.holds": [
+   "d63a87a8",
+   "O Pressless no menu e na área de trabalho, a reinicialização, as atualizações e o JPEG XL."
+  ],
+  "setup.section.connection": [
+   "f911e414",
+   "GitHub"
+  ],
+  "setup.section.connection.holds": [
+   "23384fff",
+   "O repositório em que o seu site é publicado e a chave dele."
+  ],
+  "setup.section.elsewhere": [
+   "f9ae5003",
+   "Não salvo. Primeiro mude isto em {section}: {hint}"
+  ],
+  "setup.section.journal": [
+   "43b7c75d",
+   "Diário"
+  ],
+  "setup.section.journal.holds": [
+   "fb93902b",
+   "As entradas deixadas fora do diário por etiqueta e as curtidas."
+  ],
+  "setup.section.saved": [
+   "fca046cc",
+   "Salvo."
+  ],
+  "setup.section.site": [
+   "b4aa72b0",
+   "O nome e as imagens do seu site"
+  ],
+  "setup.section.site.holds": [
+   "34c5f01c",
+   "O nome dele, a linha que o descreve, o ícone e a imagem de compartilhamento."
+  ],
+  "setup.section.visitors": [
+   "60d3f52a",
+   "Visitantes e Google"
+  ],
+  "setup.section.visitors.holds": [
+   "57d91151",
+   "A contagem dos seus visitantes com o Google e os seus vídeos do YouTube."
+  ],
+  "setup.shortcuts.app_menu": [
+   "5c8d4186",
+   "o seu menu de aplicativos"
+  ],
+  "setup.shortcuts.desktop": [
+   "0b01fa67",
+   "Colocar um ícone do Pressless na área de trabalho"
+  ],
+  "setup.shortcuts.icon_added": [
+   "7a3baf14",
+   "Há um ícone do Pressless na sua área de trabalho."
+  ],
+  "setup.shortcuts.icon_removed": [
+   "8af7b672",
+   "O ícone do Pressless saiu da sua área de trabalho."
+  ],
+  "setup.shortcuts.menu": [
+   "b6510faf",
+   "Colocar o Pressless em {menu}"
+  ],
+  "setup.shortcuts.pinning": [
+   "760ee349",
+   "O Pressless está no seu menu de aplicativos. Para adicioná-lo ao seu painel, encontre-o no menu, clique nele com o botão direito e escolha a opção que o fixa ou o adiciona ao painel. O nome dela varia entre os ambientes de desktop."
+  ],
+  "setup.shortcuts.pinning.windows": [
+   "e06d4168",
+   "O Pressless está no Menu Iniciar. Para fixá-lo na barra de tarefas, encontre-o no Menu Iniciar, clique nele com o botão direito e escolha Fixar na barra de tarefas."
+  ],
+  "setup.shortcuts.removed": [
+   "f98ec97d",
+   "O Pressless não está mais em {menu}."
+  ],
+  "setup.shortcuts.save": [
+   "f15a6c70",
+   "Salvar estas opções"
+  ],
+  "setup.shortcuts.start_menu": [
+   "c3e61eb1",
+   "o Menu Iniciar"
+  ],
+  "setup.shortcuts.title": [
+   "809c0f8f",
+   "Menu de aplicativos e área de trabalho"
+  ],
+  "setup.shortcuts.title.windows": [
+   "63ae8b15",
+   "Menu Iniciar e área de trabalho"
+  ],
+  "setup.shortcuts.unavailable": [
+   "ee2f6fd2",
+   "O Pressless só consegue se adicionar ao menu e à área de trabalho quando é executado a partir do arquivo que você baixou."
+  ],
+  "setup.shortcuts.unchanged": [
+   "3d4a49e6",
+   "Nada precisou mudar."
+  ],
+  "setup.shortcuts.untick": [
+   "50cd5e85",
+   "Desmarque uma caixa e salve para tirar aquele item de novo."
+  ],
+  "setup.sign_up.1": [
+   "8d45e9d1",
+   "Abra <a href=\"https://github.com/signup\" target=\"_blank\" rel=\"noopener\">github.com/signup</a>."
+  ],
+  "setup.sign_up.2": [
+   "d61a6c56",
+   "Digite o seu endereço de e-mail, uma senha e um nome de usuário, e siga os passos do GitHub. Ele envia um código para o seu e-mail para conferir que é seu."
+  ],
+  "setup.sign_up.3": [
+   "d34536d5",
+   "Quando o GitHub perguntar qual plano, o gratuito é tudo de que o Pressless precisa."
+  ],
+  "setup.signed_in": [
+   "23eb87a8",
+   "O Pressless está conectado ao GitHub. Digitar uma chave abaixo substitui essa entrada. <a href=\"/setup/github\">Entrar no GitHub de novo</a>."
+  ],
+  "setup.signin.account": [
+   "104b73d1",
+   "Digite o nome da conta do GitHub em que o seu site vai ficar. Se você tem mais de uma, o Pressless confere se você entrou nesta."
+  ],
+  "setup.signin.continue_as": [
+   "07863def",
+   "Continuar como {account}"
+  ],
+  "setup.signin.someone_else": [
+   "7fdf109b",
+   "Entrar como outra pessoa"
+  ],
+  "setup.signin.which": [
+   "06488a1f",
+   "Outro dos seus sites já está conectado ao GitHub."
+  ],
+  "setup.site": [
+   "b82de6bd",
+   "O endereço do seu site é {link}. Depois da sua primeira publicação, pode levar alguns minutos até ele aparecer."
+  ],
+  "setup.site.finish": [
+   "6ff88876",
+   "Clique em Avançar para conferir tudo com o GitHub uma última vez e terminar."
+  ],
+  "setup.starter.box": [
+   "9c91ac53",
+   "Comece com um site inicial: uma página Início, uma página Sobre, um menu, um cabeçalho e um rodapé, prontos para você mudar."
+  ],
+  "setup.starter.box.empty": [
+   "f18aea9c",
+   "Deixe desmarcada se você vai trazer um site que já tem: isso precisa de uma cópia vazia do Pressless."
+  ],
+  "setup.starter.look": [
+   "5f584679",
+   "A aparência dele (você pode mudar qualquer coisa nela depois)"
+  ],
+  "setup.starter.publish": [
+   "758f0e48",
+   "Para colocá-lo na web, abra <b>Início</b> na tela <b>Páginas</b> e clique em <b>Publicar no site</b>."
+  ],
+  "setup.starter.unpublished": [
+   "abd9fb52",
+   "O seu site inicial ainda não está na web."
+  ],
+  "setup.step.account": [
+   "d9246f26",
+   "Uma conta do GitHub"
+  ],
+  "setup.step.install": [
+   "5878fcbd",
+   "Deixe o Pressless chegar ao seu site"
+  ],
+  "setup.step.key": [
+   "ba46cbad",
+   "Uma chave para o Pressless"
+  ],
+  "setup.step.pages": [
+   "38162e61",
+   "Colocar o site no ar"
+  ],
+  "setup.step.repository": [
+   "e934e6e2",
+   "Um lar para o seu site"
+  ],
+  "setup.step.site": [
+   "5af93124",
+   "O seu site"
+  ],
+  "setup.step.welcome": [
+   "68058b67",
+   "Configurar o Pressless"
+  ],
+  "setup.takein": [
+   "8bd007c8",
+   "Este repositório já tem um site feito pelo Pressless. O Pressless encontrou:"
+  ],
+  "setup.takein.comments": [
+   "cdedde3e",
+   "Entradas com comentários: {count}"
+  ],
+  "setup.takein.entries": [
+   "6f35b08c",
+   "Entradas publicadas: {count}"
+  ],
+  "setup.takein.files": [
+   "6cc1174c",
+   "Outros arquivos: {count}"
+  ],
+  "setup.takein.finish": [
+   "eaed4741",
+   "Clique em Avançar para copiar este site para o Pressless neste computador e terminar. Nada muda no GitHub."
+  ],
+  "setup.takein.left": [
+   "d6714dd9",
+   "Estes não virão:"
+  ],
+  "setup.takein.left.path": [
+   "7cf3b401",
+   "{path}, que o Pressless não usa"
+  ],
+  "setup.takein.moved": [
+   "d17040b2",
+   "O seu site no GitHub mudou depois que o Pressless o mostrou. Nada foi copiado. Volte ao passo do GitHub Pages para vê-lo como está agora."
+  ],
+  "setup.takein.name": [
+   "f692ce9a",
+   "O nome do site: {name}"
+  ],
+  "setup.takein.never.drafts": [
+   "8c4bc8a8",
+   "Os seus rascunhos. O GitHub nunca os tem, porque nunca foram publicados."
+  ],
+  "setup.takein.never.originals": [
+   "638dbdb7",
+   "As fotos em tamanho original. O GitHub guarda as cópias menores que o seu site mostra, e essas vêm."
+  ],
+  "setup.takein.never.settings": [
+   "e392377b",
+   "As configurações guardadas no seu outro computador: o ID de medição do Google Analytics, a propriedade do Analytics, os botões de Curtir e Não curtir, o canal do YouTube e o filtro do Daily Prompt. Defina-as de novo nas Configurações antes de publicar qualquer coisa no seu site: até lá, a sua próxima publicação deixa o Google Analytics e os botões de Curtir e Não curtir fora de todas as páginas."
+  ],
+  "setup.takein.pages": [
+   "45aba1a4",
+   "Páginas: {count}"
+  ],
+  "setup.takein.photographs": [
+   "6fb564f7",
+   "Fotos: {count}"
+  ],
+  "setup.takeover": [
+   "4d5bf7a4",
+   "O GitHub Actions monta este site a partir do que este repositório tem. O Pressless baixou o site a partir do endereço dele e pode assumir no lugar dessa montagem, com a aparência e os endereços dele. Ele encontrou:"
+  ],
+  "setup.takeover.limits": [
+   "5ff4f221",
+   "O Pressless só encontra o que um link alcança, então uma página para a qual nada aponta não foi baixada. Uma página que um script monta no navegador veio como a casca vazia desse script. Dê uma olhada nas suas páginas antes da sua primeira publicação."
+  ],
+  "setup.takeover.owed": [
+   "ebb02d2c",
+   "O seu site na web ainda vem da montagem do GitHub."
+  ],
+  "setup.takeover.unread": [
+   "66194fc5",
+   "Estes não puderam ser lidos no site, então não virão:"
+  ],
+  "setup.welcome": [
+   "9c5f9b94",
+   "O Pressless publica o seu site no GitHub, que o hospeda de graça. Estes passos levam você a deixá-lo pronto, uma tela de cada vez. Você precisa de um endereço de e-mail e de uns quinze minutos."
+  ],
+  "setup.welcome.beside": [
+   "3bc24a27",
+   "Alguns passos acontecem nas próprias páginas do GitHub. Deixe esta página aberta ao lado delas. Se você fechar o Pressless no meio, ele recomeça de onde você parou."
+  ],
+  "setup.welcome.moving": [
+   "f14a1101",
+   "Está trazendo o Pressless de outro computador? Em vez destes passos, use Abrir um arquivo de site na tela Sites para cada site que você salvou lá."
+  ],
+  "setup.welcome.sites": [
+   "3c8d2fee",
+   "Ir para a tela Sites"
+  ],
+  "shortcuts.comment": [
+   "79219e42",
+   "Escreva e publique o seu próprio site"
+  ],
+  "site.all_entries": [
+   "7c4c8197",
+   "← Todas as entradas do diário"
+  ],
+  "site.anonymous": [
+   "e7a8aa2d",
+   "Anônimo"
+  ],
+  "site.archive": [
+   "66f4804e",
+   "Arquivo"
+  ],
+  "site.archive.description": [
+   "043c926a",
+   "{entries}, por ano."
+  ],
+  "site.archive.lead": [
+   "0ec795a8",
+   "{entries}, da mais nova para a mais antiga."
+  ],
+  "site.category": [
+   "58fb160f",
+   "{entries} em {category}."
+  ],
+  "site.comments": [
+   "355f79f2",
+   "Comentários"
+  ],
+  "site.comments.closed": [
+   "1972d498",
+   "No momento, não estão abertos novos comentários."
+  ],
+  "site.comments.kept": [
+   "b3749dde",
+   "Comentários do diário original, mantidos como foram escritos."
+  ],
+  "site.comments.many": [
+   "3af8a7b7",
+   "{count} comentários"
+  ],
+  "site.comments.one": [
+   "e9791dd3",
+   "{count} comentário"
+  ],
+  "site.entries.many": [
+   "d06542eb",
+   "{count} entradas"
+  ],
+  "site.entries.one": [
+   "c2448afb",
+   "{count} entrada"
+  ],
+  "site.eyebrow": [
+   "43b7c75d",
+   "Diário"
+  ],
+  "site.journal": [
+   "0284923e",
+   "O diário"
+  ],
+  "site.journal.none": [
+   "43cc5ef0",
+   "{entries}."
+  ],
+  "site.journal.span": [
+   "6c21f3f9",
+   "{entries}, de {first} a {last}."
+  ],
+  "site.moved.entry": [
+   "8694a882",
+   "Esta entrada mudou para <a href=\"{link}\">{title}</a>."
+  ],
+  "site.moved.page": [
+   "689f7a36",
+   "Esta página mudou para <a href=\"{link}\">{title}</a>."
+  ],
+  "site.newer": [
+   "71d4194e",
+   "← Mais novas"
+  ],
+  "site.older": [
+   "ea0de0a0",
+   "Mais antigas →"
+  ],
+  "site.page_of": [
+   "e212d603",
+   "Página {number} de {pages}"
+  ],
+  "site.pagination": [
+   "7b3f674b",
+   "Paginação"
+  ],
+  "site.tag": [
+   "fe4eb0ac",
+   "{entries} com a etiqueta “{tag}”."
+  ],
+  "site.unchanged": [
+   "c5108391",
+   "O seu site não mudou."
+  ],
+  "site.unknown": [
+   "906c50a7",
+   "O Pressless não sabe dizer se o seu site mudou."
+  ],
+  "site.updated": [
+   "2a43a476",
+   "O seu site foi atualizado."
+  ],
+  "sites_screen.about": [
+   "0ac06d57",
+   "O Pressless pode cuidar de mais de um site. Abrir outro reinicia o Pressless em uma aba nova, então salve primeiro o que você estiver escrevendo."
+  ],
+  "sites_screen.backups.about": [
+   "9eb6bbe3",
+   "Todo dia o Pressless salva cada site em um arquivo sozinho e guarda as sete últimas de cada um. Uma cópia de segurança em outro disco, em um pendrive ou em uma pasta na nuvem fica a salvo mesmo que este computador se perca."
+  ],
+  "sites_screen.backups.chosen": [
+   "299e603d",
+   "Agora as cópias de segurança vão para a pasta que você escolheu."
+  ],
+  "sites_screen.backups.chosen_folder": [
+   "90b0e09d",
+   "As cópias de segurança vão para a pasta que você escolheu."
+  ],
+  "sites_screen.backups.default_folder": [
+   "d4c31027",
+   "As cópias de segurança vão para a pasta Pressless-backups ao lado do programa."
+  ],
+  "sites_screen.backups.folder": [
+   "60049b2d",
+   "Outra pasta: cole o endereço completo dela"
+  ],
+  "sites_screen.backups.not_a_folder": [
+   "e3b298bf",
+   "Esse não é o endereço de uma pasta. Abra a pasta, copie o endereço completo dela e cole aqui."
+  ],
+  "sites_screen.backups.title": [
+   "63289f00",
+   "Cópias de segurança diárias"
+  ],
+  "sites_screen.backups.use": [
+   "30cbaeca",
+   "Usar esta pasta"
+  ],
+  "sites_screen.file_about": [
+   "f937fbbd",
+   "Um site inteiro, com os textos, as fotos e as configurações, é salvo como um só arquivo. Abra esse arquivo aqui, ou no Pressless de outro computador, e ele volta a ser um site. A chave de publicação não está no arquivo, então as Configurações pedem a chave quando o site abre."
+  ],
+  "sites_screen.file_newer": [
+   "ad569715",
+   "Esse arquivo foi salvo por um Pressless mais novo. Nenhum site mudou. Atualize o Pressless e abra o arquivo de novo."
+  ],
+  "sites_screen.file_refused": [
+   "d11408a7",
+   "Esse arquivo não pôde ser aberto como um site. Nenhum site mudou. Escolha um arquivo que o Pressless salvou."
+  ],
+  "sites_screen.file_title": [
+   "6b5eaf0e",
+   "Salvar ou abrir um site inteiro"
+  ],
+  "sites_screen.file_unnamed": [
+   "cc183fe4",
+   "Site do Pressless"
+  ],
+  "sites_screen.going": [
+   "5ce91cbb",
+   "Ele abre de novo em uma aba nova em instantes. Você pode fechar esta."
+  ],
+  "sites_screen.move.button": [
+   "8fb33101",
+   "Mudar o Pressless para um computador novo"
+  ],
+  "sites_screen.move.carry": [
+   "77c69ecd",
+   "Copie os arquivos para um pendrive ou para uma pasta na nuvem que os dois computadores alcancem. Depois baixe o Pressless no computador novo e inicie-o."
+  ],
+  "sites_screen.move.open": [
+   "aa1034d0",
+   "No computador novo, vá à tela Sites e use Abrir um arquivo de site para cada arquivo. A chave de publicação nunca está em um arquivo, então informe-a nas Configurações quando cada site abrir."
+  ],
+  "sites_screen.move.save": [
+   "ceb734ba",
+   "Salve cada site que você quer levar. Cada um é baixado como um arquivo, em geral na sua pasta Downloads."
+  ],
+  "sites_screen.move.save_one": [
+   "45983840",
+   "Salvar {site}"
+  ],
+  "sites_screen.move.step_carry": [
+   "8922df10",
+   "2. Leve os arquivos para o computador novo"
+  ],
+  "sites_screen.move.step_open": [
+   "a837d971",
+   "3. Abra cada arquivo lá"
+  ],
+  "sites_screen.move.step_save": [
+   "95d1e75f",
+   "1. Salve cada site em um arquivo"
+  ],
+  "sites_screen.move.title": [
+   "8fb33101",
+   "Mudar o Pressless para um computador novo"
+  ],
+  "sites_screen.new": [
+   "f9269a4c",
+   "Começar um site novo"
+  ],
+  "sites_screen.not_a_site": [
+   "d75ef7e8",
+   "Esse site não está mais aqui. Escolha um da lista."
+  ],
+  "sites_screen.open": [
+   "ed077f3d",
+   "Abrir"
+  ],
+  "sites_screen.open_file": [
+   "e946f62d",
+   "Abrir um arquivo de site"
+  ],
+  "sites_screen.open_now": [
+   "7ffdd653",
+   "(aberto agora)"
+  ],
+  "sites_screen.remove": [
+   "c3812fc4",
+   "Remover"
+  ],
+  "sites_screen.remove.keep": [
+   "fdce5da2",
+   "Manter"
+  ],
+  "sites_screen.remove.title": [
+   "ac34126b",
+   "Remover {site} desta lista?"
+  ],
+  "sites_screen.remove.what": [
+   "4f9e84b3",
+   "O Pressless o salva primeiro como um arquivo na pasta {folder}, onde vão as suas cópias de segurança, e depois o apaga deste computador. O site dele no GitHub continua na web. Para recuperá-lo, abra esse arquivo aqui."
+  ],
+  "sites_screen.removed": [
+   "83cb53fb",
+   "Removido. Ele está salvo como {file} na pasta {folder}, que você pode abrir aqui para recuperá-lo."
+  ],
+  "sites_screen.save": [
+   "73b9c22a",
+   "Salvar este site em um arquivo"
+  ],
+  "sites_screen.title": [
+   "775fb009",
+   "Os seus sites"
+  ],
+  "sites_screen.unnamed": [
+   "a379f8be",
+   "Site novo"
+  ],
+  "starter.about": [
+   "4efca0d1",
+   "Sobre"
+  ],
+  "starter.about.title": [
+   "ad153adc",
+   "Sobre — {name}"
+  ],
+  "starter.about.words": [
+   "d057efb3",
+   "Diga quem você é e para que serve este site."
+  ],
+  "starter.footer_note": [
+   "b1cf29f0",
+   "O rodapé do site: todas as páginas são montadas com ele."
+  ],
+  "starter.header_note": [
+   "77817bca",
+   "O cabeçalho do site: todas as páginas são montadas com ele."
+  ],
+  "starter.home": [
+   "3a786953",
+   "Início"
+  ],
+  "starter.home.words": [
+   "b8f9a62c",
+   "Esta é a sua página inicial. Mude estas palavras para dizer do que trata o seu site."
+  ],
+  "starter.menu": [
+   "efe10c80",
+   "Principal"
+  ],
+  "starter.new_page.words": [
+   "3f4f4266",
+   "Escreva aqui as palavras desta página."
+  ],
+  "starter.privacy": [
+   "54a57c31",
+   "Privacidade"
+  ],
+  "starter.privacy.counted": [
+   "a9e8897a",
+   "O que é contado: as páginas lidas, o país e a região de onde vem a visita e o tipo de dispositivo e de navegador usado. As contagens servem só para ver como o site é lido."
+  ],
+  "starter.privacy.counting": [
+   "79964aa6",
+   "Este site conta as visitas com o Google Analytics, um serviço do Google. O Google Analytics usa cookies, pequenos arquivos que o seu navegador guarda, para distinguir uma visita da outra."
+  ],
+  "starter.privacy.policy": [
+   "fcdfae96",
+   "A própria política de privacidade do Google diz o que o Google faz com essas informações: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Para impedir que o Google Analytics conte as suas visitas a qualquer site, você pode instalar o <a href=\"https://tools.google.com/dlpage/gaoptout\">complemento de desativação para navegadores</a> do Google."
+  ],
+  "starter.privacy.questions": [
+   "20d25518",
+   "Dúvidas sobre as suas informações: troque esta frase por como falar com quem cuida deste site."
+  ],
+  "starter.privacy.recaptcha": [
+   "a2a9b27c",
+   "Para barrar votos automatizados, toda página de entrada carrega o reCAPTCHA do Google e o App Check do Firebase a cada visita, antes de qualquer botão ser clicado."
+  ],
+  "starter.privacy.title": [
+   "9cc8e601",
+   "Privacidade — {name}"
+  ],
+  "starter.privacy.votes": [
+   "d4ef51df",
+   "As entradas deste site têm botões de Curtir e Não curtir. Clicar em um deles guarda um ID aleatório no seu navegador e o seu voto em um banco de dados Firebase do Google. O seu voto e o ID aleatório podem ser lidos por qualquer pessoa."
+  ],
+  "starter.privacy.votes.who": [
+   "02450a8d",
+   "Nenhum nome, e-mail ou conta está envolvido. O Google vê o seu endereço de internet quando você clica em um botão ou lê as contagens. A própria política de privacidade do Google diz o que o Google faz com essas informações: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>."
+  ],
+  "starter.this_site": [
+   "fb625242",
+   "este site"
+  ],
+  "starter.welcome": [
+   "bfd3c224",
+   "Boas-vindas a {name}"
+  ],
+  "takeover.added": [
+   "6a015ed7",
+   "O Pressless adiciona um arquivo vazio, .nojekyll, para que o GitHub sirva as suas páginas como estão."
+  ],
+  "takeover.added_domain": [
+   "a2b63a32",
+   "O Pressless garante que um arquivo, CNAME, tenha {domain}, o que mantém esse domínio no site."
+  ],
+  "takeover.address": [
+   "bbd7659d",
+   "O seu site mantém o endereço, {address}."
+  ],
+  "takeover.branch": [
+   "6fbe604a",
+   "O branch {branch} continua no repositório como está, mas o GitHub Pages deixa de servi-lo."
+  ],
+  "takeover.changes": [
+   "fbabfeac",
+   "Nada muda no GitHub, e o site antigo continua no ar, até a sua primeira publicação. O Pressless perguntará de novo nessa hora. Essa publicação vai mudar estes itens:"
+  ],
+  "takeover.domain": [
+   "88be4932",
+   "O seu site mantém o domínio próprio, {domain}."
+  ],
+  "takeover.file": [
+   "b53d2a4b",
+   "Você remove no GitHub o arquivo de montagem {file}. Ele fica no histórico do repositório."
+  ],
+  "takeover.other_files": [
+   "90eec23e",
+   "Qualquer outro arquivo em .github/workflows continua."
+  ],
+  "takeover.pages": [
+   "62753140",
+   "O GitHub Pages deixa de usar a montagem e passa a servir o que o Pressless publica."
+  ],
+  "takeover.stale": [
+   "659f2614",
+   "O Pressless remove um arquivo, CNAME, que cita um domínio que este site não usa."
+  ],
+  "templates.about": [
+   "ea0a0d5b",
+   "O modelo <strong>{name}</strong>. Ele nunca é colocado no\nseu site como uma página; algo novo pode começar a partir dele."
+  ],
+  "templates.bin": [
+   "d753b8bf",
+   "Descartar este modelo"
+  ],
+  "templates.journal": [
+   "b3434c06",
+   "Uma entrada simples de diário"
+  ],
+  "templates.journal.body": [
+   "e9d366dc",
+   "O que aconteceu, com as suas próprias palavras."
+  ],
+  "templates.lyric": [
+   "b405b979",
+   "Uma letra com estrofes"
+  ],
+  "templates.lyric.body": [
+   "47f51aa3",
+   "{{muted}}Estrofe 1{{/}}\nO primeiro verso da estrofe\nO verso seguinte\n\n{{muted}}Refrão{{/}}\nO refrão, escrito uma só vez\n\n{{muted}}Estrofe 2{{/}}\nA segunda estrofe"
+  ],
+  "templates.name": [
+   "dcd1d522",
+   "Nome"
+  ],
+  "templates.new": [
+   "30d87ec4",
+   "Novo modelo"
+  ],
+  "templates.photograph": [
+   "6a640ac4",
+   "Uma entrada em torno de uma foto"
+  ],
+  "templates.photograph.body": [
+   "569e395d",
+   "{{photo: your-photograph.jpg | Uma legenda para ela}}\n\nAlgumas linhas sobre a foto."
+  ],
+  "templates.poem": [
+   "3af49622",
+   "Um poema"
+  ],
+  "templates.poem.body": [
+   "66c928ba",
+   "O primeiro verso do poema\nO segundo verso\n\nUma linha em branco começa a estrofe seguinte."
+  ],
+  "templates.save": [
+   "1509f561",
+   "Salvar"
+  ],
+  "templates.unreadable": [
+   "0a54f0e2",
+   "O Pressless não consegue abrir a sua pasta de modelos."
+  ],
+  "templates.yours": [
+   "bc183962",
+   "Os seus modelos"
+  ],
+  "themes.blocky_overworld": [
+   "b3b39675",
+   "Mundo de blocos"
+  ],
+  "themes.bonfire": [
+   "f5d1dce6",
+   "Fogueira"
+  ],
+  "themes.bounty_hunter": [
+   "498f1172",
+   "Caçador de recompensas"
+  ],
+  "themes.contrast_dark": [
+   "aee3457a",
+   "Alto contraste, escuro"
+  ],
+  "themes.contrast_light": [
+   "85ca5680",
+   "Alto contraste, claro"
+  ],
+  "themes.dark": [
+   "60acc53f",
+   "Escuro"
+  ],
+  "themes.desert_lab": [
+   "0b8e6c0e",
+   "Laboratório no deserto"
+  ],
+  "themes.digital_rain": [
+   "d6ccc2e6",
+   "Chuva digital"
+  ],
+  "themes.dream_house": [
+   "ae1b6a6b",
+   "Casa dos sonhos"
+  ],
+  "themes.follow": [
+   "bdc54772",
+   "Seguir o meu computador"
+  ],
+  "themes.forest_hero": [
+   "60a9e311",
+   "Herói da floresta"
+  ],
+  "themes.group.basic": [
+   "0e35f6e9",
+   "Básicos"
+  ],
+  "themes.group.films": [
+   "ffac2ae2",
+   "Inspirados em filmes"
+  ],
+  "themes.group.games": [
+   "f43590e7",
+   "Inspirados em jogos"
+  ],
+  "themes.group.tv": [
+   "ca7d7734",
+   "Inspirados em séries de TV"
+  ],
+  "themes.hyperspace": [
+   "919df005",
+   "Hiperespaço"
+  ],
+  "themes.label": [
+   "efb52e71",
+   "Tema"
+  ],
+  "themes.light": [
+   "dbcd5e7b",
+   "Claro"
+  ],
+  "themes.middle_realm": [
+   "cd6ed488",
+   "Reino do meio"
+  ],
+  "themes.neon_city": [
+   "c92c1c20",
+   "Cidade neon"
+  ],
+  "themes.pipe_land": [
+   "40ee5503",
+   "Terra dos canos"
+  ],
+  "themes.replicant_night": [
+   "1912dbeb",
+   "Noite replicante"
+  ],
+  "themes.ringworld": [
+   "9eba3257",
+   "Mundo-anel"
+  ],
+  "themes.silver_sword": [
+   "2b22b355",
+   "Espada de prata"
+  ],
+  "themes.size.label": [
+   "d68761cc",
+   "Tamanho do texto"
+  ],
+  "themes.size.large": [
+   "ab80540d",
+   "Grande"
+  ],
+  "themes.size.larger": [
+   "b05e2520",
+   "Maior"
+  ],
+  "themes.size.largest": [
+   "5511a4b7",
+   "O maior"
+  ],
+  "themes.size.normal": [
+   "a7248eeb",
+   "Normal"
+  ],
+  "themes.speed_zone": [
+   "4846b5ee",
+   "Zona de velocidade"
+  ],
+  "themes.spice_desert": [
+   "fd4388f7",
+   "Deserto da especiaria"
+  ],
+  "themes.test_chamber": [
+   "cbea25ce",
+   "Câmara de testes"
+  ],
+  "themes.time_box": [
+   "933be42a",
+   "Caixa do tempo"
+  ],
+  "themes.upside_down": [
+   "f07f0eef",
+   "De cabeça para baixo"
+  ],
+  "themes.valley_farm": [
+   "c0856021",
+   "Fazenda do vale"
+  ],
+  "themes.wasteland": [
+   "5a2b4539",
+   "Terminal do ermo"
+  ],
+  "themes.winter_is_near": [
+   "068894ae",
+   "O inverno está chegando"
+  ],
+  "themes.yellow_town": [
+   "3861ac50",
+   "Cidade amarela"
+  ],
+  "tray.open": [
+   "07d55f2a",
+   "Abrir o Pressless"
+  ],
+  "tray.restart": [
+   "6b983a81",
+   "Reiniciar"
+  ],
+  "tray.stop": [
+   "dc86111c",
+   "Parar o Pressless"
+  ],
+  "tray.tooltip": [
+   "8afecbf2",
+   "O Pressless está em execução"
+  ],
+  "undo.demoted_many": [
+   "a23760ac",
+   "{count} voltaram a ser rascunhos"
+  ],
+  "undo.demoted_one": [
+   "6eef5137",
+   "{count} voltou a ser rascunho"
+  ],
+  "undo.entries": [
+   "d06542eb",
+   "{count} entradas"
+  ],
+  "undo.kept_many": [
+   "e44c9638",
+   "as suas próprias versões de {count} guardadas como rascunhos"
+  ],
+  "undo.kept_one": [
+   "fa733e32",
+   "a sua própria versão de {count} guardada como rascunho"
+  ],
+  "undo.one_entry": [
+   "c2448afb",
+   "{count} entrada"
+  ],
+  "undo.one_page": [
+   "49bd2f7a",
+   "{count} página"
+  ],
+  "undo.pages": [
+   "d46e57d6",
+   "{count} páginas"
+  ],
+  "undo.restored": [
+   "e4cb041d",
+   "{count} de volta ao lugar"
+  ],
+  "undo.summary": [
+   "4d7a1137",
+   "O seu site voltou a ser como era: {clauses}."
+  ],
+  "undo.unchanged": [
+   "7714ec9e",
+   "O seu site já estava como antes da última publicação."
+  ],
+  "undo.waiting": [
+   "ba5b2b2b",
+   "{count} tirada(s) do seu site e mantida(s) em espera"
+  ],
+  "updating.changes": [
+   "9f0f4eb7",
+   "O que há de novo desde a versão {version}"
+  ],
+  "updating.changes.version": [
+   "a1874512",
+   "Versão {version}"
+  ],
+  "updating.checking": [
+   "8ab7260e",
+   "O Pressless procura uma versão nova cada vez que inicia."
+  ],
+  "updating.console": [
+   "7cfc5018",
+   "O Pressless está atualizando. Você pode fechar esta janela."
+  ],
+  "updating.installing": [
+   "72b6a77e",
+   "O Pressless está instalando a versão {version} e vai abrir de novo sozinho em instantes. Esta aba continua sozinha quando ele voltar. Se uma aba nova abrir no lugar, use essa."
+  ],
+  "updating.later": [
+   "73b6e48a",
+   "Depois"
+  ],
+  "updating.look": [
+   "8c18e33f",
+   "Procurar quando o Pressless iniciar"
+  ],
+  "updating.not_checking": [
+   "79f81c0f",
+   "O Pressless não procura versões novas."
+  ],
+  "updating.not_reopened": [
+   "180977cd",
+   "O Pressless foi atualizado para a versão {version}, mas não conseguiu abrir de novo sozinho. Feche a janela dele e inicie-o de novo."
+  ],
+  "updating.offer": [
+   "4fd99886",
+   "O Pressless {version} está pronto para instalar. Os seus sites ficam onde estão."
+  ],
+  "updating.skip": [
+   "6f4676c4",
+   "Pular esta versão"
+  ],
+  "updating.stop_looking": [
+   "86f92968",
+   "Parar de procurar"
+  ],
+  "updating.update_now": [
+   "63bf0452",
+   "Atualizar agora"
+  ],
+  "usage.agree": [
+   "ec54804e",
+   "Enviar relatórios de uso anônimos"
+  ],
+  "usage.explain": [
+   "a3875d82",
+   "O Pressless pode enviar relatórios anônimos sobre quais telas você usa, onde a configuração para e o que dá errado, com a versão dele e o seu sistema. Eles nos ajudam a consertar o que atrapalha as pessoas. Eles nunca contêm os seus textos, os nomes das suas páginas, o endereço do seu site nem os seus arquivos. Você pode ver todos os relatórios enviados e desativá-los a qualquer momento, em Relatórios de uso."
+  ],
+  "usage.no": [
+   "49780701",
+   "Não, obrigado"
+  ],
+  "usage.none_sent": [
+   "25e7e466",
+   "Nenhum relatório foi enviado."
+  ],
+  "usage.off": [
+   "cb89d62a",
+   "Os relatórios de uso estão desativados. Nada é enviado."
+  ],
+  "usage.on": [
+   "a3936d8e",
+   "Os relatórios de uso estão ativados."
+  ],
+  "usage.sent": [
+   "209449f5",
+   "Relatórios enviados, os mais novos primeiro"
+  ],
+  "usage.title": [
+   "accbe5ad",
+   "Relatórios de uso"
+  ],
+  "usage.turn_off": [
+   "bc9bff47",
+   "Desativar os relatórios de uso"
+  ],
+  "usage.turn_on": [
+   "cc591c78",
+   "Ativar os relatórios de uso"
+  ],
+  "usage.unavailable": [
+   "244bbe61",
+   "Os relatórios de uso não estão disponíveis nesta cópia do Pressless, então nada é enviado."
+  ],
+  "usage.yes": [
+   "c7f45be5",
+   "Sim, enviar"
+  ],
+  "votes.dislike": [
+   "119cec41",
+   "Não curtir"
+  ],
+  "votes.like": [
+   "64f915cb",
+   "Curtir"
+  ],
+  "votes_setup.about": [
+   "618e5f62",
+   "As contagens ficam no seu próprio banco de dados Firebase gratuito, do Google. Estes passos criam um. Você não precisa de uma conta de cobrança e, sem uma, nada pode custar dinheiro a você."
+  ],
+  "votes_setup.app_check": [
+   "ba5b1b80",
+   "O App Check dificulta votar por script, mas coloca o reCAPTCHA do Google em toda página de entrada, e cada visita gasta a cota gratuita de 10.000 verificações por mês. Sem uma conta de cobrança, os botões então param de funcionar até o mês seguinte."
+  ],
+  "votes_setup.app_check.box": [
+   "64730ad2",
+   "A chave do site do reCAPTCHA Enterprise"
+  ],
+  "votes_setup.app_check.steps": [
+   "58f904e7",
+   "Para usá-lo mesmo assim, registre o seu app da web no App Check do Firebase com o reCAPTCHA Enterprise e cole a chave do site abaixo. O Pressless não consegue conferir isso a partir do seu computador."
+  ],
+  "votes_setup.app_check.title": [
+   "070c78d8",
+   "Opcional, e melhor deixar desativado: App Check"
+  ],
+  "votes_setup.back": [
+   "3f8e94e3",
+   "Voltar à página dos botões"
+  ],
+  "votes_setup.box": [
+   "c86d1c3d",
+   "O texto firebaseConfig"
+  ],
+  "votes_setup.check": [
+   "6ba7dc7c",
+   "Conferir se está pronto"
+  ],
+  "votes_setup.check.anonymous": [
+   "faad4ebd",
+   "O Google recusou uma entrada anônima. Ative a entrada Anonymous (passo 4)."
+  ],
+  "votes_setup.check.busy": [
+   "d33997f8",
+   "O Google pediu que o Pressless esperasse, então ainda não há nada errado. Tente de novo em alguns minutos."
+  ],
+  "votes_setup.check.database": [
+   "2056fe1c",
+   "Ainda não há um banco de dados. Crie-o (passo 2)."
+  ],
+  "votes_setup.check.key": [
+   "0b1873a7",
+   "O Google recusou a chave do projeto. Cole o texto firebaseConfig de novo (passo 5). Se você restringiu a chave no Google Cloud, isso não pode ser conferido a partir do seu computador: experimente os botões no seu site publicado."
+  ],
+  "votes_setup.check.ready": [
+   "71067583",
+   "Pronto: o Google respondeu a todas as verificações como devia."
+  ],
+  "votes_setup.check.recaptcha": [
+   "c2f7daa2",
+   "Com o App Check ativado, isso não pode ser conferido a partir do seu computador. Experimente os botões no seu site publicado."
+  ],
+  "votes_setup.check.rules": [
+   "b14c18b6",
+   "O Google recusou um voto. Cole as regras e publique-as (passo 3)."
+  ],
+  "votes_setup.check.rules_wrong": [
+   "c979c388",
+   "As regras do banco de dados não são as mostradas. Troque-as e publique (passo 3)."
+  ],
+  "votes_setup.check.unreachable": [
+   "0141f235",
+   "O Pressless não conseguiu falar com o Google, então ainda não há nada errado. Tente de novo mais tarde."
+  ],
+  "votes_setup.copied": [
+   "d249818e",
+   "Copiado."
+  ],
+  "votes_setup.copy": [
+   "07234cc9",
+   "Copiar as regras"
+  ],
+  "votes_setup.hint": [
+   "40ac60d2",
+   "Esse não é o texto firebaseConfig inteiro. Ele precisa de apiKey, projectId e appId, como o Firebase os mostra. Nada foi salvo."
+  ],
+  "votes_setup.hint.recaptcha": [
+   "6bba5fc1",
+   "Essa não é uma chave de site do reCAPTCHA. Deixe a caixa vazia, a menos que você tenha escolhido o App Check. Nada foi salvo."
+  ],
+  "votes_setup.not_on": [
+   "248d7c45",
+   "Os botões estão desativados. O seu site não publica nenhum botão até isto ser configurado."
+  ],
+  "votes_setup.off": [
+   "404e7c33",
+   "Desativar os botões"
+  ],
+  "votes_setup.off.done": [
+   "fccb1f9e",
+   "Os botões saem na próxima vez que você clicar em Publicar no site. Os votos continuam no seu banco de dados, e a sua página Privacidade mantém as palavras dela."
+  ],
+  "votes_setup.on": [
+   "2e2d4600",
+   "Os botões estão ativados, contando no projeto Firebase {project}."
+  ],
+  "votes_setup.save": [
+   "0a9315c0",
+   "Salvar e conferir"
+  ],
+  "votes_setup.saved": [
+   "814d3cca",
+   "Os botões aparecem na próxima vez que você clicar em Publicar no site, e a sua página Privacidade diz o que eles registram."
+  ],
+  "votes_setup.saved.title": [
+   "fca046cc",
+   "Salvo."
+  ],
+  "votes_setup.settings_link": [
+   "91ccf932",
+   "Botões de Curtir e Não curtir sob as suas entradas, se você os quiser"
+  ],
+  "votes_setup.step.1": [
+   "28088834",
+   "Abra <a href=\"https://console.firebase.google.com\" target=\"_blank\" rel=\"noopener\">console.firebase.google.com</a> e adicione um projeto. Recuse qualquer oferta de plano pago. O Google Analytics não é necessário."
+  ],
+  "votes_setup.step.2": [
+   "d2a1cf28",
+   "Crie um banco de dados <b>Firestore</b> em modo de produção, no local mais próximo de você."
+  ],
+  "votes_setup.step.3": [
+   "2f4220a7",
+   "Em <b>Rules</b>, no banco de dados, troque o texto pelo texto abaixo e publique."
+  ],
+  "votes_setup.step.4": [
+   "5bb19f18",
+   "Em <b>Authentication</b>, clique em <b>Get started</b> e ative o método de login <b>Anonymous</b>."
+  ],
+  "votes_setup.step.5": [
+   "df6ca418",
+   "Adicione um app da web ao projeto, copie o texto <code>firebaseConfig</code> que ele mostra e cole na caixa abaixo."
+  ],
+  "votes_setup.title": [
+   "8fa25537",
+   "Botões de Curtir e Não curtir"
+  ],
+  "votes_setup.warning": [
+   "6ce429dc",
+   "Depois que o seu site for publicado, o GitHub pode sinalizar a chave desse texto, e o Google pode enviar um e-mail sobre isso. É esperado: a chave web do Firebase é pública por definição."
+  ],
+  "wizard.back": [
+   "76900f1b",
+   "Voltar"
+  ],
+  "wizard.close": [
+   "7d9eb7ac",
+   "Fechar"
+  ],
+  "wizard.happening": [
+   "336d92e9",
+   "O que está acontecendo"
+  ],
+  "wizard.help": [
+   "7a753a07",
+   "Ajuda: {label}"
+  ],
+  "wizard.next": [
+   "1ff57a29",
+   "Avançar"
+  ],
+  "wizard.step": [
+   "3dd79311",
+   "Passo {number} de {total}"
+  ],
+  "youtube.about": [
+   "7ec6038b",
+   "cerca de {count}"
+  ],
+  "youtube.about_key": [
+   "3711154d",
+   "O YouTube dá os números públicos dele a qualquer pessoa com uma chave. Você cria a sua, a partir da sua conta do Google, e ela fica neste computador. Estes passos criam uma."
+  ],
+  "youtube.box.channel": [
+   "59277551",
+   "O endereço do seu canal, como youtube.com/@seunome"
+  ],
+  "youtube.box.key": [
+   "9d9c9fa2",
+   "A chave de API"
+  ],
+  "youtube.card.ask": [
+   "91563a0d",
+   "<a href=\"{page}\">Veja os números do seu canal</a>."
+  ],
+  "youtube.card.read": [
+   "4bb3fe2c",
+   "{title}: visualizações: {views}, em {when}. <a href=\"{page}\">Ver mais</a>."
+  ],
+  "youtube.comments": [
+   "355f79f2",
+   "Comentários"
+  ],
+  "youtube.hidden": [
+   "e564b408",
+   "oculto"
+  ],
+  "youtube.hint.channel": [
+   "ea2afa8a",
+   "Esse não é o endereço de um canal. Use o que tem um @ ou o que tem /channel/."
+  ],
+  "youtube.hint.key": [
+   "07c97c64",
+   "Cole também a sua chave de API. Nada foi salvo."
+  ],
+  "youtube.hint.not_found": [
+   "efa185e1",
+   "O YouTube não conhece nenhum canal com esse nome. Nada foi salvo."
+  ],
+  "youtube.hint.refused": [
+   "3c2f21e2",
+   "O YouTube não aceitou essa chave. Confira os passos 2 e 3. Nada foi salvo."
+  ],
+  "youtube.hint.unreachable": [
+   "2fbeee57",
+   "O Pressless não conseguiu consultar o YouTube, então nada foi salvo. Tente de novo mais tarde."
+  ],
+  "youtube.key_kept": [
+   "fe59f988",
+   "Deixe a chave vazia para manter a que você tem."
+  ],
+  "youtube.likes": [
+   "cca0662f",
+   "Curtidas"
+  ],
+  "youtube.not_on": [
+   "9721be43",
+   "Nenhum canal está configurado."
+  ],
+  "youtube.not_removed": [
+   "490f0982",
+   "O Pressless não conseguiu remover tudo o que guardava. Você também pode apagar a chave no console do Google."
+  ],
+  "youtube.off": [
+   "7563080d",
+   "Nenhum canal está configurado. <a href=\"{page}\">Configure um</a> para ver os números dele."
+  ],
+  "youtube.off.done": [
+   "e7e8e820",
+   "Isto está desativado. O Pressless removeu a chave e os números que guardava."
+  ],
+  "youtube.on": [
+   "6e6accef",
+   "Mostrando o canal {channel}."
+  ],
+  "youtube.published": [
+   "2ef42ec2",
+   "Publicado"
+  ],
+  "youtube.save": [
+   "0a9315c0",
+   "Salvar e conferir"
+  ],
+  "youtube.saved": [
+   "b52095e4",
+   "Salvo. O YouTube conhece o canal {title}. <a href=\"{page}\">Veja os números dele</a>."
+  ],
+  "youtube.settings_link": [
+   "3c7d0b22",
+   "Os números públicos do seu canal do YouTube, se você os quiser"
+  ],
+  "youtube.some": [
+   "0752ea06",
+   "Mostrando {shown} dos {read} lidos, de {total} no canal."
+  ],
+  "youtube.source": [
+   "eba3bcc2",
+   "Do YouTube: os números públicos dele, não calculados pelo Pressless."
+  ],
+  "youtube.stale": [
+   "6f57aa9a",
+   "Não foi possível consultar o YouTube, então estes números são de {when}."
+  ],
+  "youtube.step.1": [
+   "323eb62c",
+   "Vá a <b>console.cloud.google.com</b> e entre com a sua conta do Google. Clique no botão de projeto no alto à esquerda, ao lado de \"Google Cloud\", e depois em <b>New project</b>. Dê a ele qualquer nome e clique em <b>Create</b>. Quando estiver pronto, escolha-o com o mesmo botão. Um projeto que você já tem também serve: escolha esse."
+  ],
+  "youtube.step.2": [
+   "6186ff5d",
+   "Na caixa de busca no alto, digite <b>YouTube Data API v3</b>, abra-a e clique em <b>Enable</b>."
+  ],
+  "youtube.step.3": [
+   "ee7bd5a4",
+   "Nessa página, abra a aba <b>Credentials</b> e clique em <b>Create credentials</b> e depois em <b>API key</b>, uma nova, mesmo que você tenha outras. Em \"Select API restrictions\", marque só <b>YouTube Data API v3</b>. Deixe \"Application restrictions\" em <b>None</b>: o Pressless roda no seu computador, e não em um site. Clique em <b>Create</b> e copie a chave."
+  ],
+  "youtube.step.4": [
+   "14df0c94",
+   "Cole a chave abaixo, com o endereço do seu canal, e clique em <b>Salvar e conferir</b>."
+  ],
+  "youtube.subscribers": [
+   "a344c89d",
+   "Inscritos"
+  ],
+  "youtube.table": [
+   "3872f607",
+   "Os seus vídeos mais vistos"
+  ],
+  "youtube.terms": [
+   "1901aa79",
+   "Isto usa os próprios serviços do YouTube: veja os <a href=\"{terms}\">Termos de Serviço do YouTube</a> e a <a href=\"{privacy}\">Política de Privacidade do Google</a>."
+  ],
+  "youtube.title": [
+   "fb7accff",
+   "YouTube"
+  ],
+  "youtube.to_setup": [
+   "65b266d1",
+   "Mudar o canal ou a chave"
+  ],
+  "youtube.turn_off": [
+   "1780e028",
+   "Desativar isto e remover a chave"
+  ],
+  "youtube.updated": [
+   "1563a89d",
+   "Buscado {when}."
+  ],
+  "youtube.video": [
+   "d534be82",
+   "Vídeo"
+  ],
+  "youtube.videos": [
+   "c9a96394",
+   "Vídeos"
+  ],
+  "youtube.views": [
+   "69c40459",
+   "Visualizações"
+  ]
+ }
+}

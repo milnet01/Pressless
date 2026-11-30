@@ -341,7 +341,7 @@ name the language files, the manual's files and the captions, and go in
 - **INV-5** — `computer()` reads the language as § 4.3 says.
   *Test:* `tests/test_languages.py::test_the_computers_language_is_read`
   — a table of environments (`LANG=es_MX.UTF-8` → `es`, `LANGUAGE=af:en`
-  → `af`, `LANGUAGE=pt_BR:fr` → `fr`, `LANG=C.UTF-8` → None, all unset → None,
+  → `af`, `LANGUAGE=sv_SE:fr` → `fr`, `LANG=C.UTF-8` → None, all unset → None,
   `LANG=zh_TW.UTF-8` → `zh-hant`, `LANG=zh_CN.UTF-8` → `zh-hans`) and of Windows
   language ids (`0x0436` → `af`, `0x0404` → `zh-hant`, `0x0804` →
   `zh-hans`, an id `locale.windows_locale` lacks → None), the Windows call
