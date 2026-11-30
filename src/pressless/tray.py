@@ -72,7 +72,7 @@ class Tray:
         face.at_stop(lambda: self._forget(face))
         if not self._started:
             self._started = True
-            if _left_to_the_manager():
+            if left_to_the_manager():
                 self._note("the tray icon is left to the local web-server manager")
             else:
                 self.start()
@@ -125,11 +125,12 @@ class Tray:
             face.note(text)
 
 
-def _left_to_the_manager() -> bool:
+def left_to_the_manager() -> bool:
     """PRESS-0205: the local web-server manager starts, stops and opens what
     it runs, and says so with LWSM_MANAGED=1 (its ADR-0006). Linux only
-    (user, 2026-10-03). A hint anyone can set, so nothing but the icon may
-    read it."""
+    (user, 2026-10-03). A hint anyone can set, so it may only take
+    something away: the icon, and the launch's tab, whose link it prints
+    instead."""
     return sys.platform != "win32" and os.environ.get("LWSM_MANAGED") == "1"
 
 

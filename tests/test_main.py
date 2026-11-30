@@ -1106,3 +1106,26 @@ def test_no_browser_prints_the_link(monkeypatch, tmp_path, capsys, browser):
     [served] = opened.faces
     link = urllib.parse.urlunsplit(urllib.parse.urlsplit(served.url)._replace(path="/setup"))
     assert f"Open this link in your browser: {link}" in capsys.readouterr().out
+
+
+@pytest.mark.parametrize("platform, managed, opens", [
+    ("linux", "1", False), ("linux", "0", True), ("win32", "1", True)])
+def test_a_start_by_the_manager_opens_no_tab(monkeypatch, tmp_path, capsys,
+                                             platform, managed, opens):
+    """PRESS-0205, LWSM's ADR-0006: the local web-server manager opens what
+    it runs with its own button, so a start it makes (LWSM_MANAGED exactly
+    "1", Linux only) opens no tab and prints the one-use link for its log.
+    Breaks when a managed start opens the browser, or prints no link."""
+    opened = _launch(monkeypatch, tmp_path)
+    monkeypatch.setenv("LWSM_MANAGED", managed)
+    monkeypatch.setattr(main_module.tray.sys, "platform", platform)
+    assert main_module.main([]) == 0
+    [served] = opened.faces
+    out = capsys.readouterr().out
+    if opens:
+        assert len(opened.links) == 1
+    else:
+        assert opened.links == []
+        link = urllib.parse.urlunsplit(
+            urllib.parse.urlsplit(served.url)._replace(path="/setup"))
+        assert f"Open this link in your browser: {link}" in out

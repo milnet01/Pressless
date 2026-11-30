@@ -547,9 +547,15 @@ def _came_back(served: face.Face) -> bool:
 
 def _open_tab(served: face.Face, first: str) -> None:
     """Open `first` through the Face's link, or print the link where no
-    browser opens (PRESS-0013 § 4.5 step 5)."""
-    tray.open_link(urllib.parse.urlunsplit(
-        urllib.parse.urlsplit(served.url)._replace(path=first)))
+    browser opens (PRESS-0013 § 4.5 step 5). The local web-server manager
+    opens what it runs with its own button, so a start it makes only prints
+    the link, into the log it shows (user, 2026-11-28)."""
+    link = urllib.parse.urlunsplit(
+        urllib.parse.urlsplit(served.url)._replace(path=first))
+    if tray.left_to_the_manager():
+        print(say("main.open_link", link=link), flush=True)
+    else:
+        tray.open_link(link)
 
 
 def _refresh_shortcuts(served: face.Face) -> None:

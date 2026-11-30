@@ -1,6 +1,6 @@
 <!-- ants-roadmap-format: 1 -->
 <!-- Generated from the Ants Terminal roadmap store. Edit it with roadmap_log; hand edits are discarded by the next write. -->
-<!-- ants-roadmap-id-high-water: PRESS=495 -->
+<!-- ants-roadmap-id-high-water: PRESS=500 -->
 # Pressless — Roadmap
 
 > What is planned, in progress and shipped. [CHANGELOG.md](CHANGELOG.md)
@@ -10105,7 +10105,7 @@ A site can be published to a free host other than GitHub Pages.
   Kind: feature.
   Source: user-request-2026-11-13.
 
-- 💭 [PRESS-0175] **A blog whose slugs are in Cyrillic, Greek or CJK gets every published address changed on import.**
+- 📋 [PRESS-0175] **A blog whose slugs are in Cyrillic, Greek or CJK gets every published address changed on import.**
   pressless_import.resolve_slug folds a slug to ASCII and falls back to
   the post id where nothing survives, as PRESS-0005 3 decision 4 and
   PRESS-0007 4.4 require. For a non-Latin blog every address therefore
@@ -10115,6 +10115,14 @@ A site can be published to a free host other than GitHub Pages.
   percent-encoded addresses. Filed as considered, for PRESS-0125.
   Placed in 0.11.0 on 2026-10-02: a decision PRESS-0125's spec makes
   for general users.
+  Decided by the user 2026-11-30: keep a non-Latin address as it is
+  (no transliteration, no post-id fallback), so no inbound link breaks;
+  new entries get addresses in their own alphabet too. A spec decision:
+  PRESS-0005 decision 4 and PRESS-0007 § 4.4 fold to ASCII, and the
+  archive test holds the writer's live rule (the sibling workspace's
+  safe_slug), which must still match for a Latin site. The path-safety
+  checks must hold for any Unicode slug. Wanted with PRESS-0498-0500's
+  languages.
   **Layman:** For a blog written in a non-Latin alphabet, importing would change every post's web address.
   Kind: enhancement.
   Source: review-code 2026-09-26 PRESS-0135 lane Import, Low (PRESS-0162 L10.8).
@@ -10196,6 +10204,70 @@ A site can be published to a free host other than GitHub Pages.
   **Layman:** A release build can no longer fail on a test that passed every check before it.
   Kind: test.
   Source: v1.2.1-release-failure-2026-11-24.
+
+- 📋 [PRESS-0496] **A start by the local web-server manager opens no tab, and its Open button gets in.**
+  The user, through LWSM's session, 2026-11-28: a start from LWSM
+  opened Pressless's page, though LWSM has its own Open button.
+  LWSM's Open button opens http://localhost:<port>/, which the Face
+  refuses (PRESS-0011: wrong Host, no link, no cookie), and the tray
+  icon is hidden there (PRESS-0205), so the launch's tab was the only
+  way in. Decided by the user 2026-11-30: make LWSM's Open button
+  work, through a fresh one-use link Pressless hands it; nothing is
+  admitted without a link.
+  Part one: under LWSM_MANAGED=1 on Linux, the launch opens no tab
+  and prints its link instead. Part two, still to agree with LWSM:
+  how its Open button reads a fresh link (a printed line, or a file
+  only the user can read), and a fresh link once one is spent.
+  **Layman:** When your web-server manager starts Pressless, no page pops up; you open it with the manager's own Open button.
+  Kind: fix.
+  Source: localwebservermanager message 2026-11-28.
+  Lanes: Launcher.
+
+- 📋 [PRESS-0497] **Portuguese, Italian and Dutch.**
+  Asked for by the user 2026-11-30. Each as PRESS-0241's four were:
+  the table, the manual and the captions, made with
+  scripts/translations.py, read by hand, Gemini's second opinion, then
+  the fit and box checks. Latin script and two plural forms, so
+  PRESS-0241's machinery takes them as it stands; its § 9 left
+  languages beyond the four out of scope, which this item amends.
+  **Layman:** Pressless can be used in Portuguese, Italian and Dutch.
+  Kind: feature.
+  Source: user-request-2026-11-30.
+  Lanes: Face, Editor, Setup.
+
+- 📋 [PRESS-0498] **Counting words take more than two forms, then Russian, Polish and Ukrainian.**
+  Asked for by the user 2026-11-30. say_count knows two forms (one,
+  other); these languages need three or more (Russian: 1 file, 2-4
+  files, 5 files each differ). PRESS-0241 § 9 deferred plural rules
+  with more than two forms. Needs a spec decision first: CLDR's
+  categories (one, few, many, other) and how a language file carries
+  them. Then each language as PRESS-0241's four were.
+  **Layman:** Pressless can be used in Russian, Polish and Ukrainian, and counts things correctly in them.
+  Kind: feature.
+  Source: user-request-2026-11-30.
+  Lanes: Face, Editor, Setup.
+
+- 📋 [PRESS-0499] **Chinese, Japanese and Korean.**
+  Asked for by the user 2026-11-30. Two forms or one, so the counting
+  machinery may take them. To check: the screens' fonts show the
+  characters on Linux and Windows, line breaking without spaces, and
+  the fit and box checks. Which Chinese (Simplified, Traditional or
+  both) is still to ask the user.
+  **Layman:** Pressless can be used in Chinese, Japanese and Korean.
+  Kind: feature.
+  Source: user-request-2026-11-30.
+  Lanes: Face, Editor, Setup.
+
+- 📋 [PRESS-0500] **Right-to-left screens, then Arabic and Hebrew.**
+  Asked for by the user 2026-11-30. The app's pages and the published
+  pages say dir="rtl" for these languages, and every screen's layout
+  mirrors; Arabic also has six plural forms, so this follows the
+  counting item. Touches every screen and the published site's look,
+  so it needs a spec first.
+  **Layman:** Pressless can be used in Arabic and Hebrew, with its screens laid out right to left.
+  Kind: feature.
+  Source: user-request-2026-11-30.
+  Lanes: Face, Editor, Setup.
 
 ## 1.4.0 — music figures
 
