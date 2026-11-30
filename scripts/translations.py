@@ -1,8 +1,9 @@
 """Stamp a language file's new translations, and report what needs
 translating (PRESS-0241 § 4.5).
 
-A translation comes back as a plain string per key. `stamp` turns each one
-into the pair the app reads, [made-from, words], made from today's English.
+A translation comes back as a plain string per key, or a many key's object
+of forms. `stamp` turns each one into the pair the app reads, [made-from,
+words], made from today's English.
 An entry already a pair keeps its made-from, so English reworded since it
 was translated still reads as out of date. Run from the repository root:
 
@@ -34,7 +35,8 @@ def stamp(path: Path) -> int:
         raise SystemExit(f"{path.name}: no such keys: {', '.join(unknown)}")
     stamped = 0
     for key, value in held["words"].items():
-        if isinstance(value, str):
+        # A many key's forms come back as one object of them (§ 4.7).
+        if isinstance(value, (str, dict)):
             held["words"][key] = [words.made_from(words.ENGLISH[key]), value]
             stamped += 1
     held["words"] = dict(sorted(held["words"].items()))

@@ -343,6 +343,21 @@ def test_the_translation_script_stamps_and_reports(tmp_path, monkeypatch) -> Non
         script.stamp(path)
 
 
+def test_the_translation_script_stamps_a_many_keys_forms(tmp_path) -> None:
+    """§ 4.7: a many key in a language with more forms comes back as an
+    object of them. Breaks when stamp leaves the object bare, which the
+    app reads as a gap and shows in English."""
+    script = load_script("translations.py")
+    path = tmp_path / "ru.json"
+    shaped = {"few": "{count} черновика", "many": "{count} черновиков"}
+    path.write_text(json.dumps({"name": "x", "words": {"overview.drafts.many": shaped}}),
+                    encoding="utf-8")
+    assert script.stamp(path) == 1
+    held = json.loads(path.read_text(encoding="utf-8"))["words"]
+    assert held["overview.drafts.many"] == [
+        words.made_from(words.ENGLISH["overview.drafts.many"]), shaped]
+
+
 def test_a_failed_stamp_leaves_the_language_file_as_it_was(tmp_path, monkeypatch) -> None:
     """review-code: stamp rewrote the file in place, and it holds pasted
     translations not yet committed anywhere; a failed write lost them."""
