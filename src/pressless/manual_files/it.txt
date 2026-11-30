@@ -1,0 +1,482 @@
+Questo manuale mostra come fare ogni cosa che Pressless sa fare. Scrivi
+nella casella di ricerca per vedere solo le attività che contengono quelle parole.
+
+== finding-help | Trovare aiuto
+L'aiuto è nella barra in cima a ogni schermata di Pressless.
+
+1. Clicca Aiuto nella barra in cima alla schermata.
+picture help-link.png | La barra in cima a una schermata di Pressless, con Aiuto dopo File.
+2. Scrivi cosa vuoi fare nella casella di ricerca.
+3. Leggi i passi sotto l'attività che corrisponde.
+video searching.webm | Una parola scritta nella casella di ricerca, e le attività che non la contengono che spariscono.
+
+== setting-up | Configurare Pressless la prima volta
+La prima volta che Pressless si avvia, ti guida nella configurazione una
+schermata alla volta. Ti serve un indirizzo email. Il tuo sito vive su
+GitHub, che lo ospita gratis.
+
+1. Leggi ogni schermata e fai quello che dice. Alcuni passi si svolgono sulle pagine di GitHub, e la schermata dice cosa cliccare lì.
+picture setup-welcome.png | La prima schermata di configurazione, con il titolo Configura Pressless e un pulsante Avanti.
+2. Clicca Avanti per proseguire, oppure Indietro per tornare alla schermata precedente.
+3. Clicca Cosa sta succedendo su una schermata per leggere cosa fa quel passo.
+4. Nell'ultima schermata, clicca Vai al tuo sito.
+
+Se chiudi Pressless a metà, riparte da dove eri rimasto.
+
+== your-writing | Orientarsi
+Il tuo sito è la prima schermata. Ha un riquadro per ogni parte del tuo
+sito, e anche la barra in cima nomina ogni parte.
+
+1. Clicca Il tuo sito nella barra.
+picture your-writing.png | La schermata Il tuo sito, con un riquadro per ogni parte del sito.
+2. Clicca il link di un riquadro, come Apri le tue pagine, per aprire quella parte.
+3. Oppure clicca una parte nella barra: Pagine, Diario, Aspetto, File o Visitatori.
+
+Le pagine sono pagine come Home e Chi sono. Il diario contiene le tue voci:
+Bozze sono solo su questo computer, e Sul tuo sito elenca le voci che hai
+pubblicato. Il menu, l'intestazione e il piè di pagina sono parti di ogni pagina.
+
+== finishing-setup | Completare la configurazione
+Dopo la configurazione, la schermata Il tuo sito mostra un elenco intitolato
+Completa la configurazione, sotto i suoi riquadri. Una spunta segna ogni cosa già fatta.
+
+1. Clicca una riga che non ha la spunta. Pressless apre la schermata in cui si fa.
+picture finish-setting-up.png | L'elenco Completa la configurazione, con due righe spuntate e tre ancora da fare.
+2. Falla lì, poi clicca Il tuo sito per rivedere l'elenco.
+
+== writing-an-entry | Scrivere una nuova voce
+Una voce è un testo datato, come un articolo di blog. Il tuo diario
+elenca le tue voci, dalla più recente.
+
+1. Clicca Diario nella barra.
+2. Scrivi il nome della voce nella casella Titolo.
+3. Clicca Nuova voce.
+picture new-entry.png | La casella Titolo con le parole Bassa marea, con l'elenco Parti da e il pulsante Nuova voce accanto.
+4. Clicca sotto il titolo sulla pagina e scrivi le tue parole. La pagina mostra la voce come la mostrerà il tuo sito.
+video writing-an-entry.webm | Dare un nome a una nuova voce, cliccare Nuova voce, poi scrivere le parole sulla pagina.
+
+Pressless salva mentre scrivi, e dice Salvato in alto. La voce è una
+bozza, solo su questo computer, finché non la pubblichi.
+
+== styling-words | Mettere le parole in grassetto, in corsivo o a colori, e aggiungere un link
+1. Apri la voce e clicca il paragrafo.
+2. Seleziona le parole da cambiare.
+3. Clicca Grassetto o Corsivo.
+picture style-buttons.png | I pulsanti Grassetto, Corsivo e Link, con i pulsanti dei colori sotto.
+4. Per un link, clicca Link e scrivi l'indirizzo che le parole devono aprire.
+5. Per un colore, clicca L'evidenziazione del tuo sito o L'inchiostro più tenue del tuo sito. Per qualsiasi altro colore, sceglilo accanto a Un colore qualsiasi, poi clicca Usa questo colore.
+
+== adding-a-paragraph | Aggiungere un paragrafo o una citazione a una voce
+1. Apri la voce.
+2. Clicca la parte che il nuovo elemento deve seguire. Se non clicchi nulla, va alla fine.
+3. Accanto ad Aggiungi, scegli Paragrafo o Citazione.
+4. Clicca Aggiungi, poi scrivi le sue parole sulla pagina.
+
+== adding-a-photograph | Aggiungere una foto o un'immagine a una voce
+1. Apri la voce.
+2. Clicca la parte che la foto deve seguire.
+3. Accanto ad Aggiungi, scegli Foto, poi clicca Aggiungi.
+4. Clicca Aggiungi una foto e scegli il file dell'immagine sul tuo computer.
+picture photograph-part.png | Una voce con la foto di un porto, e accanto l'elenco Foto e la casella Didascalia.
+5. Scrivi una didascalia nella casella Didascalia, se la vuoi.
+
+Una foto che hai aggiunto prima è nell'elenco Foto, quindi puoi usarla
+di nuovo senza scegliere il file.
+
+== moving-parts | Spostare o rimuovere una parte di una voce
+1. Apri la voce e clicca il paragrafo, la foto o la citazione.
+2. Clicca Sposta su o Sposta giù per spostarla.
+3. Clicca Rimuovi per toglierla.
+
+== writing-in-marks | Scrivere con i segni invece dei pulsanti
+I segni sono pochi simboli scritti in mezzo alle tue parole. Due asterischi
+per lato di una parola la rendono in grassetto.
+
+1. Apri la voce e clicca Mostrami i segni.
+picture marks.png | La casella con le parole di una voce, con il promemoria aperto sotto.
+2. Scrivi le tue parole nella casella, con i segni dove li vuoi.
+3. Clicca Promemoria: come dare stile alle tue parole, sotto la casella, per vedere ogni segno.
+4. Clicca Vista editor per tornare a scrivere sulla pagina.
+
+Il link Una pagina da stampare del promemoria lo apre come una pagina a sé.
+
+== categories-and-tags | Dare categorie e tag a una voce
+1. Apri la voce.
+2. Scrivi le categorie nella casella Categorie, o i tag nella casella Tag.
+
+== entry-address | Cambiare l'indirizzo di una voce
+L'indirizzo è l'ultima parte dell'indirizzo web della voce. Pressless lo
+ricava dal titolo.
+
+1. Apri la voce.
+2. Scrivi il nuovo indirizzo nella casella Indirizzo.
+3. Clicca Cambia indirizzo.
+
+== publishing | Pubblicare: mettere i tuoi testi sul tuo sito
+Nulla arriva al tuo sito finché non lo pubblichi. Ogni voce e ogni pagina si
+pubblica dal proprio editor. Il tuo sito dice quante modifiche non sono ancora
+sul tuo sito, e rimanda a dove si trovano. Pubblica, in Il tuo sito,
+pubblica il sito com'è già, per esempio dopo un cambio di aspetto.
+
+1. Apri la voce o la pagina.
+2. Clicca Pubblica sul sito.
+3. Pressless mostra un riquadro intitolato Prima che il tuo sito cambi, che elenca le pagine che cambieranno.
+picture publish-plan.png | Il riquadro intitolato Prima che il tuo sito cambi, con i pulsanti Pubblica ora e Non ancora.
+4. Clicca Pubblica ora. Clicca Non ancora per lasciare il tuo sito com'è.
+video publishing.webm | Cliccare Pubblica sul sito, poi Pubblica ora, e la riga Pubblicato che compare.
+
+Pressless dice Pubblicato quando ha finito. Il tuo sito mostra la modifica
+entro pochi minuti. Vedi il tuo sito apre il tuo sito in una nuova scheda.
+
+== changing-published | Modificare una voce che è già sul tuo sito
+1. Clicca Diario nella barra, poi la voce sotto Sul tuo sito.
+2. Modificala. Le tue modifiche restano su questo computer, e il tuo sito mostra ancora la voce com'era.
+3. Clicca Pubblica sul sito per pubblicare le modifiche.
+4. Per rinunciare invece alle modifiche, clicca Metti nel cestino questa prova.
+
+== undoing | Annullare l'ultima pubblicazione
+Annulla rimette il tuo sito com'era prima della tua ultima pubblicazione. Quello
+che hai scritto resta su questo computer come bozza.
+
+1. Clicca Il tuo sito nella barra.
+2. Clicca Annulla l'ultima pubblicazione.
+
+Pressless non può annullare la tua primissima pubblicazione.
+
+== throwing-away | Buttare via una voce
+1. Apri la voce.
+2. Clicca Butta via questa bozza, sotto la voce. Per una voce sul tuo sito, il pulsante dice Butta via questa voce.
+3. Clicca OK quando Pressless lo chiede.
+
+La voce va nel cestino nella tua cartella Pressless-data.
+
+== using-a-template | Iniziare una voce da un modello
+Un modello è un inizio già pronto: una poesia, un testo con strofe, una voce
+attorno a una foto, o una semplice voce di diario.
+
+1. Clicca Diario nella barra.
+2. Scrivi il nome della voce nella casella Titolo.
+3. Scegli un modello nell'elenco Parti da.
+4. Clicca Nuova voce.
+
+== making-a-template | Creare o modificare un tuo modello
+1. Clicca Diario nella barra.
+2. Sotto I tuoi modelli, scrivi un nome nella casella Nome e clicca Nuovo modello. Per modificarne uno, clicca il suo nome.
+3. Scrivi il titolo e le parole con cui deve iniziare ogni voce partita da esso.
+4. Clicca Salva.
+
+Metti nel cestino questo modello lo rimuove. Un modello non viene mai messo sul tuo sito.
+
+== journal | Accendere o spegnere il diario
+Il diario è la parte datata di un sito, come un blog. Con il diario spento, il tuo
+sito è fatto solo di pagine.
+
+1. Clicca Diario nella barra.
+2. Clicca Spegni il diario, oppure Accendi il diario.
+
+Spegnerlo toglie dal tuo sito le voci pubblicate alla tua prossima
+pubblicazione. Riaccenderlo le riporta.
+
+== changing-a-page | Modificare una pagina, come Home o Chi sono
+1. Clicca Pagine nella barra, poi la pagina.
+2. Clicca un titolo, un paragrafo o una sezione qualsiasi della pagina.
+picture page-editor.png | La pagina Home aperta per la modifica, con la pagina da un lato e l'elenco Aggiungi dall'altro.
+3. Scrivi sulla pagina per cambiare le parole. Le caselle accanto alla pagina cambiano tutto il resto di quella sezione.
+4. Clicca Pubblica sul sito per pubblicare la pagina.
+
+== adding-a-page | Aggiungere una nuova pagina
+1. Clicca Pagine nella barra.
+2. Scrivi il nome della pagina nella casella Nome della pagina.
+3. Clicca Nuova pagina.
+picture new-page.png | La scheda Le tue pagine nella schermata Pagine, con la casella Nome della pagina e il pulsante Nuova pagina.
+
+Pressless apre la nuova pagina e aggiunge un link a essa nel tuo menu.
+
+Un sito senza pagina Home ha un pulsante Aggiungi una pagina Home sopra la casella
+Nome della pagina. Cliccalo, cambia le parole e clicca Pubblica sul sito.
+
+== renaming-a-page | Rinominare o rimuovere una pagina
+1. Apri la pagina.
+2. Clicca Rinomina questa pagina e scrivi il suo nuovo nome. Il vecchio indirizzo porta ancora alla pagina.
+3. Oppure clicca Rimuovi questa pagina. Va nel cestino nella tua cartella Pressless-data, e lascia il tuo sito e il tuo menu.
+
+La pagina Home non si può rinominare né rimuovere.
+
+== adding-a-section | Aggiungere una sezione a una pagina: un titolo, un'immagine, un pulsante, un video, musica o un download
+1. Apri la pagina.
+2. Clicca la sezione che la nuova deve seguire. Se non clicchi nulla, va alla fine della pagina.
+3. Scegli cosa aggiungere nell'elenco Aggiungi.
+picture add-section.png | L'elenco Aggiungi con ogni tipo di sezione visibile, da Paragrafo e Titolo fino a Il tuo CSS.
+4. Clicca Aggiungi.
+5. Compila le caselle che compaiono, come Parole che la descrivono per un'immagine.
+
+Una sezione video, musica o download ha un pulsante Carica un file per un
+file sul tuo computer. L'elenco ha anche colonne, una riga di immagini,
+una presentazione di immagini, domande che si aprono, un'immagine che si ingrandisce,
+un link per tornare su e un conto alla rovescia.
+
+== moving-a-section | Spostare o rimuovere una sezione di una pagina
+1. Apri la pagina e clicca la sezione.
+2. Clicca Sposta su o Sposta giù.
+3. Per metterla in una colonna, scegli la colonna nell'elenco Sposta in e clicca Sposta.
+4. Clicca Rimuovi per toglierla.
+
+== changing-the-menu | Cambiare il menu
+Il menu è la riga di link su ogni pagina del tuo sito. Pressless lo chiama
+Navigazione.
+
+1. Clicca Pagine nella barra, poi Navigazione sotto Parti di ogni pagina.
+picture menu.png | I link del menu, ognuno con una casella Parole, una casella Porta a e i pulsanti Sposta su, Sposta giù e Rimuovi.
+2. Cambia le parole di un link nella sua casella Parole.
+3. Clicca Sposta su o Sposta giù per cambiare l'ordine, oppure Rimuovi per togliere un link.
+4. Clicca Aggiungi un link per averne uno nuovo.
+5. Clicca Pubblica sul sito per pubblicare il menu.
+
+Non c'è Navigazione sotto Parti di ogni pagina? Clicca lì Aggiungi un menu. Collega
+le pagine già presenti sul tuo sito.
+
+== header-and-footer | Cambiare l'intestazione o il piè di pagina
+L'intestazione è la parte alta di ogni pagina del tuo sito, e il piè di pagina è la
+parte bassa.
+
+1. Clicca Pagine nella barra, poi Intestazione o Piè di pagina sotto Parti di ogni pagina.
+2. Cambialo come cambieresti una pagina.
+3. Accanto a Mostrala in, clicca il nome di una pagina per vedere la modifica su quella pagina.
+4. Clicca Pubblica sul sito per pubblicarlo.
+
+== page-code | Vedere o cambiare il codice di una pagina
+Per chi conosce l'HTML.
+
+1. Apri la pagina, l'intestazione, il piè di pagina o la Navigazione.
+2. Clicca Mostrami il codice.
+3. Clicca Vista editor per tornare indietro.
+
+== site-look | Cambiare l'aspetto del tuo sito: layout, colori e caratteri
+1. Clicca Aspetto nella barra.
+2. Scegli un layout, uno stile di colore, i colori, i caratteri, la dimensione del testo, la larghezza della pagina o gli effetti. L'anteprima accanto a ogni scelta la mostra subito.
+picture look.png | La schermata Aspetto, con i layout e gli stili di colore da scegliere e un'anteprima del sito accanto.
+3. Clicca Salva.
+video changing-the-look.webm | Scegliere un altro carattere dei titoli nella schermata Aspetto, l'anteprima che cambia di conseguenza, e cliccare Salva.
+
+Il tuo sito mantiene il suo aspetto attuale finché non clicchi Pubblica sul sito nella
+schermata Aspetto. Pubblicare una pagina o una voce non lo invia. Metti nel cestino
+questo aspetto butta via un aspetto salvato. Ogni colore ha una scelta chiara e una
+scura: un visitatore il cui computer è impostato su scuro vede quella scura.
+
+Ogni layout e ogni stile di colore dice a che tipo di sito si addice. Qualsiasi
+layout può indossare qualsiasi stile di colore. Scegliere uno stile di colore riempie le
+caselle dei colori, e puoi comunque cambiare qualsiasi colore dopo.
+
+Scegliere un altro layout mantiene i tuoi colori. Clicca Usa i colori di questo layout
+per cambiarli con quelli del layout, poi Salva per conservarli.
+
+== files | Vedere o rimuovere i file che hai caricato
+I file sono le canzoni, i video, i PDF, i file ZIP e i file di testo che hai
+caricato per le tue pagine.
+
+1. Clicca File nella barra.
+2. L'elenco mostra ogni file, la sua dimensione e le pagine che lo usano.
+3. Clicca Rimuovi accanto a un file per spostarlo nel cestino.
+
+Un file si carica da una sezione video, musica o download di una pagina.
+
+== site-name | Cambiare il nome, la descrizione, l'icona o l'immagine di condivisione del tuo sito
+1. Clicca Impostazioni nella barra, poi Il nome e le immagini del tuo sito.
+picture settings.png | La sezione delle Impostazioni per il nome e le immagini del tuo sito, con le caselle per il nome e la descrizione.
+2. Scrivi nella casella del nome del tuo sito o della sua breve descrizione.
+3. Per l'icona o l'immagine di condivisione, clicca Scegli un'immagine.
+4. Clicca il ? accanto a una casella per leggere a cosa serve.
+5. Clicca Controlla di nuovo il repository e salva.
+
+== own-domain | Usare il tuo nome di dominio
+Se hai comprato un indirizzo web, come example.com, il tuo sito può comparire
+lì. Prima pubblica il tuo sito una volta.
+
+1. Clicca Impostazioni, poi L'indirizzo del tuo sito, poi Usa il tuo nome di dominio.
+2. Scrivi il nome che hai comprato e clicca Avanti.
+picture own-domain.png | Il primo passo di Il tuo nome di dominio, con una casella per il nome e un pulsante Avanti.
+3. Segui ogni schermata. Pressless mostra cosa inserire dove hai comprato il nome.
+
+Puoi chiudere Pressless tra un passo e l'altro. Usa il tuo nome di dominio riapre
+il passo a cui eri arrivato.
+
+== visitor-numbers | Accendere i numeri dei visitatori
+Pressless può mostrare quante persone leggono il tuo sito, leggendo i
+numeri da Google Analytics. È facoltativo.
+
+1. Clicca Impostazioni, poi Visitatori e Google, poi la riga su vedere quante persone leggono il tuo sito.
+2. Clicca Accedi con Google e accedi nella pagina di Google.
+3. Scegli il sito per cui Pressless deve mostrare i numeri e clicca Usa questo sito.
+
+Spegni i numeri dei visitatori, nella stessa schermata, li ferma.
+
+== who-is-reading | Vedere chi legge il tuo sito
+1. Clicca Visitatori nella barra.
+picture who-is-reading.png | La schermata Chi ti legge, con un conteggio di persone, un grafico delle persone ogni giorno e una tabella dei paesi.
+2. Clicca Ultimi 7 giorni, Ultime 4 settimane o Ultimi 12 mesi.
+
+La schermata mostra quante persone leggono il tuo sito, dove si trovano, come
+ti hanno trovato e cosa leggono.
+
+== like-buttons | Aggiungere i pulsanti Mi piace e Non mi piace sotto le tue voci
+I conteggi vivono nel tuo database Firebase gratuito, di Google.
+
+1. Clicca Impostazioni, poi Diario, poi Pulsanti Mi piace e Non mi piace sotto le tue voci, se li vuoi.
+2. Segui i passi sulla schermata per creare il database.
+3. Incolla il testo firebaseConfig nella casella e clicca Salva e controlla.
+
+== youtube | Mostrare le cifre del tuo canale YouTube
+1. Clicca Impostazioni, poi Visitatori e Google, poi Le cifre pubbliche del tuo canale YouTube, se le vuoi.
+2. Segui i passi sulla schermata per creare una chiave.
+3. Scrivi l'indirizzo del tuo canale, incolla la chiave e clicca Salva e controlla.
+
+== publishing-key | Accedere di nuovo a GitHub, o cambiare la chiave di pubblicazione
+1. Clicca Impostazioni nella barra, poi GitHub.
+2. Clicca Accedi di nuovo a GitHub e segui la schermata. Oppure incolla una nuova chiave nella casella La tua chiave di pubblicazione.
+3. Clicca Controlla di nuovo il repository e salva.
+
+Lascia vuota la casella della chiave per tenere la chiave che Pressless ha già.
+
+== more-sites | Occuparsi di più di un sito
+1. Clicca Siti nella barra.
+picture sites.png | La schermata Siti, con un sito segnato come aperto ora e il pulsante Inizia un nuovo sito.
+2. Clicca Inizia un nuovo sito per crearne un altro. Pressless si riapre e ti guida nella configurazione di quel sito.
+3. Clicca Apri accanto a un sito per lavorare su quello.
+4. Clicca Rimuovi accanto a un sito per toglierlo da questo computer. Pressless prima lo salva come un unico file, e il suo sito resta sul web.
+
+Aprire un altro sito riavvia Pressless in una nuova scheda, quindi prima finisci quello che
+stai scrivendo.
+
+== saving-a-site | Salvare un sito intero in un file, e riaprirlo
+Il file contiene i testi, le foto e le impostazioni del sito. Non
+contiene mai la chiave di pubblicazione.
+
+1. Clicca Siti nella barra.
+2. Clicca Salva questo sito in un file. Il tuo browser salva il file.
+3. Per riavere un sito, clicca Apri un file del sito e scegli il file.
+4. Apri Impostazioni, poi GitHub, per quel sito e inserisci la chiave di pubblicazione una volta.
+
+== moving-computer | Spostare Pressless su un nuovo computer
+1. Clicca Siti nella barra.
+2. Clicca Sposta Pressless su un nuovo computer.
+picture move-computer.png | Il riquadro intitolato Sposta Pressless su un nuovo computer, al suo primo passo, Salva ogni sito in un file.
+3. Segui i suoi passi con Avanti: salva ogni sito in un file, porta i file sul nuovo computer e apri lì ogni file.
+
+== backups | Backup, e scegliere dove vengono conservati
+Ogni giorno Pressless salva da solo ogni sito in un file, e tiene i più
+recenti. Vanno nella cartella Pressless-backups accanto al
+programma.
+
+1. Clicca Siti nella barra.
+2. Sotto Backup giornalieri, incolla l'indirizzo completo di un'altra cartella, come una su una chiavetta USB o in una cartella cloud.
+3. Clicca Usa questa cartella.
+
+Un backup si apre con Apri un file del sito, come qualsiasi sito salvato.
+
+== bringing-in-wordpress | Portare dentro un sito WordPress
+Un sito che non contiene ancora nulla offre questa possibilità, alla fine della configurazione.
+
+1. Clicca Portalo in Pressless.
+2. In WordPress, scegli Strumenti, poi Esporta, poi Tutti i contenuti, e clicca Scarica file di esportazione.
+3. In Pressless, clicca Scegli il file di esportazione e scegli quel file.
+4. Segui ogni schermata con Avanti. Pressless copia le tue foto e i tuoi file dal tuo vecchio sito, ed elenca quelli che non ha potuto copiare.
+5. Scegli un aspetto, perché un tema WordPress non viene portato.
+
+Gli articoli, le pagine, il menu, i commenti, le foto e i file vengono portati.
+Nulla è sul web finché non pubblichi.
+
+== bringing-in-a-folder | Portare dentro un sito che è una cartella di pagine web
+Un sito che non contiene ancora nulla offre questa possibilità, alla fine della configurazione.
+
+1. Clicca Portala dentro invece.
+2. Clicca Scegli la cartella e scegli la cartella del tuo sito. Se è in un file ZIP, clicca Scegli un file ZIP.
+3. Clicca Avanti. Pressless mostra cosa verrà portato e cosa no.
+
+Il sito mantiene il suo aspetto e i suoi indirizzi.
+
+== theme | Cambiare l'aspetto di Pressless stesso: chiaro, scuro o ad alto contrasto
+1. Clicca Altro nella barra.
+picture more.png | Altro aperto, con Suggerisci o segnala un problema, Rapporti d'uso, Informazioni e gli elenchi Tema e Dimensione del testo.
+2. Scegli un tema nell'elenco Tema. Segui il mio computer usa chiaro o scuro come è impostato il tuo computer.
+
+Questo cambia Pressless solo sul tuo schermo, mai il tuo sito.
+
+== text-size | Ingrandire il testo di Pressless
+1. Clicca Altro nella barra.
+2. Scegli Grande, Più grande o Massima nell'elenco Dimensione del testo.
+
+== updating | Aggiornare Pressless
+Quando esce una nuova versione, la schermata Il tuo sito lo dice.
+Clicca Cosa c'è di nuovo dalla versione, sotto i pulsanti, per leggere cosa è cambiato.
+
+1. Clicca Aggiorna ora. Pressless la installa e si riapre da solo.
+2. Oppure clicca Più tardi, o Salta questa versione.
+
+I tuoi siti restano dove sono. Per far smettere Pressless di cercare nuove
+versioni, clicca Impostazioni, poi Questo computer, poi Smetti di cercare.
+
+== jpeg-xl | Usare le foto JPEG XL
+JPEG XL è un tipo di file di foto. Pressless ha bisogno di un download
+prima di poterle usare.
+
+1. Clicca Impostazioni nella barra, poi Questo computer.
+2. Clicca Aggiungi il supporto JPEG XL.
+
+== shortcuts | Mettere Pressless nel menu o sul desktop
+1. Clicca Impostazioni nella barra, poi Questo computer.
+2. Spunta la casella per il menu, per il desktop, o per entrambi. Togli la spunta a una per toglierla.
+3. Clicca Salva.
+
+Funziona quando Pressless viene eseguito dal file che hai scaricato.
+
+== ai-helper | Lasciare che un'app di IA aiuti
+Un'app di IA sul tuo computer, come Claude, può scrivere e modificare il tuo
+sito tramite Pressless. È spenta finché non la accendi.
+
+1. Clicca Il tuo sito nella barra, poi Assistente IA, vicino alla cima.
+2. Clicca Accendi.
+picture ai-helper.png | La parte alta della schermata Assistente IA, con la scritta Spento: nessuna app di IA può collegarsi, e il pulsante Accendi.
+3. Per Claude Desktop, clicca Collega Claude Desktop, poi chiudi del tutto Claude Desktop e riavvialo. Per un'altra app, segui i passi sulla schermata.
+
+Nulla viene pubblicato, annullato o messo nel cestino finché non clicchi Sì, fallo in
+Pressless. L'app non può raggiungere le tue chiavi, le tue impostazioni né il codice di
+nessuna pagina. Pressless deve essere aperto mentre l'app lavora.
+
+== usage-reports | Accendere o spegnere i rapporti d'uso
+I rapporti d'uso sono anonimi: quali schermate si usano, dove si ferma la configurazione
+e cosa va storto. Non contengono mai i tuoi testi né l'indirizzo del tuo sito.
+
+1. Clicca Altro nella barra, poi Rapporti d'uso.
+2. Clicca Accendi i rapporti d'uso, oppure spegnili lì.
+
+La stessa schermata elenca ogni rapporto inviato.
+
+== reporting-a-problem | Suggerire qualcosa o segnalare un problema
+1. Clicca Altro nella barra, poi Suggerisci o segnala un problema.
+2. Clicca Apri la segnalazione su GitHub.
+3. Rispondi alle domande nella pagina di GitHub e inviala.
+
+Una segnalazione è pubblica. Non scrivere l'indirizzo del tuo sito, i tuoi testi né la tua
+chiave di pubblicazione.
+
+== restarting | Riavviare Pressless
+1. Clicca Impostazioni nella barra, poi Questo computer.
+2. Clicca Riavvia Pressless, poi Riavvia.
+
+Le schede di Pressless aperte proseguono quando è tornato, e la scheda da cui
+hai riavviato va alla schermata Il tuo sito. Quello che hai scritto e non hai salvato
+va perso. Una nuova scheda si apre solo dove non ne è tornata nessuna.
+
+== tray-icon | Usare l'icona di Pressless vicino all'orologio
+Finché Pressless è in esecuzione, la sua icona sta vicino all'orologio: nell'area
+di notifica su Windows, e nella barra di sistema su Linux. Funziona anche dopo che
+hai chiuso ogni scheda di Pressless.
+
+1. Clicca l'icona di Pressless per aprire Pressless nel tuo browser.
+2. Cliccala con il tasto destro per Apri Pressless, Riavvia e Ferma Pressless.
+
+Ferma Pressless lo ferma come fa chiudere la sua finestra. Alcuni desktop Linux
+non mostrano icone vicino all'orologio.
+
+== version | Scoprire quale versione hai
+1. Clicca Altro nella barra, poi Informazioni.
