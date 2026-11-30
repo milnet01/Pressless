@@ -1,0 +1,426 @@
+Ta instrukcja pokazuje, jak zrobić wszystko, co potrafi Pressless. Wpisz coś w polu wyszukiwania, aby pokazać tylko zadania zawierające te słowa.
+
+== finding-help | Gdzie szukać pomocy
+Pomoc jest na pasku u góry każdego ekranu Pressless.
+
+1. Kliknij Pomoc na pasku u góry ekranu.
+picture help-link.png | Pasek u góry ekranu Pressless, z Pomocą za Plikami.
+2. Wpisz w polu wyszukiwania, co chcesz zrobić.
+3. Przeczytaj kroki pod pasującym zadaniem.
+video searching.webm | Wpisywanie słowa w polu wyszukiwania i znikanie zadań, które go nie zawierają.
+
+== setting-up | Pierwsza konfiguracja Pressless
+Przy pierwszym uruchomieniu Pressless przeprowadza Cię przez konfigurację, ekran po ekranie. Potrzebujesz adresu e-mail. Twoja witryna jest na GitHubie, który udostępnia ją za darmo.
+
+1. Przeczytaj każdy ekran i zrób to, co mówi. Niektóre kroki odbywają się na stronach GitHuba, a ekran mówi, co tam kliknąć.
+picture setup-welcome.png | Pierwszy ekran konfiguracji, z nagłówkiem Skonfiguruj Pressless i przyciskiem Dalej.
+2. Kliknij Dalej, aby przejść dalej, albo Wstecz, aby wrócić do poprzedniego ekranu.
+3. Kliknij Co się dzieje na ekranie, aby przeczytać, co robi ten krok.
+4. Na ostatnim ekranie kliknij Przejdź do swojej witryny.
+
+Jeśli zamkniesz Pressless w połowie, zacznie od miejsca, w którym przerwano.
+
+== your-writing | Jak się tu odnaleźć
+Twoja witryna to pierwszy ekran. Ma kafelek dla każdej części Twojej witryny, a pasek u góry też wymienia każdą część.
+
+1. Kliknij Twoja witryna na pasku.
+picture your-writing.png | Ekran Twoja witryna, z kafelkiem dla każdej części witryny.
+2. Kliknij link na kafelku, na przykład Otwórz swoje strony, aby otworzyć tę część.
+3. Albo kliknij część na pasku: Strony, Dziennik, Wygląd, Pliki lub Odwiedzający.
+
+Strony to strony takie jak Strona główna i O mnie. Dziennik zawiera Twoje wpisy: Szkice są tylko na tym komputerze, a W Twojej witrynie wymienia opublikowane wpisy. Menu, nagłówek i stopka to części każdej strony.
+
+== finishing-setup | Dokończenie konfiguracji
+Po konfiguracji ekran Twoja witryna pokazuje pod kafelkami listę z nagłówkiem Dokończ konfigurację. Ptaszek oznacza każdą rzecz, która jest już zrobiona.
+
+1. Kliknij wiersz bez ptaszka. Pressless otworzy ekran, na którym się to robi.
+picture finish-setting-up.png | Lista Dokończ konfigurację, z dwoma wierszami zaznaczonymi i trzema jeszcze do zrobienia.
+2. Zrób to tam, a potem kliknij Twoja witryna, aby znów zobaczyć listę.
+
+== writing-an-entry | Pisanie nowego wpisu
+Wpis to datowany tekst, jak wpis na blogu. Twój dziennik wymienia Twoje wpisy, od najnowszego.
+
+1. Kliknij Dziennik na pasku.
+2. Wpisz nazwę wpisu w polu Tytuł.
+3. Kliknij Nowy wpis.
+picture new-entry.png | Pole Tytuł ze słowami Odpływ, a obok lista Zacznij od i przycisk Nowy wpis.
+4. Kliknij pod tytułem na stronie i wpisz swój tekst. Strona pokazuje wpis tak, jak pokaże go Twoja witryna.
+video writing-an-entry.webm | Nadawanie nazwy nowemu wpisowi, kliknięcie Nowy wpis, a potem wpisywanie tekstu na stronie.
+
+Pressless zapisuje na bieżąco i pokazuje u góry Zapisano. Wpis jest szkicem, tylko na tym komputerze, dopóki go nie opublikujesz.
+
+== styling-words | Pogrubianie, kursywa, kolor słów i dodawanie linku
+1. Otwórz wpis i kliknij akapit.
+2. Zaznacz słowa do zmiany.
+3. Kliknij Pogrubienie lub Kursywa.
+picture style-buttons.png | Przyciski Pogrubienie, Kursywa i Link, a pod nimi przyciski kolorów.
+4. Aby dodać link, kliknij Link i wpisz adres, który mają otwierać te słowa.
+5. Aby nadać kolor, kliknij Kolor wyróżnienia witryny lub Spokojniejszy kolor tekstu witryny. Aby wybrać inny kolor, wybierz go obok Dowolny kolor, a potem kliknij Użyj tego koloru.
+
+== adding-a-paragraph | Dodawanie akapitu lub cytatu do wpisu
+1. Otwórz wpis.
+2. Kliknij część, po której ma się pojawić nowa. Jeśli nic nie jest kliknięte, trafi na koniec.
+3. Obok Dodaj wybierz Akapit lub Cytat.
+4. Kliknij Dodaj, a potem wpisz tekst na stronie.
+
+== adding-a-photograph | Dodawanie zdjęcia lub obrazu do wpisu
+1. Otwórz wpis.
+2. Kliknij część, po której ma się pojawić zdjęcie.
+3. Obok Dodaj wybierz Zdjęcie, a potem kliknij Dodaj.
+4. Kliknij Dodaj zdjęcie i wybierz plik obrazu na swoim komputerze.
+picture photograph-part.png | Wpis ze zdjęciem portu, a obok lista Zdjęcie i pole Podpis.
+5. Wpisz podpis w polu Podpis, jeśli chcesz.
+
+Zdjęcie dodane wcześniej jest na liście Zdjęcie, więc możesz użyć go ponownie bez wybierania pliku.
+
+== moving-parts | Przesuwanie lub usuwanie części wpisu
+1. Otwórz wpis i kliknij akapit, zdjęcie lub cytat.
+2. Kliknij Przesuń w górę lub Przesuń w dół, aby go przesunąć.
+3. Kliknij Usuń, aby go usunąć.
+
+== writing-in-marks | Pisanie ze znacznikami zamiast przycisków
+Znaczniki to kilka znaków wpisanych między słowami. Dwie gwiazdki po obu stronach słowa pogrubiają je.
+
+1. Otwórz wpis i kliknij Pokaż znaczniki.
+picture marks.png | Pole z tekstem wpisu, a pod nim otwarta ściągawka.
+2. Wpisz tekst w polu, ze znacznikami tam, gdzie ich chcesz.
+3. Kliknij Ściągawka: jak nadać styl słowom, pod polem, aby zobaczyć wszystkie znaczniki.
+4. Kliknij Widok edytora, aby wrócić do pisania na stronie.
+
+Link Strona do wydruku w ściągawce otwiera ją jako osobną stronę.
+
+== categories-and-tags | Nadawanie wpisowi kategorii i tagów
+1. Otwórz wpis.
+2. Wpisz kategorie w polu Kategorie albo tagi w polu Tagi.
+
+== entry-address | Zmiana adresu wpisu
+Adres to ostatnia część adresu internetowego wpisu. Pressless tworzy go z tytułu.
+
+1. Otwórz wpis.
+2. Wpisz nowy adres w polu Adres.
+3. Kliknij Zmień adres.
+
+== publishing | Publikowanie: umieszczanie tekstów w witrynie
+Nic nie trafia do Twojej witryny, dopóki tego nie opublikujesz. Każdy wpis i każda strona są publikowane z własnego edytora. Twoja witryna mówi, ile zmian nie ma jeszcze w witrynie, i prowadzi do miejsc, gdzie są. Opublikuj na ekranie Twoja witryna publikuje witrynę w obecnym stanie, na przykład po zmianie wyglądu.
+
+1. Otwórz wpis lub stronę.
+2. Kliknij Wyślij do witryny.
+3. Pressless pokaże okno z nagłówkiem Zanim Twoja witryna się zmieni, z listą stron, które się zmienią.
+picture publish-plan.png | Okno z nagłówkiem Zanim Twoja witryna się zmieni, z przyciskami Opublikuj teraz i Jeszcze nie.
+4. Kliknij Opublikuj teraz. Kliknij Jeszcze nie, aby zostawić witrynę bez zmian.
+video publishing.webm | Kliknięcie Wyślij do witryny, potem Opublikuj teraz i pojawienie się napisu Opublikowano.
+
+Pressless pokaże Opublikowano, gdy skończy. Twoja witryna pokaże zmianę w ciągu kilku minut. Zobacz swoją witrynę otwiera witrynę w nowej karcie.
+
+== changing-published | Zmiana wpisu, który już jest w witrynie
+1. Kliknij Dziennik na pasku, a potem wpis w części W Twojej witrynie.
+2. Zmień go. Twoje zmiany zostają na tym komputerze, a witryna nadal pokazuje wpis w poprzedniej postaci.
+3. Kliknij Wyślij do witryny, aby opublikować zmiany.
+4. Aby zamiast tego zrezygnować ze zmian, kliknij Wyrzuć tę odbitkę.
+
+== undoing | Cofanie ostatniej publikacji
+Cofnij przywraca witrynę do stanu sprzed ostatniej publikacji. To, co napisano, zostaje na tym komputerze jako szkic.
+
+1. Kliknij Twoja witryna na pasku.
+2. Kliknij Cofnij ostatnie wysłanie.
+
+Pressless nie może cofnąć Twojej pierwszej publikacji.
+
+== throwing-away | Wyrzucanie wpisu
+1. Otwórz wpis.
+2. Kliknij Wyrzuć ten szkic pod wpisem. Przy wpisie, który jest w witrynie, przycisk nazywa się Wyrzuć ten wpis.
+3. Kliknij OK, gdy Pressless zapyta.
+
+Wpis trafi do kosza w folderze Pressless-data.
+
+== using-a-template | Zaczynanie wpisu od szablonu
+Szablon to gotowy początek: wiersz, tekst piosenki ze zwrotkami, wpis wokół jednego zdjęcia albo zwykły wpis w dzienniku.
+
+1. Kliknij Dziennik na pasku.
+2. Wpisz nazwę wpisu w polu Tytuł.
+3. Wybierz szablon na liście Zacznij od.
+4. Kliknij Nowy wpis.
+
+== making-a-template | Tworzenie lub zmiana własnego szablonu
+1. Kliknij Dziennik na pasku.
+2. W części Twoje szablony wpisz nazwę w polu Nazwa i kliknij Nowy szablon. Aby zmienić szablon, kliknij jego nazwę.
+3. Wpisz tytuł i tekst, od którego ma się zaczynać każdy wpis utworzony z tego szablonu.
+4. Kliknij Zapisz.
+
+Wyrzuć ten szablon usuwa go. Szablon nigdy nie trafia do witryny.
+
+== journal | Włączanie i wyłączanie dziennika
+Dziennik to datowana część witryny, jak blog. Gdy jest wyłączony, Twoja witryna składa się tylko ze stron.
+
+1. Kliknij Dziennik na pasku.
+2. Kliknij Wyłącz dziennik albo Włącz dziennik.
+
+Wyłączenie go usuwa Twoje opublikowane wpisy z witryny przy następnej publikacji. Ponowne włączenie je przywraca.
+
+== changing-a-page | Zmiana strony, na przykład Strony głównej lub O mnie
+1. Kliknij Strony na pasku, a potem stronę.
+2. Kliknij nagłówek, akapit lub dowolną sekcję na stronie.
+picture page-editor.png | Strona główna otwarta do zmiany, ze stroną z jednej strony i listą Dodaj z drugiej.
+3. Pisz na stronie, aby zmienić tekst. Pola obok strony zmieniają wszystko inne w tej sekcji.
+4. Kliknij Wyślij do witryny, aby opublikować stronę.
+
+== adding-a-page | Dodawanie nowej strony
+1. Kliknij Strony na pasku.
+2. Wpisz nazwę strony w polu Nazwa strony.
+3. Kliknij Nowa strona.
+picture new-page.png | Karta Twoje strony na ekranie Strony, z polem Nazwa strony i przyciskiem Nowa strona.
+
+Pressless otworzy nową stronę i doda do niej link w Twoim menu.
+
+Witryna bez strony głównej ma nad polem Nazwa strony przycisk Dodaj stronę główną. Kliknij go, zmień tekst i kliknij Wyślij do witryny.
+
+== renaming-a-page | Zmiana nazwy lub usuwanie strony
+1. Otwórz stronę.
+2. Kliknij Zmień nazwę tej strony i wpisz nową nazwę. Stary adres nadal prowadzi do tej strony.
+3. Albo kliknij Usuń tę stronę. Trafi do kosza w folderze Pressless-data i zniknie z Twojej witryny i menu.
+
+Strony głównej nie można usunąć ani zmienić jej nazwy.
+
+== adding-a-section | Dodawanie sekcji do strony: nagłówka, obrazu, przycisku, filmu, muzyki lub pliku do pobrania
+1. Otwórz stronę.
+2. Kliknij sekcję, po której ma się pojawić nowa. Jeśli nic nie jest kliknięte, trafi na koniec strony.
+3. Wybierz na liście Dodaj, co chcesz dodać.
+picture add-section.png | Lista Dodaj z widocznym każdym rodzajem sekcji, od Akapitu i Nagłówka aż po Twój własny CSS.
+4. Kliknij Dodaj.
+5. Wypełnij pola, które się dla niej pojawią, na przykład Słowa, które go opisują przy obrazie.
+
+Sekcja filmu, muzyki lub pliku do pobrania ma przycisk Prześlij plik dla pliku z Twojego komputera. Na liście są też kolumny, rząd obrazów, pokaz obrazów, rozwijane pytania, powiększany obraz, link Na górę i odliczanie.
+
+== moving-a-section | Przesuwanie lub usuwanie sekcji strony
+1. Otwórz stronę i kliknij sekcję.
+2. Kliknij Przesuń w górę lub Przesuń w dół.
+3. Aby umieścić ją w kolumnie, wybierz kolumnę na liście Przenieś do i kliknij Przenieś.
+4. Kliknij Usuń, aby ją usunąć.
+
+== changing-the-menu | Zmiana menu
+Menu to rząd linków na każdej stronie Twojej witryny. Pressless nazywa je Nawigacją.
+
+1. Kliknij Strony na pasku, a potem Nawigacja w części Części każdej strony.
+picture menu.png | Linki menu, każdy z polem Tekst, polem Prowadzi do oraz przyciskami Przesuń w górę, Przesuń w dół i Usuń.
+2. Zmień tekst linku w jego polu Tekst.
+3. Kliknij Przesuń w górę lub Przesuń w dół, aby zmienić kolejność, albo Usuń, aby usunąć link.
+4. Kliknij Dodaj link, aby dodać nowy.
+5. Kliknij Wyślij do witryny, aby opublikować menu.
+
+Nie ma Nawigacji w części Części każdej strony? Kliknij tam Dodaj menu. Menu będzie prowadzić do stron, które już są w Twojej witrynie.
+
+== header-and-footer | Zmiana nagłówka lub stopki
+Nagłówek to górna część każdej strony Twojej witryny, a stopka to dolna.
+
+1. Kliknij Strony na pasku, a potem Nagłówek lub Stopka w części Części każdej strony.
+2. Zmień go tak jak stronę.
+3. Obok Pokaż go na kliknij nazwę strony, aby zobaczyć zmianę na tej stronie.
+4. Kliknij Wyślij do witryny, aby go opublikować.
+
+== page-code | Podgląd lub zmiana kodu strony
+Dla znających HTML.
+
+1. Otwórz stronę, nagłówek, stopkę lub Nawigację.
+2. Kliknij Pokaż kod.
+3. Kliknij Widok edytora, aby wrócić.
+
+== site-look | Zmiana wyglądu witryny: układ, kolory i czcionki
+1. Kliknij Wygląd na pasku.
+2. Wybierz układ, styl kolorów, kolory, czcionki, rozmiar tekstu, szerokość strony lub efekty. Podgląd obok każdego wyboru od razu go pokazuje.
+picture look.png | Ekran Wygląd, z układami i stylami kolorów do wyboru, a obok podgląd witryny.
+3. Kliknij Zapisz.
+video changing-the-look.webm | Wybieranie innej czcionki nagłówków na ekranie Wygląd, podgląd zmieniający się odpowiednio i kliknięcie Zapisz.
+
+Twoja witryna zachowuje obecny wygląd, dopóki nie klikniesz Wyślij do witryny na ekranie Wygląd. Publikacja strony lub wpisu go nie wysyła. Wyrzuć ten wygląd usuwa zapisany wygląd. Każdy kolor ma wersję jasną i ciemną: odwiedzający, którego komputer jest ustawiony na tryb ciemny, widzi ciemną.
+
+Każdy układ i każdy styl kolorów mówi, do jakiej witryny pasuje. Każdy układ może mieć dowolny styl kolorów. Wybranie stylu kolorów wypełnia pola kolorów, a potem nadal możesz zmienić dowolny kolor.
+
+Wybranie innego układu zachowuje Twoje kolory. Kliknij Użyj własnych kolorów tego układu, aby zmienić je na kolory tego układu, a potem Zapisz, aby je zachować.
+
+== files | Przeglądanie i usuwanie przesłanych plików
+Pliki to utwory, filmy, pliki PDF, ZIP i tekstowe, które przesłano dla Twoich stron.
+
+1. Kliknij Pliki na pasku.
+2. Lista pokazuje każdy plik, jego rozmiar i strony, które go używają.
+3. Kliknij Usuń obok pliku, aby przenieść go do kosza.
+
+Plik przesyłasz z sekcji filmu, muzyki lub pliku do pobrania na stronie.
+
+== site-name | Zmiana nazwy, opisu, ikony lub obrazu do udostępniania witryny
+1. Kliknij Ustawienia na pasku, a potem Nazwa i obrazy Twojej witryny.
+picture settings.png | Sekcja Ustawień z nazwą i obrazami Twojej witryny, z polami na nazwę i opis.
+2. Wpisz w polu nazwę witryny lub jej krótki opis.
+3. Aby wybrać ikonę lub obraz do udostępniania, kliknij Wybierz obraz.
+4. Kliknij ? obok pola, aby przeczytać, do czego służy.
+5. Kliknij Sprawdź repozytorium ponownie i zapisz.
+
+== own-domain | Używanie własnej nazwy domeny
+Jeśli masz kupiony adres internetowy, na przykład example.com, Twoja witryna może być pod nim dostępna. Najpierw opublikuj witrynę choć raz.
+
+1. Kliknij Ustawienia, potem Adres Twojej witryny, potem Użyj własnej nazwy domeny.
+2. Wpisz kupioną nazwę i kliknij Dalej.
+picture own-domain.png | Pierwszy krok Twojej własnej nazwy domeny, z polem na nazwę i przyciskiem Dalej.
+3. Przejdź przez każdy ekran. Pressless pokaże, co wpisać tam, gdzie kupiono nazwę.
+
+Między krokami możesz zamknąć Pressless. Użyj własnej nazwy domeny otwiera krok, do którego doszło.
+
+== visitor-numbers | Włączanie liczby odwiedzających
+Pressless może pokazać, ile osób czyta Twoją witrynę, odczytując liczby z Google Analytics. To opcjonalne.
+
+1. Kliknij Ustawienia, potem Odwiedzający i Google, potem zdanie o tym, ile osób czyta Twoją witrynę.
+2. Kliknij Zaloguj się przez Google i zaloguj się na stronie Google.
+3. Wybierz witrynę, dla której Pressless ma pokazywać liczby, i kliknij Użyj tej witryny.
+
+Wyłącz liczby odwiedzających, na tym samym ekranie, wyłącza je.
+
+== who-is-reading | Kto czyta Twoją witrynę
+1. Kliknij Odwiedzający na pasku.
+picture who-is-reading.png | Ekran Kto czyta, z liczbą osób, wykresem osób dziennie i tabelą krajów.
+2. Kliknij Ostatnie 7 dni, Ostatnie 4 tygodnie lub Ostatnie 12 miesięcy.
+
+Ekran pokazuje, ile osób czyta Twoją witrynę, gdzie są, jak Cię znaleźli i co czytali.
+
+== like-buttons | Dodawanie przycisków Lubię i Nie lubię pod wpisami
+Liczby są przechowywane w Twojej własnej, darmowej bazie danych Firebase od Google.
+
+1. Kliknij Ustawienia, potem Dziennik, potem Przyciski Lubię i Nie lubię pod Twoimi wpisami, jeśli ich chcesz.
+2. Wykonaj kroki na ekranie, aby utworzyć bazę danych.
+3. Wklej tekst firebaseConfig do pola i kliknij Zapisz i sprawdź.
+
+== youtube | Pokazywanie statystyk kanału YouTube
+1. Kliknij Ustawienia, potem Odwiedzający i Google, potem Publiczne statystyki Twojego kanału YouTube, jeśli ich chcesz.
+2. Wykonaj kroki na ekranie, aby utworzyć klucz.
+3. Wpisz adres swojego kanału, wklej klucz i kliknij Zapisz i sprawdź.
+
+== publishing-key | Ponowne logowanie do GitHuba lub zmiana klucza publikowania
+1. Kliknij Ustawienia na pasku, a potem GitHub.
+2. Kliknij Zaloguj się ponownie do GitHuba i postępuj zgodnie z ekranem. Albo wklej nowy klucz w polu Twój klucz publikowania.
+3. Kliknij Sprawdź repozytorium ponownie i zapisz.
+
+Zostaw pole klucza puste, aby zachować klucz, który Pressless już ma.
+
+== more-sites | Zajmowanie się więcej niż jedną witryną
+1. Kliknij Witryny na pasku.
+picture sites.png | Ekran Witryny z listą jednej witryny oznaczonej jako otwarta teraz i przyciskiem Utwórz nową witrynę.
+2. Kliknij Utwórz nową witrynę, aby utworzyć kolejną. Pressless otworzy się ponownie i przeprowadzi Cię przez jej konfigurację.
+3. Kliknij Otwórz obok witryny, aby nad nią pracować.
+4. Kliknij Usuń obok witryny, aby usunąć ją z tego komputera. Pressless najpierw zapisze ją jako jeden plik, a jej witryna zostanie w sieci.
+
+Otwarcie innej witryny uruchamia Pressless ponownie w nowej karcie, więc najpierw dokończ to, co piszesz.
+
+== saving-a-site | Zapisywanie całej witryny do jednego pliku i ponowne otwieranie
+Plik zawiera teksty, zdjęcia i ustawienia witryny. Nigdy nie zawiera klucza publikowania.
+
+1. Kliknij Witryny na pasku.
+2. Kliknij Zapisz tę witrynę do pliku. Przeglądarka zapisze plik.
+3. Aby przywrócić witrynę, kliknij Otwórz plik witryny i wybierz plik.
+4. Otwórz Ustawienia, potem GitHub, dla tej witryny i raz wpisz klucz publikowania.
+
+== moving-computer | Przenoszenie Pressless na nowy komputer
+1. Kliknij Witryny na pasku.
+2. Kliknij Przenieś Pressless na nowy komputer.
+picture move-computer.png | Okno z nagłówkiem Przenieś Pressless na nowy komputer, przy pierwszym kroku: Zapisz każdą witrynę do pliku.
+3. Wykonaj jego kroki, klikając Dalej: zapisz każdą witrynę do pliku, przenieś pliki na nowy komputer i otwórz tam każdy plik.
+
+== backups | Kopie zapasowe i wybór miejsca ich przechowywania
+Każdego dnia Pressless sam zapisuje każdą witrynę do pliku i przechowuje najnowsze kopie. Trafiają do folderu Pressless-backups obok programu.
+
+1. Kliknij Witryny na pasku.
+2. W części Codzienne kopie zapasowe wklej pełny adres innego folderu, na przykład na pendrivie lub w chmurze.
+3. Kliknij Użyj tego folderu.
+
+Kopię zapasową otwiera się przez Otwórz plik witryny, jak każdą zapisaną witrynę.
+
+== bringing-in-wordpress | Przenoszenie witryny z WordPressa
+Witryna, która jeszcze nic nie zawiera, oferuje to na końcu konfiguracji.
+
+1. Kliknij Przenieś ją do Pressless.
+2. W WordPressie wybierz Narzędzia, potem Eksport, potem Cała zawartość, i kliknij Pobierz plik eksportu.
+3. W Pressless kliknij Wybierz plik eksportu i wybierz ten plik.
+4. Przejdź przez każdy ekran, klikając Dalej. Pressless skopiuje zdjęcia i pliki z Twojej starej witryny i wymieni te, których nie mógł skopiować.
+5. Wybierz wygląd, bo motyw WordPressa nie zostanie przeniesiony.
+
+Przenoszone są wpisy, strony, menu, komentarze, zdjęcia i pliki. Nic nie trafi do sieci, dopóki nie opublikujesz.
+
+== bringing-in-a-folder | Przenoszenie witryny, która jest folderem stron internetowych
+Witryna, która jeszcze nic nie zawiera, oferuje to na końcu konfiguracji.
+
+1. Kliknij Przenieś go zamiast tego.
+2. Kliknij Wybierz folder i wybierz folder swojej witryny. Jeśli jest w pliku ZIP, kliknij Wybierz plik ZIP.
+3. Kliknij Dalej. Pressless pokaże, co zostanie przeniesione, a co nie.
+
+Witryna zachowa swój wygląd i adresy.
+
+== theme | Zmiana wyglądu samego Pressless: jasny, ciemny lub wysoki kontrast
+1. Kliknij Więcej na pasku.
+picture more.png | Otwarte Więcej, z pozycjami Zaproponuj lub zgłoś problem, Raporty użycia, O programie oraz listami Motyw i Rozmiar tekstu.
+2. Wybierz motyw na liście Motyw. Jak na moim komputerze używa trybu jasnego lub ciemnego, zgodnie z ustawieniem komputera.
+
+To zmienia tylko Pressless na Twoim ekranie, nigdy Twoją witrynę.
+
+== text-size | Powiększanie tekstu w Pressless
+1. Kliknij Więcej na pasku.
+2. Wybierz Duży, Większy lub Największy na liście Rozmiar tekstu.
+
+== updating | Aktualizowanie Pressless
+Gdy wyjdzie nowa wersja, ekran Twoja witryna o tym powie. Kliknij Co nowego od wersji, pod przyciskami, aby przeczytać, co się zmieniło.
+
+1. Kliknij Aktualizuj teraz. Pressless ją zainstaluje i sam się ponownie otworzy.
+2. Albo kliknij Później lub Pomiń tę wersję.
+
+Twoje witryny zostają tam, gdzie są. Aby Pressless przestał szukać nowych wersji, kliknij Ustawienia, potem Ten komputer, potem Przestań szukać.
+
+== jpeg-xl | Używanie zdjęć JPEG XL
+JPEG XL to rodzaj pliku ze zdjęciem. Pressless musi raz coś pobrać, zanim będzie mógł ich używać.
+
+1. Kliknij Ustawienia na pasku, a potem Ten komputer.
+2. Kliknij Dodaj obsługę JPEG XL.
+
+== shortcuts | Umieszczanie Pressless w menu lub na pulpicie
+1. Kliknij Ustawienia na pasku, a potem Ten komputer.
+2. Zaznacz pole menu, pulpitu albo oba. Odznacz jedno, aby je usunąć.
+3. Kliknij Zapisz.
+
+To działa, gdy Pressless jest uruchamiany z pobranego pliku.
+
+== ai-helper | Pomoc aplikacji AI
+Aplikacja AI na Twoim komputerze, na przykład Claude, może pisać i edytować Twoją witrynę przez Pressless. Jest wyłączona, dopóki jej nie włączysz.
+
+1. Kliknij Twoja witryna na pasku, a potem Pomocnik AI, u góry.
+2. Kliknij Włącz.
+picture ai-helper.png | Górna część ekranu Pomocnik AI z napisem Wyłączony: żadna aplikacja AI nie może się połączyć, i przyciskiem Włącz.
+3. Dla Claude Desktop kliknij Połącz Claude Desktop, a potem całkowicie zamknij Claude Desktop i uruchom go ponownie. Dla innej aplikacji wykonaj kroki na ekranie.
+
+Nic nie zostanie opublikowane, cofnięte ani przeniesione do kosza, dopóki nie klikniesz Tak w Pressless. Aplikacja nie ma dostępu do Twoich kluczy, ustawień ani kodu żadnej strony. Pressless musi być otwarty, gdy aplikacja pracuje.
+
+== usage-reports | Włączanie i wyłączanie raportów użycia
+Raporty użycia są anonimowe: które ekrany są używane, gdzie zatrzymuje się konfiguracja i co idzie nie tak. Nigdy nie zawierają Twoich tekstów ani adresu Twojej witryny.
+
+1. Kliknij Więcej na pasku, a potem Raporty użycia.
+2. Kliknij Włącz raporty użycia albo wyłącz je tam.
+
+Ten sam ekran wymienia każdy wysłany raport.
+
+== reporting-a-problem | Proponowanie zmian lub zgłaszanie problemu
+1. Kliknij Więcej na pasku, a potem Zaproponuj lub zgłoś problem.
+2. Kliknij Otwórz zgłoszenie na GitHubie.
+3. Odpowiedz na pytania na stronie GitHuba i wyślij zgłoszenie.
+
+Zgłoszenie jest publiczne. Nie podawaj adresu swojej witryny, swoich tekstów ani klucza publikowania.
+
+== restarting | Ponowne uruchamianie Pressless
+1. Kliknij Ustawienia na pasku, a potem Ten komputer.
+2. Kliknij Uruchom ponownie Pressless, a potem Uruchom ponownie.
+
+Otwarte karty Pressless będą kontynuować, gdy wróci, a karta, z której nastąpiło ponowne uruchomienie, przejdzie do ekranu Twoja witryna. Wszystko, co wpisano i nie zapisano, zostanie utracone. Nowa karta otworzy się tylko wtedy, gdy żadna nie wróciła.
+
+== tray-icon | Ikona Pressless przy zegarze
+Gdy Pressless działa, jego ikona jest przy zegarze: w obszarze powiadomień w systemie Windows i w zasobniku systemowym w systemie Linux. Działa nawet po zamknięciu wszystkich kart Pressless.
+
+1. Kliknij ikonę Pressless, aby otworzyć Pressless w przeglądarce.
+2. Kliknij ją prawym przyciskiem myszy, aby zobaczyć Otwórz Pressless, Uruchom ponownie i Zatrzymaj Pressless.
+
+Zatrzymaj Pressless zatrzymuje go tak samo jak zamknięcie jego okna. Niektóre pulpity Linuksa nie pokazują ikon przy zegarze.
+
+== version | Którą wersję masz
+1. Kliknij Więcej na pasku, a potem O programie.

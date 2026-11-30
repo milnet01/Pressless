@@ -14,6 +14,13 @@ The `[Unreleased]` block stays at the top, always, even when empty.
 
 ### Added
 
+- **Pressless in Russian, Polish and Ukrainian** (PRESS-0498)
+  The screens, the manual and its video captions, in Russian, Polish
+  and Ukrainian, counting things as each language does ("1 файл,
+  2 файла, 5 файлов") and writing dates as it does ("5 марта 2026 г.").
+  Pressless uses them on a computer set to one of these languages, and
+  each can be chosen under More.
+
 - **Pressless in Portuguese, Italian and Dutch** (PRESS-0497)
   The screens, the manual and its video captions, in Brazilian
   Portuguese, Italian and Dutch. Pressless uses them on a computer set
