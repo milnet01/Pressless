@@ -74,7 +74,7 @@ def _unmarked(page: str) -> str:
 def _builder_english() -> set[str]:
     pieces = set()
     for key, text in words.ENGLISH.items():
-        if key.startswith(("site.", "date.month.", "date.mon.")):
+        if key.startswith(("site.", "date.month.", "date.of.", "date.mon.")):
             bare = re.sub(r"\{\w+\}|<[^>]*>", "\0", text)
             pieces |= {piece.strip() for piece in bare.split("\0")
                        if len(re.sub(r"\W", "", piece)) >= 3}

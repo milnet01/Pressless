@@ -1701,6 +1701,54 @@
    "d2d73eec",
    "{month} {year}"
   ],
+  "date.of.1": [
+   "37082e68",
+   "januari"
+  ],
+  "date.of.10": [
+   "fdd79178",
+   "oktober"
+  ],
+  "date.of.11": [
+   "9de6fe1d",
+   "november"
+  ],
+  "date.of.12": [
+   "8fb204ca",
+   "december"
+  ],
+  "date.of.2": [
+   "c877c6ff",
+   "februari"
+  ],
+  "date.of.3": [
+   "9d95a2cf",
+   "maart"
+  ],
+  "date.of.4": [
+   "4afe6ea1",
+   "april"
+  ],
+  "date.of.5": [
+   "8c78fe5b",
+   "mei"
+  ],
+  "date.of.6": [
+   "d5808c0e",
+   "juni"
+  ],
+  "date.of.7": [
+   "e9cf7a1c",
+   "juli"
+  ],
+  "date.of.8": [
+   "a66d8970",
+   "augustus"
+  ],
+  "date.of.9": [
+   "cd559ea0",
+   "september"
+  ],
   "date.short": [
    "13346039",
    "{day} {mon}"

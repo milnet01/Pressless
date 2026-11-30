@@ -2909,6 +2909,11 @@ _WORDS: dict[str, str] = {
     **{f"date.month.{number}": month for number, month in enumerate((
         "January", "February", "March", "April", "May", "June", "July", "August",
         "September", "October", "November", "December"), start=1)},
+    # The month as a date names it after its day: Russian, Ukrainian and
+    # Polish change its ending there ("5 марта", "март"; PRESS-0498).
+    **{f"date.of.{number}": month for number, month in enumerate((
+        "January", "February", "March", "April", "May", "June", "July", "August",
+        "September", "October", "November", "December"), start=1)},
     **{f"date.mon.{number}": mon for number, mon in enumerate((
         "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov",
         "Dec"), start=1)},

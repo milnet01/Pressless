@@ -166,7 +166,9 @@ def number(value: int, code: str | None = None) -> str: ...
 - **`words.use` stays the tests' seam.** `choose` is what startup and the
   picker call.
 - **Months and days are entries**: `date.month.1` … `date.month.12`,
-  `date.mon.1` … `date.mon.12`, `date.day.0` … `date.day.6` (Monday is 0),
+  `date.of.1` … `date.of.12` (the month after its day, which `date.long`
+  takes: Russian "5 марта", "март"), `date.mon.1` … `date.mon.12`,
+  `date.day.0` … `date.day.6` (Monday is 0),
   and the formats `date.long` (`{day} {month} {year}`), `date.medium`
   (`{day} {mon} {year}`), `date.short` (`{day} {mon}`), `date.month_year`
   (`{month} {year}`), `date.mon_year` (`{mon} {year}`) and `date.weekday`

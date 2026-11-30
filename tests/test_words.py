@@ -903,5 +903,10 @@ def test_dates_are_written_from_the_table(entry) -> None:
     assert words.month_year(when) == "March 2026"
     assert words.mon_year(when) == "Mar 2026"
     assert words.weekday(when) == "Thu 5 Mar"
-    with words.use({"date.month.3": "maart", "date.long": "{day} {month} {year}"}):
+    with words.use({"date.of.3": "maart", "date.long": "{day} {month} {year}"}):
         assert words.long_date(when) == "5 maart 2026"
+    # Russian, Ukrainian and Polish name a month one way after its day and
+    # another alone (PRESS-0498): "5 марта 2026", "март 2026".
+    with words.use({"date.month.3": "март", "date.of.3": "марта"}):
+        assert words.long_date(when) == "5 марта 2026"
+        assert words.month_year(when) == "март 2026"

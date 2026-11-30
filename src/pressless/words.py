@@ -336,7 +336,7 @@ def _sayer(code: str | None) -> Callable[..., str]:
 def long_date(when, code: str | None = None) -> str:
     """`5 March 2026`."""
     said = _sayer(code)
-    return said("date.long", day=str(when.day), month=said(f"date.month.{when.month}"),
+    return said("date.long", day=str(when.day), month=said(f"date.of.{when.month}"),
                 year=str(when.year))
 
 
