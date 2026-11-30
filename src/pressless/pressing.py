@@ -274,10 +274,10 @@ window.presslessPlan = window.presslessPlan || ((plan, options = {}) => new Prom
     pages.forEach((title) => list.append(make("li", title)));
     box.append(list);
   }
-  if (added) box.append(make("p", say(added === 1 ? "script.plan.added_one"
-    : "script.plan.added", {count: added})));
-  if (removed) box.append(make("p", say(removed === 1 ? "script.plan.removed_one"
-    : "script.plan.removed", {count: removed})));
+  if (added) box.append(make("p", sayCount(added, "script.plan.added_one",
+    "script.plan.added")));
+  if (removed) box.append(make("p", sayCount(removed, "script.plan.removed_one",
+    "script.plan.removed")));
   if (!pages.length && !added && !removed && !lines.length) {
     box.append(options.nothing ? options.nothing.content.cloneNode(true)
       : make("p", say("script.plan.nothing")));

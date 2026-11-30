@@ -5011,8 +5011,8 @@
    "{count} tâches correspondent."
   ],
   "script.manual.found_one": [
-   "09664552",
-   "1 tâche correspond."
+   "a29bee0f",
+   "{count} tâche correspond."
   ],
   "script.manual.none": [
    "1cbdd43e",
@@ -5043,8 +5043,8 @@
    "{count} autres fichiers seront ajoutés ou modifiés."
   ],
   "script.plan.added_one": [
-   "2aa74735",
-   "1 autre fichier sera ajouté ou modifié."
+   "b0b4a9d0",
+   "{count} autre fichier sera ajouté ou modifié."
   ],
   "script.plan.go": [
    "bf74ddc5",
@@ -5063,8 +5063,8 @@
    "{count} fichiers seront supprimés."
   ],
   "script.plan.removed_one": [
-   "da09c390",
-   "1 fichier sera supprimé."
+   "cda6069c",
+   "{count} fichier sera supprimé."
   ],
   "script.plan.title": [
    "8c9c9b01",

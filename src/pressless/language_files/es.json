@@ -5010,8 +5010,8 @@
    "{count} tareas coinciden."
   ],
   "script.manual.found_one": [
-   "09664552",
-   "1 tarea coincide."
+   "a29bee0f",
+   "{count} tarea coincide."
   ],
   "script.manual.none": [
    "1cbdd43e",
@@ -5042,8 +5042,8 @@
    "Se añadirán o cambiarán {count} archivos más."
   ],
   "script.plan.added_one": [
-   "2aa74735",
-   "Se añadirá o cambiará 1 archivo más."
+   "b0b4a9d0",
+   "Se añadirá o cambiará {count} archivo más."
   ],
   "script.plan.go": [
    "bf74ddc5",
@@ -5062,8 +5062,8 @@
    "Se quitarán {count} archivos."
   ],
   "script.plan.removed_one": [
-   "da09c390",
-   "Se quitará 1 archivo."
+   "cda6069c",
+   "Se quitará {count} archivo."
   ],
   "script.plan.title": [
    "8c9c9b01",

@@ -775,7 +775,9 @@ def _page(body: str, theme: str = themes.FOLLOW, site_name: str = "",
         f"<style>{face_style.STYLE}</style>"
         # PRESS-0242 § 4.3: before <main>, whose scripts run as they load.
         '<script type="application/json" id="pressless-words">'
-        f"{words.for_scripts()}</script><script>{face_scripts.SAY}</script></head>"
+        f"{words.for_scripts()}</script>"
+        '<script type="application/json" id="pressless-forms">'
+        f"{words.forms_for_scripts()}</script><script>{face_scripts.SAY}</script></head>"
         f'<body class="face"><header class="bar">{_MARK}<b>Press<span>less</span></b>{bar}'
         # PRESS-0343: the rest under More, which opens over the page.
         f'<details class="more"><summary>{say("face.more")}</summary><div>'

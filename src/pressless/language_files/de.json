@@ -5010,8 +5010,8 @@
    "{count} Aufgaben passen."
   ],
   "script.manual.found_one": [
-   "09664552",
-   "1 Aufgabe passt."
+   "a29bee0f",
+   "{count} Aufgabe passt."
   ],
   "script.manual.none": [
    "1cbdd43e",
@@ -5042,8 +5042,8 @@
    "{count} weitere Dateien werden hinzugefügt oder geändert."
   ],
   "script.plan.added_one": [
-   "2aa74735",
-   "1 weitere Datei wird hinzugefügt oder geändert."
+   "b0b4a9d0",
+   "{count} weitere Datei wird hinzugefügt oder geändert."
   ],
   "script.plan.go": [
    "bf74ddc5",
@@ -5062,8 +5062,8 @@
    "{count} Dateien werden entfernt."
   ],
   "script.plan.removed_one": [
-   "da09c390",
-   "1 Datei wird entfernt."
+   "cda6069c",
+   "{count} Datei wird entfernt."
   ],
   "script.plan.title": [
    "8c9c9b01",

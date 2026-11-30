@@ -26,12 +26,21 @@ _CODE = re.compile(r"[a-z]{2,3}")
 # The variables glibc reads for a program's messages, first set wins.
 _VARIABLES = ("LANGUAGE", "LC_ALL", "LC_MESSAGES", "LANG")
 _UNTOLD = ("c", "posix")
+# PRESS-0241 § 4.8: what makes Chinese Traditional rather than Simplified.
+_TRADITIONAL = ("tw", "hk", "mo", "hant")
+_TRADITIONAL_IDS = (0x0404, 0x0C04, 0x1404, 0x7C04)   # Windows' language ids
 
 
 def _code(value: str) -> str | None:
-    """`value`'s language as a code: `es_MX.UTF-8` is `es`."""
-    first = re.split(r"[_.@:-]", value.strip(), maxsplit=1)[0].lower()
-    return first if _CODE.fullmatch(first) and first not in _UNTOLD else None
+    """`value`'s language as a code: `es_MX.UTF-8` is `es`, `zh_TW.UTF-8`
+    is `zh-hant` and any other Chinese `zh-hans` (§ 4.8)."""
+    tag = re.split(r"[.@:]", value.strip(), maxsplit=1)[0].lower()
+    first, *rest = re.split(r"[_-]", tag)
+    if not _CODE.fullmatch(first) or first in _UNTOLD:
+        return None
+    if first == "zh":
+        return "zh-hant" if any(part in _TRADITIONAL for part in rest) else "zh-hans"
+    return first
 
 
 def _ui_language() -> int:
@@ -43,7 +52,10 @@ def _ui_language() -> int:
 def computer() -> str | None:
     """The computer's language as a code, or None where it cannot be told."""
     if sys.platform == "win32":
-        named = locale.windows_locale.get(_ui_language())
+        told = _ui_language()
+        if told in _TRADITIONAL_IDS:     # locale names 0x7C04 plain "zh"
+            return "zh-hant"
+        named = locale.windows_locale.get(told)
         return None if named is None else _code(named)
     for variable in _VARIABLES:
         value = os.environ.get(variable, "")

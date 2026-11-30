@@ -137,8 +137,7 @@ _SCRIPT = r"""
     }
     found.textContent = !wanted.length ? ""
       : shown === 0 ? say("script.manual.none")
-      : shown === 1 ? say("script.manual.found_one")
-      : say("script.manual.found", {count: shown});
+      : sayCount(shown, "script.manual.found_one", "script.manual.found");
   });
 })();
 """

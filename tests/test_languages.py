@@ -9,6 +9,7 @@ from pathlib import Path
 
 import _marked_language
 import pytest
+import test_words
 from _face_session import Browser
 from _scripts import load_script
 from test_builder import _built, _comment, _entry, _settings, _store
@@ -117,10 +118,45 @@ def _mismatched(folder: Path) -> list[str]:
     for path in sorted(folder.glob("*.json")):
         held = json.loads(path.read_text(encoding="utf-8"))["words"]
         for key, (_, translated) in held.items():
-            if key in words.ENGLISH and (_gaps_and_tags(translated)
-                                         != _gaps_and_tags(words.ENGLISH[key])):
+            # A many key's forms (§ 4.7) each keep the English's.
+            texts = translated.values() if isinstance(translated, dict) else [translated]
+            if key in words.ENGLISH and any(
+                    _gaps_and_tags(text) != _gaps_and_tags(words.ENGLISH[key])
+                    for text in texts):
                 wrong.append(f"{path.name} {key}")
     return wrong
+
+
+def _forms_wrong(folder: Path) -> list[str]:
+    """Every counted many entry whose forms are not its language's rule's
+    but `one`, and every forms object on a key no count reaches."""
+    many_keys = {many for _, many in test_words._counted_pairs()}
+    wrong = []
+    for path in sorted(folder.glob("*.json")):
+        wanted = words.forms(path.stem) - {"one"}
+        for key, (_, translated) in json.loads(path.read_text(encoding="utf-8"))["words"].items():
+            if key not in many_keys:
+                if isinstance(translated, dict):
+                    wrong.append(f"{path.name} {key}")
+            elif (wanted == {"other"}) != isinstance(translated, str) or (
+                    isinstance(translated, dict) and set(translated) != wanted):
+                wrong.append(f"{path.name} {key}")
+    return wrong
+
+
+def test_forms_match_the_rule(tmp_path) -> None:
+    """INV-11. Breaks when a Russian entry lacks `few`, or a form drops
+    `{count}` (INV-3's check, over each form). The planted files show both
+    checks can fail."""
+    assert not _forms_wrong(LANGUAGE_FILES)
+    english = words.ENGLISH["overview.drafts.many"]
+    (tmp_path / "ru.json").write_text(json.dumps({"name": "x", "words": {
+        "overview.drafts.many": ["", {"many": english}],
+        "overview.drafts.one": ["", {"one": english}]}}), encoding="utf-8")
+    (tmp_path / "pl.json").write_text(json.dumps({"name": "x", "words": {
+        "overview.drafts.many": ["", {"few": english, "many": "drafts"}]}}), encoding="utf-8")
+    assert _forms_wrong(tmp_path) == ["ru.json overview.drafts.many", "ru.json overview.drafts.one"]
+    assert _mismatched(tmp_path) == ["pl.json overview.drafts.many"]
 
 
 def test_translations_keep_gaps_and_tags(tmp_path) -> None:
@@ -158,12 +194,18 @@ def test_stale_or_missing_shows_english(tmp_path, monkeypatch) -> None:
     ({"LANGUAGE": ":fr", "LANG": "en_GB.UTF-8"}, "fr"),
     ({"LANGUAGE": "C", "LANG": "de_DE.UTF-8"}, None),            # set, and says nothing
     ({"LANG": "C.UTF-8"}, None),
+    ({"LANG": "zh_TW.UTF-8"}, "zh-hant"),                        # § 4.8
+    ({"LANG": "zh_HK"}, "zh-hant"),
+    ({"LANGUAGE": "zh-Hant", "LANG": "en_GB.UTF-8"}, "zh-hant"),
+    ({"LANG": "zh_CN.UTF-8"}, "zh-hans"),
+    ({"LANG": "zh_SG.UTF-8"}, "zh-hans"),
     ({"LANG": "POSIX"}, None),
     ({}, None),
 ])
 def test_the_computers_language_is_read(monkeypatch, environment, found) -> None:
     """INV-5, Linux. Breaks when LC_ALL loses to LANG, C.UTF-8 reads as a
-    language, or LANGUAGE's later entries are ignored."""
+    language, LANGUAGE's later entries are ignored, or zh_TW reads as
+    Simplified."""
     monkeypatch.setattr(sys, "platform", "linux")
     for name in ("LANGUAGE", "LC_ALL", "LC_MESSAGES", "LANG"):
         monkeypatch.delenv(name, raising=False)
@@ -172,14 +214,27 @@ def test_the_computers_language_is_read(monkeypatch, environment, found) -> None
     assert languages.computer() == found
 
 
-@pytest.mark.parametrize(("language_id", "found"), [(0x0436, "af"), (0x0C0A, "es"),
-                                                    (0x7FFF, None)])
+@pytest.mark.parametrize(("language_id", "found"), [
+    (0x0436, "af"), (0x0C0A, "es"), (0x7FFF, None),
+    (0x0404, "zh-hant"), (0x7C04, "zh-hant"), (0x0804, "zh-hans")])
 def test_the_computers_language_is_read_on_windows(monkeypatch, language_id, found) -> None:
     """INV-5, Windows, with the system call replaced. Breaks when an id
     locale.windows_locale lacks reads as a language."""
     monkeypatch.setattr(sys, "platform", "win32")
     monkeypatch.setattr(languages, "_ui_language", lambda: language_id)
     assert languages.computer() == found
+
+
+@pytest.mark.parametrize(("code", "script"), [("zh-hant", "hant"), ("zh-hans", "hans")])
+def test_traditional_chinese_identity_round_trips(tmp_path, code, script) -> None:
+    """INV-13. Breaks when the identity writes zh-hant in `language`, which
+    every Pressless since PRESS-0241 refuses as a malformed identity."""
+    written = store.write_identity(tmp_path, store.Identity("zz", language=code))
+    held = json.loads(written.read_text(encoding="utf-8"))
+    assert held["language"] == "zh" and held["script"] == script
+    assert store.read_identity(tmp_path).language == code
+    store.write_identity(tmp_path, store.Identity("zz", language="es"))
+    assert "script" not in json.loads(written.read_text(encoding="utf-8"))
 
 
 def test_the_list_is_offered_until_one_is_chosen(tmp_path, monkeypatch) -> None:

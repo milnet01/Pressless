@@ -291,19 +291,34 @@ if (!window.presslessAsksAlive) {
 # PRESS-0242 § 4.3: a page script's words. It fills `{name}` gaps and turns
 # `{{` and `}}` into braces, as words.say does, and nothing more: a lone brace
 # stays as written here where say raises, and say's `{name:spec}` forms are
-# not filled. It reads the words block on each call and declares nothing
-# else, because a failure page written over this one by document.write runs
-# it a second time.
+# not filled. `sayCount` picks a count's form as words.say_count does. They
+# read their blocks on each call and declare functions only, no const or
+# let, because a failure page written over this one by document.write runs
+# them a second time.
 SAY = r"""
-function say(key, slots = {}) {
-  const table = JSON.parse(document.getElementById("pressless-words").textContent);
-  if (!(key in table)) throw new Error("no words for " + key);
-  return table[key].replace(/\{\{|\}\}|\{(\w+)\}/g, (found, name) => {
+function fillWords(key, text, slots) {
+  return text.replace(/\{\{|\}\}|\{(\w+)\}/g, (found, name) => {
     if (found === "{{") return "{";
     if (found === "}}") return "}";
     if (!(name in slots)) throw new Error("no " + name + " for " + key);
     return slots[name];
   });
+}
+function say(key, slots = {}) {
+  const table = JSON.parse(document.getElementById("pressless-words").textContent);
+  if (!(key in table)) throw new Error("no words for " + key);
+  return fillWords(key, table[key], slots);
+}
+// PRESS-0241 § 4.7: the form words.say_count would take. Every rule repeats
+// past 199 as 100 + amount % 100, so the page is sent the forms of 0 to 199.
+function sayCount(amount, one, many, slots = {}) {
+  const sent = JSON.parse(document.getElementById("pressless-forms").textContent);
+  const form = sent.forms[amount < 200 ? amount : 100 + amount % 100];
+  const count = String(amount).replace(/\B(?=(\d{3})+(?!\d))/g, sent.thousands);
+  const filled = {count, ...slots};
+  if (form === "one") return say(one, filled);
+  const shaped = (sent.words[many] || {})[form];
+  return shaped === undefined ? say(many, filled) : fillWords(many, shaped, filled);
 }
 """
 

@@ -7,6 +7,8 @@ import functools
 import html
 import json
 import re
+import shutil
+import subprocess
 import threading
 from datetime import datetime
 from pathlib import Path
@@ -24,6 +26,7 @@ from pressless import (
     dashboard,
     editor,
     face,
+    face_scripts,
     files_screen,
     github_setup,
     google_setup,
@@ -770,7 +773,13 @@ def _counted_pairs() -> dict[tuple[str, str], str]:
                         if isinstance(part, ast.Constant) and part.value in words.ENGLISH]
                 if len(keys) == 2 and (direct or _ONE.search(keys[0])):
                     pairs.setdefault((keys[0], keys[1]), f"{path.name}:{node.lineno}")
+        # A page script counts through sayCount (§ 4.7).
+        for found in _SAY_COUNT.finditer(path.read_text(encoding="utf-8")):
+            pairs.setdefault((found["one"], found["many"]), f"{path.name}:sayCount")
     return pairs
+
+
+_SAY_COUNT = re.compile(r'sayCount\([^,()]+,\s*"(?P<one>[\w.]+)",\s*"(?P<many>[\w.]+)"')
 
 
 def test_every_counted_one_form_carries_its_count() -> None:
@@ -781,9 +790,107 @@ def test_every_counted_one_form_carries_its_count() -> None:
     assert ("overview.drafts.one", "overview.drafts.many") in pairs     # the finder finds
     assert ("import.count.files.one", "import.count.files.many") in pairs
     assert ("overview.waiting.pages.one", "overview.waiting.pages.many") in pairs
+    assert ("script.plan.added_one", "script.plan.added") in pairs       # a page script's
     bare = {one: where for (one, _), where in pairs.items()
             if "{count}" not in words.ENGLISH[one]}
     assert not bare, bare
+
+
+def _with_forms(folder: Path, code: str, many: str | dict[str, str]) -> None:
+    """A language file holding test.one and test.many, the latter `many`."""
+    (folder / f"{code}.json").write_text(json.dumps({"name": code, "words": {
+        "test.one": [words.made_from("{count} thing"), "{count} O"],
+        "test.many": [words.made_from("{count} things"), many]}}), encoding="utf-8")
+
+
+def test_a_count_takes_its_languages_form(entry, tmp_path, monkeypatch) -> None:
+    """PRESS-0241 INV-10. Breaks when say_count keeps two forms, or a rule
+    takes 11 as Russian `one`."""
+    entry("test.one", "{count} thing")
+    entry("test.many", "{count} things")
+    monkeypatch.setattr(words, "FOLDER", tmp_path)
+    _with_forms(tmp_path, "ru", {"few": "{count} F", "many": "{count} M"})
+    _with_forms(tmp_path, "pl", {"few": "{count} F", "many": "{count} M"})
+    _with_forms(tmp_path, "ar", {"zero": "{count} Z", "two": "{count} T", "few": "{count} F",
+                                 "many": "{count} M", "other": "{count} X"})
+    _with_forms(tmp_path, "ja", "{count} J")
+
+    def said(code, *amounts):
+        return [words.say_count(n, "test.one", "test.many", code=code) for n in amounts]
+
+    assert said("ru", 1, 21, 2, 24, 5, 11, 112) == [
+        "1 O", "21 O", "2 F", "24 F", "5 M", "11 M", "112 M"]
+    assert said("pl", 1, 21, 22, 25) == ["1 O", "21 M", "22 F", "25 M"]
+    assert said("ar", 0, 1, 2, 103, 111, 100) == [
+        "0 Z", "1 O", "2 T", "103 F", "111 M", "100 X"]
+    assert said("ja", 1, 2) == ["1 J", "2 J"]
+    assert words.say_in("ru", "test.many", count="5") == "5 M"   # say: the form for 5
+
+
+@pytest.mark.parametrize("code", [*sorted(words.PLURALS), "en", "fr"])
+def test_every_rule_repeats_past_199(code) -> None:
+    """PRESS-0241 INV-12: what lets a page be sent the forms of 0 to 199
+    alone. Breaks when a rule reads `amount % 1000`."""
+    assert all(words.form(n, code) == words.form(100 + n % 100, code)
+               for n in range(200, 10_001))
+
+
+_COUNT_HARNESS = """const document = {getElementById: (id) => ({textContent: {
+  "pressless-words": %s, "pressless-forms": %s}[id]})};
+%s
+const amounts = [...Array(301).keys(), 1234];
+process.stdout.write(JSON.stringify(
+  amounts.map((n) => sayCount(n, "script.test.one", "script.test.many"))));
+"""
+
+
+@pytest.mark.skipif(shutil.which("node") is None, reason="needs node to run the page's script")
+@pytest.mark.parametrize("code", ["en", "fr", "ru", "pl", "ar", "he", "ja"])
+def test_page_scripts_count_as_say_count(code, entry, tmp_path, monkeypatch) -> None:
+    """PRESS-0241 INV-12. Breaks when sayCount keeps `=== 1`, or reads an
+    amount past 199 other than as `100 + amount % 100`."""
+    entry("script.test.one", "{count} thing")
+    entry("script.test.many", "{count} things")
+    monkeypatch.setattr(words, "FOLDER", tmp_path)
+    forms = sorted(words.forms(code) - {"one"})
+    many = "{count} things" if forms == ["other"] else {f: f"{{count}} {f}" for f in forms}
+    (tmp_path / f"{code}.json").write_text(json.dumps({
+        "name": code, "one": [0, 1] if code == "fr" else [1], "thousands": ".",
+        "words": {"script.test.one": [words.made_from("{count} thing"), "{count} one"],
+                  "script.test.many": [words.made_from("{count} things"), many]}}),
+        encoding="utf-8")
+    monkeypatch.setattr(words, "_current", (code, words.table(code)))
+    harness = tmp_path / "count.js"
+    harness.write_text(_COUNT_HARNESS % (json.dumps(words.for_scripts()),
+                                         json.dumps(words.forms_for_scripts()),
+                                         face_scripts.SAY), encoding="utf-8")
+    run = subprocess.run([shutil.which("node"), str(harness)], capture_output=True,  # noqa: S603
+                         check=True, timeout=30)
+    expected = [words.say_count(n, "script.test.one", "script.test.many")
+                for n in [*range(301), 1234]]
+    assert json.loads(run.stdout) == expected
+
+
+# `=== 1 ?` followed, within the same expression, by two script keys.
+_ONE_CHOICE = re.compile(r'=== 1 \?[^;]*?"(script\.[\w.]+)"[^;]*?"(script\.[\w.]+)"')
+
+
+def _chosen_by_one(text: str) -> list[str]:
+    """Each `=== 1 ?` choosing between a count's two script entries."""
+    return [found[2] for found in _ONE_CHOICE.finditer(text)
+            if "{count}" in words.ENGLISH.get(found[2], "")]
+
+
+def test_no_page_script_counts_by_one() -> None:
+    """PRESS-0241 INV-12: a page script counts through sayCount. Breaks when
+    a script picks a count's words with `=== 1`. The planted text shows the
+    check can fail."""
+    planted = ('box.append(say(added === 1 ? "script.plan.added_one"\n'
+               '    : "script.plan.added", {count: added}));')
+    assert _chosen_by_one(planted) == ["script.plan.added"]
+    found = {path.name: hits for path in sorted(SOURCE.glob("*.py"))
+             if (hits := _chosen_by_one(path.read_text(encoding="utf-8")))}
+    assert not found, found
 
 
 def test_dates_are_written_from_the_table(entry) -> None:

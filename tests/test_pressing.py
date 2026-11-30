@@ -374,6 +374,7 @@ def test_a_page_stops_asking_once_pressless_has_gone(tmp_path):
 
 _PLAN_HARNESS = """const window = globalThis;
 const say = (key) => key;
+const sayCount = (amount, one) => one;
 const element = (tag) => {
   const node = {tag, children: [], dataset: {}, classList: {add: () => {}},
     append: (...nodes) => node.children.push(...nodes), addEventListener: () => {},

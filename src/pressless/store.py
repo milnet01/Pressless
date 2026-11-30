@@ -1208,7 +1208,8 @@ def identity_path_for(folder: Path) -> Path:
     return Path(folder) / IDENTITY_FOLDER / IDENTITY_FILE
 
 
-_LANGUAGE_CODE = re.compile(r"[a-z]{2,3}")   # PRESS-0241 § 4.4
+# PRESS-0241 § 4.4; a script after the hyphen, as zh-hant, is § 4.8's.
+_LANGUAGE_CODE = re.compile(r"[a-z]{2,3}(-[a-z]{4})?")
 
 
 def identity_problem(identity: Identity) -> str | None:
@@ -1216,8 +1217,9 @@ def identity_problem(identity: Identity) -> str | None:
     or "language" -- or None. A name is one non-blank line; a description is
     one line and may be empty. A picture is "" or a photograph's name not
     beginning with a dot, which a publish refuses (PRESS-0227 § 4.1). A
-    language is "" or two or three lowercase letters, a code this Pressless
-    may not know included (PRESS-0241 § 6)."""
+    language is "" or two or three lowercase letters, with a script of four
+    after a hyphen (zh-hant), a code this Pressless may not know included
+    (PRESS-0241 §§ 4.8 and 6)."""
     name = identity.name
     if not name.strip() or "\n" in name or "\r" in name:
         return "name"
@@ -1269,9 +1271,14 @@ def read_identity(folder: Path) -> Identity | None:
     # file without one reads as dataclasses.MISSING, not text, and is refused.
     values = {field.name: carried.get(field.name, field.default)
               for field in fields(Identity)}
-    if not all(isinstance(value, str) for value in values.values()):
+    script = carried.get("script", "")
+    if not all(isinstance(value, str) for value in (*values.values(), script)):
         raise StoreError(
             f"{target.name}: the name, description, pictures and language must be text")
+    if script and values["language"]:
+        # PRESS-0241 § 4.8: the script has a field of its own, so an older
+        # Pressless reads the language as the two letters it accepts.
+        values["language"] = f"{values['language']}-{script}"
     identity = Identity(**values)
     problem = identity_problem(identity)
     if problem is not None:
@@ -1291,6 +1298,8 @@ def write_identity(folder: Path, identity: Identity) -> Path:
     held = {field.name: getattr(identity, field.name)
             for field in fields(Identity)
             if field.name in _IDENTITY_ALWAYS or getattr(identity, field.name)}
+    if "-" in identity.language:     # PRESS-0241 § 4.8
+        held["language"], held["script"] = identity.language.split("-")
     text = json.dumps(held, indent=2, sort_keys=True, ensure_ascii=False) + "\n"
     _write_atomically(folder, target, text, prefix=".identity-", newline="\n")
     return target

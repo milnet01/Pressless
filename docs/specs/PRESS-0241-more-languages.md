@@ -300,7 +300,7 @@ name the language files, the manual's files and the captions, and go in
 - **On Windows** the language ids 0x0404, 0x0C04, 0x1404 and 0x7C04 are
   `zh-hant`, and any other Chinese id is `zh-hans`.
 - **A site's identity file** writes `zh-hant` as `"language": "zh"`
-  and `"script": "hant"`, and `zh-hans` as `"language": "zh"` alone. An
+  and `"script": "hant"`, and `zh-hans` with `"script": "hans"`. An
   older Pressless refuses an identity whose language it cannot read as
   two or three letters, so the script goes in a field it never reads.
   `store.read_identity` joins the two again.
@@ -406,8 +406,11 @@ name the language files, the manual's files and the captions, and go in
   100` once past 199; and
   `tests/test_words.py::test_page_scripts_count_as_say_count` — `node`
   runs `sayCount` against `say_count` for amounts 0 to 300 in each
-  language, skipped where `node` is absent; and no `=== 1 ?` chooses a
-  script entry under `src/pressless`.
+  language, skipped where `node` is absent; and
+  `tests/test_words.py::test_no_page_script_counts_by_one` — no `=== 1 ?`
+  under `src/pressless` chooses a script entry whose other form holds
+  `{count}`. A choice between one name and a list of them, which shows
+  no number, keeps `=== 1`.
   *Breaks when:* a script keeps `=== 1`, or a rule reads `amount % 1000`.
 
 - **INV-13** — A Traditional Chinese site's identity file keeps

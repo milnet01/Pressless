@@ -91,8 +91,12 @@ def say_count(amount: int, one: str, many: str, *, code: str | None = None,
     other amounts, as French's covers 0 (PRESS-0241 INV-8)."""
     language, held = _in_force() if code is None else (code, table(code))
     slots.setdefault("count", number(amount, language))
-    key = one if amount in _ones(language) else many
-    return _lookup(key, held).format_map(slots)
+    which = form(amount, language)
+    if which == "one":
+        return _lookup(one, held).format_map(slots)
+    # A many key with forms (§ 4.7); the plain table holds its form for 5.
+    shaped = _form_table(language).get(many, {}).get(which)
+    return (shaped if shaped is not None else _lookup(many, held)).format_map(slots)
 
 
 @contextlib.contextmanager
@@ -120,6 +124,21 @@ def for_scripts() -> str:
     return json.dumps(chosen).replace("<", "\\u003c")
 
 
+def forms_for_scripts() -> str:
+    """What the page's `sayCount` needs to count as `say_count` does
+    (§ 4.7), as JSON safe inside <script>: the form of each amount from 0
+    to 199 in the language in use, its thousands mark, and each script
+    entry's forms. Every rule repeats past 199 as `100 + amount % 100`."""
+    language = in_use()
+    sent = {
+        "forms": [form(amount, language) for amount in range(200)],
+        "thousands": number(1000, language)[1:-3],
+        "words": {key: shaped for key, shaped in _form_table(language).items()
+                  if key.startswith("script.")},
+    }
+    return json.dumps(sent).replace("<", "\\u003c")
+
+
 # ------------------------------------------------- languages (PRESS-0241) --
 
 # Read through importlib.resources so a frozen bundle finds it as the source
@@ -131,6 +150,7 @@ LANGUAGES: tuple[str, ...] = ("en", "es", "af", "fr", "de")
 # Keyed by folder as well as code because tests point FOLDER elsewhere.
 _files: dict[tuple[Path, str], dict] = {}     # a file as read, by folder and code
 _tables: dict[tuple[Path, str], dict[str, str]] = {}
+_form_tables: dict[tuple[Path, str], dict[str, dict[str, str]]] = {}   # § 4.7
 _unreadable: set[str] = set()
 
 
@@ -173,15 +193,30 @@ def table(code: str) -> dict[str, str]:
     if found is None:
         held = _file(code).get("words")
         found = {}
+        shaped: dict[str, dict[str, str]] = {}
         if isinstance(held, dict):
             for key, pair in held.items():
                 english = ENGLISH.get(key)
-                if (english is not None and isinstance(pair, list) and len(pair) == 2
-                        and all(isinstance(part, str) for part in pair)
-                        and pair[0] == made_from(english)):
+                if not (english is not None and isinstance(pair, list) and len(pair) == 2
+                        and isinstance(pair[0], str) and pair[0] == made_from(english)):
+                    continue
+                if isinstance(pair[1], str):
                     found[key] = pair[1]
+                elif (isinstance(pair[1], dict)
+                      and all(isinstance(part, str) for part in pair[1].values())
+                      and form(5, code) in pair[1]):
+                    # A many key's forms (§ 4.7): `say` gives the form for 5.
+                    found[key] = pair[1][form(5, code)]
+                    shaped[key] = dict(pair[1])
         _tables[place] = found
+        _form_tables[place] = shaped
     return found
+
+
+def _form_table(code: str) -> dict[str, dict[str, str]]:
+    """The language's many keys that carry forms, each its forms (§ 4.7)."""
+    table(code)
+    return _form_tables.get((FOLDER, code), {})
 
 
 def name(code: str) -> str:
@@ -212,11 +247,70 @@ def say_in(code: str, key: str, **slots: str) -> str:
 
 
 def _ones(code: str) -> frozenset[int]:
-    """The amounts that take a key's one form in `code`'s language."""
+    """The amounts that take a key's one form in a language PLURALS lacks."""
     given = _file(code).get("one")
     if isinstance(given, list) and given and all(type(item) is int for item in given):
         return frozenset(given)
     return frozenset({1})
+
+
+# CLDR's plural rules for whole amounts (§ 4.7), for the languages whose
+# file's `one` cannot say them.
+def _east_slavic(amount: int) -> str:
+    if amount % 10 == 1 and amount % 100 != 11:
+        return "one"
+    if 2 <= amount % 10 <= 4 and not 12 <= amount % 100 <= 14:
+        return "few"
+    return "many"
+
+
+def _polish(amount: int) -> str:
+    if amount == 1:
+        return "one"
+    if 2 <= amount % 10 <= 4 and not 12 <= amount % 100 <= 14:
+        return "few"
+    return "many"
+
+
+def _arabic(amount: int) -> str:
+    if amount <= 2:
+        return ("zero", "one", "two")[amount]
+    if 3 <= amount % 100 <= 10:
+        return "few"
+    if 11 <= amount % 100:
+        return "many"
+    return "other"
+
+
+def _hebrew(amount: int) -> str:
+    return {1: "one", 2: "two"}.get(amount, "other")
+
+
+def _no_forms(amount: int) -> str:
+    return "other"
+
+
+PLURALS: dict[str, Callable[[int], str]] = {
+    "ru": _east_slavic, "uk": _east_slavic, "pl": _polish, "ar": _arabic, "he": _hebrew,
+    "zh-hans": _no_forms, "zh-hant": _no_forms, "ja": _no_forms, "ko": _no_forms,
+}
+
+
+def form(amount: int, code: str | None = None) -> str:
+    """The form `amount` takes in `code`'s language (default: the one in
+    use): PLURALS' rule where it has one, else "one" for the file's `one`
+    amounts and "other" for the rest."""
+    language = in_use() if code is None else code
+    rule = PLURALS.get(language)
+    if rule is not None:
+        return rule(amount)
+    return "one" if amount in _ones(language) else "other"
+
+
+def forms(code: str) -> frozenset[str]:
+    """Every form `code`'s language gives a whole amount, "one" included
+    where it has one. Every rule repeats past 199, so 0 to 199 hold them all."""
+    return frozenset(form(amount, code) for amount in range(200))
 
 
 def number(value: int, code: str | None = None) -> str:

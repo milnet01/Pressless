@@ -504,9 +504,9 @@ _WORDS: dict[str, str] = {
     "script.press.checking": "Checking what will change on your site…",
     "script.plan.title": "Before your site changes",
     "script.plan.pages": "These pages will change:",
-    "script.plan.added_one": "1 other file will be added or changed.",
+    "script.plan.added_one": "{count} other file will be added or changed.",
     "script.plan.added": "{count} other files will be added or changed.",
-    "script.plan.removed_one": "1 file will be removed.",
+    "script.plan.removed_one": "{count} file will be removed.",
     "script.plan.removed": "{count} files will be removed.",
     "script.plan.nothing": "Nothing on your site would change.",
     "script.plan.go": "Publish now",
@@ -2430,7 +2430,7 @@ _WORDS: dict[str, str] = {
     # The manual (manual.py); its own words are in manual_files, not here.
     "manual.title": "Pressless manual",
     "manual.search": "Search the manual",
-    "script.manual.found_one": "1 task matches.",
+    "script.manual.found_one": "{count} task matches.",
     "script.manual.found": "{count} tasks match.",
     "script.manual.none": "No task matches. Try fewer words.",
     # The theme picker in the top bar (themes.py).

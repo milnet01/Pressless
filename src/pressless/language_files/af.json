@@ -5010,8 +5010,8 @@
    "{count} take pas."
   ],
   "script.manual.found_one": [
-   "09664552",
-   "1 taak pas."
+   "a29bee0f",
+   "{count} taak pas."
   ],
   "script.manual.none": [
    "1cbdd43e",
@@ -5042,8 +5042,8 @@
    "{count} ander lêers sal bygevoeg of verander word."
   ],
   "script.plan.added_one": [
-   "2aa74735",
-   "1 ander lêer sal bygevoeg of verander word."
+   "b0b4a9d0",
+   "{count} ander lêer sal bygevoeg of verander word."
   ],
   "script.plan.go": [
    "bf74ddc5",
@@ -5062,8 +5062,8 @@
    "{count} lêers sal verwyder word."
   ],
   "script.plan.removed_one": [
-   "da09c390",
-   "1 lêer sal verwyder word."
+   "cda6069c",
+   "{count} lêer sal verwyder word."
   ],
   "script.plan.title": [
    "8c9c9b01",
