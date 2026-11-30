@@ -47,6 +47,8 @@ byte, as it does today.
    and Korean in one. The page scripts pick a form by `=== 1` of their
    own. And `languages._code` reads `zh_TW` as `zh`, so it cannot tell
    Traditional Chinese from Simplified.
+8. **Every page reads left to right.** No page says `dir`, and the Face's
+   styles, the voting block's and the Meadow layout's menu name a side.
 
 ## 3. Scope decisions (agreed with the user)
 
@@ -81,12 +83,16 @@ byte, as it does today.
     Polish, Ukrainian, Simplified and Traditional Chinese, Japanese,
     Korean, Arabic and Hebrew.** Decided by the user 2026-11-30
     (PRESS-0497 to PRESS-0500). Portuguese is Brazil's, under `pt`, for
-    Brazil and Portugal alike. Arabic and Hebrew wait for right-to-left
-    screens (PRESS-0500), which this spec does not design.
+    Brazil and Portugal alike.
 11. **A count takes as many forms as its language has** (§ 4.7).
     *(decided here)*
 12. **Both Chinese scripts, told by region** (§ 4.8). Decided by the user
     2026-11-30.
+13. **Arabic and Hebrew mirror the screens and the published site** (§ 4.9).
+    Decided by the user 2026-11-30 (PRESS-0500).
+14. **Arabic writes the digits 0 to 9**, as `words.number` writes them.
+    *(decided here)* Arabic-Indic digits would need every number on every
+    screen and site to pass through one more function.
 
 Every "(decided here)" is open to the maintainer to overturn.
 
@@ -307,6 +313,50 @@ name the language files, the manual's files and the captions, and go in
   two or three letters, so the script goes in a field it never reads.
   `store.read_identity` joins the two again.
 
+### 4.9 Right to left
+
+```python
+# src/pressless/words.py — additions
+RIGHT_TO_LEFT = frozenset({"ar", "he"})
+
+def direction(code: str | None = None) -> str: ...
+    # "rtl" where `code` (default: the language in use) is in
+    # RIGHT_TO_LEFT, else "ltr".
+
+def html_lang(code: str | None = None) -> str: ...
+    # 'lang="<code>"', with ' dir="rtl"' after it where direction(code)
+    # is "rtl".
+```
+
+- **A page names its direction only when it is right to left.**
+  `face._page`, `builder._forward_page`, `_Build.page` and `starter`'s
+  pages write `dir="rtl"` beside `lang` for a language in
+  `RIGHT_TO_LEFT`, and no `dir` for any other, so a page in any other
+  language keeps its bytes. The Face takes the screens' language; the
+  Builder and the sample pages take the site's.
+- **The Face's styles name no side.** Each `margin-left`,
+  `padding-right`, `border-left`, `text-align: left`, `left:` or
+  `right:` becomes its logical form (`margin-inline-start`,
+  `text-align: start`, `inset-inline-end` and so on). `left: 50%` with
+  `translateX(-50%)` centres in either direction, and stays. The
+  dashboard's meter grows from `transform-origin: var(--start)`, where
+  `--start` is `left`, and `right` under `[dir="rtl"]`.
+- **The code boxes stay left to right.** `.code-box` and its textarea
+  take `direction: ltr`: code reads left to right in any language, and the
+  coloured copy behind the box must line up with its letters.
+- **A saved look is never rewritten.** `look._pieces` says a changed rule
+  makes every saved look read as hand-edited (PRESS-0314). So a layout's
+  rule that names a side stays, and an `_Added` piece after it mirrors it
+  under `[dir="rtl"]`, which a left-to-right page ignores. Grids and flex
+  rows mirror without help.
+- **The voting block adds its mirror only on a right-to-left site.**
+  `votes._STYLE` is published on every voting page, so a rule added to it
+  would change those pages on every site.
+- **Arabic and Hebrew count as § 4.7 says.** Arabic's *many* entries carry
+  `zero`, `two`, `few`, `many` and `other`; Hebrew's, `two` and
+  `other`.
+- **Arrows in the words** ("Older →") are the translator's to turn.
+
 ## 5. Invariants
 
 - **INV-1** — A site with no language recorded builds byte for byte as
@@ -422,6 +472,30 @@ name the language files, the manual's files and the captions, and go in
   and `read_identity` gives `zh-hant`.
   *Breaks when:* the identity writes `zh-hant` in `language`.
 
+- **INV-14** — A page in a right-to-left language says `dir="rtl"`; a page
+  in any other says no `dir`.
+  *Test:* `tests/test_languages.py::test_right_to_left_pages_say_so` — a
+  Face page with the screens in `he`, and a fixture site in `ar` built
+  and started, carry `dir="rtl"` on `<html>`; the same in `fr` carry
+  none.
+  *Breaks when:* the Builder takes the direction from the screens'
+  language, or a page writes `dir="ltr"`.
+
+- **INV-15** — No Face style names a side.
+  *Test:* `tests/test_languages.py::test_no_face_style_names_a_side` —
+  every source file under `src/pressless` but `look.py` and `votes.py`,
+  searched for a side-named property, finds only `left: 50%`.
+  *Breaks when:* someone writes `margin-left` in a Face style.
+
+- **INV-16** — Every layout rule that names a side has a `[dir="rtl"]`
+  mirror, and a saved look stays made here.
+  *Test:* `tests/test_look.py::test_every_side_is_mirrored` — for each
+  layout, each selector whose declarations name a side appears again under
+  `[dir="rtl"]`; and
+  `tests/test_look.py::test_a_look_saved_by_an_earlier_version_still_reads_as_made_here`.
+  *Breaks when:* a layout's rule is rewritten in logical form, or the
+  mirror is a plain piece rather than `_Added`.
+
 ## 6. Failure modes
 
 - **A language file that will not load** in a built app gives English and
@@ -439,12 +513,20 @@ name the language files, the manual's files and the captions, and go in
   this; § 4.6's by-hand look at each language does.
 - **The tray menu** takes the language at startup; a choice in the
   picker reaches it at the next start.
+- **The tray menu and the computer's own dialogs** read in the
+  computer's direction, not Pressless's.
+- **A site's own stylesheet** — taken in, or its own CSS under the look —
+  that names a side is left as written.
+- **An address or file name inside a right-to-left sentence** keeps its
+  letters left to right, but a full stop beside it can show on the wrong
+  side. Nothing checks this; the by-hand look does.
 
 ## 7. Tests
 
 `tests/test_languages.py` is new and holds INV-1's second half, INV-2 to
 INV-6 and INV-9. `tests/test_words.py` gains INV-7's widening and INV-8.
-§ 4.7 and § 4.8 add INV-10 to INV-13, and widen INV-5's table.
+§ 4.7 and § 4.8 add INV-10 to INV-13, and widen INV-5's table. § 4.9
+adds INV-14 to INV-16.
 Each is seen failing against the code before this item.
 
 ## 8. Alternatives considered (and rejected)
@@ -465,12 +547,17 @@ Each is seen failing against the code before this item.
   the form of 0 to 199 is all a script needs.
 - **`zh-hant` in the identity's `language`.** Every Pressless since
   PRESS-0241 refuses it as a malformed identity (§ 4.8).
+- **A second, right-to-left stylesheet**, by hand or flipped by a tool.
+  Two stylesheets to keep in step, where logical properties need one.
+- **`dir="auto"` on each page.** The browser guesses from the first
+  letter, so an English site name at the top would turn a Hebrew page.
+- **The layouts' rules rewritten in logical form.** Every saved look would
+  read as hand-edited (§ 4.9).
 - **Python modules rather than JSON** for a language. A translation is
   data, and JSON is what a translation tool reads.
 
 ## 9. Out of scope
 
-- Right-to-left screens and sites — PRESS-0500.
 - Decimal amounts and the forms they take.
 - The manual's pictures and videos taken in each language — deferred; not
   yet queued.
@@ -495,6 +582,10 @@ Each is seen failing against the code before this item.
 | INV-11 | `tests/test_languages.py::test_forms_match_the_rule` |
 | INV-12 | Partial: `tests/test_words.py::test_every_rule_repeats_past_199`; `tests/test_words.py::test_page_scripts_count_as_say_count`, **skipped without `node`** |
 | INV-13 | `tests/test_languages.py::test_traditional_chinese_identity_round_trips` |
+| INV-14 | `tests/test_languages.py::test_right_to_left_pages_say_so` |
+| INV-15 | Partial: `tests/test_languages.py::test_no_face_style_names_a_side`; a side set from a script, or by a shorthand such as `margin: 0 1rem 0 0`, is not searched |
+| INV-16 | `tests/test_look.py::test_every_side_is_mirrored`; `tests/test_look.py::test_a_look_saved_by_an_earlier_version_still_reads_as_made_here` |
+| That a right-to-left screen reads well | **nothing** — by hand in the browser, on Linux and the Windows box |
 | That a translation says the right thing | **nothing** — Gemini's second opinion and the user's look (decision 5) |
 | That a translation fits its screen | **nothing** — by hand in the browser, per language |
 
@@ -507,6 +598,8 @@ Each is seen failing against the code before this item.
   and § 4.8's `script` field; § 4.6 — the Settings row.
 - `docs/specs/PRESS-0008-builder.md` INV-12 — a date reads the same on
   every system *for a site's language*; `builder._MONTHS` goes.
+- `docs/specs/PRESS-0196-site-look.md` § 4.2 — a layout's mirror rules
+  are `_Added` pieces.
 - `docs/specs/PRESS-0219-in-app-manual.md` § 4.1 — the language in use
   picks the file and the captions.
 - `docs/specs/PRESS-0223-several-sites.md` § 4.2 — `language.json` is a

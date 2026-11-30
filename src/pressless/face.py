@@ -769,7 +769,7 @@ def _page(body: str, theme: str = themes.FOLLOW, site_name: str = "",
 
     bar = "".join(bar_link(address, words_) for address, words_ in links)
     return (
-        f'<!doctype html><html lang="{words.in_use()}"{chosen}><head><meta charset="utf-8">'
+        f'<!doctype html><html {words.html_lang()}{chosen}><head><meta charset="utf-8">'
         '<meta name="viewport" content="width=device-width, initial-scale=1">'
         f'<title>Pressless</title><link rel="icon" href="{_ICON}">'
         f"<style>{face_style.STYLE}</style>"

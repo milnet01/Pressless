@@ -14,7 +14,7 @@ from _face_session import Browser
 from _scripts import load_script
 from test_builder import _built, _comment, _entry, _settings, _store
 
-from pressless import builder, face, languages, store, words
+from pressless import builder, face, languages, starter, store, words
 
 LANGUAGE_FILES = Path(words.__file__).parent / "language_files"
 
@@ -386,3 +386,57 @@ def test_the_report_skips_english_by_its_code(tmp_path, monkeypatch) -> None:
     found = script.report(tmp_path, tmp_path)
     assert "xx missing the manual, xx.txt" in found
     assert not any(line.startswith("en ") for line in found)
+
+
+# A style that names a side (PRESS-0241 § 4.9). `left: 50%` centres in
+# either direction; a Python or script `left:` is followed by no length.
+SIDE = re.compile(r"(?:margin|padding|border)-(?:left|right)"
+                  r"|(?:text-align|float|transform-origin):\s*(?:left|right)\b"
+                  r"|(?<![\w.-])(?:left|right):\s*(?!50%)(?:-?[\d.]|auto\b|calc\()")
+
+
+def _html_tag(page: str) -> str:
+    return re.search(r"<html[^>]*>", page)[0]
+
+
+def test_right_to_left_pages_say_so(tmp_path, monkeypatch) -> None:
+    """INV-14. Breaks when the Builder takes the direction from the screens'
+    language, or a page writes dir="ltr"."""
+    for code, tag in (("ar", '<html lang="ar" dir="rtl">'), ("fr", '<html lang="fr">')):
+        (tmp_path / code).mkdir()
+        built = _build(_site(tmp_path / code, code), tmp_path / code / "into")
+        pages = {name: data.decode("utf-8") for name, data in built.items()
+                 if name.endswith(".html") and b"<html" in data}
+        assert {"blog/index.html", "blog/2020/03/03/gone/index.html",
+                "pages/old.html"} <= set(pages)
+        pages["starter"] = starter.home_page("zz", code=code)
+        pages["new page"] = starter.new_page("p", "zz", (), code=code)
+        wrong = {name: _html_tag(page) for name, page in pages.items() if _html_tag(page) != tag}
+        assert not wrong, (code, wrong)
+    for code, rtl in (("he", True), ("fr", False)):
+        _marked_language.offered(tmp_path / "languages" / code, monkeypatch, code)
+        own = tmp_path / f"own-{code}"
+        own.mkdir()
+        served = face.serve(own)
+        try:
+            served.add_page("GET", "/one", lambda request: "<p>one</p>")
+            browser = Browser(served)
+            browser.raw("POST", languages.ADDRESS, code.encode())
+            page = browser.request("GET", "/one")[2]
+        finally:
+            served.stop()
+            words.choose("en")
+        assert f'lang="{code}"' in _html_tag(page)
+        assert ('dir="rtl"' in _html_tag(page)) is rtl and 'dir="ltr"' not in page, page[:300]
+
+
+def test_no_face_style_names_a_side() -> None:
+    """INV-15. Breaks when someone writes margin-left in a Face style. look.py
+    and votes.py are published sites' styles, mirrored instead (INV-16)."""
+    source = Path(words.__file__).parent
+    found = [f"{path.name}: {line.strip()}"
+             for path in sorted(source.glob("*.py")) if path.name not in ("look.py", "votes.py")
+             for line in path.read_text(encoding="utf-8").splitlines() if SIDE.search(line)]
+    assert not found, found
+    assert SIDE.search(".a { margin-left: 1rem }") and SIDE.search("right: 0;")
+    assert not SIDE.search("left: 50%; def f(left: int)")

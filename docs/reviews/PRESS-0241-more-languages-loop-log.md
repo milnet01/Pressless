@@ -14,3 +14,4 @@
 | amend | 2026-11-24 | none — no reviewer dispatched | 0 | 0 | 0 | 0 | PRESS-0469: § 4.2 — a request speaks one language; `held` and `carried` added. |
 | amend | 2026-11-30 | none — no reviewer dispatched | 0 | 0 | 0 | 0 | PRESS-0497 to PRESS-0499: decisions 10-12; § 4.7 counts in more forms; § 4.8 two Chinese scripts; INV-5 widened; INV-10 to INV-13 added. |
 | amend | 2026-11-30 | none — no reviewer dispatched | 0 | 0 | 0 | 0 | PRESS-0498: § 4.2 — `date.of.N`, the month after its day, fills `date.long`; test_dates_are_written_from_the_table tests it. |
+| amend | 2026-11-30 | none — no reviewer dispatched | 0 | 0 | 0 | 0 | PRESS-0500: decisions 13-14; § 4.9 right to left; INV-14 to INV-16 added; Problem 8; decision 10 and § 9 no longer defer it. |

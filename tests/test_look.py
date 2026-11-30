@@ -201,7 +201,8 @@ ADDED_SINCE = ("footer.site a:focus-visible { outline-color: var(--foot-link); }
 
 def _made_before(choices: starter_look.Choices, extra: str) -> str:
     made = starter_look.css(choices, extra)
-    for rule in ADDED_SINCE:
+    mirror = starter_look._MIRRORS.get(choices.layout)    # PRESS-0241 § 4.9
+    for rule in ADDED_SINCE + ((mirror,) if mirror else ()):
         assert made.count(rule) == 1, rule
         made = made.replace(rule, "", 1)
     return made
@@ -310,3 +311,19 @@ def test_a_warned_ratio_is_never_shown_at_the_bar(monkeypatch):
     found = starter_look.warnings(starter_look.defaults("sunrise"))
     assert found
     assert {ratio for _scheme, _text, _ground, ratio in found} == {4.49}
+
+
+@pytest.mark.parametrize("layout", starter_look.LAYOUTS)
+def test_every_side_is_mirrored(layout):
+    """PRESS-0241 INV-16. Breaks when a layout rule naming a side has no
+    [dir="rtl"] mirror after it, so a right-to-left site keeps it on the
+    wrong side."""
+    from test_languages import SIDE
+    made = starter_look.css(starter_look.defaults(layout), "")
+    rules = [(selector.strip(), body)
+             for selector, body in re.findall(r"([^{}]+)\{([^{}]*)\}", made)]
+    selectors = {selector for selector, _ in rules}
+    sided = [selector for selector, body in rules
+             if SIDE.search(body) and not selector.startswith('[dir="rtl"]')]
+    unmirrored = [selector for selector in sided if f'[dir="rtl"] {selector}' not in selectors]
+    assert not unmirrored, unmirrored

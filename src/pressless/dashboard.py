@@ -44,7 +44,7 @@ DEFAULT_DAYS = insights.DEFAULT_DAYS
 # Theme colours only, so the page follows whichever look he picked. One
 # movement: the bars grow in once, and not at all where motion is turned down.
 STYLE = """<style>
-.face .windows a, .face .windows strong { margin-right: 1rem; }
+.face .windows a, .face .windows strong { margin-inline-end: 1rem; }
 .face .visitors-count { font-size: 1.35rem; margin: .5rem 0 0; display: flex;
   align-items: baseline; flex-wrap: wrap; gap: .2rem .7rem; }
 .face .visitors-count b { font: 700 clamp(3rem, 9vw, 4.75rem)/1 Arial, Calibri,
@@ -62,25 +62,30 @@ STYLE = """<style>
   position: absolute; bottom: calc(100% + .5rem); left: 50%; transform: translateX(-50%);
   white-space: nowrap; background: var(--ink); color: var(--paper); padding: .35rem .7rem;
   border-radius: 8px; font-size: 1rem; z-index: 2; }
-.face .strip li:nth-child(-n+4)::after { left: 0; transform: none; }
-.face .strip li:nth-last-child(-n+4)::after { left: auto; right: 0; transform: none; }
+.face .strip li:nth-child(-n+4)::after { inset-inline-start: 0; inset-inline-end: auto;
+  transform: none; }
+.face .strip li:nth-last-child(-n+4)::after { inset-inline-start: auto; inset-inline-end: 0;
+  transform: none; }
 .face .strip-ends { display: flex; justify-content: space-between; color: var(--soft); }
 .face .reading { display: grid; gap: 0 1.25rem;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); }
 .face .reading .wide { grid-column: 1 / -1; }
 .face .ranked { width: 100%; }
-.face .ranked th, .face .ranked td { padding-right: 1rem; }
-.face .ranked .num { text-align: right; font-variant-numeric: tabular-nums;
+.face .ranked th, .face .ranked td { padding-inline-end: 1rem; }
+.face .ranked .num { text-align: end; font-variant-numeric: tabular-nums;
   white-space: nowrap; }
-.face .ranked th:last-child, .face .ranked td:last-child { padding-right: 0; }
+.face .ranked th:last-child, .face .ranked td:last-child { padding-inline-end: 0; }
 .face .ranked td:first-child { overflow-wrap: anywhere; }
 .face .ranked img { width: 1.6em; height: 1.2em; vertical-align: -.2em;
-  margin-right: .6em; border: 1px solid var(--line); border-radius: 3px; }
+  margin-inline-end: .6em; border: 1px solid var(--line); border-radius: 3px; }
 .face .ranked small { display: block; }
 .face .meter { display: block; height: .5rem; margin-top: .4rem; border-radius: 99px;
   background: var(--line); overflow: hidden; }
 .face .meter i { display: block; height: 100%; width: var(--w); background: var(--amber);
-  border-radius: inherit; transform-origin: left; animation: pl-fill .7s ease-out both; }
+  border-radius: inherit; transform-origin: var(--start); animation: pl-fill .7s ease-out both; }
+/* PRESS-0241 § 4.9: a meter grows from where the line starts. */
+.face { --start: left; }
+[dir="rtl"] .face { --start: right; }
 /* A container query, so the text size counts (face.py, PRESS-0338). */
 @container (max-width: 640px) {
   .face .pages thead { display: none; }

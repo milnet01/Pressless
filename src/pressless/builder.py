@@ -608,7 +608,7 @@ def _forward_page(what: str, title: str, canonical: str, link: str, code: str) -
     title = html.escape(title)
     moved = words.say_in(code, _MOVED[what], link=link, title=title)
     return f"""<!doctype html>
-<html lang="{code}">
+<html {words.html_lang(code)}>
 <head>
 <meta charset="utf-8">
 <title>{title}</title>
@@ -1268,7 +1268,7 @@ class _Build:
                           for sheet in stylesheets(self.folder, waiting=self.look_waiting))
         shell = self.enhanced(
             f"""<!doctype html>
-<html lang="{self.language}">
+<html {words.html_lang(self.language)}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -1367,7 +1367,7 @@ class _Build:
         # their code on a publish alone, so the frame stays free of script.
         voting = self.settings.votes
         key = None if voting is None else store.vote_key(entry)
-        buttons = "" if key is None else "\n" + votes.buttons(key)
+        buttons = "" if key is None else "\n" + votes.buttons(key, words.direction(self.language))
         code = votes.page_code(voting) if key is not None and self.publishing else ""
         body = f"""
     <article class="post">

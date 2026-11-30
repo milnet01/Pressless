@@ -49,6 +49,9 @@ _STYLE = (
     "box-shadow:inset 0 0 0 2px currentColor}"
     ".votes .vote-count{display:inline-block;min-width:4ch;text-align:left}"
 )
+# PRESS-0241 § 4.9: written only on a right-to-left site, since _STYLE is on
+# every voting page and a rule added to it would change them all.
+_RIGHT_TO_LEFT = ".votes .vote-count{text-align:right}"
 
 _FIREBASE_FILES = "https://www.gstatic.com/firebasejs/13.1.0/"
 
@@ -221,10 +224,12 @@ start().catch(() => { /* § 4.3: disabled, with no numbers */ });
 """
 
 
-def buttons(key: str) -> str:
+def buttons(key: str, direction: str = "ltr") -> str:
     """§ 4.3: the box, its style, and both buttons disabled, as a preview shows
-    them and a published page's script then wakes them."""
-    return (f"<style>{_STYLE}</style>\n"
+    them and a published page's script then wakes them. `direction` is the
+    site's, words.direction's."""
+    mirror = _RIGHT_TO_LEFT if direction == "rtl" else ""
+    return (f"<style>{_STYLE}{mirror}</style>\n"
             f'<div class="votes" data-vote="{html.escape(key, quote=True)}">\n'
             + _button("1", say("votes.like")) + _button("-1", say("votes.dislike"))
             + "</div>")

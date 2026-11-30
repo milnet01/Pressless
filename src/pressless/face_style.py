@@ -17,7 +17,9 @@ from pressless import themes
 # A hidden #photograph-missing, #address, .states or #standing child keeps its
 # space, so nothing beside a control moves; #panel's hidden rows are dropped.
 # PRESS-0261: a code box's textarea is reached as `.code-box > :last-child`, so
-# a site's own textarea rule cannot cover the coloured copy behind it.
+# a site's own textarea rule cannot cover the coloured copy behind it. A code
+# box reads left to right in any language; no rule names a side (PRESS-0241
+# § 4.9).
 # PRESS-0338: the text size zooms the body. A width rule is therefore a
 # container query, which measures the zoomed width where a media query would
 # measure the window's; and the window's height or width, which zoom
@@ -40,14 +42,15 @@ body.face { all: unset; display: block; margin: 0; background: var(--paper); col
 .face .bar .theme, .face .bar .size { margin: 0; flex-direction: column; align-items: stretch;
   gap: .3rem; }
 .face .bar .theme select, .face .bar .size select { padding: .3rem .5rem; }
-.face .bar .more { margin-left: auto; position: relative; }
+.face .bar .more { margin-inline-start: auto; position: relative; }
 .face .bar .more > summary { list-style: none; cursor: pointer; padding: .35rem .9rem;
   font-weight: 600; line-height: 1.4; color: var(--ink); background: var(--paper);
   border: 1px solid var(--line); border-radius: 999px; box-shadow: 0 1px 3px var(--shadow); }
 .face .bar .more > summary::-webkit-details-marker { display: none; }
 .face .bar .more > summary::after { content: " ▾"; }
 .face .bar .more > summary:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
-.face .bar .more > div { position: absolute; right: 0; top: calc(100% + .4rem); z-index: 20;
+.face .bar .more > div { position: absolute; inset-inline-end: 0; top: calc(100% + .4rem);
+  z-index: 20;
   display: flex; flex-direction: column; gap: .6rem; min-width: 16rem; padding: .9rem;
   background: var(--sheet); border: 1px solid var(--line); border-radius: 14px;
   box-shadow: 0 8px 30px var(--shadow); }
@@ -92,11 +95,12 @@ body.face { all: unset; display: block; margin: 0; background: var(--paper); col
 .face #checklist li { margin: .35rem 0; }
 .face #checklist li.done a { color: var(--soft); }
 .face a { color: var(--amber-ink); text-underline-offset: .15em; }
-.face ul { padding-left: 1.2rem; }
+.face ul { padding-inline-start: 1.2rem; }
 .face li { margin: .3rem 0; }
 .face small, .face .hint, .face [id$="-hint"], .face [id$="-status"] { color: var(--soft); }
 .face label { display: inline-flex; flex-direction: column; gap: .25rem;
-  margin: 0 1rem .75rem 0; font-size: .9rem; color: var(--soft); vertical-align: bottom; }
+  margin-block: 0 .75rem; margin-inline: 0 1rem; font-size: .9rem; color: var(--soft);
+  vertical-align: bottom; }
 .face input, .face select, .face :where(textarea) { font: inherit; color: var(--ink);
   background: var(--paper); border: 1px solid var(--line); border-radius: 10px;
   padding: .5rem .7rem; }
@@ -117,7 +121,7 @@ body.face { all: unset; display: block; margin: 0; background: var(--paper); col
 .face .site-line { margin: -.4rem 0 1rem; color: var(--soft); }
 .face button.help { padding: .4rem .8rem; min-width: 2.4rem; }
 .face .picture-row p { margin-bottom: .4rem; }
-.face .picture-shown { display: inline-block; width: 4rem; height: 4rem; margin-right: .75rem;
+.face .picture-shown { display: inline-block; width: 4rem; height: 4rem; margin-inline-end: .75rem;
   vertical-align: middle; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
 .face .picture-shown img { width: 100%; height: 100%; object-fit: cover; }
 .face dialog { max-width: min(42rem, calc(100vw / var(--face-zoom, 1) - 2rem)); color: var(--ink);
@@ -158,16 +162,17 @@ body.face { all: unset; display: block; margin: 0; background: var(--paper); col
 .face details { margin: 1rem 0; }
 .face summary { cursor: pointer; color: var(--soft); }
 .face table { border-collapse: collapse; margin: .5rem 0; }
-.face th, .face td { text-align: left; padding: .4rem .8rem .4rem 0;
+.face th, .face td { text-align: start; padding-block: .4rem; padding-inline: 0 .8rem;
   border-bottom: 1px solid var(--line); vertical-align: top; }
 .face code, .face pre { font: .9em/1.4 ui-monospace, Consolas, "DejaVu Sans Mono", monospace; }
 .face pre { white-space: pre-wrap; background: var(--paper); padding: .7rem;
   border-radius: 10px; }
 .face .failure, .face .notices > li { list-style: none; margin: 1rem 0;
   padding: .9rem 1.1rem; background: var(--sheet); border: 1px solid var(--line);
-  border-left: 5px solid var(--alert); border-radius: 12px; box-shadow: 0 4px 18px var(--shadow); }
+  border-inline-start: 5px solid var(--alert); border-radius: 12px;
+  box-shadow: 0 4px 18px var(--shadow); }
 .face .notices { padding: 0; }
-.face .notices > li { border-left-color: var(--amber); }
+.face .notices > li { border-inline-start-color: var(--amber); }
 .face .failure p, .face .notices p { margin: .2rem 0; }
 .face .failure .what, .face .notices .what { font-weight: 600; }
 .face iframe#preview { width: 100%; min-height: 70vh; border: 1px solid var(--line);
@@ -236,7 +241,8 @@ body.face { all: unset; display: block; margin: 0; background: var(--paper); col
 .face #panel .panel-row { display: flex; flex-wrap: wrap; gap: .5rem; margin: .5rem 0; }
 .face :where(#panel textarea) { min-height: 12rem; font: .9em/1.4 ui-monospace, Consolas,
   "DejaVu Sans Mono", monospace; }
-.face .code-box { position: relative; width: 100%; flex-basis: 100%; }
+.face .code-box { position: relative; width: 100%; flex-basis: 100%;
+  direction: ltr; }
 .face .code-box > pre { position: absolute; inset: 0; margin: 0; box-sizing: border-box;
   overflow: hidden; pointer-events: none; border-style: solid; border-color: transparent;
   border-radius: 10px; color: var(--ink); background: var(--paper); }
@@ -255,7 +261,7 @@ body.face { all: unset; display: block; margin: 0; background: var(--paper); col
   padding-bottom: .5rem; }
 .face main:has(> #editor), .face main:has(> #look) { display: flex; flex-direction: column; }
 .face main > #undo-result { order: -1; }
-.face .look-colours td { vertical-align: top; padding: .25rem 1rem .25rem 0; }
+.face .look-colours td { vertical-align: top; padding-block: .25rem; padding-inline: 0 1rem; }
 .face .look-colours input[type=color] { width: 4rem; height: 2.25rem; padding: 2px; }
 .face .look-warn { display: block; width: 13rem; height: 4.5em; overflow-y: auto;
   font-size: .85em; }

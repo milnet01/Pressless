@@ -28,7 +28,7 @@ from pressless import (
     templates,
 )
 from pressless.safe_write import write_whole
-from pressless.words import say_in
+from pressless.words import html_lang, say_in
 
 MARKER = "starter-unpublished"   # in the site's folder; empty file
 # What the marker holds once the user has agreed to replace the site already
@@ -85,9 +85,9 @@ def footer(code: str = "en") -> str:
 
 # Every page the starter or the editor writes, in one shape. `links` is the
 # page's stylesheet links; `page` names it to the header pair; `lang` is the
-# site's language (PRESS-0241 § 4.4).
+# site's language's attributes, words.html_lang (PRESS-0241 §§ 4.4, 4.9).
 _PAGE = """<!doctype html>
-<html lang="{lang}">
+<html {lang}>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -151,7 +151,7 @@ def new_page(name: str, title: str, sheets: tuple[str, ...], *,
     page's own body as `main`, in place of the heading and paragraph, and
     `root` for the page that sits at the root (PRESS-0125 § 4.6)."""
     return _PAGE.format(title=html.escape(title), links=_links(sheets, "" if root else "../"),
-                        page=html.escape(name, quote=True), lang=code,
+                        page=html.escape(name, quote=True), lang=html_lang(code),
                         area=_area(title, _words("starter.new_page.words", code))
                         if main is None else main)
 
@@ -162,7 +162,8 @@ def home_page(site_name: str, sheets: tuple[str, ...] = _OWN_SHEET, *,
     FILLED existed is compared with this by checklist, as worded today. The
     Pages screen's Add a Home page passes the site's own `sheets` (PRESS-0423)."""
     name = html.escape(site_name, quote=True)
-    return _PAGE.format(title=name, links=_links(sheets, ""), page=builder.HOME_NAV, lang=code,
+    return _PAGE.format(title=name, links=_links(sheets, ""), page=builder.HOME_NAV,
+                        lang=html_lang(code),
                         area=_area(say_in(code, "starter.welcome", name=site_name),
                                    _words("starter.home.words", code)))
 
@@ -198,7 +199,7 @@ def privacy_page(site_name: str, sheets: tuple[str, ...], *, counting: bool, vot
              + (_recaptcha_words(code) if recaptcha else ()))
     return _PAGE.format(
         title=say_in(code, "starter.privacy.title", name=html.escape(site_name, quote=True)),
-        links=_links(sheets, "../"), page=PRIVACY, lang=code,
+        links=_links(sheets, "../"), page=PRIVACY, lang=html_lang(code),
         area=_area(say_in(code, "starter.privacy"), *words,
                    _words("starter.privacy.questions", code)))
 
@@ -359,7 +360,7 @@ def fill(folder: Path, site_name: str, layout: str = LOOKS[0], *,
         (store.PAGES_FOLDER, "index", home_page(site_name, code=code)),
         (store.PAGES_FOLDER, "about", _PAGE.format(
             title=say_in(code, "starter.about.title", name=name),
-            links=_links(_OWN_SHEET, "../"), page="about", lang=code,
+            links=_links(_OWN_SHEET, "../"), page="about", lang=html_lang(code),
             area=_area(say_in(code, "starter.about"), _words("starter.about.words", code)))),
     )
     wrote = {}

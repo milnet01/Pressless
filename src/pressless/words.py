@@ -242,6 +242,24 @@ def in_use() -> str:
     return _in_force()[0]
 
 
+# PRESS-0241 § 4.9: the languages written right to left.
+RIGHT_TO_LEFT = frozenset({"ar", "he"})
+
+
+def direction(code: str | None = None) -> str:
+    """"rtl" where `code` (default: the language in use) is written right to
+    left, else "ltr"."""
+    return "rtl" if (in_use() if code is None else code) in RIGHT_TO_LEFT else "ltr"
+
+
+def html_lang(code: str | None = None) -> str:
+    """A page's `lang` attribute for `code` (default: the language in use),
+    with `dir="rtl"` after it only for a right-to-left language, so a page in
+    any other keeps its bytes (§ 4.9)."""
+    code = in_use() if code is None else code
+    return f'lang="{code}"' + (' dir="rtl"' if direction(code) == "rtl" else "")
+
+
 def say_in(code: str, key: str, **slots: str) -> str:
     """`say` with `code`'s table in front of ENGLISH, whatever is in use."""
     return _lookup(key, table(code)).format_map(slots)

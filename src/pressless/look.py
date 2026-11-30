@@ -463,7 +463,9 @@ def _pieces(choices: Choices, extra: str) -> list[str]:
         f":root {{ --body-font: {FONTS[choices.body_font]};\n"
         f"  --heading-font: {FONTS[choices.heading_font]};\n"
         f"  --text-size: {TEXT_SIZES[choices.text_size]}; --width: {width}; }}\n",
-        _LAYOUT_RULES[choices.layout], _FOOT_FOCUS, _BLOCK_RULES, "\n",
+        _LAYOUT_RULES[choices.layout], *([_MIRRORS[choices.layout]]
+                                         if choices.layout in _MIRRORS else []),
+        _FOOT_FOCUS, _BLOCK_RULES, "\n",
         _Note("look.journal_note"), _JOURNAL_RULES,
     ]
     parts += [_EFFECT_RULES[effect] for effect in EFFECTS if effect in choices.effects]
@@ -640,6 +642,16 @@ footer.site a { color: var(--foot-link); }
   footer.site { margin: 0 3rem; }
 }
 """
+
+# PRESS-0241 § 4.9: each layout rule naming a side, mirrored for a
+# right-to-left site. _Added, so a look saved before keeps reading as made here.
+_MIRRORS = {"meadow": _Added("""\
+@media (min-width: 56rem) {
+  [dir="rtl"] nav.primary a { border-left: none; border-right: 4px solid transparent;
+    padding-left: 0; padding-right: 0.6rem; margin-left: 0; margin-right: calc(-0.6rem - 4px); }
+  [dir="rtl"] nav.primary a[aria-current="page"] { border-right-color: var(--accent); }
+}
+""")}
 
 # Harbour: a navy bar, the name on the left and the menu on the right on a
 # wide screen.
