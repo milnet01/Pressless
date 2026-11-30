@@ -1,0 +1,7297 @@
+{
+ "name": "简体中文",
+ "one": [
+  1
+ ],
+ "thousands": ",",
+ "words": {
+  "about.independent": [
+   "db462f93",
+   "Pressless 是一个独立项目。它不是由 GitHub、Google 或 WordPress 开发的，与它们没有关联，也没有得到它们的认可。你要对自己发布的内容负责，并遵守托管你网站的 GitHub Pages 的使用条款。"
+  ],
+  "about.licence": [
+   "1a5d3feb",
+   "它可以按照 MIT 许可证自由使用、修改和分享。它的源代码在 <a href=\"{address}\" target=\"_blank\" rel=\"noopener noreferrer\">Pressless 的 GitHub 页面</a>上。"
+  ],
+  "about.version": [
+   "1505db47",
+   "这是 Pressless {version}。"
+  ],
+  "assistant.about": [
+   "832ce931",
+   "这台电脑上的 AI 应用（比如 Claude）可以通过 Pressless 撰写和编辑你的网站。在你在 Pressless 中点击“好的”之前，不会发布、撤销任何内容，也不会把任何内容放进回收站。它无法访问你的密钥、你的设置或任何页面的代码。"
+  ],
+  "assistant.app.claude_code": [
+   "246ef8c1",
+   "Claude Code"
+  ],
+  "assistant.app.claude_desktop": [
+   "6a7fb117",
+   "Claude Desktop"
+  ],
+  "assistant.app.other": [
+   "3ff585c5",
+   "其他 AI 应用"
+  ],
+  "assistant.bad_call": [
+   "12d8e751",
+   "这次调用无法运行：{why}。"
+  ],
+  "assistant.bad_data": [
+   "e221e284",
+   "这个文件的数据不是 base64。"
+  ],
+  "assistant.block": [
+   "773d603f",
+   "或者，如果应用要求以文本形式填写设置："
+  ],
+  "assistant.box.bin": [
+   "ba43bdf3",
+   "把“{name}”放进回收站。"
+  ],
+  "assistant.box.discard": [
+   "aa257907",
+   "扔掉“{name}”上等待发布的修改。"
+  ],
+  "assistant.box.remove": [
+   "0843c732",
+   "立即从你的网站上删除页面“{name}”。"
+  ],
+  "assistant.box.rename": [
+   "bfda25ea",
+   "立即把页面“{name}”重命名为“{to}”。"
+  ],
+  "assistant.box.undo": [
+   "7d062601",
+   "把你的网站恢复到上次发布之前的样子。"
+  ],
+  "assistant.connect": [
+   "87973d1d",
+   "连接 AI 应用"
+  ],
+  "assistant.connect.about": [
+   "e6023283",
+   "Pressless 可以帮你连接 Claude Desktop。这个按钮会把 Pressless 添加到 Claude Desktop 的设置文件中，并保留其中的其他所有内容。原文件的副本会保存在它旁边。"
+  ],
+  "assistant.connect.button": [
+   "e91e2794",
+   "连接 Claude Desktop"
+  ],
+  "assistant.connect.done": [
+   "f6e3aaf4",
+   "Claude Desktop 已连接。请完全退出 Claude Desktop，然后重新启动它。只关闭窗口的话，它可能仍在运行。"
+  ],
+  "assistant.connect.not_found": [
+   "76f5992b",
+   "Pressless 在这台电脑上找不到 Claude Desktop，所以没有做任何更改。请安装 Claude Desktop 并打开一次，然后再点一次这个按钮。"
+  ],
+  "assistant.connect.unreadable": [
+   "5b0e5bde",
+   "Pressless 无法读取或修改 Claude Desktop 的设置文件，所以它保持原样。请改为按照下面的步骤操作。"
+  ],
+  "assistant.copy": [
+   "e21f935f",
+   "复制"
+  ],
+  "assistant.entry_or_page": [
+   "5c0632b3",
+   "请指定一篇文章或一个页面，不要同时指定两者。"
+  ],
+  "assistant.links_owed": [
+   "6d59398a",
+   "导航接受的是链接，而不是部分。"
+  ],
+  "assistant.locked_section": [
+   "38507359",
+   "这次修改会添加、修改、移动或删除脚本、样式或代码部分，而 AI 助手不可以这样做。请把每个锁定的部分原样保留在原位。"
+  ],
+  "assistant.log": [
+   "b0fae8b7",
+   "Pressless 的日志（{file}，在程序旁边的 Pressless-data 文件夹中）"
+  ],
+  "assistant.next.again": [
+   "e8a50681",
+   "请再试一次。如果问题一直出现，作者可以把 {log} 发给帮助作者的人。"
+  ],
+  "assistant.next.again_later": [
+   "ee3f6ee1",
+   "请稍后再试。如果问题一直出现，作者可以把 {log} 发给帮助作者的人。"
+  ],
+  "assistant.next.build_stopped": [
+   "ec717dc2",
+   "{log} 中写明了是哪个文件。作者可以检查它，然后再请求一次。如果问题一直出现，作者可以把日志发给帮助作者的人。"
+  ],
+  "assistant.next.credential": [
+   "f4d3d78f",
+   "如果作者的密钥环已锁定，作者需要解锁后再请求一次；否则作者需要在 Pressless 的“设置”中重新输入。如果问题一直出现，作者可以把 {log} 发给帮助作者的人。"
+  ],
+  "assistant.next.nothing_to_publish": [
+   "69522758",
+   "请先发布一篇文章，或者由作者在 Pressless 的“日记”页面关闭日记。如果有文章不见了，作者可以把 {log} 发给帮助作者的人。"
+  ],
+  "assistant.next.send_log": [
+   "cd499ccb",
+   "作者可以把 {log} 发给帮助作者的人。"
+  ],
+  "assistant.next.settings": [
+   "f5f673f5",
+   "Pressless 没有更改其中任何内容。作者可以把 {log} 发给帮助作者的人。"
+  ],
+  "assistant.next.takeover": [
+   "46936a2b",
+   "作者需要在 Pressless 中点击“发布”，按照“把你的网站切换到 Pressless”操作，那里会先说明会有哪些变化；然后再请求发布一次。"
+  ],
+  "assistant.next.too_large": [
+   "c4293322",
+   "如果添加了大文件，请删除它或把它变小，然后再试一次。如果问题一直出现，作者可以把 {log} 发给帮助作者的人。"
+  ],
+  "assistant.next.unfetchable": [
+   "befb1dc5",
+   "{log} 中写明了是哪个文件。作者需要在网站上重命名它并发布；然后再请求一次。"
+  ],
+  "assistant.next.unforeseen": [
+   "09842849",
+   "请再试一次，作者可以把 {log} 发给帮助作者的人。"
+  ],
+  "assistant.next.would_replace": [
+   "992dcafe",
+   "如果作者确实想替换它，作者需要在 Pressless 中点击“发布”并选择“替换 GitHub 上的网站”；然后再请求发布一次。"
+  ],
+  "assistant.no_program": [
+   "663b312e",
+   "Pressless 无法判断它的程序在哪里，所以 AI 应用没有可以启动的程序。如果 Pressless 在打开期间被移动或删除了，请从它现在的位置重新启动它。"
+  ],
+  "assistant.not_json": [
+   "46e57d27",
+   "这次调用无法运行：它不是 JSON 对象。"
+  ],
+  "assistant.off": [
+   "0d2ca6ca",
+   "已关闭：任何 AI 应用都无法连接。"
+  ],
+  "assistant.on": [
+   "f6d08087",
+   "已开启：Pressless 打开期间，AI 应用可以连接。"
+  ],
+  "assistant.one_waiting": [
+   "3feee57b",
+   "已经有一个请求在等待作者的回复。请用 request_status 查询，直到有回复为止。"
+  ],
+  "assistant.open_pressless": [
+   "997d09a2",
+   "Pressless 没有打开，或者它的 AI 助手已关闭。请让作者打开 Pressless 并开启 AI 助手，然后再试一次。"
+  ],
+  "assistant.own_stylesheets": [
+   "65e7dc90",
+   "这个网站使用自己的样式表，所以它的外观要在 Pressless 的“外观”页面中修改，而不是由 AI 助手修改。"
+  ],
+  "assistant.program": [
+   "586765bd",
+   "AI 应用会用这个参数启动这个程序："
+  ],
+  "assistant.restart_app": [
+   "e39dbe99",
+   "这个 AI 应用启动助手之后，Pressless 已更新。请重新启动这个 AI 应用。"
+  ],
+  "assistant.sections_owed": [
+   "33c841df",
+   "请提供页面的各个部分。"
+  ],
+  "assistant.status.done": [
+   "ed251864",
+   "已完成。"
+  ],
+  "assistant.status.expired": [
+   "078ba92d",
+   "30 分钟内没有人回复。什么都没有改变。"
+  ],
+  "assistant.status.failed": [
+   "e478d55d",
+   "没有完成。"
+  ],
+  "assistant.status.refused": [
+   "b6688763",
+   "作者说先不要。什么都没有改变。"
+  ],
+  "assistant.status.running": [
+   "a6f05661",
+   "正在运行。"
+  ],
+  "assistant.status.unknown": [
+   "4d86c1cb",
+   "Pressless 不知道这个请求。它可能在那之后重新启动过。"
+  ],
+  "assistant.status.waiting": [
+   "c3801da7",
+   "正在 Pressless 自己的窗口中等待作者的回复。请告诉作者，等作者说已经回复后再查询。最多等待 30 分钟。"
+  ],
+  "assistant.steps.claude_code": [
+   "30ef7965",
+   "复制这一行，粘贴到终端中，然后按 Enter。之后无论 Claude Code 在哪个文件夹中启动，都能找到 Pressless。"
+  ],
+  "assistant.steps.claude_desktop": [
+   "162c7571",
+   "如果想手动完成：打开 Settings，然后点击 Desktop app。在那个页面底部，点击 Extensions 旁边的 Manage，然后点击 Edit config。会打开一个文件夹并选中一个文件：用文本编辑器打开那个文件。把上面的文字粘贴进去，保留原有内容，保存，然后重新启动 Claude Desktop。"
+  ],
+  "assistant.steps.other": [
+   "91903512",
+   "能启动本地 MCP 服务器的应用也许也可以：把上面的程序和参数提供给它。Pressless 只在这里提到的两个应用上测试过。"
+  ],
+  "assistant.still_working": [
+   "38bd395c",
+   "Pressless 太久没有回复，可能还在处理。再试之前，请用 site_overview 检查，如果是请求则用 request_status 检查。"
+  ],
+  "assistant.switch_off": [
+   "73b18d52",
+   "关闭"
+  ],
+  "assistant.switch_on": [
+   "6d30f572",
+   "开启"
+  ],
+  "assistant.title": [
+   "c22bf759",
+   "AI 助手"
+  ],
+  "assistant.unopened": [
+   "ad8af321",
+   "Pressless 无法在它自己的文件夹中写入 AI 应用用来找到它的文件，所以任何 AI 应用都无法连接。请检查那个文件夹是否可以写入，然后重新开启助手。"
+  ],
+  "assistant.why.items": [
+   "e72f0c6e",
+   "{argument} 的每一项都必须是 {type}"
+  ],
+  "assistant.why.needs": [
+   "5748723a",
+   "{tool} 需要 {argument}"
+  ],
+  "assistant.why.no_tool": [
+   "994fa304",
+   "没有名为 {tool} 的工具"
+  ],
+  "assistant.why.not_object": [
+   "3d81c78c",
+   "参数不是对象"
+  ],
+  "assistant.why.one_of": [
+   "b66196ca",
+   "{argument} 必须是 {choices} 之一"
+  ],
+  "assistant.why.takes_no": [
+   "45e29d26",
+   "{tool} 不接受 {argument}"
+  ],
+  "assistant.why.type": [
+   "6b88340d",
+   "{argument} 必须是 {type}"
+  ],
+  "assistant.why.whole_number": [
+   "c5a752f6",
+   "{argument} 必须是整数"
+  ],
+  "backups.trouble": [
+   "0bf0fd99",
+   "无法在 {folder} 文件夹中创建最近一次备份：{reason}。"
+  ],
+  "cheatsheet.does": [
+   "c74ea9dc",
+   "效果"
+  ],
+  "cheatsheet.panel": [
+   "92850bf5",
+   "速查表：如何给文字设置样式"
+  ],
+  "cheatsheet.print": [
+   "8d32967d",
+   "可打印的页面"
+  ],
+  "cheatsheet.title": [
+   "0a5c8a6c",
+   "Pressless 速查表"
+  ],
+  "cheatsheet.where": [
+   "ee932aa4",
+   "在你写文章的框里输入这些内容。"
+  ],
+  "cheatsheet.you_type": [
+   "327280db",
+   "你输入"
+  ],
+  "checklist.count": [
+   "79e658a3",
+   "已完成 {done} / {total}。"
+  ],
+  "checklist.describe": [
+   "7413d26e",
+   "用一句话介绍你的网站"
+  ],
+  "checklist.done": [
+   "11a6767d",
+   "已完成"
+  ],
+  "checklist.home": [
+   "b437ac50",
+   "把首页改成你自己的"
+  ],
+  "checklist.icon": [
+   "b70602ac",
+   "选择网站图标"
+  ],
+  "checklist.menu": [
+   "ffa34423",
+   "设置菜单"
+  ],
+  "checklist.publish": [
+   "72c582e7",
+   "把网站放到网上"
+  ],
+  "checklist.title": [
+   "51eb40d7",
+   "完成初始设置"
+  ],
+  "checklist.to_do": [
+   "be2d4e04",
+   "待完成"
+  ],
+  "country.AD": [
+   "3e340be4",
+   "安道尔"
+  ],
+  "country.AE": [
+   "dd64913c",
+   "阿拉伯联合酋长国"
+  ],
+  "country.AF": [
+   "5dbddf91",
+   "阿富汗"
+  ],
+  "country.AG": [
+   "100c4768",
+   "安提瓜和巴布达"
+  ],
+  "country.AI": [
+   "a4a0c7e7",
+   "安圭拉"
+  ],
+  "country.AL": [
+   "1af00b87",
+   "阿尔巴尼亚"
+  ],
+  "country.AM": [
+   "2ddc5634",
+   "亚美尼亚"
+  ],
+  "country.AO": [
+   "22b96532",
+   "安哥拉"
+  ],
+  "country.AQ": [
+   "c43f33f0",
+   "南极洲"
+  ],
+  "country.AR": [
+   "ea0b937e",
+   "阿根廷"
+  ],
+  "country.AS": [
+   "1eb48c03",
+   "美属萨摩亚"
+  ],
+  "country.AT": [
+   "c9cab023",
+   "奥地利"
+  ],
+  "country.AU": [
+   "c1ef40ce",
+   "澳大利亚"
+  ],
+  "country.AW": [
+   "b566255e",
+   "阿鲁巴"
+  ],
+  "country.AX": [
+   "6fc656b1",
+   "奥兰群岛"
+  ],
+  "country.AZ": [
+   "efa9150a",
+   "阿塞拜疆"
+  ],
+  "country.BA": [
+   "b0772b9c",
+   "波斯尼亚和黑塞哥维那"
+  ],
+  "country.BB": [
+   "8e8dfae9",
+   "巴巴多斯"
+  ],
+  "country.BD": [
+   "2f1d47eb",
+   "孟加拉国"
+  ],
+  "country.BE": [
+   "348841ef",
+   "比利时"
+  ],
+  "country.BF": [
+   "a564371a",
+   "布基纳法索"
+  ],
+  "country.BG": [
+   "66b86bf0",
+   "保加利亚"
+  ],
+  "country.BH": [
+   "94b2859b",
+   "巴林"
+  ],
+  "country.BI": [
+   "c835bd1c",
+   "布隆迪"
+  ],
+  "country.BJ": [
+   "69d0a7b8",
+   "贝宁"
+  ],
+  "country.BL": [
+   "d47eb13f",
+   "圣巴泰勒米"
+  ],
+  "country.BM": [
+   "79c89fd4",
+   "百慕大"
+  ],
+  "country.BN": [
+   "f196e55e",
+   "文莱"
+  ],
+  "country.BO": [
+   "9621c073",
+   "玻利维亚"
+  ],
+  "country.BQ": [
+   "c90faa11",
+   "荷兰加勒比区"
+  ],
+  "country.BR": [
+   "07f62b02",
+   "巴西"
+  ],
+  "country.BS": [
+   "58f91a2a",
+   "巴哈马"
+  ],
+  "country.BT": [
+   "d889e217",
+   "不丹"
+  ],
+  "country.BV": [
+   "f6b5c9fb",
+   "布韦岛"
+  ],
+  "country.BW": [
+   "1672f60c",
+   "博茨瓦纳"
+  ],
+  "country.BY": [
+   "4bef16df",
+   "白俄罗斯"
+  ],
+  "country.BZ": [
+   "71dc81f1",
+   "伯利兹"
+  ],
+  "country.CA": [
+   "be55ef3f",
+   "加拿大"
+  ],
+  "country.CC": [
+   "b8e56e41",
+   "科科斯（基林）群岛"
+  ],
+  "country.CD": [
+   "098c6424",
+   "刚果（金）"
+  ],
+  "country.CF": [
+   "e509cda4",
+   "中非共和国"
+  ],
+  "country.CG": [
+   "7491ff18",
+   "刚果（布）"
+  ],
+  "country.CH": [
+   "22755831",
+   "瑞士"
+  ],
+  "country.CI": [
+   "95ffc51d",
+   "科特迪瓦"
+  ],
+  "country.CK": [
+   "56850f3e",
+   "库克群岛"
+  ],
+  "country.CL": [
+   "f5273e23",
+   "智利"
+  ],
+  "country.CM": [
+   "085807f2",
+   "喀麦隆"
+  ],
+  "country.CN": [
+   "10436829",
+   "中国"
+  ],
+  "country.CO": [
+   "6b615adb",
+   "哥伦比亚"
+  ],
+  "country.CP": [
+   "51814bd9",
+   "克利珀顿岛"
+  ],
+  "country.CR": [
+   "e26742d7",
+   "哥斯达黎加"
+  ],
+  "country.CU": [
+   "0d0b4e41",
+   "古巴"
+  ],
+  "country.CV": [
+   "881f7fcc",
+   "佛得角"
+  ],
+  "country.CW": [
+   "9b1d93b3",
+   "库拉索"
+  ],
+  "country.CX": [
+   "10d025c2",
+   "圣诞岛"
+  ],
+  "country.CY": [
+   "5f1162c5",
+   "塞浦路斯"
+  ],
+  "country.CZ": [
+   "1c769ecb",
+   "捷克"
+  ],
+  "country.DE": [
+   "80db4ccd",
+   "德国"
+  ],
+  "country.DG": [
+   "409d610c",
+   "迪戈加西亚岛"
+  ],
+  "country.DJ": [
+   "4678a57b",
+   "吉布提"
+  ],
+  "country.DK": [
+   "c5270975",
+   "丹麦"
+  ],
+  "country.DM": [
+   "be2a7f56",
+   "多米尼克"
+  ],
+  "country.DO": [
+   "81e884cb",
+   "多米尼加共和国"
+  ],
+  "country.DZ": [
+   "30e23022",
+   "阿尔及利亚"
+  ],
+  "country.EC": [
+   "2ca26c60",
+   "厄瓜多尔"
+  ],
+  "country.EE": [
+   "10aeba69",
+   "爱沙尼亚"
+  ],
+  "country.EG": [
+   "557c1599",
+   "埃及"
+  ],
+  "country.EH": [
+   "89b94e52",
+   "西撒哈拉"
+  ],
+  "country.ER": [
+   "01bc4009",
+   "厄立特里亚"
+  ],
+  "country.ES": [
+   "8ef41e6f",
+   "西班牙"
+  ],
+  "country.ET": [
+   "7d94977e",
+   "埃塞俄比亚"
+  ],
+  "country.EU": [
+   "e595f45d",
+   "欧洲"
+  ],
+  "country.FI": [
+   "aed8f531",
+   "芬兰"
+  ],
+  "country.FJ": [
+   "679c02dc",
+   "斐济"
+  ],
+  "country.FK": [
+   "c387e2d5",
+   "福克兰群岛"
+  ],
+  "country.FM": [
+   "14d55e84",
+   "密克罗尼西亚联邦"
+  ],
+  "country.FO": [
+   "773ca4d6",
+   "法罗群岛"
+  ],
+  "country.FR": [
+   "7a1ca4ef",
+   "法国"
+  ],
+  "country.GA": [
+   "7e222a78",
+   "加蓬"
+  ],
+  "country.GB": [
+   "8d23a6e3",
+   "英国"
+  ],
+  "country.GD": [
+   "0593aa0c",
+   "格林纳达"
+  ],
+  "country.GE": [
+   "46914921",
+   "格鲁吉亚"
+  ],
+  "country.GF": [
+   "2b457cd8",
+   "法属圭亚那"
+  ],
+  "country.GG": [
+   "b9c48cb1",
+   "根西岛"
+  ],
+  "country.GH": [
+   "583201c1",
+   "加纳"
+  ],
+  "country.GI": [
+   "097ced58",
+   "直布罗陀"
+  ],
+  "country.GL": [
+   "48e10296",
+   "格陵兰"
+  ],
+  "country.GM": [
+   "c6e681b1",
+   "冈比亚"
+  ],
+  "country.GN": [
+   "dd591d77",
+   "几内亚"
+  ],
+  "country.GP": [
+   "35c9de3c",
+   "瓜德罗普"
+  ],
+  "country.GQ": [
+   "89946878",
+   "赤道几内亚"
+  ],
+  "country.GR": [
+   "9c93ad43",
+   "希腊"
+  ],
+  "country.GS": [
+   "baf802b2",
+   "南乔治亚和南桑威奇群岛"
+  ],
+  "country.GT": [
+   "45a15a24",
+   "危地马拉"
+  ],
+  "country.GU": [
+   "5c4b321e",
+   "关岛"
+  ],
+  "country.GW": [
+   "75e8f462",
+   "几内亚比绍"
+  ],
+  "country.GY": [
+   "ea3bfc26",
+   "圭亚那"
+  ],
+  "country.HK": [
+   "1ed8c7e5",
+   "香港"
+  ],
+  "country.HM": [
+   "e3a00ae6",
+   "赫德岛和麦克唐纳群岛"
+  ],
+  "country.HN": [
+   "b79b5f97",
+   "洪都拉斯"
+  ],
+  "country.HR": [
+   "7328d3f8",
+   "克罗地亚"
+  ],
+  "country.HT": [
+   "d090b87e",
+   "海地"
+  ],
+  "country.HU": [
+   "504be308",
+   "匈牙利"
+  ],
+  "country.IC": [
+   "a03ef3b6",
+   "加纳利群岛"
+  ],
+  "country.ID": [
+   "dbc74a36",
+   "印度尼西亚"
+  ],
+  "country.IE": [
+   "02bf1dfa",
+   "爱尔兰"
+  ],
+  "country.IL": [
+   "3552ac0c",
+   "以色列"
+  ],
+  "country.IM": [
+   "34096f96",
+   "马恩岛"
+  ],
+  "country.IN": [
+   "abd14921",
+   "印度"
+  ],
+  "country.IO": [
+   "397d494b",
+   "英属印度洋领地"
+  ],
+  "country.IQ": [
+   "de5008d1",
+   "伊拉克"
+  ],
+  "country.IR": [
+   "18d4e170",
+   "伊朗"
+  ],
+  "country.IS": [
+   "595d6d91",
+   "冰岛"
+  ],
+  "country.IT": [
+   "5a9cf672",
+   "意大利"
+  ],
+  "country.JE": [
+   "764a8c04",
+   "泽西岛"
+  ],
+  "country.JM": [
+   "42c298ba",
+   "牙买加"
+  ],
+  "country.JO": [
+   "e8bfe1ed",
+   "约旦"
+  ],
+  "country.JP": [
+   "64729438",
+   "日本"
+  ],
+  "country.KE": [
+   "74e1891d",
+   "肯尼亚"
+  ],
+  "country.KG": [
+   "6f189bf0",
+   "吉尔吉斯斯坦"
+  ],
+  "country.KH": [
+   "0c2cb01a",
+   "柬埔寨"
+  ],
+  "country.KI": [
+   "81912314",
+   "基里巴斯"
+  ],
+  "country.KM": [
+   "e814fdb4",
+   "科摩罗"
+  ],
+  "country.KN": [
+   "0e89123f",
+   "圣基茨和尼维斯"
+  ],
+  "country.KP": [
+   "ae6175f1",
+   "朝鲜"
+  ],
+  "country.KR": [
+   "c85329e3",
+   "韩国"
+  ],
+  "country.KW": [
+   "10c3c2e2",
+   "科威特"
+  ],
+  "country.KY": [
+   "83f2b333",
+   "开曼群岛"
+  ],
+  "country.KZ": [
+   "75c02b8d",
+   "哈萨克斯坦"
+  ],
+  "country.LA": [
+   "98e18f46",
+   "老挝"
+  ],
+  "country.LB": [
+   "e34dd616",
+   "黎巴嫩"
+  ],
+  "country.LC": [
+   "abe06aae",
+   "圣卢西亚"
+  ],
+  "country.LI": [
+   "6ff080c0",
+   "列支敦士登"
+  ],
+  "country.LK": [
+   "07f8d114",
+   "斯里兰卡"
+  ],
+  "country.LR": [
+   "c9d2604d",
+   "利比里亚"
+  ],
+  "country.LS": [
+   "5c2e4745",
+   "莱索托"
+  ],
+  "country.LT": [
+   "5c83a631",
+   "立陶宛"
+  ],
+  "country.LU": [
+   "ed76f191",
+   "卢森堡"
+  ],
+  "country.LV": [
+   "988c8160",
+   "拉脱维亚"
+  ],
+  "country.LY": [
+   "2aa2fcef",
+   "利比亚"
+  ],
+  "country.MA": [
+   "b675f5df",
+   "摩洛哥"
+  ],
+  "country.MC": [
+   "935018cc",
+   "摩纳哥"
+  ],
+  "country.MD": [
+   "14ad63a1",
+   "摩尔多瓦"
+  ],
+  "country.ME": [
+   "7ab597e1",
+   "黑山"
+  ],
+  "country.MF": [
+   "00d7cbfb",
+   "法属圣马丁"
+  ],
+  "country.MG": [
+   "d6804464",
+   "马达加斯加"
+  ],
+  "country.MH": [
+   "fe33c925",
+   "马绍尔群岛"
+  ],
+  "country.MK": [
+   "cd847226",
+   "北马其顿"
+  ],
+  "country.ML": [
+   "ee5721a5",
+   "马里"
+  ],
+  "country.MM": [
+   "ba2039a4",
+   "缅甸"
+  ],
+  "country.MN": [
+   "99a7c065",
+   "蒙古"
+  ],
+  "country.MO": [
+   "a5e28dc5",
+   "澳门"
+  ],
+  "country.MP": [
+   "66545d35",
+   "北马里亚纳群岛"
+  ],
+  "country.MQ": [
+   "c65906dc",
+   "马提尼克"
+  ],
+  "country.MR": [
+   "bfb0c8d3",
+   "毛里塔尼亚"
+  ],
+  "country.MS": [
+   "127bcfe9",
+   "蒙特塞拉特"
+  ],
+  "country.MT": [
+   "71e9eb10",
+   "马耳他"
+  ],
+  "country.MU": [
+   "aa8057ec",
+   "毛里求斯"
+  ],
+  "country.MV": [
+   "8fb54471",
+   "马尔代夫"
+  ],
+  "country.MW": [
+   "611025cd",
+   "马拉维"
+  ],
+  "country.MX": [
+   "a7d355b2",
+   "墨西哥"
+  ],
+  "country.MY": [
+   "08450416",
+   "马来西亚"
+  ],
+  "country.MZ": [
+   "c9054826",
+   "莫桑比克"
+  ],
+  "country.NA": [
+   "ea5bd398",
+   "纳米比亚"
+  ],
+  "country.NC": [
+   "be60011f",
+   "新喀里多尼亚"
+  ],
+  "country.NE": [
+   "2cbebc54",
+   "尼日尔"
+  ],
+  "country.NF": [
+   "4d0dfb87",
+   "诺福克岛"
+  ],
+  "country.NG": [
+   "04952a0f",
+   "尼日利亚"
+  ],
+  "country.NI": [
+   "94e6bd57",
+   "尼加拉瓜"
+  ],
+  "country.NL": [
+   "3a386c13",
+   "荷兰"
+  ],
+  "country.NO": [
+   "bea54a34",
+   "挪威"
+  ],
+  "country.NP": [
+   "e15a18aa",
+   "尼泊尔"
+  ],
+  "country.NR": [
+   "57e90088",
+   "瑙鲁"
+  ],
+  "country.NU": [
+   "4956c209",
+   "纽埃"
+  ],
+  "country.NZ": [
+   "2898e16d",
+   "新西兰"
+  ],
+  "country.OM": [
+   "c3ce4bf8",
+   "阿曼"
+  ],
+  "country.PA": [
+   "c3668f58",
+   "巴拿马"
+  ],
+  "country.PC": [
+   "27b6b867",
+   "太平洋共同体"
+  ],
+  "country.PE": [
+   "508731a3",
+   "秘鲁"
+  ],
+  "country.PF": [
+   "0b6e276f",
+   "法属波利尼西亚"
+  ],
+  "country.PG": [
+   "c65742ce",
+   "巴布亚新几内亚"
+  ],
+  "country.PH": [
+   "c3782c86",
+   "菲律宾"
+  ],
+  "country.PK": [
+   "e2567312",
+   "巴基斯坦"
+  ],
+  "country.PL": [
+   "7f69649a",
+   "波兰"
+  ],
+  "country.PM": [
+   "0d7ea61e",
+   "圣皮埃尔和密克隆"
+  ],
+  "country.PN": [
+   "0f8a1e6a",
+   "皮特凯恩群岛"
+  ],
+  "country.PR": [
+   "d9aa43ea",
+   "波多黎各"
+  ],
+  "country.PS": [
+   "1d13389b",
+   "巴勒斯坦"
+  ],
+  "country.PT": [
+   "4c7de2c3",
+   "葡萄牙"
+  ],
+  "country.PW": [
+   "7fa64773",
+   "帕劳"
+  ],
+  "country.PY": [
+   "7fb4d179",
+   "巴拉圭"
+  ],
+  "country.QA": [
+   "55ccc501",
+   "卡塔尔"
+  ],
+  "country.RE": [
+   "7cdf573b",
+   "留尼汪"
+  ],
+  "country.RO": [
+   "ea23726d",
+   "罗马尼亚"
+  ],
+  "country.RS": [
+   "e8739c83",
+   "塞尔维亚"
+  ],
+  "country.RU": [
+   "33a3d8ed",
+   "俄罗斯"
+  ],
+  "country.RW": [
+   "12c8f8f4",
+   "卢旺达"
+  ],
+  "country.SA": [
+   "ed9ad136",
+   "沙特阿拉伯"
+  ],
+  "country.SB": [
+   "cff4c58d",
+   "所罗门群岛"
+  ],
+  "country.SC": [
+   "d1d63320",
+   "塞舌尔"
+  ],
+  "country.SD": [
+   "ed68d4de",
+   "苏丹"
+  ],
+  "country.SE": [
+   "85363713",
+   "瑞典"
+  ],
+  "country.SG": [
+   "c96dd81d",
+   "新加坡"
+  ],
+  "country.SH": [
+   "7a80d902",
+   "圣赫勒拿、阿森松和特里斯坦-达库尼亚"
+  ],
+  "country.SI": [
+   "56059e7f",
+   "斯洛文尼亚"
+  ],
+  "country.SJ": [
+   "4bfb49f1",
+   "斯瓦尔巴和扬马延"
+  ],
+  "country.SK": [
+   "a2ea3384",
+   "斯洛伐克"
+  ],
+  "country.SL": [
+   "f405b98d",
+   "塞拉利昂"
+  ],
+  "country.SM": [
+   "230450a2",
+   "圣马力诺"
+  ],
+  "country.SN": [
+   "364e5f65",
+   "塞内加尔"
+  ],
+  "country.SO": [
+   "bd05d324",
+   "索马里"
+  ],
+  "country.SR": [
+   "b1cb8eac",
+   "苏里南"
+  ],
+  "country.SS": [
+   "8fe5a931",
+   "南苏丹"
+  ],
+  "country.ST": [
+   "82204175",
+   "圣多美和普林西比"
+  ],
+  "country.SV": [
+   "c408d26c",
+   "萨尔瓦多"
+  ],
+  "country.SX": [
+   "bba28b08",
+   "荷属圣马丁"
+  ],
+  "country.SY": [
+   "cf6ac29b",
+   "叙利亚"
+  ],
+  "country.SZ": [
+   "e0568e4c",
+   "斯威士兰"
+  ],
+  "country.TC": [
+   "8cef06ec",
+   "特克斯和凯科斯群岛"
+  ],
+  "country.TD": [
+   "4256e512",
+   "乍得"
+  ],
+  "country.TF": [
+   "e0591152",
+   "法属南部领地"
+  ],
+  "country.TG": [
+   "4080343e",
+   "多哥"
+  ],
+  "country.TH": [
+   "6e49e650",
+   "泰国"
+  ],
+  "country.TJ": [
+   "066b0213",
+   "塔吉克斯坦"
+  ],
+  "country.TK": [
+   "39fc1503",
+   "托克劳"
+  ],
+  "country.TL": [
+   "6303e847",
+   "东帝汶"
+  ],
+  "country.TM": [
+   "b3dfc850",
+   "土库曼斯坦"
+  ],
+  "country.TN": [
+   "4609682a",
+   "突尼斯"
+  ],
+  "country.TO": [
+   "310bc325",
+   "汤加"
+  ],
+  "country.TR": [
+   "d15b2145",
+   "土耳其"
+  ],
+  "country.TT": [
+   "0c0177b5",
+   "特立尼达和多巴哥"
+  ],
+  "country.TV": [
+   "30b1ff9a",
+   "图瓦卢"
+  ],
+  "country.TW": [
+   "dd76af19",
+   "台湾"
+  ],
+  "country.TZ": [
+   "9555664f",
+   "坦桑尼亚"
+  ],
+  "country.UA": [
+   "580eedc6",
+   "乌克兰"
+  ],
+  "country.UG": [
+   "893d5385",
+   "乌干达"
+  ],
+  "country.UM": [
+   "6691c798",
+   "美国本土外小岛屿"
+  ],
+  "country.UN": [
+   "c3c27cfe",
+   "联合国"
+  ],
+  "country.US": [
+   "dbab4112",
+   "美国"
+  ],
+  "country.UY": [
+   "fe2403f2",
+   "乌拉圭"
+  ],
+  "country.UZ": [
+   "4bc2f1c2",
+   "乌兹别克斯坦"
+  ],
+  "country.VA": [
+   "5683fdbf",
+   "梵蒂冈"
+  ],
+  "country.VC": [
+   "b225fd33",
+   "圣文森特和格林纳丁斯"
+  ],
+  "country.VE": [
+   "020e438b",
+   "委内瑞拉"
+  ],
+  "country.VG": [
+   "9695b367",
+   "英属维尔京群岛"
+  ],
+  "country.VI": [
+   "d407b5fa",
+   "美属维尔京群岛"
+  ],
+  "country.VN": [
+   "2e5e8106",
+   "越南"
+  ],
+  "country.VU": [
+   "c5b2a6de",
+   "瓦努阿图"
+  ],
+  "country.WF": [
+   "a9f21d07",
+   "瓦利斯和富图纳"
+  ],
+  "country.WS": [
+   "0ea781cd",
+   "萨摩亚"
+  ],
+  "country.XK": [
+   "4a867424",
+   "科索沃"
+  ],
+  "country.XX": [
+   "b764cdc0",
+   "未知"
+  ],
+  "country.YE": [
+   "21c1903a",
+   "也门"
+  ],
+  "country.YT": [
+   "d08b4a0f",
+   "马约特"
+  ],
+  "country.ZA": [
+   "3e049d78",
+   "南非"
+  ],
+  "country.ZM": [
+   "b5f9221a",
+   "赞比亚"
+  ],
+  "country.ZW": [
+   "c72199a8",
+   "津巴布韦"
+  ],
+  "dashboard.came_from": [
+   "9cf1e825",
+   "来源"
+  ],
+  "dashboard.channel.direct": [
+   "55728b07",
+   "直接输入地址或使用书签"
+  ],
+  "dashboard.channel.email": [
+   "427a953c",
+   "电子邮件"
+  ],
+  "dashboard.channel.organic_search": [
+   "fbc631bc",
+   "搜索引擎"
+  ],
+  "dashboard.channel.organic_social": [
+   "b904a771",
+   "社交媒体"
+  ],
+  "dashboard.channel.organic_video": [
+   "4d718f6a",
+   "视频网站"
+  ],
+  "dashboard.channel.paid_search": [
+   "32af1487",
+   "搜索广告"
+  ],
+  "dashboard.channel.paid_social": [
+   "24dc027d",
+   "社交媒体广告"
+  ],
+  "dashboard.channel.referral": [
+   "a49859b9",
+   "其他网站上的链接"
+  ],
+  "dashboard.channel.unassigned": [
+   "bb76b66a",
+   "Google 无法判断"
+  ],
+  "dashboard.count.many": [
+   "b7692abe",
+   "<b>{count}</b> <span>人在{window}内阅读了你的网站。</span>"
+  ],
+  "dashboard.count.none": [
+   "4bfdbbf9",
+   "据 Google 所知，{window}内没有人阅读你的网站。"
+  ],
+  "dashboard.count.one": [
+   "473234ed",
+   "<b>{count}</b> <span>人在{window}内阅读了你的网站。</span>"
+  ],
+  "dashboard.country": [
+   "701d021d",
+   "国家/地区"
+  ],
+  "dashboard.day": [
+   "89d27939",
+   "{day}：{people}"
+  ],
+  "dashboard.each_day": [
+   "3ec85e36",
+   "每天的人数"
+  ],
+  "dashboard.each_month": [
+   "4db23579",
+   "每月的人数"
+  ],
+  "dashboard.how": [
+   "e7e003e8",
+   "他们怎么找到你的"
+  ],
+  "dashboard.minutes": [
+   "c4521614",
+   "{minutes} 分 {seconds} 秒"
+  ],
+  "dashboard.nobody": [
+   "6382b3cc",
+   "没有人"
+  ],
+  "dashboard.off": [
+   "49409ef6",
+   "访客人数已关闭。如果你使用 Google 登录，Pressless 可以从 Google Analytics 读取访客人数：<a href=\"{page}\">开启访客人数</a>。"
+  ],
+  "dashboard.page": [
+   "0a30a815",
+   "页面"
+  ],
+  "dashboard.people": [
+   "7db20897",
+   "人数"
+  ],
+  "dashboard.people.many": [
+   "7dbd74fb",
+   "{count} 人"
+  ],
+  "dashboard.people.one": [
+   "7af98524",
+   "{count} 人"
+  ],
+  "dashboard.region": [
+   "7db4aedb",
+   "省或州"
+  ],
+  "dashboard.seconds": [
+   "5307d20d",
+   "{seconds} 秒"
+  ],
+  "dashboard.sign_in_again": [
+   "621c7620",
+   "如果 Google 不再接受登录，请<a href=\"{page}\">重新登录</a>。"
+  ],
+  "dashboard.stale": [
+   "83994e7d",
+   "Google 刚才没有给出新数据，所以这里显示的是 {when} 的数据。"
+  ],
+  "dashboard.time_on_page": [
+   "b0a87c6b",
+   "页面停留时间"
+  ],
+  "dashboard.title": [
+   "ea6d49cb",
+   "谁在阅读"
+  ],
+  "dashboard.unknown_country": [
+   "6460bed6",
+   "Google 无法判断的地方"
+  ],
+  "dashboard.updated": [
+   "ac49c7bf",
+   "最后更新于 {when}。"
+  ],
+  "dashboard.views": [
+   "69c40459",
+   "浏览次数"
+  ],
+  "dashboard.visits": [
+   "f514c310",
+   "访问次数"
+  ],
+  "dashboard.what": [
+   "9eec6ba2",
+   "他们读了什么"
+  ],
+  "dashboard.when": [
+   "71b4bbae",
+   "{date} {clock}"
+  ],
+  "dashboard.where": [
+   "a8609d48",
+   "他们在哪里"
+  ],
+  "dashboard.where_within": [
+   "83dcd42c",
+   "哪个省或州"
+  ],
+  "dashboard.window.28": [
+   "91914158",
+   "最近 4 周"
+  ],
+  "dashboard.window.28.phrase": [
+   "ae673a5d",
+   "最近 4 周"
+  ],
+  "dashboard.window.365": [
+   "b77eef69",
+   "最近 12 个月"
+  ],
+  "dashboard.window.365.phrase": [
+   "2ac8091b",
+   "最近 12 个月"
+  ],
+  "dashboard.window.7": [
+   "0603deca",
+   "最近 7 天"
+  ],
+  "dashboard.window.7.phrase": [
+   "0485c747",
+   "最近 7 天"
+  ],
+  "date.day.0": [
+   "f40d7f51",
+   "周一"
+  ],
+  "date.day.1": [
+   "d1eb39b0",
+   "周二"
+  ],
+  "date.day.2": [
+   "58339f45",
+   "周三"
+  ],
+  "date.day.3": [
+   "7da11212",
+   "周四"
+  ],
+  "date.day.4": [
+   "66dab40c",
+   "周五"
+  ],
+  "date.day.5": [
+   "fdeb71b5",
+   "周六"
+  ],
+  "date.day.6": [
+   "db18f17f",
+   "周日"
+  ],
+  "date.long": [
+   "ade39ee8",
+   "{year}年{month}{day}日"
+  ],
+  "date.medium": [
+   "70fba1e6",
+   "{year}年{mon}{day}日"
+  ],
+  "date.mon.1": [
+   "5c5db120",
+   "1月"
+  ],
+  "date.mon.10": [
+   "6877e849",
+   "10月"
+  ],
+  "date.mon.11": [
+   "3e630d29",
+   "11月"
+  ],
+  "date.mon.12": [
+   "f2a0cfbc",
+   "12月"
+  ],
+  "date.mon.2": [
+   "caf71b3f",
+   "2月"
+  ],
+  "date.mon.3": [
+   "b4b7d381",
+   "3月"
+  ],
+  "date.mon.4": [
+   "617531b4",
+   "4月"
+  ],
+  "date.mon.5": [
+   "8c78fe5b",
+   "5月"
+  ],
+  "date.mon.6": [
+   "b27fd46e",
+   "6月"
+  ],
+  "date.mon.7": [
+   "c43f56b9",
+   "7月"
+  ],
+  "date.mon.8": [
+   "41e1d82a",
+   "8月"
+  ],
+  "date.mon.9": [
+   "451e2b71",
+   "9月"
+  ],
+  "date.mon_year": [
+   "d5ea3a95",
+   "{year}年{mon}"
+  ],
+  "date.month.1": [
+   "37082e68",
+   "1月"
+  ],
+  "date.month.10": [
+   "fdd79178",
+   "10月"
+  ],
+  "date.month.11": [
+   "9de6fe1d",
+   "11月"
+  ],
+  "date.month.12": [
+   "8fb204ca",
+   "12月"
+  ],
+  "date.month.2": [
+   "c877c6ff",
+   "2月"
+  ],
+  "date.month.3": [
+   "9d95a2cf",
+   "3月"
+  ],
+  "date.month.4": [
+   "4afe6ea1",
+   "4月"
+  ],
+  "date.month.5": [
+   "8c78fe5b",
+   "5月"
+  ],
+  "date.month.6": [
+   "d5808c0e",
+   "6月"
+  ],
+  "date.month.7": [
+   "e9cf7a1c",
+   "7月"
+  ],
+  "date.month.8": [
+   "a66d8970",
+   "8月"
+  ],
+  "date.month.9": [
+   "cd559ea0",
+   "9月"
+  ],
+  "date.month_year": [
+   "d2d73eec",
+   "{year}年{month}"
+  ],
+  "date.of.1": [
+   "37082e68",
+   "1月"
+  ],
+  "date.of.10": [
+   "fdd79178",
+   "10月"
+  ],
+  "date.of.11": [
+   "9de6fe1d",
+   "11月"
+  ],
+  "date.of.12": [
+   "8fb204ca",
+   "12月"
+  ],
+  "date.of.2": [
+   "c877c6ff",
+   "2月"
+  ],
+  "date.of.3": [
+   "9d95a2cf",
+   "3月"
+  ],
+  "date.of.4": [
+   "4afe6ea1",
+   "4月"
+  ],
+  "date.of.5": [
+   "8c78fe5b",
+   "5月"
+  ],
+  "date.of.6": [
+   "d5808c0e",
+   "6月"
+  ],
+  "date.of.7": [
+   "e9cf7a1c",
+   "7月"
+  ],
+  "date.of.8": [
+   "a66d8970",
+   "8月"
+  ],
+  "date.of.9": [
+   "cd559ea0",
+   "9月"
+  ],
+  "date.short": [
+   "13346039",
+   "{mon}{day}日"
+  ],
+  "date.weekday": [
+   "4cb90d35",
+   "{mon}{day}日 {weekday}"
+  ],
+  "domain.change": [
+   "38804fcf",
+   "点击“下一步”会在 GitHub 上更改以下内容："
+  ],
+  "domain.change.address": [
+   "c3689a57",
+   "你网站的地址会变成 {domain}。"
+  ],
+  "domain.change.file": [
+   "3b037137",
+   "Pressless 会添加一个 CNAME 文件，其中写有 {domain}。它会保留在仓库的历史记录中。"
+  ],
+  "domain.change.gap": [
+   "4ff78d25",
+   "你的旧地址会跳转到 {domain}。在你的域名商添加下面的记录之前，你的网站将无法访问，所以请准备好立即填写。"
+  ],
+  "domain.change.next": [
+   "9cedfcec",
+   "准备好后点击“下一步”。"
+  ],
+  "domain.change.ready": [
+   "7c32b914",
+   "以下是你要在域名商那里填写的内容："
+  ],
+  "domain.change.verify": [
+   "5cbbe037",
+   "GitHub 建议先在 GitHub 上验证这个域名，这样其他账号就无法占用它。这是可选的，在你 GitHub 账号的 Pages 设置中完成。"
+  ],
+  "domain.done": [
+   "f788fa26",
+   "你网站的地址现在是 {link}，并且可以安全打开。"
+  ],
+  "domain.done.heading": [
+   "e849d39d",
+   "你的网站有了自己的域名"
+  ],
+  "domain.done.publish": [
+   "5228064b",
+   "请再发布一次，这样你网站给搜索引擎的网站地图和跳转都会使用新地址。"
+  ],
+  "domain.done.remove": [
+   "feae9791",
+   "如果不想再使用这个域名，请在 GitHub 上你仓库的 Pages 设置中删除它，然后在“设置”中更改你网站的地址。"
+  ],
+  "domain.field": [
+   "4cbcc019",
+   "你的域名"
+  ],
+  "domain.hint.alphabet": [
+   "50e36ff0",
+   "Pressless 暂时还无法检查这种文字的域名。请按你的域名商显示的 a 到 z 字母形式输入，也就是以 xn-- 开头的形式。"
+  ],
+  "domain.hint.certificate_failed": [
+   "bcb86cb8",
+   "GitHub 无法制作证书。请检查你的域名商那里只有上一步显示的记录，然后稍等，再点一次“下一步”。"
+  ],
+  "domain.hint.certificate_wait": [
+   "10f9fd83",
+   "证书还没有准备好。一切正常，你可以先离开，稍后再回来。GitHub 说最长可能需要 24 小时。"
+  ],
+  "domain.hint.name": [
+   "6689b686",
+   "输入你买的域名，比如 example.com。"
+  ],
+  "domain.hint.not_serving": [
+   "8bdd65e1",
+   "GitHub Pages 没有使用这个仓库的主文件夹，所以域名无法指向你的网站。请先发布你的网站，然后再回来。"
+  ],
+  "domain.hint.takeover": [
+   "b4dce39b",
+   "你的网站仍由 GitHub Actions 生成。请先通过发布把它切换到 Pressless，然后再回来。"
+  ],
+  "domain.intro": [
+   "6b2d1229",
+   "如果你买了一个网址，比如 example.com，你的网站就可以使用它。请在下面输入。现在还不会有任何变化。"
+  ],
+  "domain.leave": [
+   "b1c80427",
+   "你可以先关掉这里，稍后再回来。在“设置”中点击“使用你自己的域名”会重新打开这一步。等域名指向 GitHub 后，点击“下一步”。"
+  ],
+  "domain.records.name": [
+   "c7e114e7",
+   "名称或主机"
+  ],
+  "domain.records.part": [
+   "bdabd056",
+   "{domain} 是 {bought} 的一部分。登录你购买 {bought} 的地方，打开它的 DNS 设置，添加下面这条记录。删除其他名称为 {part} 的记录，因为它们可能会让安全地址无法使用："
+  ],
+  "domain.records.type": [
+   "baaddf70",
+   "类型"
+  ],
+  "domain.records.value": [
+   "99fad8cf",
+   "值或指向"
+  ],
+  "domain.records.whole": [
+   "a0fcce1a",
+   "登录你购买 {domain} 的地方，打开它的 DNS 设置，逐条添加下面的记录。删除其他名称为 @ 的 A 或 AAAA 记录，因为它们可能会让安全地址无法使用："
+  ],
+  "domain.records.www": [
+   "4ecab56c",
+   "你买的是 {bought}，想用的是 {domain}。登录你购买域名的地方，打开它的 DNS 设置，逐条添加下面的记录。删除其他同名记录，因为它们可能会让安全地址无法使用："
+  ],
+  "domain.secure": [
+   "d79b33df",
+   "GitHub 现在会为 {domain} 制作安全证书，让它可以用 https 打开。域名指向 GitHub 后，这可能需要一段时间。点击“下一步”检查。如果已经准备好，Pressless 会开启安全地址。"
+  ],
+  "domain.set": [
+   "a2ed1d0a",
+   "GitHub 现在知道你的网站应该在 {domain}。请现在就到你的域名商那里填写这些内容："
+  ],
+  "domain.settings_link": [
+   "9d3805b8",
+   "使用你自己的域名"
+  ],
+  "domain.state.elsewhere": [
+   "229832ad",
+   "这个域名指向了 GitHub 以外的地方。请检查是否有其他记录，除非你在网站前面使用了 Cloudflare 之类的服务。"
+  ],
+  "domain.state.not_yet": [
+   "ca5b2e5d",
+   "这台电脑还找不到这个域名。填写记录后，最长可能需要 24 小时才能在各地生效。"
+  ],
+  "domain.state.ready": [
+   "ecd13fe9",
+   "从这台电脑看，这个域名现在已经指向 GitHub。"
+  ],
+  "domain.step.change": [
+   "6eb4bc42",
+   "会有哪些变化"
+  ],
+  "domain.step.name": [
+   "ce3be6a7",
+   "你自己的域名"
+  ],
+  "domain.step.records": [
+   "2dc2a535",
+   "告诉你的域名商"
+  ],
+  "domain.step.secure": [
+   "5ad14205",
+   "安全地址"
+  ],
+  "editor.add_photograph": [
+   "c1bab482",
+   "添加照片"
+  ],
+  "editor.address": [
+   "56ef8f20",
+   "地址"
+  ],
+  "editor.bin_proof": [
+   "21858b04",
+   "把校样放进回收站"
+  ],
+  "editor.categories": [
+   "b8b1d894",
+   "分类"
+  ],
+  "editor.change_address": [
+   "924eb001",
+   "更改地址"
+  ],
+  "editor.hint.bad_address": [
+   "f5d480f3",
+   "地址只能使用字母 a 到 z、数字 0 到 9 和 -。"
+  ],
+  "editor.hint.forwarded": [
+   "5d0c22a4",
+   "另一篇文章的旧地址会从这里跳转过去。"
+  ],
+  "editor.hint.gone": [
+   "879ba4ad",
+   "这篇文章已经不在了。"
+  ],
+  "editor.hint.proof": [
+   "d3e0e4ad",
+   "校样的地址不能更改。"
+  ],
+  "editor.hint.proof_waiting": [
+   "afef866f",
+   "先把你的修改推送到网站，或者把这份校样放进回收站，然后再更改地址。"
+  ],
+  "editor.hint.taken": [
+   "17e5d79d",
+   "另一篇文章已经在用这个地址。"
+  ],
+  "editor.journal.kept_off": [
+   "8afafd72",
+   "这些文章保存在这里，日记关闭期间不会出现在你的网站上。"
+  ],
+  "editor.journal.off": [
+   "8b8f6a27",
+   "你的日记已关闭。日记是网站中带日期的部分，就像博客：每篇文章都有自己的页面，日记会按从新到旧的顺序列出它们。关闭期间，你的文章仍保存在这里，但不在你的网站上。如果你的菜单链接到日记，这个链接会一直保留，直到你在“页面”中从页眉或导航里删除它。"
+  ],
+  "editor.journal.on": [
+   "d5265f93",
+   "你的日记已开启：每篇已发布的文章在你的网站上都有自己的页面，日记会按从新到旧的顺序列出它们。"
+  ],
+  "editor.journal.on_published": [
+   "7c42bf2e",
+   "关闭日记后，下次发布时已发布的文章会从你的网站上撤下；重新开启后它们会回来。"
+  ],
+  "editor.journal.turn_off": [
+   "96578d8e",
+   "关闭日记"
+  ],
+  "editor.journal.turn_on": [
+   "a0e2064c",
+   "开启日记"
+  ],
+  "editor.list.add_home": [
+   "5deea97c",
+   "添加首页"
+  ],
+  "editor.list.add_menu": [
+   "e949e9be",
+   "添加菜单"
+  ],
+  "editor.list.blank": [
+   "ccb49471",
+   "空白文章"
+  ],
+  "editor.list.carry_on": [
+   "134be546",
+   "继续编辑："
+  ],
+  "editor.list.changed": [
+   "766017a2",
+   "有修改还不在网站上"
+  ],
+  "editor.list.drafts": [
+   "f592e6a4",
+   "草稿"
+  ],
+  "editor.list.later_changes": [
+   "dc04a91e",
+   "你后来的修改"
+  ],
+  "editor.list.new": [
+   "a62a7c03",
+   "新文章"
+  ],
+  "editor.list.new_page": [
+   "40126b0e",
+   "新页面"
+  ],
+  "editor.list.none": [
+   "bd3ce633",
+   "还没有。"
+  ],
+  "editor.list.on_site": [
+   "c9050e71",
+   "在你的网站上"
+  ],
+  "editor.list.page_name": [
+   "25f322d1",
+   "页面名称"
+  ],
+  "editor.list.pages": [
+   "a14fbf2a",
+   "你的页面"
+  ],
+  "editor.list.pages_unreadable": [
+   "f4cecabb",
+   "Pressless 无法打开你的页面文件夹。"
+  ],
+  "editor.list.parts": [
+   "fd83f20a",
+   "每个页面共有的部分"
+  ],
+  "editor.list.parts_note": [
+   "dc883e5f",
+   "修改其中任何一项，都会显示在你网站的每个页面上。"
+  ],
+  "editor.list.start_from": [
+   "eb3f51dc",
+   "从这里开始"
+  ],
+  "editor.list.undone": [
+   "b15b95cc",
+   "已通过撤销从网站上撤下"
+  ],
+  "editor.list.unreadable": [
+   "bdfcabe9",
+   "Pressless 无法打开这个文件"
+  ],
+  "editor.list.untitled": [
+   "630c74b2",
+   "无标题"
+  ],
+  "editor.pages.footer": [
+   "26c87bb5",
+   "页脚"
+  ],
+  "editor.pages.header": [
+   "ba5caa42",
+   "页眉"
+  ],
+  "editor.pages.home": [
+   "3a786953",
+   "首页"
+  ],
+  "editor.pages.navigation": [
+   "3db65f8c",
+   "导航"
+  ],
+  "editor.panel.add": [
+   "f552a1e7",
+   "添加："
+  ],
+  "editor.panel.add_button": [
+   "9fd728c6",
+   "添加"
+  ],
+  "editor.panel.bold": [
+   "94fee62e",
+   "粗体"
+  ],
+  "editor.panel.caption": [
+   "7e6568d1",
+   "说明文字（可选）"
+  ],
+  "editor.panel.choose": [
+   "29afaa1f",
+   "选择照片"
+  ],
+  "editor.panel.colour.accent": [
+   "4caf506b",
+   "网站的强调色"
+  ],
+  "editor.panel.colour.muted": [
+   "00bc622b",
+   "网站的柔和文字色"
+  ],
+  "editor.panel.colour.picked": [
+   "b0043728",
+   "任意颜色："
+  ],
+  "editor.panel.colour.use": [
+   "a2b26ff7",
+   "使用这个颜色"
+  ],
+  "editor.panel.italic": [
+   "9bf37cb5",
+   "斜体"
+  ],
+  "editor.panel.link": [
+   "a6a32dbc",
+   "链接"
+  ],
+  "editor.panel.marks": [
+   "f9b91c22",
+   "它的标记"
+  ],
+  "editor.panel.marks_note": [
+   "098cc6aa",
+   "这一部分用到了页面无法在你输入时显示的标记，比如彩虹文字，或者自动算出的年数。请在这里修改它的标记。"
+  ],
+  "editor.panel.move_down": [
+   "40bb50da",
+   "下移"
+  ],
+  "editor.panel.move_up": [
+   "c66feb5e",
+   "上移"
+  ],
+  "editor.panel.photograph": [
+   "bb1de972",
+   "照片"
+  ],
+  "editor.panel.remove": [
+   "c3812fc4",
+   "删除"
+  ],
+  "editor.panel.title": [
+   "b03b2a01",
+   "这一部分"
+  ],
+  "editor.press": [
+   "b277e095",
+   "推送到网站"
+  ],
+  "editor.proof_title": [
+   "70b2a0d1",
+   "校样（预览）"
+  ],
+  "editor.show_marks": [
+   "7371b65a",
+   "显示标记"
+  ],
+  "editor.show_visual": [
+   "a49757bd",
+   "可视化编辑"
+  ],
+  "editor.site_line": [
+   "36c6c8e2",
+   "正在编辑 <b>{name}</b>，地址 {address}"
+  ],
+  "editor.site_line.unnamed": [
+   "5af93124",
+   "你的网站"
+  ],
+  "editor.standing.draft": [
+   "47021a76",
+   "这是草稿，不在你的网站上。"
+  ],
+  "editor.standing.published": [
+   "b0a3405c",
+   "这篇文章在你的网站上。在你发布之前，你的修改只保存在这台电脑上。"
+  ],
+  "editor.standing.waiting": [
+   "05e9b3fa",
+   "这些修改还不在你的网站上。"
+  ],
+  "editor.tags": [
+   "1331275b",
+   "标签"
+  ],
+  "editor.throw_draft": [
+   "02c6fc6a",
+   "扔掉这份草稿"
+  ],
+  "editor.title": [
+   "7e8cd205",
+   "标题"
+  ],
+  "editor.undo": [
+   "99607c29",
+   "撤销上次推送"
+  ],
+  "face.about": [
+   "4efca0d1",
+   "关于"
+  ],
+  "face.after_setup": [
+   "4ca59375",
+   "完成初始设置后即可使用"
+  ],
+  "face.files": [
+   "abc7e989",
+   "文件"
+  ],
+  "face.forbidden": [
+   "78342a09",
+   "禁止访问"
+  ],
+  "face.help": [
+   "b79cac92",
+   "帮助"
+  ],
+  "face.journal": [
+   "43b7c75d",
+   "日记"
+  ],
+  "face.link_spent": [
+   "ea6f3577",
+   "这个链接已经用过了。请关闭这个标签页，然后重新启动 Pressless。"
+  ],
+  "face.look": [
+   "a0de5719",
+   "外观"
+  ],
+  "face.message.ok": [
+   "565339bc",
+   "确定"
+  ],
+  "face.more": [
+   "d47d7cb0",
+   "更多"
+  ],
+  "face.not_found": [
+   "e3ebaa16",
+   "未找到"
+  ],
+  "face.pages": [
+   "9046da16",
+   "页面"
+  ],
+  "face.report": [
+   "f9154cd7",
+   "提建议或报告问题"
+  ],
+  "face.running": [
+   "3011c9a3",
+   "Pressless 正在运行。"
+  ],
+  "face.settings": [
+   "74a883a0",
+   "设置"
+  ],
+  "face.sites": [
+   "9d769093",
+   "网站列表"
+  ],
+  "face.true_colours": [
+   "971d676a",
+   "以真实颜色显示预览"
+  ],
+  "face.usage": [
+   "accbe5ad",
+   "使用情况报告"
+  ],
+  "face.view_site": [
+   "155a64f0",
+   "查看你的网站"
+  ],
+  "face.visitors": [
+   "68f7d7fb",
+   "访客"
+  ],
+  "face.your_site": [
+   "5af93124",
+   "你的网站"
+  ],
+  "failure.again": [
+   "aa3090fa",
+   "请再试一次。如果问题一直出现，请把下面的详细信息发给帮你的人。"
+  ],
+  "failure.assistant.Refused.next": [
+   "874ab5c8",
+   "什么都没有改变。"
+  ],
+  "failure.assistant.Refused.what": [
+   "98146f33",
+   "{said}"
+  ],
+  "failure.blocks.SectionRefused.what": [
+   "8f76a556",
+   "Pressless 无法写入页面的这一部分。"
+  ],
+  "failure.builder.BuildStopped.next": [
+   "24708dc0",
+   "检查下面详细信息中提到的文件，然后再试一次。如果问题一直出现，请把详细信息发给帮你的人。"
+  ],
+  "failure.builder.BuildStopped.what": [
+   "8b31515d",
+   "Pressless 无法用你的某个文件生成网站。"
+  ],
+  "failure.builder.SiteFolderUnusable.what": [
+   "950cabe7",
+   "Pressless 无法写入用来生成网站的文件夹。"
+  ],
+  "failure.copy_location": [
+   "83bb108f",
+   "复制位置"
+  ],
+  "failure.credentials.CredentialError.next": [
+   "b9d9e5ef",
+   "如果你的密钥环已锁定，请解锁后再试；否则请在“设置”中重新输入。如果问题一直出现，请把下面的详细信息发给帮你的人。"
+  ],
+  "failure.credentials.CredentialError.what": [
+   "60275a96",
+   "Pressless 无法在这台电脑的密钥环中安全地读取{secret}。"
+  ],
+  "failure.credentials.NoStore.next": [
+   "12d27946",
+   "请把下面的详细信息发给帮你的人。"
+  ],
+  "failure.credentials.NoStore.what": [
+   "83315ee8",
+   "Pressless 在这台电脑上找不到安全的地方来保存{secret}。"
+  ],
+  "failure.credentials.NotStored.next": [
+   "8dcf995c",
+   "请在“设置”中重新输入。"
+  ],
+  "failure.credentials.NotStored.what": [
+   "c16ff192",
+   "Pressless 还没有{secret}。"
+  ],
+  "failure.editor.AddressRefused.next": [
+   "c47a6c9f",
+   "换一个地址，或者保留原来的地址。"
+  ],
+  "failure.editor.AddressRefused.what": [
+   "e8231168",
+   "{hint}"
+  ],
+  "failure.editor.BlocksUnreadable.next": [
+   "17fb3548",
+   "重新打开这篇文章继续编辑，或者使用“显示标记”。"
+  ],
+  "failure.editor.BlocksUnreadable.what": [
+   "8761ef49",
+   "未保存：Pressless 无法按你离开时的样子保留文章的段落。"
+  ],
+  "failure.editor.ChangedElsewhere.next": [
+   "0fc7bebf",
+   "复制你之后输入的内容，然后从“日记”重新打开这篇文章。"
+  ],
+  "failure.editor.ChangedElsewhere.what": [
+   "c16d3e94",
+   "这篇文章在另一个窗口或 Pressless 之外被修改过，所以 Pressless 没有覆盖保存。"
+  ],
+  "failure.editor.TooManyCopies.next": [
+   "67292a1b",
+   "打开你的 Pressless-data 文件夹，保留其中一份草稿，把其他草稿移出 drafts 文件夹。"
+  ],
+  "failure.editor.TooManyCopies.what": [
+   "624d68b1",
+   "不止一份草稿保存着这篇文章未发布的修改，所以 Pressless 没有打开它。"
+  ],
+  "failure.face.FolderNotOpened.next": [
+   "984dbe3d",
+   "请改用“复制位置”，然后把它粘贴到文件管理器中。"
+  ],
+  "failure.face.FolderNotOpened.what": [
+   "ac17c864",
+   "Pressless 无法打开这个文件夹。"
+  ],
+  "failure.face.NoRoom.next": [
+   "09cd5804",
+   "在这台电脑的硬盘上腾出一些空间，然后重新发送这个文件。"
+  ],
+  "failure.face.NoRoom.what": [
+   "b7bce042",
+   "这台电脑的硬盘空间不足，放不下这个文件。"
+  ],
+  "failure.files.NotAllowed.next": [
+   "b8c81905",
+   "请选择 MP3、Ogg、WAV、M4A、MP4、WebM、PDF、ZIP 或纯文本文件，文件名要带有与其类型相符的扩展名。"
+  ],
+  "failure.files.NotAllowed.what": [
+   "8bb26fa2",
+   "这个文件不是 Pressless 能放到网站上的类型，或者它的名称与内容不符，所以没有添加。"
+  ],
+  "failure.files.TooLarge.next": [
+   "549bb90a",
+   "把文件变小，或者把它放到别处，然后改为输入它的地址。"
+  ],
+  "failure.files.TooLarge.what": [
+   "e1d6166f",
+   "这个文件大于 {mib} MiB（约 {mb} MB），所以没有添加。"
+  ],
+  "failure.files_screen.FileInUse.next": [
+   "328ea32a",
+   "请先把它从这些页面中移除（对仍在编辑的页面，先发布或丢弃修改），然后再删除它。"
+  ],
+  "failure.files_screen.FileInUse.what": [
+   "3b0a0c8f",
+   "这个文件用在了{pages}上，所以没有删除。"
+  ],
+  "failure.github_signin.Declined.next": [
+   "21bc03fd",
+   "你随时可以在“设置”中重新登录 GitHub。"
+  ],
+  "failure.github_signin.Declined.what": [
+   "27af435a",
+   "登录已在 GitHub 上取消。"
+  ],
+  "failure.github_signin.Expired.next": [
+   "8ef472f6",
+   "请在“设置”中重新登录 GitHub。"
+  ],
+  "failure.github_signin.Expired.what": [
+   "e815cc08",
+   "登录 GitHub 的代码已过期。"
+  ],
+  "failure.github_signin.Pending.next": [
+   "9e9fd091",
+   "在 GitHub 的页面上输入代码，点击 Authorize，然后再试一次。"
+  ],
+  "failure.github_signin.Pending.what": [
+   "56f5cf02",
+   "GitHub 还没有收到你的确认。"
+  ],
+  "failure.github_signin.SignedOut.link": [
+   "2e5f7935",
+   "重新登录 GitHub"
+  ],
+  "failure.github_signin.SignedOut.next": [
+   "af9a7566",
+   "请在“设置”中重新登录 GitHub，然后再试一次。"
+  ],
+  "failure.github_signin.SignedOut.what": [
+   "5d4e3573",
+   "GitHub 已将 Pressless 退出登录。"
+  ],
+  "failure.google_signin.Declined.next": [
+   "4eda45a3",
+   "你随时可以在“设置”中使用 Google 登录。"
+  ],
+  "failure.google_signin.Declined.what": [
+   "4bdf3691",
+   "你选择了不让 Pressless 读取你的访客人数。"
+  ],
+  "failure.google_signin.Expired.next": [
+   "3a295ead",
+   "请在“设置”中重新使用 Google 登录。"
+  ],
+  "failure.google_signin.Expired.what": [
+   "0330fd79",
+   "使用 Google 登录花的时间太长了。"
+  ],
+  "failure.insights.InsightsError.next": [
+   "43f14899",
+   "请稍后再试。如果问题一直出现，请把下面的详细信息发给帮你的人。"
+  ],
+  "failure.insights.InsightsError.what": [
+   "6cd49fb1",
+   "Google 返回了一个 Pressless 无法使用的回复。"
+  ],
+  "failure.insights.NotConfigured.next": [
+   "bf1da4d7",
+   "如果想查看访客人数，请在“设置”中设置仪表板。"
+  ],
+  "failure.insights.NotConfigured.what": [
+   "78e4e2f2",
+   "访客人数还没有设置好。"
+  ],
+  "failure.insights.RateLimited.next": [
+   "ef7fbdb0",
+   "请稍后再试。"
+  ],
+  "failure.insights.RateLimited.what": [
+   "b511ced8",
+   "Google 要求 Pressless 稍等一会儿再询问。"
+  ],
+  "failure.insights.Refused.next": [
+   "1d81187f",
+   "请在“设置”中重新登录 Google。"
+  ],
+  "failure.insights.Refused.what": [
+   "7b8142da",
+   "Google 不允许 Pressless 读取你的访客人数。"
+  ],
+  "failure.insights.Unreachable.next": [
+   "176afd02",
+   "检查你的网络连接，然后再试一次。"
+  ],
+  "failure.insights.Unreachable.what": [
+   "c9bce398",
+   "Pressless 无法连接到 Google。"
+  ],
+  "failure.installer.InstallFailed.next": [
+   "43f14899",
+   "请稍后再试。如果问题一直出现，请把下面的详细信息发给帮你的人。"
+  ],
+  "failure.installer.InstallFailed.what": [
+   "53de59ca",
+   "Pressless 无法安装新版本。当前版本仍然保留着。"
+  ],
+  "failure.installer.UpdateError.next": [
+   "0081b8ae",
+   "请继续使用这个版本，稍后再试。"
+  ],
+  "failure.installer.UpdateError.what": [
+   "6ddd6d70",
+   "Pressless 无法更新自己。"
+  ],
+  "failure.jpegxl.NotInstalled.next": [
+   "10d8e131",
+   "请先在“设置”中添加 JPEG XL 支持。"
+  ],
+  "failure.jpegxl.NotInstalled.what": [
+   "a88c9a6e",
+   "这是一张 JPEG XL 照片。"
+  ],
+  "failure.log": [
+   "f9dbf2f5",
+   "日志文件是 {log}，较早的部分是 {old}，都在程序旁边的 Pressless-data 文件夹中。"
+  ],
+  "failure.look.LookUnreadable.next": [
+   "3cebd3fa",
+   "你的网站保持当前外观。如果 Pressless 自己文件夹中的 look/choices.json 被手动编辑过，请从回收站中恢复之前的副本。"
+  ],
+  "failure.look.LookUnreadable.what": [
+   "dfdee5ac",
+   "Pressless 无法读取构成你网站外观的设置，所以没有做任何更改。"
+  ],
+  "failure.look_screen.LookRefused.next": [
+   "61ccabad",
+   "重新打开“外观”页面，再选择一次。"
+  ],
+  "failure.look_screen.LookRefused.what": [
+   "17d11667",
+   "外观中的某个选项不是 Pressless 提供的，所以什么都没有保存。"
+  ],
+  "failure.main.PortHeld.next": [
+   "de9b2831",
+   "关闭那个程序，或者不带 {name} 启动 Pressless。"
+  ],
+  "failure.main.PortHeld.what": [
+   "6c330b98",
+   "Pressless 无法在 {name} 要求的端口 {port} 上启动：另一个程序正在使用它。"
+  ],
+  "failure.manual.ManualMissing.next": [
+   "7757150f",
+   "其他功能仍然正常。重新下载 Pressless 即可找回使用手册。"
+  ],
+  "failure.manual.ManualMissing.what": [
+   "7cd26e5c",
+   "Pressless 找不到它的使用手册，所以这份 Pressless 可能已损坏。"
+  ],
+  "failure.marks.Unwritable.next": [
+   "952eae21",
+   "去掉那些文字上的样式，或者使用“显示标记”查看它们。"
+  ],
+  "failure.marks.Unwritable.what": [
+   "4261755a",
+   "未保存：Pressless 无法在文章的标记中保留这种样式。"
+  ],
+  "failure.menu.Refused.next": [
+   "af80b8df",
+   "重新打开菜单继续编辑，或者使用“显示代码”。"
+  ],
+  "failure.menu.Refused.what": [
+   "138dff01",
+   "未保存：Pressless 无法按你离开时的样子保留菜单的链接。"
+  ],
+  "failure.menu.Unusual.next": [
+   "31818ced",
+   "请在导航的代码中修改这个链接。"
+  ],
+  "failure.menu.Unusual.what": [
+   "af84b27c",
+   "Pressless 无法编辑像你这样布局的菜单。"
+  ],
+  "failure.open_folder": [
+   "6a908402",
+   "打开文件夹"
+  ],
+  "failure.page_editor.NameRefused.next": [
+   "9e1a5957",
+   "换一个名称，或者让页面保持原样。"
+  ],
+  "failure.page_editor.NameRefused.what": [
+   "e8231168",
+   "{hint}"
+  ],
+  "failure.page_editor.SectionsUnreadable.next": [
+   "73a1edd3",
+   "重新打开这个页面继续编辑，或者使用“显示代码”。"
+  ],
+  "failure.page_editor.SectionsUnreadable.what": [
+   "1793b273",
+   "未保存：Pressless 无法按你离开时的样子保留页面的各个部分。"
+  ],
+  "failure.paths.FolderUnusable.next": [
+   "5953cce2",
+   "把 Pressless 移到一个你可以保存文件的文件夹，然后重新启动它。"
+  ],
+  "failure.paths.FolderUnusable.what": [
+   "315082f2",
+   "Pressless 无法创建或写入它的 Pressless-data 文件夹。"
+  ],
+  "failure.paths.NotPackaged.next": [
+   "7ce1618e",
+   "请双击你下载的文件来启动 Pressless。"
+  ],
+  "failure.paths.NotPackaged.what": [
+   "c9e38700",
+   "Pressless 无法判断自己是从哪里运行的。"
+  ],
+  "failure.photographs.NotAPhotograph.next": [
+   "8f81cdce",
+   "请选择 JPEG、PNG、WebP、GIF、AVIF 或 JPEG XL 格式的照片。"
+  ],
+  "failure.photographs.NotAPhotograph.what": [
+   "51719a92",
+   "这个文件不是 Pressless 能放到网站上的图片，所以没有添加。"
+  ],
+  "failure.pressless_import.ImportStopped.next": [
+   "ff3c92cb",
+   "下面的详细信息说明了原因。如果问题一直出现，请把它们发给帮你的人。"
+  ],
+  "failure.pressless_import.ImportStopped.what": [
+   "2a198a6a",
+   "Pressless 无法导入你的网站。"
+  ],
+  "failure.publisher.Conflict.next": [
+   "a0c2cc13",
+   "请再试一次。"
+  ],
+  "failure.publisher.Conflict.what": [
+   "4c8f2731",
+   "Pressless 发布时，你在 GitHub 上的网站发生了变化。"
+  ],
+  "failure.publisher.FetchNotWritten.next": [
+   "1cb6acfa",
+   "在这台电脑的硬盘上腾出一些空间，然后再试一次。"
+  ],
+  "failure.publisher.FetchNotWritten.what": [
+   "85fde611",
+   "Pressless 无法把你网站的早先版本保存到这台电脑上。"
+  ],
+  "failure.publisher.NoPreviousState.next": [
+   "6755356e",
+   "没有需要撤销的内容。"
+  ],
+  "failure.publisher.NoPreviousState.what": [
+   "3c441739",
+   "你的网站没有更早的版本可以恢复。"
+  ],
+  "failure.publisher.OutcomeUnknown.next": [
+   "c2711176",
+   "检查你的网络连接，然后再点一次“推送到网站”。再发布一次是安全的，可以把这件事弄清楚。"
+  ],
+  "failure.publisher.OutcomeUnknown.what": [
+   "68259b15",
+   "GitHub 的回复没有说明你的网站是否已更新。"
+  ],
+  "failure.publisher.PublishError.what": [
+   "20bf4b5a",
+   "GitHub 的回复出乎 Pressless 的意料。"
+  ],
+  "failure.publisher.RateLimited.next": [
+   "2c75cedd",
+   "请等一会儿，然后再试一次。"
+  ],
+  "failure.publisher.RateLimited.what": [
+   "0b19c178",
+   "GitHub 要求 Pressless 慢一点。"
+  ],
+  "failure.publisher.Refused.next": [
+   "f0962cd9",
+   "请在“设置”中重新输入发布密钥，然后再试一次。"
+  ],
+  "failure.publisher.Refused.what": [
+   "4783f1a5",
+   "GitHub 不接受你的发布密钥。"
+  ],
+  "failure.publisher.RemoteStateMissing.next": [
+   "a0c2cc13",
+   "请再试一次。"
+  ],
+  "failure.publisher.RemoteStateMissing.what": [
+   "a49acd0b",
+   "Pressless 需要从 GitHub 获取的某些内容不存在。"
+  ],
+  "failure.publisher.RepositoryMissing.next": [
+   "fd060be7",
+   "在“设置”中检查仓库名称，然后再点一次“推送到网站”。"
+  ],
+  "failure.publisher.RepositoryMissing.what": [
+   "6fcb0f62",
+   "GitHub 找不到你网站的仓库。"
+  ],
+  "failure.publisher.RepositoryMoved.next": [
+   "dc4e8915",
+   "在“设置”中输入它的新名称，然后再点一次“推送到网站”。"
+  ],
+  "failure.publisher.RepositoryMoved.what": [
+   "10c7bf8a",
+   "GitHub 说你网站的仓库已被重命名或移动。"
+  ],
+  "failure.publisher.SignInRefused.link": [
+   "2e5f7935",
+   "重新登录 GitHub"
+  ],
+  "failure.publisher.SignInRefused.next": [
+   "af9a7566",
+   "请在“设置”中重新登录 GitHub，然后再试一次。"
+  ],
+  "failure.publisher.SignInRefused.what": [
+   "ceb97be0",
+   "GitHub 不接受 Pressless 的登录。"
+  ],
+  "failure.publisher.SiteFolderMissing.next": [
+   "167dbc4d",
+   "重新生成网站，然后再点一次“推送到网站”。如果问题一直出现，请把下面的详细信息发给帮你的人。"
+  ],
+  "failure.publisher.SiteFolderMissing.what": [
+   "67f565b5",
+   "Pressless 找不到用来生成网站的文件夹。"
+  ],
+  "failure.publisher.SiteWouldBeEmptied.next": [
+   "026bd2f4",
+   "重新生成网站，然后再点一次“推送到网站”。"
+  ],
+  "failure.publisher.SiteWouldBeEmptied.what": [
+   "6eb52f00",
+   "现在发布会清空你的网站，所以 Pressless 停了下来。"
+  ],
+  "failure.publisher.StrayFile.next": [
+   "927f5f8e",
+   "把那个文件从网站文件夹中删除，然后再点一次“推送到网站”。"
+  ],
+  "failure.publisher.StrayFile.what": [
+   "75614c06",
+   "你的网站文件夹里有一个不是 Pressless 生成的文件。"
+  ],
+  "failure.publisher.TooLarge.next": [
+   "6cbc925f",
+   "如果你添加了一个大文件，请删除它或把它变小。然后再试一次；如果问题一直出现，请把下面的详细信息发给帮你的人。"
+  ],
+  "failure.publisher.TooLarge.what": [
+   "bcfe21c5",
+   "你要发布的某个内容超出了 GitHub 接受的大小。"
+  ],
+  "failure.publisher.UnfetchablePath.next": [
+   "fab9c9ab",
+   "在你的网站上重命名下面提到的文件，发布后再试一次。"
+  ],
+  "failure.publisher.UnfetchablePath.what": [
+   "bd4cd389",
+   "你网站的早先版本中有一个文件名，这台电脑无法保存。"
+  ],
+  "failure.publisher.Unreachable.next": [
+   "176afd02",
+   "检查你的网络连接，然后再试一次。"
+  ],
+  "failure.publisher.Unreachable.what": [
+   "611332c7",
+   "Pressless 无法连接到 GitHub。"
+  ],
+  "failure.publishing.JournalOff.next": [
+   "29c2c049",
+   "在“日记”页面开启日记，然后重新发布这篇文章。"
+  ],
+  "failure.publishing.JournalOff.what": [
+   "378794e6",
+   "你的日记已关闭，所以文章不在你的网站上。这篇文章仍保存为草稿。"
+  ],
+  "failure.publishing.KeptFolderBuilt.next": [
+   "8aefb81c",
+   "在 GitHub 上的仓库中重命名或移动 {folder}，然后重新保存“设置”页面并发布。"
+  ],
+  "failure.publishing.KeptFolderBuilt.what": [
+   "306da5a1",
+   "你的网站现在会生成 {folder}，而“设置”让 GitHub 上的 {folder} 保持原样，所以发布时会漏掉你的新文件。"
+  ],
+  "failure.publishing.NothingToPublish.next": [
+   "7e324b55",
+   "请先发布一篇文章，或者在“日记”页面点击“关闭日记”。如果你的文章不见了，请把下面的详细信息发给帮你的人。"
+  ],
+  "failure.publishing.NothingToPublish.what": [
+   "6dd87fa3",
+   "现在发布会让你的网站一篇文章都没有，所以 Pressless 停了下来。"
+  ],
+  "failure.publishing.TakeoverOwed.next": [
+   "b1442736",
+   "点击下面的链接，把它切换到 Pressless。你会先看到会发生哪些变化。"
+  ],
+  "failure.publishing.TakeoverOwed.what": [
+   "bb3a951a",
+   "你的网站仍由 GitHub Actions 生成，所以什么都没有发布。"
+  ],
+  "failure.publishing.WouldReplaceASite.next": [
+   "2c432687",
+   "如果你确实想替换它，请在下面选择“替换 GitHub 上的网站”，然后重新发布。"
+  ],
+  "failure.publishing.WouldReplaceASite.what": [
+   "66b01a4b",
+   "你的 GitHub 仓库里已经有一个网站，发布你的初始网站会替换它，所以 Pressless 停了下来。"
+  ],
+  "failure.secret.github_sign_in": [
+   "8feb3d43",
+   "你的 GitHub 登录信息"
+  ],
+  "failure.secret.google_sign_in": [
+   "31e7ed82",
+   "你的 Google 登录信息"
+  ],
+  "failure.secret.publishing_key": [
+   "fb417fb1",
+   "你的发布密钥"
+  ],
+  "failure.secret.youtube_key": [
+   "b91874e7",
+   "你的 YouTube 密钥"
+  ],
+  "failure.sendlog.LogNotSent.next": [
+   "5bc3df77",
+   "确认这台电脑已联网，然后过几分钟再试一次。"
+  ],
+  "failure.sendlog.LogNotSent.what": [
+   "293f0c8a",
+   "你的日志文件没有发送出去。"
+  ],
+  "failure.settings.NotSetUp.next": [
+   "e625bb8c",
+   "请先完成初始设置。"
+  ],
+  "failure.settings.NotSetUp.what": [
+   "c9bc0ce4",
+   "Pressless 还没有设置好。"
+  ],
+  "failure.settings.SettingsError.next": [
+   "e48c19c8",
+   "Pressless 没有更改其中任何内容。请把下面的详细信息发给帮你的人。"
+  ],
+  "failure.settings.SettingsError.what": [
+   "a8a38f0a",
+   "Pressless 无法读取或保存它的设置。"
+  ],
+  "failure.shortcuts.ShortcutError.what": [
+   "a0f1bcf8",
+   "Pressless 无法更改它在菜单或桌面上的快捷方式。"
+  ],
+  "failure.show_details": [
+   "1af77ee2",
+   "显示详细信息"
+  ],
+  "failure.sitefile.Refused.next": [
+   "ce1f0a68",
+   "请选择一个由 Pressless 保存的文件，然后重新打开。"
+  ],
+  "failure.sitefile.Refused.what": [
+   "376d86f5",
+   "Pressless 无法把这个文件作为网站打开。"
+  ],
+  "failure.store.DanglingReply.next": [
+   "12d27946",
+   "请把下面的详细信息发给帮你的人。"
+  ],
+  "failure.store.DanglingReply.what": [
+   "37fd8092",
+   "有一条回复指向一条不存在的评论，所以什么都没有保存。"
+  ],
+  "failure.store.EntryNotFound.next": [
+   "ee32bee4",
+   "回到“日记”，重新选择这篇文章。"
+  ],
+  "failure.store.EntryNotFound.what": [
+   "439a6745",
+   "Pressless 找不到这篇文章。"
+  ],
+  "failure.store.SlugInUse.next": [
+   "75d7eb6e",
+   "换一个地址，然后再保存。"
+  ],
+  "failure.store.SlugInUse.what": [
+   "7bb388ea",
+   "另一篇文章已经在用这个地址，所以什么都没有移动。"
+  ],
+  "failure.store.StoreError.what": [
+   "8715fc6e",
+   "Pressless 无法使用你的某个文件。"
+  ],
+  "failure.takein.TakeInStopped.next": [
+   "bd568bcf",
+   "什么都没有更改。请从“网站列表”打开那个网站，或者在一个新文件夹中设置这个网站。"
+  ],
+  "failure.takein.TakeInStopped.what": [
+   "0cd23c6d",
+   "Pressless 在这台电脑上已经有一个网站了，所以没有把这个网站复制进来。"
+  ],
+  "failure.undo.FetchAreaInUse.next": [
+   "dd117890",
+   "可能有另一个程序打开了 Pressless 自己文件夹中的文件。关闭它，然后再试一次。"
+  ],
+  "failure.undo.FetchAreaInUse.what": [
+   "04add40c",
+   "Pressless 无法清空它自己的工作文件夹，所以没有做任何更改。"
+  ],
+  "failure.undo.NothingToUndo.next": [
+   "3c441739",
+   "你的网站没有更早的版本可以恢复。"
+  ],
+  "failure.undo.NothingToUndo.what": [
+   "d42ccd28",
+   "Pressless 无法撤销你的第一次发布。"
+  ],
+  "failure.unforeseen.next": [
+   "1cfd21ff",
+   "请再试一次，并把下面的详细信息发给帮你的人。"
+  ],
+  "failure.unforeseen.what": [
+   "3a35733a",
+   "出现了 Pressless 没有预料到的问题。"
+  ],
+  "failure.unnamed_secret": [
+   "dca0d328",
+   "这个密钥"
+  ],
+  "failure.updater.DiskFull.next": [
+   "fef6cb29",
+   "在这台电脑上腾出一些空间，然后再点一次“立即更新”。"
+  ],
+  "failure.updater.DiskFull.what": [
+   "66e6055a",
+   "这台电脑上的空间不足，无法下载新版本。"
+  ],
+  "failure.updater.DownloadEndedEarly.next": [
+   "00746f37",
+   "请再点一次“立即更新”。"
+  ],
+  "failure.updater.DownloadEndedEarly.what": [
+   "56b98f51",
+   "下载在完成之前中断了。"
+  ],
+  "failure.updater.DownloadFailed.next": [
+   "8704c9b4",
+   "检查你的网络连接，然后再点一次“立即更新”。"
+  ],
+  "failure.updater.DownloadFailed.what": [
+   "e0e68c42",
+   "Pressless 无法下载新版本。"
+  ],
+  "failure.updater.NotWritable.next": [
+   "701c1207",
+   "请让管理这台电脑的人允许你修改那个文件夹，然后再点一次“立即更新”。"
+  ],
+  "failure.updater.NotWritable.what": [
+   "1d081379",
+   "Pressless 无法保存新版本，因为它没有权限修改自己运行所在的文件夹。"
+  ],
+  "failure.updater.UpdateRejected.next": [
+   "4c1823b8",
+   "请继续使用这个版本，并把下面的详细信息发给帮你的人。"
+  ],
+  "failure.updater.UpdateRejected.what": [
+   "785916d9",
+   "下载的文件无法证明它来自 Pressless，所以什么都没有安装。"
+  ],
+  "failure.youtube.ChannelNotFound.next": [
+   "0e55d9a8",
+   "在 YouTube 设置中检查频道的地址。"
+  ],
+  "failure.youtube.ChannelNotFound.what": [
+   "553c3a2f",
+   "YouTube 上没有这个名称的频道。"
+  ],
+  "failure.youtube.RateLimited.next": [
+   "46b96bda",
+   "请明天再试。"
+  ],
+  "failure.youtube.RateLimited.what": [
+   "94be8ad5",
+   "你的密钥今天的额度已经用完了。"
+  ],
+  "failure.youtube.Refused.next": [
+   "bb0a0036",
+   "在 YouTube 设置中检查密钥。“显示详细信息”中有 YouTube 的原话。"
+  ],
+  "failure.youtube.Refused.what": [
+   "848dc37c",
+   "YouTube 不接受你的密钥。"
+  ],
+  "failure.youtube.Unreachable.next": [
+   "176afd02",
+   "检查你的网络连接，然后再试一次。"
+  ],
+  "failure.youtube.Unreachable.what": [
+   "08536e4d",
+   "Pressless 无法连接到 YouTube。"
+  ],
+  "failure.youtube.YouTubeError.next": [
+   "4e983278",
+   "请稍后再试。“显示详细信息”中有 YouTube 的原话。"
+  ],
+  "failure.youtube.YouTubeError.what": [
+   "af01c083",
+   "YouTube 的回复出乎 Pressless 的意料。"
+  ],
+  "files_screen.about": [
+   "c7dc8fdd",
+   "你上传的歌曲、视频、PDF、ZIP 文件和文本文件。页面用到某个文件时，它才会放到你的网站上。"
+  ],
+  "files_screen.bytes": [
+   "0d2a0d3c",
+   "{n} 字节"
+  ],
+  "files_screen.footer": [
+   "5bd1ea30",
+   "页脚"
+  ],
+  "files_screen.header": [
+   "ea0d8b25",
+   "页眉"
+  ],
+  "files_screen.kb": [
+   "eb236725",
+   "{n} KB"
+  ],
+  "files_screen.look": [
+   "5e5076e7",
+   "外观"
+  ],
+  "files_screen.mb": [
+   "47bee220",
+   "{n} MB"
+  ],
+  "files_screen.name": [
+   "50009ce1",
+   "文件"
+  ],
+  "files_screen.navigation": [
+   "b24ccab7",
+   "菜单"
+  ],
+  "files_screen.none": [
+   "9998d7de",
+   "你还没有上传任何文件。可以在页面上的视频、音乐或下载部分上传。"
+  ],
+  "files_screen.remove": [
+   "c3812fc4",
+   "删除"
+  ],
+  "files_screen.removed": [
+   "6771fb4c",
+   "文件已移到回收站。"
+  ],
+  "files_screen.size": [
+   "1af85190",
+   "大小"
+  ],
+  "files_screen.title": [
+   "a2b8baaa",
+   "你的文件"
+  ],
+  "files_screen.unused": [
+   "bd1ead47",
+   "没有页面"
+  ],
+  "files_screen.used_by": [
+   "d5b46b2b",
+   "用在"
+  ],
+  "github_setup.cancelled": [
+   "69deb0d4",
+   "登录已在 GitHub 上取消。点击“下一步”重新开始。"
+  ],
+  "github_setup.cannot_write": [
+   "cc7b5b24",
+   "你以 {signed_in} 的身份登录了 GitHub，而这个账号无法修改 {repository}。什么都没有保存，所以你之前的登录仍然有效。要使用其他账号，请先在 github.com 上切换到那个账号，然后点击“下一步”重新登录。"
+  ],
+  "github_setup.code": [
+   "eeba8207",
+   "你的代码：<strong>{code}</strong>"
+  ],
+  "github_setup.how": [
+   "7e8447e8",
+   "Pressless 用一个简短的代码登录 GitHub，而不是用你的密码。"
+  ],
+  "github_setup.how.1": [
+   "d25e27d7",
+   "点击<b>下一步</b>。Pressless 会显示一个代码和一个 GitHub 链接。"
+  ],
+  "github_setup.how.2": [
+   "0510dd85",
+   "打开这个链接，如果 GitHub 要求就先登录，然后输入代码。"
+  ],
+  "github_setup.how.3": [
+   "53fb70b5",
+   "在 GitHub 的页面上点击 <b>Authorize</b>。"
+  ],
+  "github_setup.how.4": [
+   "ab21827c",
+   "回到这里，再点一次<b>下一步</b>。"
+  ],
+  "github_setup.not_heard": [
+   "4348ebc1",
+   "GitHub 还没有收到你的确认。在 GitHub 的页面上输入代码，点击 Authorize，然后在这里点击“下一步”。"
+  ],
+  "github_setup.title": [
+   "47e9895d",
+   "登录 GitHub"
+  ],
+  "github_setup.type_at": [
+   "85e49155",
+   "请在 {link} 输入"
+  ],
+  "github_setup.type_it": [
+   "832b672d",
+   "在 GitHub 的页面上输入这个代码，点击 Authorize，然后在这里点击“下一步”。"
+  ],
+  "github_setup.unavailable": [
+   "f1e70b95",
+   "这份 Pressless 无法登录 GitHub。请改为在“设置”中粘贴发布密钥。"
+  ],
+  "google_setup.choose_hint": [
+   "0aa2b0d0",
+   "请从列表中选择一个网站。"
+  ],
+  "google_setup.choose_other": [
+   "73a89b89",
+   "选择另一个网站"
+  ],
+  "google_setup.continue": [
+   "31fbef16",
+   "继续"
+  ],
+  "google_setup.counting.also": [
+   "c0b6e864",
+   "Google 还为这个网站列出了 {ids}。"
+  ],
+  "google_setup.counting.failed": [
+   "95f74f14",
+   "Pressless 无法从 Google 读取这个网站的统计代码，所以统计仍处于关闭状态。你可以在“设置”页面中输入它的衡量 ID。"
+  ],
+  "google_setup.counting.failed_kept": [
+   "9ccadac8",
+   "Pressless 无法从 Google 读取这个网站的统计代码，所以统计继续使用 {id}。你可以在“设置”页面中更改它。"
+  ],
+  "google_setup.counting.found": [
+   "21e98d91",
+   "Pressless 找到了这个网站的统计代码（{id}），会把它放到你发布的每个页面上。"
+  ],
+  "google_setup.counting.kept": [
+   "88d1f426",
+   "统计继续使用 {id}。"
+  ],
+  "google_setup.counting.none": [
+   "536bd3ba",
+   "这个网站在 Google Analytics 中还没有网站数据流，所以统计处于关闭状态。在 Google Analytics 中打开“管理”，然后是“数据流”，再点“添加数据流”，选择“网站”并输入你网站的地址。然后在“设置”页面中输入它显示的衡量 ID。"
+  ],
+  "google_setup.counting.removed": [
+   "da6716e9",
+   "Pressless 删除了上一个网站的统计代码 {id}。"
+  ],
+  "google_setup.counting.several": [
+   "348268f3",
+   "Google 为这个网站列出了多个网站数据流：{ids}。请在“设置”页面中输入正确的衡量 ID 来开始统计。"
+  ],
+  "google_setup.list_expired": [
+   "a205914c",
+   "这份网站列表已过期，所以什么都没有更改。请在下面获取一份新的列表。"
+  ],
+  "google_setup.none_found": [
+   "8ec6329f",
+   "这个 Google 账号看不到任何 Google Analytics 媒体资源。请用能看到的账号登录。"
+  ],
+  "google_setup.none_found.title": [
+   "58ad4b86",
+   "没有找到 Analytics 网站"
+  ],
+  "google_setup.not_forgotten": [
+   "bdf3c5b3",
+   "Pressless 无法从这台电脑上清除上一个媒体资源的访客数据，所以在下次向 Google 获取数据之前，仪表板可能会把它们当作这个媒体资源的数据显示。"
+  ],
+  "google_setup.not_removed": [
+   "e86972b4",
+   "Pressless 无法删除 Google 密钥或访客数据，所以它们可能还在这台电脑上。"
+  ],
+  "google_setup.not_told": [
+   "92e357ae",
+   "Pressless 无法通知 Google 撤销它的权限。你可以自己在 {link} 撤销。"
+  ],
+  "google_setup.off": [
+   "401edb07",
+   "访客人数已关闭。"
+  ],
+  "google_setup.offer": [
+   "3e12a457",
+   "Pressless 可以从 Google Analytics 读取数据，显示有多少人在阅读你的网站，以及他们来自哪些国家。这是可选的：不设置的话，只是看不到访客人数。"
+  ],
+  "google_setup.privacy": [
+   "b5190c41",
+   "<a href=\"{url}\" target=\"_blank\" rel=\"noopener\">隐私：Pressless 如何处理你的 Google 数据</a>"
+  ],
+  "google_setup.privacy_failed": [
+   "92435822",
+   "访客统计已开启，但无法添加“隐私”页面或它的链接。保存“设置”时会再试一次。"
+  ],
+  "google_setup.reading": [
+   "a6e97bd0",
+   "Pressless 正在读取 Analytics 媒体资源 {property} 的访客人数。"
+  ],
+  "google_setup.ready": [
+   "f8b7cb95",
+   "访客人数已准备好。"
+  ],
+  "google_setup.sign_in": [
+   "1dbcee68",
+   "使用 Google 登录"
+  ],
+  "google_setup.sign_in_again": [
+   "51fbe1dc",
+   "重新登录"
+  ],
+  "google_setup.signed_in": [
+   "5cc04d1e",
+   "你已登录 Google。"
+  ],
+  "google_setup.title": [
+   "a2768400",
+   "访客人数"
+  ],
+  "google_setup.turn_off": [
+   "e7df10ea",
+   "关闭访客人数"
+  ],
+  "google_setup.unavailable": [
+   "8330b6b8",
+   "这份 Pressless 无法连接到 Google，所以无法显示你的访客人数。"
+  ],
+  "google_setup.unverified": [
+   "64e8c90d",
+   "Google 还在审核 Pressless，所以会提示它尚未验证这个应用。Pressless 只读取你的访客人数。要继续，请点击<strong>高级</strong>，然后点击<strong>转至 Pressless</strong>。"
+  ],
+  "google_setup.use": [
+   "f86b5282",
+   "使用这个网站"
+  ],
+  "google_setup.which": [
+   "9e6e2b7f",
+   "Pressless 应该显示哪个网站的数据？"
+  ],
+  "import.bring": [
+   "8f23e6f7",
+   "点击“下一步”导入你的网站。它会一次性写入，在你发布之前不会上线。"
+  ],
+  "import.count.comments.many": [
+   "3af8a7b7",
+   "{count} 条评论"
+  ],
+  "import.count.comments.one": [
+   "e9791dd3",
+   "{count} 条评论"
+  ],
+  "import.count.drafts.many": [
+   "edbc8a6d",
+   "{count} 篇草稿"
+  ],
+  "import.count.drafts.one": [
+   "c18593b2",
+   "{count} 篇草稿"
+  ],
+  "import.count.files.many": [
+   "63352fdc",
+   "{count} 个文件"
+  ],
+  "import.count.files.one": [
+   "0358ab76",
+   "{count} 个文件"
+  ],
+  "import.count.held.many": [
+   "085f5ad3",
+   "{count} 张照片和文件"
+  ],
+  "import.count.held.one": [
+   "af2d7ecf",
+   "{count} 张照片或文件"
+  ],
+  "import.count.pages.many": [
+   "d46e57d6",
+   "{count} 个页面"
+  ],
+  "import.count.pages.one": [
+   "49bd2f7a",
+   "{count} 个页面"
+  ],
+  "import.count.photographs.many": [
+   "f2b1e954",
+   "{count} 张照片"
+  ],
+  "import.count.photographs.one": [
+   "ddd8b519",
+   "{count} 张照片"
+  ],
+  "import.count.posts.many": [
+   "c778d9da",
+   "{count} 篇文章"
+  ],
+  "import.count.posts.one": [
+   "dccc847f",
+   "{count} 篇文章"
+  ],
+  "import.count.published.many": [
+   "9afb20e3",
+   "{count} 篇已发布的文章"
+  ],
+  "import.count.published.one": [
+   "4f879548",
+   "{count} 篇已发布的文章"
+  ],
+  "import.export.1": [
+   "90374d51",
+   "选择<b>工具</b>，然后选择<b>导出</b>。"
+  ],
+  "import.export.2": [
+   "1ebc2690",
+   "选择<b>所有内容</b>。"
+  ],
+  "import.export.3": [
+   "59d8bd83",
+   "点击<b>下载导出的文件</b>。浏览器会保存一个以 .xml 结尾的文件。"
+  ],
+  "import.export.choose": [
+   "1e8f4771",
+   "选择导出文件"
+  ],
+  "import.export.held": [
+   "56822729",
+   "Pressless 已收到你的导出文件。请点击“下一步”。"
+  ],
+  "import.export.how": [
+   "cfda5952",
+   "Pressless 会读取 WordPress 为你整个网站生成的文件。要生成它，请登录你的 WordPress 网站，然后："
+  ],
+  "import.export.none": [
+   "3ca6e74c",
+   "请先选择你的 WordPress 导出文件。"
+  ],
+  "import.export.refused": [
+   "d9b0aec7",
+   "这个文件不是 Pressless 能读取的 WordPress 导出文件，所以没有保留。请选择 WordPress 生成的 .xml 文件。"
+  ],
+  "import.export.too_large": [
+   "da5e2ab9",
+   "这个文件比 Pressless 能读取的任何 WordPress 导出文件都大，所以没有保留。"
+  ],
+  "import.fetch.why.answered": [
+   "e87f1b57",
+   "旧网站回复了 {status}"
+  ],
+  "import.fetch.why.connection": [
+   "154bb526",
+   "连接失败（{what}）"
+  ],
+  "import.fetch.why.cut_short": [
+   "d4619ed2",
+   "旧网站在传完之前就停止了发送"
+  ],
+  "import.fetch.why.inside": [
+   "1dfb87e9",
+   "它的地址指向这台电脑或其所在的网络内部"
+  ],
+  "import.fetch.why.moved_nowhere": [
+   "4cd4c85c",
+   "旧网站回复了 {status}，但没有给出地址"
+  ],
+  "import.fetch.why.no_room": [
+   "4de57391",
+   "这个硬盘没有剩余空间了"
+  ],
+  "import.fetch.why.not_found": [
+   "842ad00e",
+   "找不到旧网站的域名"
+  ],
+  "import.fetch.why.not_web": [
+   "86aaf4e2",
+   "它的地址不是网址"
+  ],
+  "import.fetch.why.out_of_the_site": [
+   "d7921a10",
+   "它跳转到了网站之外"
+  ],
+  "import.fetch.why.parent": [
+   "57b5e5e9",
+   "它的地址跑到了网站之外"
+  ],
+  "import.fetch.why.port": [
+   "86292a9f",
+   "它的地址指定的端口 Pressless 无法使用"
+  ],
+  "import.fetch.why.redirects": [
+   "c32123bd",
+   "旧网站对它的跳转超过了 {most} 次"
+  ],
+  "import.fetch.why.silent": [
+   "df9cb956",
+   "旧网站 {seconds} 秒内没有发送任何内容"
+  ],
+  "import.fetch.why.too_many": [
+   "2a24a50b",
+   "这个网站的文件太多，无法完整导入"
+  ],
+  "import.fetch.why.too_slow": [
+   "c1037c24",
+   "过了 {minutes} 分钟它还没有传完"
+  ],
+  "import.folder.base": [
+   "6cd52d56",
+   "它有 base 元素，会改变其中链接的含义，所以链接保持原样"
+  ],
+  "import.folder.built": [
+   "dd3eb83b",
+   "这个文件夹中存放的是某个工具用来生成网站的原始内容，而不是网站的网页。请先用那个工具生成网站，然后选择它生成的网页文件夹。"
+  ],
+  "import.folder.carried_link": [
+   "4be8d77e",
+   "一个指向 {path} 的链接，而 {path} 只带进了用到它的页面内部，不是链接能找到的文件"
+  ],
+  "import.folder.choose": [
+   "3edeb529",
+   "选择 ZIP 文件"
+  ],
+  "import.folder.choose_folder": [
+   "10471dd3",
+   "选择文件夹"
+  ],
+  "import.folder.counts": [
+   "3d4857a9",
+   "Pressless 找到了 {pages}、{photographs}和 {files}。"
+  ],
+  "import.folder.current_marks": [
+   "573c5d29",
+   "Pressless 现在用 aria-current 标记当前链接，所以网站原有的 active、current 或 selected 类规则不再生效"
+  ],
+  "import.folder.front": [
+   "ae6d9a46",
+   "由于没有 index 页面，{path} 成了首页"
+  ],
+  "import.folder.held": [
+   "930feb46",
+   "Pressless 已收到你的文件夹。请点击“下一步”。"
+  ],
+  "import.folder.how": [
+   "3785612a",
+   "选择你网站的文件夹。如果它已经是 ZIP 文件，请改为选择那个文件。"
+  ],
+  "import.folder.left": [
+   "d6714dd9",
+   "以下内容不会带过来："
+  ],
+  "import.folder.linux": [
+   "33108959",
+   "在 Linux 上，在文件管理器中右键点击文件夹，选择<b>压缩</b>，格式选 <b>.zip</b>。"
+  ],
+  "import.folder.look": [
+   "feb5fef5",
+   "你的网站会保留自己的外观。它的样式表会成为网站的样式代码，你以后可以修改。"
+  ],
+  "import.folder.make_zip": [
+   "4337c9ec",
+   "如何制作 ZIP 文件"
+  ],
+  "import.folder.marks": [
+   "b7d46752",
+   "其中有 Pressless 自己使用的标记，已被删除"
+  ],
+  "import.folder.menu_stays": [
+   "5eec02f2",
+   "菜单留在每个页面中，所以“菜单”页面不会改变网站显示的任何内容"
+  ],
+  "import.folder.menu_unusual": [
+   "5d4d5d6c",
+   "这个菜单保持原样，所以新页面不会自动加入其中"
+  ],
+  "import.folder.no_footer": [
+   "40f1fa1a",
+   "这些页面没有共用的页脚，所以没有拆分出页脚"
+  ],
+  "import.folder.no_header": [
+   "cd9b8841",
+   "这些页面没有共用的页眉，所以没有拆分出页眉"
+  ],
+  "import.folder.no_main": [
+   "8fe5dc2a",
+   "无法标出它的主要内容，所以可视化编辑器无法编辑它"
+  ],
+  "import.folder.no_menu": [
+   "91dd0aec",
+   "这些页面没有共用的菜单，所以“菜单”页面不会改变任何显示的内容"
+  ],
+  "import.folder.no_page": [
+   "914dc77d",
+   "这个 ZIP 文件或文件夹中没有网页，所以什么都没有保留。"
+  ],
+  "import.folder.none": [
+   "fe39b0e2",
+   "请先选择你网站的文件夹。"
+  ],
+  "import.folder.not_carried": [
+   "cac9e024",
+   "一个指向 {path} 的链接，而 {path} 没有带过来"
+  ],
+  "import.folder.older": [
+   "34901c38",
+   "它原本使用较旧的编码，现在已转为 UTF-8"
+  ],
+  "import.folder.own_footer": [
+   "38f5be2c",
+   "它保留自己的页脚"
+  ],
+  "import.folder.own_header": [
+   "e1f065e3",
+   "它保留自己的页眉"
+  ],
+  "import.folder.own_menu": [
+   "90670c30",
+   "它保留自己的菜单，“菜单”页面不会修改它"
+  ],
+  "import.folder.refused": [
+   "7fa4d4aa",
+   "Pressless 无法读取这个 ZIP 文件或文件夹，或者这个硬盘放不下它，或者其中有文件指向文件夹之外。什么都没有保留。"
+  ],
+  "import.folder.unnamed": [
+   "b0c4c598",
+   "没有任何地方用到这个文件，所以它会保留但不会发布"
+  ],
+  "import.folder.up": [
+   "5db71ae7",
+   "其中含有文字 {{{{UP}}}}，Pressless 会用通往网站根目录的路径来填充它"
+  ],
+  "import.folder.why.cname": [
+   "01f497cc",
+   "它指定了 GitHub 使用的网址，会留在 GitHub 上"
+  ],
+  "import.folder.why.deep": [
+   "71bd5cbb",
+   "只有经过超过 {most} 个层层导入的样式表才能找到它"
+  ],
+  "import.folder.why.dot": [
+   "90b99ce2",
+   "它的名称以点开头，表示这个文件不属于网站"
+  ],
+  "import.folder.why.kind": [
+   "b07ad1ff",
+   "它不是 Pressless 保留的文件类型"
+  ],
+  "import.folder.why.large": [
+   "3187c5a1",
+   "它大于 Pressless 保留的上限 {mib} MiB"
+  ],
+  "import.folder.why.long": [
+   "6155c9d9",
+   "它路径中的某个名称超出了 Linux 允许的长度"
+  ],
+  "import.folder.why.lost": [
+   "49f54f84",
+   "GitHub 会在每个不存在的地址上显示它，导致旧地址的跳转无限重新加载"
+  ],
+  "import.folder.why.script": [
+   "3f26aa83",
+   "没有页面以 Pressless 能放进页面内部的方式使用这个脚本"
+  ],
+  "import.folder.why.segment": [
+   "403b1edc",
+   "Windows 无法使用它路径中的某个名称"
+  ],
+  "import.folder.why.sheet": [
+   "39b94d10",
+   "没有任何页面链接这个样式表"
+  ],
+  "import.folder.why.svg": [
+   "25d2e9f8",
+   "Pressless 只把 SVG 当作页面上显示的小图片保留，而这个不是"
+  ],
+  "import.folder.why.too_long": [
+   "b3faceea",
+   "它的完整路径超出了这台电脑允许的长度"
+  ],
+  "import.folder.why.twin": [
+   "2414e117",
+   "另一个文件与它同名，只是大小写不同"
+  ],
+  "import.folder.why.twin_folder": [
+   "475aeb5d",
+   "它路径中的某个文件夹与另一个文件夹同名，只是大小写不同"
+  ],
+  "import.folder.why.unwritable": [
+   "174f1c23",
+   "这台电脑无法把它写到那里（{why}）"
+  ],
+  "import.folder.why.verification": [
+   "fa79a2f4",
+   "它用来向搜索引擎证明这个网站是你的"
+  ],
+  "import.folder.windows": [
+   "542703ba",
+   "在 Windows 上，在文件资源管理器中右键点击文件夹，选择<b>发送到</b>，然后选择<b>压缩(zipped)文件夹</b>。在 Windows 11 上，请先选择<b>显示更多选项</b>。"
+  ],
+  "import.gaps.choose": [
+   "d4d9d3c5",
+   "选择 ZIP 文件"
+  ],
+  "import.gaps.damaged": [
+   "393e8288",
+   "那个 ZIP 文件中途损坏了，所以 Pressless 停止从中取文件。已取出的文件会保留。"
+  ],
+  "import.gaps.filled.many": [
+   "4ca9a647",
+   "有 {count} 个已从 ZIP 文件中取出。"
+  ],
+  "import.gaps.filled.one": [
+   "34ef5956",
+   "有 {count} 个已从 ZIP 文件中取出。"
+  ],
+  "import.gaps.how": [
+   "dc8a1199",
+   "如果可以，请从你的网站主机把 <b>wp-content/uploads</b> 文件夹下载为一个 ZIP 文件：大多数主机的文件管理器都能压缩并下载文件夹。然后在这里选择那个 ZIP 文件，Pressless 会从中取出缺少的内容。或者点击“下一步”，不带它们继续；最后会逐一列出。"
+  ],
+  "import.gaps.list.many": [
+   "a43304cc",
+   "以下 {count} 个无法从你的旧网站复制："
+  ],
+  "import.gaps.list.one": [
+   "0c1288f4",
+   "有 {count} 个无法从你的旧网站复制："
+  ],
+  "import.gaps.none": [
+   "c0d48da8",
+   "没有缺少任何内容。请点击“下一步”。"
+  ],
+  "import.gaps.refused": [
+   "319be7f2",
+   "这个文件无法使用。请选择 uploads 文件夹的 ZIP 文件。"
+  ],
+  "import.gaps.unwritten": [
+   "64ef27d2",
+   "Pressless 无法把那个 ZIP 文件中的所有文件都保存到这台电脑上：{why}。已保存的文件会保留。"
+  ],
+  "import.look": [
+   "67434d3f",
+   "你的 WordPress 主题不会带过来，所以请选择你网站的外观。以后可以在“外观”页面中修改。"
+  ],
+  "import.look.choose": [
+   "7411e643",
+   "请选择一种外观。"
+  ],
+  "import.media.counts": [
+   "0b20c718",
+   "你的导出文件中有 {posts}、{pages}和 {files}。"
+  ],
+  "import.media.done": [
+   "5f99519b",
+   "所有照片和文件都已带过来。请点击“下一步”。"
+  ],
+  "import.media.fetching": [
+   "d06e32f7",
+   "Pressless 正在从你的旧网站复制它们：目前已完成 {done} / {total}。请不要关闭这个页面；如果 Pressless 关闭了，下次会从这里继续。"
+  ],
+  "import.media.missing": [
+   "5aef11ef",
+   "有 {count} 个无法从你的旧网站复制。点击“下一步”查看是哪些。"
+  ],
+  "import.media.retry": [
+   "fb63b71f",
+   "点击“下一步”再试着复制一次。"
+  ],
+  "import.media.wait": [
+   "dde03850",
+   "Pressless 还在复制。请等到它说已经完成。"
+  ],
+  "import.offer": [
+   "94356e3e",
+   "有 WordPress 网站？<a href=\"{link}\">把它导入 Pressless</a>：包括文章、页面、菜单、评论、照片和文件。"
+  ],
+  "import.offer.folder": [
+   "77aa4a88",
+   "你的网站是一个网页文件夹？<a href=\"{link}\">改为导入它</a>：它会保留原来的外观和地址。"
+  ],
+  "import.report.about": [
+   "7edf5467",
+   "以下是带过来的内容，以及所有没有按原样带过来的内容。这些也保存在导入文件夹的 report.txt 中。"
+  ],
+  "import.report.counts": [
+   "d60f6022",
+   "{published}、{drafts}、{comments}、{photographs}和 {files}。"
+  ],
+  "import.report.counts.folder": [
+   "885f596d",
+   "{photographs}和 {files}。"
+  ],
+  "import.report.dropped": [
+   "7b407092",
+   "{where}：{what}。"
+  ],
+  "import.report.inside": [
+   "a2d5be15",
+   "{path} 现在成了每个用到它的页面的一部分。请检查各个脚本是否仍能正常运行：按旧地址引用文件的脚本会找不到它。"
+  ],
+  "import.report.menu": [
+   "2686a43e",
+   "菜单来自 {menu}。"
+  ],
+  "import.report.moved": [
+   "da71dcaf",
+   "{path} 现在是页面 {name}。它的旧地址会跳转到这里。"
+  ],
+  "import.report.other_menus": [
+   "92a1b068",
+   "其他菜单（未导入）：{menus}。"
+  ],
+  "import.report.other_type.many": [
+   "3c06ea61",
+   "有 {count} 个类型为 {kind} 的项目没有导入。"
+  ],
+  "import.report.other_type.one": [
+   "0f26d13c",
+   "有 {count} 个类型为 {kind} 的项目没有导入。"
+  ],
+  "import.report.pages": [
+   "d36f7d8d",
+   "页面：{pages}。"
+  ],
+  "import.report.renamed": [
+   "812d7e68",
+   "{wanted} 已被占用，所以现在改为 {given}。"
+  ],
+  "import.report.renamed_file": [
+   "b964c619",
+   "{place} 与其他文件重名，所以现在改为 {name}。"
+  ],
+  "import.report.review": [
+   "e83e7e06",
+   "{slug} 以草稿形式带过来：它原本在等待审核。"
+  ],
+  "import.report.scheduled": [
+   "e81370f7",
+   "{slug} 以草稿形式带过来：它原本定于 {date} 发布。"
+  ],
+  "import.report.sheet_for_some": [
+   "49622ea1",
+   "{path} 原本只有部分页面使用。它的规则现在作用于每个页面。"
+  ],
+  "import.report.title": [
+   "1776f776",
+   "你的网站已进入 Pressless"
+  ],
+  "import.report.unfetched": [
+   "e35892ce",
+   "{place} 没有带过来：{why}。"
+  ],
+  "import.step.bring": [
+   "321f12cb",
+   "导入"
+  ],
+  "import.step.export": [
+   "6f0ef038",
+   "你的 WordPress 导出文件"
+  ],
+  "import.step.folder": [
+   "ecf42c87",
+   "你的网页文件夹"
+  ],
+  "import.step.found": [
+   "89853bc6",
+   "会带过来的内容"
+  ],
+  "import.step.gaps": [
+   "a8b1908a",
+   "缺少的内容"
+  ],
+  "import.step.look": [
+   "d130118b",
+   "外观"
+  ],
+  "import.step.media": [
+   "09a4ac0b",
+   "你的照片和文件"
+  ],
+  "jpegxl.add": [
+   "dd145d3e",
+   "添加 JPEG XL 支持（{size} MB）"
+  ],
+  "jpegxl.disk_full": [
+   "fcb76801",
+   "这台电脑上没有足够的空间来添加 JPEG XL 支持。请腾出一些空间，然后再试一次。"
+  ],
+  "jpegxl.line": [
+   "334e81e8",
+   "JPEG XL 照片：尚未添加。"
+  ],
+  "jpegxl.no_connection": [
+   "ad13ac93",
+   "无法下载 JPEG XL 支持。请检查你的网络连接，然后再试一次。"
+  ],
+  "jpegxl.no_decoder": [
+   "5d310a82",
+   "这台电脑无法读取 JPEG XL 照片。Pressless 的解码器可以在 Windows 上运行，也可以在 64 位 Intel 或 AMD 的 Linux 上运行。"
+  ],
+  "jpegxl.not_writable": [
+   "7c1f60df",
+   "无法保存 JPEG XL 支持，因为 Pressless 没有权限修改它运行所在的文件夹。"
+  ],
+  "jpegxl.ready": [
+   "15422327",
+   "JPEG XL 照片：已就绪。"
+  ],
+  "jpegxl.rejected": [
+   "1481ac92",
+   "下载的不是预期的文件，所以已被丢弃。"
+  ],
+  "languages.follow": [
+   "e2332d2a",
+   "跟随电脑"
+  ],
+  "languages.label": [
+   "a4fe6526",
+   "语言"
+  ],
+  "languages.offer": [
+   "dd7d8951",
+   "Pressless 无法判断你电脑的语言。请选择一种："
+  ],
+  "look.extra_note": [
+   "c283ab80",
+   "你自己的 CSS，来自“外观”页面底部的框。"
+  ],
+  "look.journal_note": [
+   "9d714014",
+   "日记的页面（如果你开启了日记）。"
+  ],
+  "look.style_note": [
+   "c9e85910",
+   "你网站的外观，由 Pressless 的“外观”页面生成。请在那里修改：在这里手动做的修改会在下次保存时被替换，并在回收站中保留一份副本。"
+  ],
+  "look_screen.about": [
+   "b4bb3417",
+   "更改一个选项，旁边的预览会立即显示出来。“保存”会把它保存在这里，你把外观推送到网站后，网站才会显示它。"
+  ],
+  "look_screen.back": [
+   "a008eb46",
+   "把这个推送到网站，会恢复它自己的样式表。Pressless 会在回收站中保留当前样式代码的副本。"
+  ],
+  "look_screen.bin": [
+   "b3893164",
+   "把这个外观放进回收站"
+  ],
+  "look_screen.body_font": [
+   "b39fa052",
+   "正文字体"
+  ],
+  "look_screen.colour.accent": [
+   "7c97e7df",
+   "菜单标记"
+  ],
+  "look_screen.colour.band": [
+   "488d5d16",
+   "页眉背景"
+  ],
+  "look_screen.colour.band-soft": [
+   "3bb2865a",
+   "页眉简介"
+  ],
+  "look_screen.colour.foot": [
+   "a750600f",
+   "页脚背景"
+  ],
+  "look_screen.colour.foot-link": [
+   "b8e78ad4",
+   "页脚链接"
+  ],
+  "look_screen.colour.heading": [
+   "a3e7821c",
+   "标题"
+  ],
+  "look_screen.colour.ink": [
+   "71988c4d",
+   "文字"
+  ],
+  "look_screen.colour.line": [
+   "3b26a542",
+   "线条"
+  ],
+  "look_screen.colour.link": [
+   "9024c197",
+   "链接"
+  ],
+  "look_screen.colour.on-band": [
+   "a16987ba",
+   "页眉文字"
+  ],
+  "look_screen.colour.on-foot": [
+   "0b02725a",
+   "页脚文字"
+  ],
+  "look_screen.colour.paper": [
+   "54962022",
+   "页面背景"
+  ],
+  "look_screen.colour.soft": [
+   "4ef09d1d",
+   "柔和文字"
+  ],
+  "look_screen.colours": [
+   "88f20221",
+   "颜色"
+  ],
+  "look_screen.colours.about": [
+   "b314f30c",
+   "访客的电脑设为浅色时使用浅色，设为深色时使用深色。"
+  ],
+  "look_screen.colours_kept": [
+   "15250786",
+   "选择其他布局时会保留你的颜色。"
+  ],
+  "look_screen.effect.lift": [
+   "197eaec4",
+   "鼠标指向图片时，图片会微微浮起"
+  ],
+  "look_screen.effect.reveal": [
+   "540695d2",
+   "页面的每个部分在滚动进入视野时淡入"
+  ],
+  "look_screen.effect.smooth": [
+   "3a0ef598",
+   "页面内的链接平滑滚动，而不是直接跳转"
+  ],
+  "look_screen.effects": [
+   "358511c8",
+   "效果"
+  ],
+  "look_screen.effects.about": [
+   "84859946",
+   "如果访客在电脑上设置了减少动态效果，就不会看到这些效果。"
+  ],
+  "look_screen.extra": [
+   "7551db76",
+   "你自己的 CSS"
+  ],
+  "look_screen.extra.about": [
+   "7b9a3fe8",
+   "适合懂 CSS 的人：它会最后添加，在上面所有内容之后。"
+  ],
+  "look_screen.extra.own_about": [
+   "4755b1e0",
+   "适合懂 CSS 的人：它会添加在你网站自己的样式表之后。"
+  ],
+  "look_screen.font.humanist": [
+   "679370d4",
+   "圆润亲切"
+  ],
+  "look_screen.font.mono": [
+   "b15b792b",
+   "打字机"
+  ],
+  "look_screen.font.serif": [
+   "0aac3dba",
+   "经典衬线体"
+  ],
+  "look_screen.font.system": [
+   "1bd1b9ff",
+   "访客电脑自带的字体"
+  ],
+  "look_screen.heading_font": [
+   "070d746c",
+   "标题字体"
+  ],
+  "look_screen.layout": [
+   "a5119091",
+   "布局"
+  ],
+  "look_screen.live": [
+   "18237b48",
+   "这是你网站的外观。在你把外观推送到网站之前，你的修改只保存在这台电脑上。"
+  ],
+  "look_screen.own_colours": [
+   "eac98611",
+   "使用这个布局自带的颜色"
+  ],
+  "look_screen.preview_title": [
+   "d00c21c9",
+   "使用这个外观的首页"
+  ],
+  "look_screen.replaces": [
+   "d05dc3a7",
+   "把这个推送到网站，会用根据这些选项生成的样式代码替换当前的样式代码。Pressless 会在回收站中保留当前样式代码的副本。"
+  ],
+  "look_screen.restart": [
+   "b1cbeef3",
+   "在这里选择布局，会从这个布局自带的颜色和字体重新开始。"
+  ],
+  "look_screen.route": [
+   "df81de8b",
+   "你网站的样式方式"
+  ],
+  "look_screen.route.own": [
+   "813b0220",
+   "保留它自己的样式表，并在上面添加 CSS"
+  ],
+  "look_screen.route.pressless": [
+   "b0545604",
+   "使用 Pressless 的设计"
+  ],
+  "look_screen.save": [
+   "1509f561",
+   "保存"
+  ],
+  "look_screen.saved": [
+   "39d4e96b",
+   "已保存。在你把这个外观推送到网站之前，你的网站保持当前外观。"
+  ],
+  "look_screen.size.large": [
+   "ab80540d",
+   "大"
+  ],
+  "look_screen.size.larger": [
+   "b05e2520",
+   "更大"
+  ],
+  "look_screen.size.normal": [
+   "a7248eeb",
+   "正常"
+  ],
+  "look_screen.style.coral": [
+   "56ac628a",
+   "珊瑚"
+  ],
+  "look_screen.style.coral.about": [
+   "ab93e345",
+   "家庭或儿童团体"
+  ],
+  "look_screen.style.harbour": [
+   "d712d28b",
+   "港湾"
+  ],
+  "look_screen.style.harbour.about": [
+   "b89a4307",
+   "新闻或简报"
+  ],
+  "look_screen.style.ink": [
+   "f089d622",
+   "墨水"
+  ],
+  "look_screen.style.ink.about": [
+   "94b4e64f",
+   "适合任何网站，最易阅读"
+  ],
+  "look_screen.style.meadow": [
+   "02957438",
+   "草地"
+  ],
+  "look_screen.style.meadow.about": [
+   "baaed471",
+   "文学写作，比如诗歌或故事"
+  ],
+  "look_screen.style.night": [
+   "4e9f8db8",
+   "夜晚"
+  ],
+  "look_screen.style.night.about": [
+   "f477b3c2",
+   "乐队或晚间活动"
+  ],
+  "look_screen.style.plum": [
+   "c8b2fae9",
+   "梅子"
+  ],
+  "look_screen.style.plum.about": [
+   "8ddf1b92",
+   "艺术家或手作人"
+  ],
+  "look_screen.style.sand": [
+   "82855c11",
+   "沙色"
+  ],
+  "look_screen.style.sand.about": [
+   "dacc7088",
+   "咖啡馆、小店或手工艺"
+  ],
+  "look_screen.style.sky": [
+   "b72804af",
+   "天空"
+  ],
+  "look_screen.style.sky.about": [
+   "a600c739",
+   "学校或社区团体"
+  ],
+  "look_screen.style.slate": [
+   "10ad4c38",
+   "石板"
+  ],
+  "look_screen.style.slate.about": [
+   "96339945",
+   "企业或服务"
+  ],
+  "look_screen.style.sunrise": [
+   "9c7c53e8",
+   "日出"
+  ],
+  "look_screen.style.sunrise.about": [
+   "6829eb08",
+   "个人网站或日记"
+  ],
+  "look_screen.style.teal": [
+   "fa15a5c1",
+   "青绿"
+  ],
+  "look_screen.style.teal.about": [
+   "f0b585ef",
+   "健康或身心养护"
+  ],
+  "look_screen.styles": [
+   "296ebb48",
+   "配色风格"
+  ],
+  "look_screen.styles.about": [
+   "7263bc04",
+   "选择一种会填好下面的颜色框。之后你可以修改任何颜色。"
+  ],
+  "look_screen.text_size": [
+   "d68761cc",
+   "文字大小"
+  ],
+  "look_screen.title": [
+   "517f6627",
+   "你网站的外观"
+  ],
+  "look_screen.type": [
+   "38ecfc9a",
+   "文字和宽度"
+  ],
+  "look_screen.waiting": [
+   "22516bb0",
+   "这个外观还不在你的网站上。"
+  ],
+  "look_screen.width": [
+   "217fbef1",
+   "页面宽度"
+  ],
+  "look_screen.width.medium": [
+   "07b6af29",
+   "布局自带的宽度"
+  ],
+  "look_screen.width.narrow": [
+   "ba227109",
+   "窄"
+  ],
+  "look_screen.width.wide": [
+   "147170e7",
+   "宽"
+  ],
+  "main.already": [
+   "b4dff8ff",
+   "Pressless 已经在运行了。请使用它打开的浏览器标签页，或者关闭它的窗口后重新启动。"
+  ],
+  "main.could_not_start": [
+   "f2983d0b",
+   "Pressless 无法启动（{kind}）。请关闭这个窗口，然后重新启动 Pressless。如果问题一直出现，请把这个名称发给帮你的人。"
+  ],
+  "main.moving_in": [
+   "75b96938",
+   "Pressless 无法把你的网站移到它的 {folder} 文件夹中的 sites 文件夹：{reason}。没有丢失任何内容。请关闭所有正在使用那个文件夹的程序，然后重新启动 Pressless。"
+  ],
+  "main.open_link": [
+   "b07fafb2",
+   "请在浏览器中打开这个链接：{link}"
+  ],
+  "main.port_unusable": [
+   "343ea1db",
+   "{name} 必须是 1 到 65535 之间的端口号，但它是 {value}。请改正它，或者不带 {name} 启动 Pressless。"
+  ],
+  "main.running": [
+   "c37fe663",
+   "Pressless 正在运行。使用期间请保持这个窗口打开，关闭它即可停止 Pressless。"
+  ],
+  "manual.search": [
+   "34259ab4",
+   "搜索使用手册"
+  ],
+  "manual.title": [
+   "754d8e78",
+   "Pressless 使用手册"
+  ],
+  "mark.accent": [
+   "65483a56",
+   "网站自己的强调色。"
+  ],
+  "mark.accent.example": [
+   "b529bbbe",
+   "{{accent}}his own name{{/}}"
+  ],
+  "mark.bold": [
+   "6141b6af",
+   "粗体，用于想要强调的词。"
+  ],
+  "mark.bold.example": [
+   "19877635",
+   "**said out loud**"
+  ],
+  "mark.colour": [
+   "19ccb079",
+   "你选的任意颜色，写成井号加十六进制代码。"
+  ],
+  "mark.colour.example": [
+   "8e1e21d0",
+   "{{#c0453a}}the red line{{/}}"
+  ],
+  "mark.italic": [
+   "f27a25b6",
+   "斜体，用于与其他文字区分开的词。"
+  ],
+  "mark.italic.example": [
+   "2007e7f6",
+   "*whispered*"
+  ],
+  "mark.link": [
+   "9bfb74bd",
+   "链接：先写地址，再写读者点击的文字。"
+  ],
+  "mark.link.example": [
+   "7a42826e",
+   "{{link: https://example.org}}the words{{/}}"
+  ],
+  "mark.muted": [
+   "0f5519f8",
+   "网站自己的柔和文字色，用于不那么显眼的一行。"
+  ],
+  "mark.muted.example": [
+   "0fbc2df8",
+   "{{muted}}a quieter aside{{/}}"
+  ],
+  "mark.photo": [
+   "5023f781",
+   "单独占一行的照片，可以加上说明文字。"
+  ],
+  "mark.photo.example": [
+   "7e40d8ea",
+   "{{photo: seaside.jpg | Late light}}"
+  ],
+  "mark.quote": [
+   "3e49953a",
+   "引文：每一行都以 > 开头。空一行即结束。"
+  ],
+  "mark.quote.example": [
+   "04352220",
+   "> a line someone else wrote"
+  ],
+  "mark.rainbow": [
+   "087840aa",
+   "每个字都是不同的颜色。里面的标记保持原样。"
+  ],
+  "mark.rainbow.example": [
+   "c02e1315",
+   "{{rainbow}}every colour at once{{/}}"
+  ],
+  "mark.years_since": [
+   "c8c6cebe",
+   "从某个日期到现在的整年数，每次发布时自动计算。"
+  ],
+  "mark.years_since.example": [
+   "0388bfb8",
+   "{{years_since: 2010-01-01}}"
+  ],
+  "notice.editor.left_out.categories": [
+   "316ba6c1",
+   "“{name}”没有加入分类：Pressless 无法把它用作网址的一部分。请换个名称。"
+  ],
+  "notice.editor.left_out.tags": [
+   "ba2839a2",
+   "“{name}”没有加入标签：Pressless 无法把它用作网址的一部分。请换个名称。"
+  ],
+  "notice.look_screen.kept": [
+   "b05c6afb",
+   "你的外观已发布，但它的待发布副本还留着。你可以把它放进回收站。"
+  ],
+  "notice.look_screen.kept_unknown": [
+   "b5f4fc6b",
+   "Pressless 无法判断你的外观是否已发布，它的待发布副本还留着。你可以把它放进回收站。"
+  ],
+  "notice.next": [
+   "913ee744",
+   "没有丢失任何内容。如果这出乎你的意料，请把它发给帮你的人。"
+  ],
+  "notice.page_editor.code_only": [
+   "883f03e3",
+   "Pressless 找不到这个页面可在页面上编辑的主体部分，所以以代码形式打开。"
+  ],
+  "notice.page_editor.furniture_code_only": [
+   "f8d01dc5",
+   "Pressless 找不到网站这一部分的开头和结尾，所以以代码形式打开。"
+  ],
+  "notice.page_editor.kept_copy": [
+   "11f4425e",
+   "你的修改已发布，但它们的待发布副本还留着。你可以把它扔掉。"
+  ],
+  "notice.page_editor.kept_copy_unknown": [
+   "33d1142b",
+   "Pressless 无法判断你的修改是否已发布，它们的待发布副本还留着。你可以把它扔掉。"
+  ],
+  "notice.page_editor.menu_code_only": [
+   "b52a0c7c",
+   "Pressless 只能编辑由一组链接构成的菜单。你的菜单布局不同，所以以代码形式打开。"
+  ],
+  "notice.page_editor.stray": [
+   "59086b9c",
+   "你放在页眉或页脚标记之间的文字，会在生成网站时被唯一的“页眉”或“页脚”替换。请改为编辑“页眉”或“页脚”。"
+  ],
+  "notice.pages.menu_unusual": [
+   "6303364a",
+   "你的菜单布局方式是 Pressless 无法编辑的，所以保持原样。请在导航的代码中修改指向这个页面的链接。"
+  ],
+  "notice.pages.no_link": [
+   "6afda825",
+   "Pressless 在你的菜单中没有找到指向这个页面的链接。请检查导航的代码。"
+  ],
+  "notice.pages.other_links": [
+   "65333654",
+   "你的页眉或页脚仍然链接到这个页面。请在它的代码中删除这个链接。"
+  ],
+  "notice.publishing.import_kept": [
+   "c7aba2f0",
+   "Pressless 无法记下你的网站已经发布，所以在下次发布之前，“完成初始设置”仍会列出“把网站放到网上”。"
+  ],
+  "notice.publishing.kept_copy": [
+   "5b858eb6",
+   "这次发布留下了一份待发布的草稿。你可以把它扔掉。"
+  ],
+  "notice.publishing.kept_copy_unknown": [
+   "8b5b0692",
+   "Pressless 无法判断你的修改是否已发布，这次发布还留下了一份待发布的草稿。你可以把它扔掉。"
+  ],
+  "notice.publishing.starter_kept": [
+   "448962aa",
+   "Pressless 无法记下你的初始网站已经发布，所以下次发布时，它在替换网站之前会再问你一次。"
+  ],
+  "notice.publishing.takeover_kept": [
+   "ab9b83b0",
+   "Pressless 无法记下已经完成从 GitHub Actions 的切换，所以下次发布时会把你带回那里。在那里再推送一次即可完成。"
+  ],
+  "notice.settings.not_private": [
+   "9827a6cb",
+   "无法把设置文件设为私有：这个文件系统给的权限是 {mode}，而不是仅所有者可用，所以这台电脑上有账户的其他人可以读取它"
+  ],
+  "notice.store.not_private": [
+   "da4be8e5",
+   "无法把 {file} 设为私有：这个文件系统给的权限是 {mode}，而不是仅所有者可用，所以这台电脑上有账户的其他人可以读取它"
+  ],
+  "notice.store.passed_over": [
+   "7ba27a7c",
+   "已跳过 {file}：{reason}"
+  ],
+  "notice.store.twin": [
+   "d1a4edf9",
+   "{twin} 和 {target} 指向同一篇文章，但它不是 Pressless 读取的文件；这次移动后文件夹中两者都在，只有重命名才能访问 {twin}"
+  ],
+  "notice.undo.look_kept": [
+   "9440d3d3",
+   "你恢复到的那个版本中的外观无法读取，所以你的网站保持当前外观；其他内容都已恢复"
+  ],
+  "overview.drafts.many": [
+   "edbc8a6d",
+   "{count} 篇草稿"
+  ],
+  "overview.drafts.one": [
+   "c18593b2",
+   "{count} 篇草稿"
+  ],
+  "overview.files.many": [
+   "3a8e322e",
+   "{count} 个文件。"
+  ],
+  "overview.files.one": [
+   "b8f4c600",
+   "{count} 个文件。"
+  ],
+  "overview.journal.figures": [
+   "231f47fc",
+   "网站上有 {published}，{drafts}。"
+  ],
+  "overview.journal.off": [
+   "c1fc792d",
+   "已关闭。"
+  ],
+  "overview.open_files": [
+   "433fa20d",
+   "打开你的文件"
+  ],
+  "overview.open_journal": [
+   "d2fb3b68",
+   "打开你的日记"
+  ],
+  "overview.open_look": [
+   "5b28e28a",
+   "更改外观"
+  ],
+  "overview.open_pages": [
+   "7320e4c5",
+   "打开你的页面"
+  ],
+  "overview.open_visitors": [
+   "37a424fe",
+   "看看谁在阅读"
+  ],
+  "overview.parts": [
+   "b5c74681",
+   "菜单、页眉和页脚"
+  ],
+  "overview.parts.none": [
+   "a833973d",
+   "还没有设置。"
+  ],
+  "overview.publish": [
+   "859390eb",
+   "发布"
+  ],
+  "overview.publish.nothing.many": [
+   "de5c4903",
+   "你的网站不会有任何变化。有 {count} 处修改还不在网站上：{kinds}。每一处都要通过各自的“推送到网站”发布，而不是通过“发布”。"
+  ],
+  "overview.publish.nothing.one": [
+   "4d4075d7",
+   "你的网站不会有任何变化。有 {count} 处修改还不在网站上：{kinds}。它要通过各自的“推送到网站”发布，而不是通过“发布”。"
+  ],
+  "overview.visitors.none_yet": [
+   "8f22773e",
+   "还没有数据。"
+  ],
+  "overview.visitors.not_set_up": [
+   "a833973d",
+   "还没有设置。"
+  ],
+  "overview.visitors.read": [
+   "05085723",
+   "{window}内有 {people} 阅读了你的网站。"
+  ],
+  "overview.waiting.entries.many": [
+   "e5e8e1c7",
+   "{count} 篇日记文章"
+  ],
+  "overview.waiting.entries.one": [
+   "fdb3e667",
+   "{count} 篇日记文章"
+  ],
+  "overview.waiting.look": [
+   "5e5076e7",
+   "外观"
+  ],
+  "overview.waiting.many": [
+   "20f7e292",
+   "有 {count} 处修改还不在你的网站上：{kinds}。每一处都要通过各自的“推送到网站”发布。"
+  ],
+  "overview.waiting.one": [
+   "0c5488d8",
+   "有 {count} 处修改还不在你的网站上：{kinds}。它要通过各自的“推送到网站”发布。"
+  ],
+  "overview.waiting.pages.many": [
+   "d46e57d6",
+   "{count} 个页面"
+  ],
+  "overview.waiting.pages.one": [
+   "49bd2f7a",
+   "{count} 个页面"
+  ],
+  "overview.waiting.parts.many": [
+   "1e920871",
+   "每个页面共有的 {count} 个部分"
+  ],
+  "overview.waiting.parts.one": [
+   "0af6f024",
+   "每个页面共有的 {count} 个部分"
+  ],
+  "page_editor.drag": [
+   "442e96ec",
+   "拖动"
+  ],
+  "page_editor.menu.add": [
+   "b1109578",
+   "添加链接"
+  ],
+  "page_editor.menu.address": [
+   "c485e60e",
+   "链接到"
+  ],
+  "page_editor.menu.title": [
+   "5dcb3d37",
+   "菜单中的链接"
+  ],
+  "page_editor.menu.words": [
+   "0a8be89a",
+   "文字"
+  ],
+  "page_editor.newest": [
+   "7de8a7df",
+   "你最新的文章"
+  ],
+  "page_editor.panel.add": [
+   "f552a1e7",
+   "添加："
+  ],
+  "page_editor.panel.add_button": [
+   "9fd728c6",
+   "添加"
+  ],
+  "page_editor.panel.add_file": [
+   "e44f3a85",
+   "上传文件"
+  ],
+  "page_editor.panel.add_picture": [
+   "4058365d",
+   "添加图片"
+  ],
+  "page_editor.panel.add_question": [
+   "8d62c67a",
+   "添加问题"
+  ],
+  "page_editor.panel.add_to_column": [
+   "f6aec72a",
+   "添加到第 {number} 栏"
+  ],
+  "page_editor.panel.address": [
+   "56ef8f20",
+   "地址"
+  ],
+  "page_editor.panel.alt": [
+   "2a65964d",
+   "描述它的文字"
+  ],
+  "page_editor.panel.bold": [
+   "94fee62e",
+   "粗体"
+  ],
+  "page_editor.panel.caption": [
+   "7e6568d1",
+   "说明文字（可选）"
+  ],
+  "page_editor.panel.code": [
+   "4395a602",
+   "它的代码"
+  ],
+  "page_editor.panel.columns": [
+   "7cf5c34b",
+   "栏数"
+  ],
+  "page_editor.panel.ends": [
+   "866e3f08",
+   "结束时间"
+  ],
+  "page_editor.panel.italic": [
+   "9bf37cb5",
+   "斜体"
+  ],
+  "page_editor.panel.label": [
+   "bf27dd42",
+   "上面的文字"
+  ],
+  "page_editor.panel.level": [
+   "18720478",
+   "标题大小（1 最大）"
+  ],
+  "page_editor.panel.link": [
+   "a6a32dbc",
+   "链接"
+  ],
+  "page_editor.panel.move": [
+   "6ecc3df6",
+   "移动"
+  ],
+  "page_editor.panel.move_down": [
+   "40bb50da",
+   "下移"
+  ],
+  "page_editor.panel.move_to": [
+   "beb8194b",
+   "移到"
+  ],
+  "page_editor.panel.move_up": [
+   "c66feb5e",
+   "上移"
+  ],
+  "page_editor.panel.photograph": [
+   "d377becb",
+   "你已有的照片，或一个地址"
+  ],
+  "page_editor.panel.remove": [
+   "c3812fc4",
+   "删除"
+  ],
+  "page_editor.panel.style_note": [
+   "f80c0b0f",
+   "它会给所在的整个页面设置样式；如果放在页眉或页脚中，则作用于每个页面。来自其他网站的图片和字体会显示在已发布的网站上，而不是这里。"
+  ],
+  "page_editor.panel.title": [
+   "b03b2a01",
+   "这一部分"
+  ],
+  "page_editor.remove": [
+   "1ec1e329",
+   "删除这个页面"
+  ],
+  "page_editor.rename": [
+   "1d8a5510",
+   "重命名这个页面"
+  ],
+  "page_editor.show_code": [
+   "76a1de59",
+   "显示代码"
+  ],
+  "page_editor.show_on": [
+   "eae20d52",
+   "显示在："
+  ],
+  "page_editor.show_visual": [
+   "a49757bd",
+   "可视化编辑"
+  ],
+  "page_editor.standing": [
+   "541b7167",
+   "在你发布这个页面之前，你的修改只保存在这台电脑上。"
+  ],
+  "page_editor.video_title": [
+   "4d78938a",
+   "YouTube 视频"
+  ],
+  "page_hint.changes": [
+   "0ee20088",
+   "先把你的修改推送到网站，或者扔掉它们，然后再重命名这个页面。"
+  ],
+  "page_hint.empty": [
+   "5a0e0f80",
+   "给页面起个名称，至少包含一个字母或数字。"
+  ],
+  "page_hint.forwarded": [
+   "f24e9067",
+   "一个已重命名页面的旧地址会从这里跳转过去。请换个名称。"
+  ],
+  "page_hint.home": [
+   "e4233998",
+   "首页不能删除或重命名。"
+  ],
+  "page_hint.menu_empty": [
+   "2a98e168",
+   "菜单用来链接你网站上的页面。先创建一个页面并把它推送到网站，然后再添加菜单。"
+  ],
+  "page_hint.not_on_site": [
+   "0b77c7e9",
+   "这个页面还不在你的网站上。扔掉它的修改即可删除它。"
+  ],
+  "page_hint.privacy_remove": [
+   "03b0bd55",
+   "只要你的网站在统计访客，或者有“赞”和“踩”按钮，“隐私”页面就会保留。"
+  ],
+  "page_hint.privacy_rename": [
+   "7b088b06",
+   "“隐私”页面的名称不能改：Pressless 靠这个名称找到它。"
+  ],
+  "page_hint.taken": [
+   "0b818bf4",
+   "你已经有一个同名的页面了。"
+  ],
+  "page_hint.unusable": [
+   "7be6636a",
+   "这个名称不能用作页面地址。请换个名称。"
+  ],
+  "progress.bare": [
+   "b21944cb",
+   "{what}。"
+  ],
+  "progress.bringing": [
+   "34c2391a",
+   "正在导入你的网站"
+  ],
+  "progress.building": [
+   "5062673c",
+   "正在生成你的页面"
+  ],
+  "progress.checking": [
+   "979ee491",
+   "正在检查哪些文件有变化"
+  ],
+  "progress.downloading": [
+   "becedb76",
+   "正在下载你的网站"
+  ],
+  "progress.line": [
+   "db0373f5",
+   "{what}：{parts}。"
+  ],
+  "progress.of": [
+   "305d3a3d",
+   "{done} / {total} 个文件"
+  ],
+  "progress.packing": [
+   "d706dcd8",
+   "正在打包网站文件"
+  ],
+  "progress.photographs": [
+   "1b76bb3b",
+   "正在为网页准备你的照片"
+  ],
+  "progress.sending": [
+   "cacd2f5e",
+   "正在把你的网站发送到 GitHub"
+  ],
+  "progress.size_of": [
+   "a8168903",
+   "{size} / {whole}"
+  ],
+  "progress.so_far": [
+   "bf528546",
+   "目前已完成 {done} 个文件"
+  ],
+  "progress.unpacking": [
+   "b017713c",
+   "正在解包网站文件"
+  ],
+  "progress.updating": [
+   "8de06159",
+   "正在下载新版本"
+  ],
+  "progress.waiting": [
+   "090cb4fd",
+   "GitHub 每小时的额度已用完；{left}后继续。"
+  ],
+  "publishing.hint": [
+   "9567d670",
+   "请完全按照上面显示的样子输入仓库名称。"
+  ],
+  "publishing.keep": [
+   "3efb0275",
+   "Pressless 不会动这些内容。取消勾选旧网站中应该删除的内容："
+  ],
+  "publishing.keep_none": [
+   "5c37018b",
+   "上面没有标记为保留的内容。"
+  ],
+  "publishing.nothing": [
+   "f7494b96",
+   "你的网站已经发布过了。"
+  ],
+  "publishing.nothing.heading": [
+   "c7a8ce9a",
+   "没有需要替换的内容"
+  ],
+  "publishing.ready": [
+   "a134c216",
+   "现在回到刚才的地方重新发布。你的初始网站会替换 {repository} 中的网站。"
+  ],
+  "publishing.ready.heading": [
+   "5e14676a",
+   "可以替换你的网站了"
+  ],
+  "publishing.replace": [
+   "e1fbba80",
+   "替换 GitHub 上的网站"
+  ],
+  "publishing.replace.button": [
+   "7485abff",
+   "替换"
+  ],
+  "publishing.replace.confirm": [
+   "3bdb95cf",
+   "输入 <strong>{repository}</strong> 以确认"
+  ],
+  "publishing.replace.intro": [
+   "baaf948a",
+   "你的仓库 {repository} 里已经有一个网站。发布你的初始网站会用你的页面替换它的页面。"
+  ],
+  "publishing.takeover": [
+   "3471ff25",
+   "把你的网站切换到 Pressless"
+  ],
+  "publishing.takeover.already.elsewhere": [
+   "5c77340c",
+   "GitHub Pages 已经更改过，现在使用另一个文件夹或分支，所以在你改回来之前，Pressless 发布的内容不会上线。"
+  ],
+  "publishing.takeover.already.off": [
+   "df092691",
+   "GitHub Pages 已经更改过，现在处于关闭状态，所以在你开启它之前，Pressless 发布的内容不会上线。"
+  ],
+  "publishing.takeover.already.root": [
+   "adb40c6f",
+   "GitHub Pages 已经更改过，现在使用这个仓库的主文件夹。今后 Pressless 会发布到那里。"
+  ],
+  "publishing.takeover.button": [
+   "c771c27e",
+   "发布并切换到 Pressless"
+  ],
+  "publishing.takeover.delete": [
+   "ea357dfe",
+   "在 GitHub 上删除 {file}"
+  ],
+  "publishing.takeover.done.added": [
+   "79ded52e",
+   "Pressless 添加了一个空文件 .nojekyll。"
+  ],
+  "publishing.takeover.done.added_domain": [
+   "702f68e4",
+   "Pressless 确保了 CNAME 文件中写有这个域名。"
+  ],
+  "publishing.takeover.done.address": [
+   "0f9f32ba",
+   "你的网站保留了原来的地址 {address}。"
+  ],
+  "publishing.takeover.done.branch": [
+   "bd1298dc",
+   "分支 {branch} 仍在仓库中，GitHub Pages 已不再使用它。"
+  ],
+  "publishing.takeover.done.counts": [
+   "4dd3d07c",
+   "{uploaded}，{removed}。所有这些都保留在仓库的历史记录中。"
+  ],
+  "publishing.takeover.done.domain": [
+   "6d5f2f68",
+   "你的网站保留了自己的域名 {domain}。"
+  ],
+  "publishing.takeover.done.earlier": [
+   "bbf100ac",
+   "之前的一次推送已经发布了这个网站。"
+  ],
+  "publishing.takeover.done.file": [
+   "a0b4d87f",
+   "{file} 已删除，但仍保留在仓库的历史记录中。"
+  ],
+  "publishing.takeover.done.heading": [
+   "ecce9eac",
+   "你的网站现在通过 Pressless 发布"
+  ],
+  "publishing.takeover.done.pages": [
+   "d2781d2d",
+   "GitHub Pages 已切换为使用 Pressless 发布的内容。"
+  ],
+  "publishing.takeover.done.removed.many": [
+   "7b37e3b6",
+   "删除了 {count} 个"
+  ],
+  "publishing.takeover.done.removed.one": [
+   "83be9a5a",
+   "删除了 {count} 个"
+  ],
+  "publishing.takeover.done.stale": [
+   "610ee8cf",
+   "Pressless 删除了 CNAME 文件，其中写的域名不是这个网站使用的。"
+  ],
+  "publishing.takeover.done.uploaded.many": [
+   "4912dda6",
+   "上传或修改了 {count} 个文件"
+  ],
+  "publishing.takeover.done.uploaded.one": [
+   "b3b2f3e4",
+   "上传或修改了 {count} 个文件"
+  ],
+  "publishing.takeover.done.wait": [
+   "d27310c9",
+   "GitHub 第一次生成网站需要几分钟，在此之前可能仍会显示旧网站。"
+  ],
+  "publishing.takeover.intro": [
+   "6c1f862c",
+   "你网上的网站仍来自 GitHub Actions 在 {repository} 中生成的内容。切换到 Pressless 会改变以下内容："
+  ],
+  "publishing.takeover.not_switched": [
+   "6a9a7a18",
+   "你的新网站已在 GitHub 上，但还没有上线，因为 GitHub Pages 没有切换。你的旧网站仍在运行。请再点一次这个按钮。"
+  ],
+  "publishing.takeover.removed": [
+   "a5b82e3f",
+   "生成文件已从仓库中删除，可以继续了。"
+  ],
+  "publishing.takeover.steps": [
+   "022b8a72",
+   "首先，你需要自己删除生成文件，因为 Pressless 无权修改它。点击下面的每个链接，会在新标签页中打开 GitHub。在那里点击 Commit changes，然后回到这里。"
+  ],
+  "publishing.takeover.still_there": [
+   "385d298e",
+   "生成文件仍在仓库中。请先在 GitHub 上删除它。什么都没有更改。"
+  ],
+  "report.log": [
+   "3e2038c6",
+   "出问题了？请把你的日志也发过来，这样开发者就能看到发生了什么。"
+  ],
+  "report.open": [
+   "cdf87d16",
+   "<a href=\"{address}\" target=\"_blank\" rel=\"noopener noreferrer\">在 GitHub 上打开报告</a>"
+  ],
+  "report.public": [
+   "cb233f0a",
+   "<strong>问题是公开的</strong>：任何人都能看到。请不要写上你网站的地址、你写的内容和你的发布密钥。"
+  ],
+  "report.security": [
+   "6e122766",
+   "发现了安全问题？请不要在这里报告。请改用 GitHub 的<a href=\"{address}\" target=\"_blank\" rel=\"noopener noreferrer\">私密报告</a>。"
+  ],
+  "report.what": [
+   "b5ef92b1",
+   "这会在 Pressless 的 GitHub 页面上新建一个问题，其中已经填好了一张简短的表格：你用的是哪个版本的 Pressless、它运行在什么系统上，以及三个需要你回答的问题。不会发送其他任何内容，你在提交之前可以阅读和修改所有内容。"
+  ],
+  "restarting.ask": [
+   "6d878e2f",
+   "Pressless 会关闭并重新打开。现在打开的 Pressless 标签页会在它回来后继续，但在其他标签页中输入但未保存的内容会丢失，所以请先保存。"
+  ],
+  "restarting.ask.title": [
+   "bcdf11e1",
+   "要重新启动 Pressless 吗？"
+  ],
+  "restarting.back": [
+   "be7700e4",
+   "返回“设置”"
+  ],
+  "restarting.going": [
+   "cd0a86e9",
+   "Pressless 回来后，这个标签页会自动继续。如果打开了新标签页，请使用新的那个。"
+  ],
+  "restarting.going.title": [
+   "56281953",
+   "Pressless 正在重新启动。"
+  ],
+  "restarting.link": [
+   "510b6dc6",
+   "重新启动 Pressless"
+  ],
+  "restarting.restart": [
+   "6b983a81",
+   "重新启动"
+  ],
+  "script.assistant.go": [
+   "8d7dd5ec",
+   "好的，修改吧"
+  ],
+  "script.assistant.title": [
+   "76730b3b",
+   "你的 AI 助手请求修改你的网站"
+  ],
+  "script.assistant.wait": [
+   "a9549d7d",
+   "先不要"
+  ],
+  "script.editor.adding_file": [
+   "cc95c83a",
+   "正在添加文件…"
+  ],
+  "script.editor.adding_photograph": [
+   "5788f365",
+   "正在添加照片…"
+  ],
+  "script.editor.confirm_address": [
+   "4f36dc2c",
+   "要更改这篇文章的地址吗？它会立即在你的 Pressless-data 文件夹中移动，并在你下次推送到网站时在网站上移动。指向旧地址的链接仍然能找到它。"
+  ],
+  "script.editor.confirm_throw_draft": [
+   "e8e53920",
+   "要扔掉这份草稿吗？它会移到你的 Pressless-data 文件夹中的回收站。"
+  ],
+  "script.editor.confirm_throw_entry": [
+   "ad76485e",
+   "要扔掉这篇文章吗？它会立即移到你的 Pressless-data 文件夹中的回收站，并在你下次推送到网站时从网站上撤下。之后用“撤销上次推送”可以把它找回来。"
+  ],
+  "script.editor.missing_many": [
+   "fc2de995",
+   "缺少照片：{names}。推送之前，请用“添加照片”把它们逐一加上，或者改正名称。"
+  ],
+  "script.editor.missing_one": [
+   "c81fdd69",
+   "缺少照片：{names}。推送之前，请用“添加照片”把它加上，或者改正它的名称。"
+  ],
+  "script.editor.not_saved": [
+   "22b3467c",
+   "未保存"
+  ],
+  "script.editor.photograph_added": [
+   "a73d8b5a",
+   "已添加 {name}。"
+  ],
+  "script.editor.saved": [
+   "b5c120b3",
+   "已保存"
+  ],
+  "script.editor.saving": [
+   "096b7362",
+   "正在保存"
+  ],
+  "script.editor.throw_entry": [
+   "9ef7fd7e",
+   "扔掉这篇文章"
+  ],
+  "script.entry.below": [
+   "5ca94fe2",
+   "它会放在你选中的部分下方。"
+  ],
+  "script.entry.end": [
+   "97ee0fe2",
+   "它会放在文章末尾。"
+  ],
+  "script.entry.kind.paragraph": [
+   "c3b03dd2",
+   "段落"
+  ],
+  "script.entry.kind.photo": [
+   "bb1de972",
+   "照片"
+  ],
+  "script.entry.kind.quote": [
+   "0d0c6df9",
+   "引文"
+  ],
+  "script.entry.link_refused": [
+   "233e03c6",
+   "文章中的链接，地址必须以 https:// 或 http:// 开头。"
+  ],
+  "script.entry.nothing": [
+   "162851ff",
+   "点击一个段落、照片或引文即可修改。"
+  ],
+  "script.entry.unpaired": [
+   "7936f3df",
+   "Pressless 在页面上找不到你文章的段落，所以改为显示标记。"
+  ],
+  "script.file_box.sending_folder": [
+   "e1c27aa7",
+   "正在发送文件夹…"
+  ],
+  "script.file_box.too_large": [
+   "db7ad1af",
+   "这个文件夹太大，无法一次发送，所以什么都没有发送。请把它压缩成 ZIP 文件，然后选择那个文件。"
+  ],
+  "script.file_box.unreachable": [
+   "ca9944b0",
+   "Pressless 无法连接到自身，所以文件没有发送。什么都没有改变。请检查 Pressless 是否仍在运行，然后再试一次。"
+  ],
+  "script.file_box.unreadable": [
+   "e72cc64e",
+   "Pressless 无法读取那个文件夹中的某个文件，所以什么都没有发送。请检查文件夹是否还在，然后再试一次。"
+  ],
+  "script.look.dark": [
+   "60acc53f",
+   "深色"
+  ],
+  "script.look.light": [
+   "dbcd5e7b",
+   "浅色"
+  ],
+  "script.look.no_preview": [
+   "d2f46949",
+   "预览无法显示你的最后一次修改。你的选择仍然在这里，点“保存”即可保留。"
+  ],
+  "script.look.warning": [
+   "4d9e62a6",
+   "在{scheme}模式下难以阅读：{background}上的{text}对比度为 {ratio}:1，低于 4.5:1。"
+  ],
+  "script.manual.found": [
+   "0f76bd3e",
+   "有 {count} 项任务符合。"
+  ],
+  "script.manual.found_one": [
+   "a29bee0f",
+   "有 {count} 项任务符合。"
+  ],
+  "script.manual.none": [
+   "1cbdd43e",
+   "没有符合的任务。试试少用几个词。"
+  ],
+  "script.message.ok": [
+   "565339bc",
+   "确定"
+  ],
+  "script.opening": [
+   "c926c2c5",
+   "正在打开…"
+  ],
+  "script.page.unreachable": [
+   "e852d035",
+   "Pressless 没有响应，所以这个页面已停止保存。请检查 Pressless 是否仍在运行，然后重新打开这个页面。"
+  ],
+  "script.pages.ask_rename": [
+   "a36a0f29",
+   "这个页面要叫什么名称？你的网站会立即改变，旧地址仍然能找到这个页面。"
+  ],
+  "script.pages.confirm_remove": [
+   "a9f578f4",
+   "要删除这个页面吗？它会连同你尚未发布的修改一起移到 Pressless-data 文件夹中的回收站。它会立即从你的网站和菜单中撤下。"
+  ],
+  "script.plan.added": [
+   "8fe2f752",
+   "另有 {count} 个文件会被添加或修改。"
+  ],
+  "script.plan.added_one": [
+   "b0b4a9d0",
+   "另有 {count} 个文件会被添加或修改。"
+  ],
+  "script.plan.go": [
+   "bf74ddc5",
+   "立即发布"
+  ],
+  "script.plan.nothing": [
+   "ea6ac433",
+   "你的网站不会有任何变化。"
+  ],
+  "script.plan.pages": [
+   "89ec71ff",
+   "这些页面会发生变化："
+  ],
+  "script.plan.removed": [
+   "0a1e9a88",
+   "{count} 个文件会被删除。"
+  ],
+  "script.plan.removed_one": [
+   "cda6069c",
+   "{count} 个文件会被删除。"
+  ],
+  "script.plan.title": [
+   "8c9c9b01",
+   "在你的网站发生变化之前"
+  ],
+  "script.plan.wait": [
+   "a9549d7d",
+   "先不要"
+  ],
+  "script.press.checking": [
+   "d5331b91",
+   "正在检查你的网站会有哪些变化…"
+  ],
+  "script.press.not_published": [
+   "a2223bc0",
+   "未发布。原因见下方。"
+  ],
+  "script.press.not_undone": [
+   "e4fedb6b",
+   "你的网站没有恢复。原因见下方。"
+  ],
+  "script.press.published": [
+   "3b1e53b9",
+   "已发布。几分钟内你的网站就会显示出来。"
+  ],
+  "script.press.publishing": [
+   "8689979a",
+   "正在发布……第一次可能需要几分钟。"
+  ],
+  "script.press.undoing": [
+   "7c922372",
+   "正在恢复你的网站……可能需要几分钟。"
+  ],
+  "script.press.undone": [
+   "99bc4b8f",
+   "你的网站已恢复。"
+  ],
+  "script.press.unreachable": [
+   "79b80f2b",
+   "Pressless 无法连接到自身，所以这个页面无法得知推送的结果。请检查 Pressless 是否仍在运行。"
+  ],
+  "script.sendlog.unreachable": [
+   "25bb1978",
+   "Pressless 无法连接到自身。你的日志文件没有发送出去。"
+  ],
+  "script.sites.opening": [
+   "c926c2c5",
+   "正在打开…"
+  ],
+  "script.standing.changes": [
+   "007d0282",
+   "修改尚未发布"
+  ],
+  "script.standing.off_site": [
+   "57163c8f",
+   "还不在你的网站上"
+  ],
+  "script.standing.on_site": [
+   "c9050e71",
+   "在你的网站上"
+  ],
+  "script.undo.back": [
+   "78cc4f9e",
+   "返回“你的网站”"
+  ],
+  "script.undo.unreachable": [
+   "478fff3b",
+   "Pressless 无法连接到自身。你的网站没有变化。"
+  ],
+  "script.visual.ask_link": [
+   "4127c879",
+   "要链接到的地址："
+  ],
+  "script.visual.below": [
+   "fb30d1a5",
+   "它会放在你选中的部分下方。"
+  ],
+  "script.visual.caption_linked": [
+   "d44678b2",
+   "这段说明文字中有链接。请在代码视图中修改，这样链接才能保留。"
+  ],
+  "script.visual.end": [
+   "941ec19a",
+   "它会放在页面末尾。"
+  ],
+  "script.visual.fewer_columns": [
+   "733b3608",
+   "请先移走或删除最后一栏中的内容。"
+  ],
+  "script.visual.file_too_large": [
+   "9094961b",
+   "这个文件大于 {mib} MiB（约 {mb} MB），所以没有发送。"
+  ],
+  "script.visual.kind.button": [
+   "707eab0c",
+   "按钮"
+  ],
+  "script.visual.kind.code": [
+   "340f4630",
+   "代码"
+  ],
+  "script.visual.kind.columns": [
+   "53aade77",
+   "分栏"
+  ],
+  "script.visual.kind.countdown": [
+   "a9b7f3f1",
+   "倒计时"
+  ],
+  "script.visual.kind.download": [
+   "d6eafe82",
+   "下载"
+  ],
+  "script.visual.kind.enlarge": [
+   "236ca859",
+   "可放大的图片"
+  ],
+  "script.visual.kind.heading": [
+   "b34f17f0",
+   "标题"
+  ],
+  "script.visual.kind.music": [
+   "6eb00b4b",
+   "音乐"
+  ],
+  "script.visual.kind.picture": [
+   "9a1c54f5",
+   "图片"
+  ],
+  "script.visual.kind.pictures": [
+   "385434f2",
+   "一排图片"
+  ],
+  "script.visual.kind.questions": [
+   "402ad619",
+   "可展开的问题"
+  ],
+  "script.visual.kind.script": [
+   "382b5dc6",
+   "你自己的脚本"
+  ],
+  "script.visual.kind.slideshow": [
+   "dee52690",
+   "图片轮播"
+  ],
+  "script.visual.kind.style": [
+   "7551db76",
+   "你自己的 CSS"
+  ],
+  "script.visual.kind.text": [
+   "c3b03dd2",
+   "段落"
+  ],
+  "script.visual.kind.top": [
+   "b05d95c6",
+   "回到顶部"
+  ],
+  "script.visual.kind.video": [
+   "d534be82",
+   "视频"
+  ],
+  "script.visual.link_refused": [
+   "9a39afe8",
+   "链接不能指向这个地址。请使用以 https://、http:// 或 mailto: 开头的地址。"
+  ],
+  "script.visual.move.below": [
+   "ad9341ca",
+   "各栏下方"
+  ],
+  "script.visual.move.column": [
+   "e9a03bca",
+   "第 {number} 栏"
+  ],
+  "script.visual.move.nowhere": [
+   "67d34be5",
+   "没有其他位置"
+  ],
+  "script.visual.needs_address": [
+   "243ea7f3",
+   "请先输入它的地址。"
+  ],
+  "script.visual.nothing": [
+   "7ef07750",
+   "点击页面上的标题、段落或任意部分即可修改。"
+  ],
+  "script.visual.picked": [
+   "fcb745d7",
+   "正在修改：{kind}"
+  ],
+  "script.visual.top_label": [
+   "b05d95c6",
+   "回到顶部"
+  ],
+  "script.working": [
+   "b3abb348",
+   "正在处理……可能需要几分钟。请不要关闭这个页面。"
+  ],
+  "sendlog.button": [
+   "1b42f5b6",
+   "发送我的日志"
+  ],
+  "sendlog.holds": [
+   "ee8a8fe5",
+   "日志记录了 Pressless 做了什么、哪里出了问题。其中会提到你的网站、页面和文件。它在写入时会去掉你的密钥、密码、账号名称和完整路径。如果 Google 拒绝了某个请求，日志会保留 Google 自己的简短错误信息，其中可能提到你的 Analytics 媒体资源或 YouTube 频道。"
+  ],
+  "sendlog.not_now": [
+   "a0e63d7c",
+   "现在不发"
+  ],
+  "sendlog.send": [
+   "f6f4688f",
+   "发送"
+  ],
+  "sendlog.sent": [
+   "dc0e7de1",
+   "已发送。谢谢你。如果你就此事写信给开发者，请注明编号 <strong>{reference}</strong>。"
+  ],
+  "sendlog.what": [
+   "36a0c73b",
+   "这会把 Pressless 的两个日志文件发给它的开发者，并附上你的 Pressless 版本和你的系统名称。"
+  ],
+  "sendlog.where": [
+   "0cf316ab",
+   "它会通过 Cloudflare 和 GitHub 私密地发给开发者，并保存在只有开发者能读取的地方。"
+  ],
+  "setup.account.have": [
+   "535869e2",
+   "如果你已经有 GitHub 账号，请在下面输入账号名称。"
+  ],
+  "setup.account.make": [
+   "16ab0ad1",
+   "如果没有，请注册一个："
+  ],
+  "setup.account.need": [
+   "047d4fd4",
+   "你需要一个 GitHub 账号。如果还没有，现在就注册一个："
+  ],
+  "setup.back": [
+   "ea37ec29",
+   "返回“设置”"
+  ],
+  "setup.bringin": [
+   "917d90cb",
+   "这个仓库里有一个由网页构成的网站，不是 Pressless 生成的。Pressless 可以把它连同外观和地址一起导入。它找到了："
+  ],
+  "setup.bringin.gone": [
+   "4e4715ac",
+   "其中以下内容不会带过来，所以那次发布会替换或删除它们："
+  ],
+  "setup.bringin.kept": [
+   "813a6bbb",
+   "其中以下内容不会带进 Pressless："
+  ],
+  "setup.bringin.link": [
+   "dd55503b",
+   "{page} 链接到 {path}，所以那个链接之后会失效。"
+  ],
+  "setup.bringin.not_kept": [
+   "7b69093f",
+   "以下内容不会带进 Pressless："
+  ],
+  "setup.bringin.publish": [
+   "46f25722",
+   "之后你下次发布时，GitHub 上的这些内容会改变。旧页面会跳转到它们的新地址，这里的其他内容会被替换或删除。所有这些都保留在仓库的历史记录中："
+  ],
+  "setup.bringin.stays": [
+   "ad43d80d",
+   "以下内容留在 GitHub 上，Pressless 不会动它们："
+  ],
+  "setup.cannot_finish": [
+   "52812e2c",
+   "无法在这台电脑上完成设置。"
+  ],
+  "setup.done": [
+   "d5a378c4",
+   "设置完成。"
+  ],
+  "setup.done.address": [
+   "c90b949f",
+   "你网站的地址是 {link}。"
+  ],
+  "setup.done.brought": [
+   "a514cc23",
+   "你的网站已导入。以下是带过来的内容："
+  ],
+  "setup.done.in_a_file": [
+   "fce09c97",
+   "这台电脑上没有找到密钥环，所以它保存在 Pressless-data 文件夹中一个只有你的账户能读取的文件里。"
+  ],
+  "setup.done.kept_key": [
+   "291dca5b",
+   "你的发布密钥保存在{store}中。"
+  ],
+  "setup.done.kept_sign_in": [
+   "657cea78",
+   "你的 GitHub 登录信息保存在{store}中。"
+  ],
+  "setup.done.left_alone": [
+   "e1932b2a",
+   "Pressless 不会动你网站上的这些内容："
+  ],
+  "setup.done.nothing_left_alone": [
+   "6368d046",
+   "Pressless 在你的网站上没有发现必须保留不动的内容。"
+  ],
+  "setup.done.starter": [
+   "ec2b499e",
+   "你的初始网站已准备好。在你发布之前，它不会上线。"
+  ],
+  "setup.done.take_over": [
+   "7115c440",
+   "你网上的网站没有变化。请先在这里检查一遍你的页面。你第一次发布时，会要求你删除生成文件，然后把网站切换到 Pressless。"
+  ],
+  "setup.done.taken_in": [
+   "c638685b",
+   "你的网站已从 GitHub 导入。Pressless 现在有："
+  ],
+  "setup.field.account": [
+   "2f6afca6",
+   "你的 GitHub 账号名称"
+  ],
+  "setup.field.daily_prompt_filter": [
+   "f0faec9c",
+   "不显示标签匹配以下内容的文章（可选，例如 dailyprompt-*）"
+  ],
+  "setup.field.home_name": [
+   "80be9928",
+   "它的名称"
+  ],
+  "setup.field.key": [
+   "5eea8cc6",
+   "你的发布密钥"
+  ],
+  "setup.field.measurement_id": [
+   "33131be3",
+   "Google 的衡量 ID，用于统计访客（可选，以 G- 开头）"
+  ],
+  "setup.field.paste_key": [
+   "e2ef3c9c",
+   "在这里粘贴密钥"
+  ],
+  "setup.field.repository": [
+   "197019fd",
+   "你网站在 GitHub 上的仓库（所有者/名称）"
+  ],
+  "setup.field.repository_name": [
+   "c201b15b",
+   "仓库名称"
+  ],
+  "setup.field.site_address": [
+   "a1143188",
+   "你网站的地址"
+  ],
+  "setup.field.site_description": [
+   "704e2ae9",
+   "你网站的简短介绍（可选）"
+  ],
+  "setup.field.site_icon": [
+   "0f8bf84f",
+   "你网站的图标（可选）"
+  ],
+  "setup.field.site_language": [
+   "e35b28cd",
+   "网站语言"
+  ],
+  "setup.field.site_name": [
+   "9f3726d0",
+   "你网站的名称"
+  ],
+  "setup.field.site_picture": [
+   "b8efe721",
+   "你网站的分享图片（可选）"
+  ],
+  "setup.first": [
+   "3c5ad849",
+   "请先<a href=\"/setup\">在设置页面</a>设置 Pressless。"
+  ],
+  "setup.google.offer": [
+   "229c3d44",
+   "可选：通过 Google Analytics <a href=\"/setup/google\">查看有多少人在阅读你的网站</a>。"
+  ],
+  "setup.google.on": [
+   "07b16a0e",
+   "访客人数已开启：<a href=\"/setup/google\">更换网站或关闭访客人数</a>。"
+  ],
+  "setup.help.daily_prompt_filter": [
+   "6c89385c",
+   "只要文章的标签与这里匹配，Pressless 就不会把它放到你的网站上。<b>*</b> 代表任意字母，所以 <b>dailyprompt-*</b> 能匹配 dailyprompt-1 和 dailyprompt-2024。大小写也必须一致。"
+  ],
+  "setup.help.daily_prompt_filter.empty": [
+   "cbecb753",
+   "留空则保留所有文章。"
+  ],
+  "setup.help.key": [
+   "ae329dc4",
+   "这个密钥让 Pressless 能修改你网站的仓库及其设置，不能修改其他仓库。框里留空即可保留 Pressless 已有的密钥。要创建新的密钥："
+  ],
+  "setup.help.measurement_id": [
+   "b5787eb4",
+   "它告诉 Google Analytics 用哪个计数器来统计你的访客。如果留空，Pressless 不会在你的网站上添加任何统计代码。查找方法："
+  ],
+  "setup.help.measurement_id.1": [
+   "1b5db3bc",
+   "打开 <a href=\"https://analytics.google.com\" target=\"_blank\" rel=\"noopener\">analytics.google.com</a> 并登录。"
+  ],
+  "setup.help.measurement_id.2": [
+   "79104a28",
+   "点击左下角的齿轮<b>管理</b>。"
+  ],
+  "setup.help.measurement_id.3": [
+   "34eb63d7",
+   "在<b>数据收集和修改</b>下，点击<b>数据流</b>，然后点击你网站的数据流。如果一个都没有，请点击<b>添加数据流</b>，然后点击<b>网站</b>，并输入你网站的地址。"
+  ],
+  "setup.help.measurement_id.4": [
+   "e70ce3b9",
+   "复制<b>衡量 ID</b>。它以 G- 开头。"
+  ],
+  "setup.help.repository": [
+   "79cec522",
+   "请输入仓库的所有者和名称，中间用斜杠隔开，就像 GitHub 在仓库页面顶部显示的那样：<b>所有者/名称</b>。它们也是那个页面地址中 github.com/ 后面的部分。"
+  ],
+  "setup.help.repository.new": [
+   "0806c9e0",
+   "要创建一个新仓库："
+  ],
+  "setup.help.site_address": [
+   "1a26d74f",
+   "别人访问你网站时输入的地址，以 https:// 开头。在 GitHub 上打开你网站的仓库，点击 <b>Settings</b>，然后点击 <b>Pages</b>：网站上线后，地址就显示在那里。"
+  ],
+  "setup.help.site_address.named": [
+   "0ff3494b",
+   "名为 <b>your-name.github.io</b> 的仓库，地址是 https://your-name.github.io。其他名称的地址是 https://your-name.github.io/<i>名称</i>/。如果你在那个页面的 <b>Custom domain</b> 下为网站设置了自己的域名，请改为输入那个域名。"
+  ],
+  "setup.help.site_description": [
+   "50d940f5",
+   "用你自己的话，一句话介绍你的网站。只要你网站的页眉和页脚中有放简介的位置，Pressless 就会把它放在那里。如果不需要，留空即可。"
+  ],
+  "setup.help.site_icon": [
+   "e23d01dd",
+   "浏览器标签页中你网站名称旁边的小图片。Pressless 会从图片中间裁出一个正方形，所以主体在中间的图片效果最好。"
+  ],
+  "setup.help.site_language": [
+   "8be30159",
+   "Pressless 在你网站上写的文字所用的语言，比如日期和“较旧 →”。这些界面保持它们自己的语言，可在“更多”中选择。"
+  ],
+  "setup.help.site_name": [
+   "5194ca7e",
+   "由你自己决定。只要你网站的页眉和页脚中有放网站名称的位置，Pressless 就会把它放在那里。"
+  ],
+  "setup.help.site_picture": [
+   "4cddcb86",
+   "有人分享你网站的链接时（比如在 Facebook 上），链接旁边显示的图片。宽图效果最好。已经指定了自己分享图片的页面会保留它。"
+  ],
+  "setup.hint.add_to_app": [
+   "f73a10d7",
+   "Pressless 已经创建了仓库，但 Pressless 应用还无法访问它。在 GitHub 上点击你的头像，然后点击 Settings，再点 Applications。点击 Pressless App 旁边的 Configure，点击 Select repositories，选中 {repository}，然后点击 Save。之后再点一次“下一步”。"
+  ],
+  "setup.hint.app_cannot_reach": [
+   "ed150a81",
+   "Pressless 应用无法访问这个仓库。在 GitHub 上点击你的头像，然后点击 Settings，再点 Applications，确认 Pressless App 的安装范围包括这个仓库。之后再点一次“下一步”。"
+  ],
+  "setup.hint.elsewhere": [
+   "6ce5b053",
+   "这个仓库已经通过其他方式把一个网站放到了网上，所以 Pressless 无法发布到这里。请点“上一步”，另选一个新仓库。请不要改动这个仓库的 GitHub Pages 设置：改动会让那里现有的网站下线。"
+  ],
+  "setup.hint.key_malformed": [
+   "48b5bf5b",
+   "发布密钥中没有空格或换行。请重新粘贴。"
+  ],
+  "setup.hint.key_missing": [
+   "a6d5102c",
+   "请粘贴你的发布密钥。"
+  ],
+  "setup.hint.key_not_granted": [
+   "9be0608c",
+   "这个密钥无法访问那个仓库。请在 GitHub 上编辑密钥，在 Repository access 下选择你网站的仓库。"
+  ],
+  "setup.hint.made_elsewhere": [
+   "1bce5cca",
+   "这个仓库中存放的是某个工具用来生成网站的原始内容，而不是网站的网页，Pressless 暂时还无法导入。请点“上一步”，选择另一个仓库。"
+  ],
+  "setup.hint.measurement_id": [
+   "800be4bf",
+   "请按 Google 显示的样子输入衡量 ID：G- 后面跟大写字母和数字；或者留空。"
+  ],
+  "setup.hint.name_alone": [
+   "dc6f333b",
+   "请只输入仓库名称，也就是 GitHub 上你账号名称后面显示的那部分。"
+  ],
+  "setup.hint.no_account": [
+   "4d954191",
+   "GitHub 上没有这个名称的账号。请检查拼写，或者先完成注册。"
+  ],
+  "setup.hint.no_pages_read": [
+   "8019e313",
+   "这个密钥看不到 GitHub Pages。请在 GitHub 上编辑密钥，在 Repository permissions 下把 Pages 设为 Read and write。"
+  ],
+  "setup.hint.no_pages_write": [
+   "05f5ce77",
+   "这个密钥无法开启 GitHub Pages。请在 GitHub 上编辑密钥，在 Repository permissions 下把 Pages 和 Administration 设为 Read and write，然后再点一次“下一步”。"
+  ],
+  "setup.hint.no_such_repository": [
+   "8fe6ccf9",
+   "GitHub 上没有这个密钥能访问的同名仓库。"
+  ],
+  "setup.hint.not_installed": [
+   "d861b927",
+   "GitHub 显示你的账号上还没有安装 Pressless 应用。请按照上面的步骤操作，然后再点一次“下一步”。"
+  ],
+  "setup.hint.not_public": [
+   "18a10e42",
+   "GitHub 上没有这个名称的公开仓库。请检查拼写，并确认你创建时选择了 Public。"
+  ],
+  "setup.hint.other_account": [
+   "942815db",
+   "你以 {signed_in} 的身份登录了 GitHub，而不是 {typed}。要使用 {typed}，请在 github.com 上切换到它，或者改正上面的名称。然后点击“下一步”重新登录。"
+  ],
+  "setup.hint.repository": [
+   "6b113953",
+   "请按 GitHub 显示的样子输入，格式为 所有者/名称。"
+  ],
+  "setup.hint.sign_in_gone": [
+   "16636b4d",
+   "那个登录信息已经不在这台电脑上了。请在下面以其他账号登录。"
+  ],
+  "setup.hint.site_address": [
+   "b257ed1d",
+   "请输入网站的完整地址，以 https:// 开头。"
+  ],
+  "setup.hint.site_description": [
+   "aee6cfa0",
+   "请在一行内写下简介，或者留空。"
+  ],
+  "setup.hint.site_icon": [
+   "bfd99683",
+   "请重新选择图片，或者删除它。"
+  ],
+  "setup.hint.site_language": [
+   "08376646",
+   "请从提供的语言中选择一种。"
+  ],
+  "setup.hint.site_name": [
+   "7dd593dd",
+   "请在一行内输入网站名称。"
+  ],
+  "setup.hint.site_picture": [
+   "bfd99683",
+   "请重新选择图片，或者删除它。"
+  ],
+  "setup.hint.site_unreadable": [
+   "d1b6e116",
+   "这个仓库的网站由 GitHub Actions 生成，但 Pressless 无法在它的地址上读取首页。请检查网站能否在浏览器中打开，然后再点一次“下一步”。如果打不开，请点“上一步”，选择另一个仓库。什么都没有更改。"
+  ],
+  "setup.hint.taken": [
+   "e0d73217",
+   "你的账号中已经有同名的仓库。请换个名称。"
+  ],
+  "setup.hint.type_account": [
+   "a7a0a5f3",
+   "请按 GitHub 显示的样子输入你的 GitHub 账号名称。"
+  ],
+  "setup.install": [
+   "2bccb307",
+   "你的网站将放在 GitHub 上，GitHub 免费托管它。请授权 Pressless 把它放到那里："
+  ],
+  "setup.install.1": [
+   "6057c012",
+   "打开 {link}。"
+  ],
+  "setup.install.2": [
+   "83eadfbb",
+   "如果 GitHub 让你选择用户，请点击 <b>{account}</b> 旁边的 <b>Continue</b>。"
+  ],
+  "setup.install.3": [
+   "ac4ea87e",
+   "在 <b>for these repositories</b> 下，保持选中 <b>All repositories</b>。Pressless 会在最后缩小范围。"
+  ],
+  "setup.install.4": [
+   "4d18a292",
+   "点击 <b>Install</b>，然后回到这里点击<b>下一步</b>。"
+  ],
+  "setup.install.already": [
+   "758303b8",
+   "如果 GitHub 显示的是设置页面，没有 <b>Install</b> 按钮，说明 Pressless 已经有权限了。回到这里点击<b>下一步</b>。"
+  ],
+  "setup.install.happening": [
+   "a77c1b3c",
+   "Pressless 通过它在 GitHub 上的应用 Pressless App 工作，这个应用只能访问你允许的仓库。仓库就是 GitHub 上存放网站的文件夹。Pressless 接下来会创建你网站的仓库，并在最后告诉你如何让这个应用只能访问这一个仓库。"
+  ],
+  "setup.key": [
+   "5b5a0c9e",
+   "Pressless 需要一个只能访问你网站仓库、不能访问其他仓库的密钥。请创建一个："
+  ],
+  "setup.key.kept": [
+   "55a05d66",
+   "Pressless 已经有你提供的密钥了。框里留空即可保留它，或者粘贴一个新的。"
+  ],
+  "setup.key.safe": [
+   "d1680310",
+   "Pressless 把密钥保存在你电脑自带的安全存储中，绝不会放在任何会给别人看的文件里。"
+  ],
+  "setup.key_kept": [
+   "a8bb39cc",
+   "密钥框留空即可保留 Pressless 已有的密钥。"
+  ],
+  "setup.look.commons": [
+   "6aa9f1a4",
+   "广场"
+  ],
+  "setup.look.commons.about": [
+   "eb83496f",
+   "俱乐部或社区"
+  ],
+  "setup.look.harbour": [
+   "d712d28b",
+   "港湾"
+  ],
+  "setup.look.harbour.about": [
+   "b89a4307",
+   "新闻或简报"
+  ],
+  "setup.look.letter": [
+   "1bf163f2",
+   "信笺"
+  ],
+  "setup.look.letter.about": [
+   "d0b465c6",
+   "简洁的文档"
+  ],
+  "setup.look.market": [
+   "5238d9bd",
+   "集市"
+  ],
+  "setup.look.market.about": [
+   "4ca6b44b",
+   "小型企业"
+  ],
+  "setup.look.meadow": [
+   "02957438",
+   "草地"
+  ],
+  "setup.look.meadow.about": [
+   "baaed471",
+   "文学写作，比如诗歌或故事"
+  ],
+  "setup.look.stage": [
+   "de838855",
+   "舞台"
+  ],
+  "setup.look.stage.about": [
+   "d27c3b28",
+   "音乐人或乐队"
+  ],
+  "setup.look.studio": [
+   "0aa91af2",
+   "工作室"
+  ],
+  "setup.look.studio.about": [
+   "a9b0755b",
+   "作品集"
+  ],
+  "setup.look.sunrise": [
+   "9c7c53e8",
+   "日出"
+  ],
+  "setup.look.sunrise.about": [
+   "6829eb08",
+   "个人网站或日记"
+  ],
+  "setup.name_not_moved": [
+   "4c459c5c",
+   "Pressless 无法把你网站的名称移到网站自己的文件中，下次启动时会再试一次：{reason}"
+  ],
+  "setup.narrow": [
+   "22dac239",
+   "Pressless 应用可以访问你账号中的所有仓库。要让它只能访问你网站的仓库：在 GitHub 上点击你的头像，然后点击 <b>Settings</b>，再点 <b>Applications</b>。点击 <b>Pressless App</b> 旁边的 <b>Configure</b>，选择 <b>Only select repositories</b>，选中 <b>{repository}</b>，然后点击 <b>Save</b>。"
+  ],
+  "setup.new_key.1": [
+   "e7612ac1",
+   "在 GitHub 上，点击右上角你的头像，然后点击 <b>Settings</b>。"
+  ],
+  "setup.new_key.2": [
+   "1ff5c047",
+   "在左侧列表的最下方，点击 <b>Developer settings</b>，然后是 <b>Personal access tokens</b>，再点 <b>Fine-grained tokens</b>。"
+  ],
+  "setup.new_key.3": [
+   "0e2c490e",
+   "点击 <b>Generate new token</b>。把它命名为 <b>Pressless</b>，并选择有效期。到期后，用同样的方法再创建一个，然后粘贴到“设置”中。"
+  ],
+  "setup.new_key.4": [
+   "0cc91817",
+   "在 <b>Repository access</b> 下，选择 <b>Only select repositories</b>，然后选择你网站的仓库。"
+  ],
+  "setup.new_key.5": [
+   "a2b102d9",
+   "在 <b>Repository permissions</b> 下，把 <b>Contents</b>、<b>Pages</b> 和 <b>Administration</b> 都设为 <b>Read and write</b>。Pressless 需要 Administration 权限来开启你的网站。"
+  ],
+  "setup.new_key.6": [
+   "a2d8db20",
+   "点击 <b>Generate token</b>，然后复制它。GitHub 只显示一次。"
+  ],
+  "setup.new_repository": [
+   "5a37d17f",
+   "Pressless 现在会在 GitHub 上为你的网站建一个家。它的名称决定你网站的地址。"
+  ],
+  "setup.new_repository.1": [
+   "696c612a",
+   "打开 <a href=\"https://github.com/new\" target=\"_blank\" rel=\"noopener\">github.com/new</a>。或者在 GitHub 上点击右上角的 <b>+</b>，然后点击 <b>New repository</b>。"
+  ],
+  "setup.new_repository.2": [
+   "9c107e11",
+   "在 <b>Repository name</b> 下输入 <b>{account}.github.io</b>。这样你网站的地址就是 https://{account}.github.io。其他名称也可以，地址会是 https://{account}.github.io/<i>名称</i>/。"
+  ],
+  "setup.new_repository.3": [
+   "fa131e81",
+   "选择 <b>Public</b>。GitHub 只免费托管公开仓库中的网站。"
+  ],
+  "setup.new_repository.4": [
+   "bad217a0",
+   "点击 <b>Create repository</b>。其他内容保持不变。"
+  ],
+  "setup.new_repository.happening": [
+   "cc93ef31",
+   "这个家就是一个仓库：GitHub 上存放你网站的文件夹。Pressless 会把它设为 Public（公开），因为 GitHub 只免费托管公开仓库中的网站。"
+  ],
+  "setup.new_repository.named": [
+   "39156c52",
+   "如果命名为 <b>{account}.github.io</b>，你网站的地址就是 https://{account}.github.io。其他名称也可以，地址会是 https://{account}.github.io/<i>名称</i>/。"
+  ],
+  "setup.onward": [
+   "8b7290b0",
+   "前往你的网站"
+  ],
+  "setup.pages": [
+   "49266583",
+   "点击“下一步”，Pressless 会在 GitHub 上检查你的网站。如果它还没有上线，Pressless 会开启它，你网站的家中已有的内容也会一起上线。已经上线的网站会保持原样。"
+  ],
+  "setup.pages.happening": [
+   "5719890f",
+   "GitHub Pages 负责把你的仓库放到网上。Pressless 会检查它，如果它处于关闭状态就开启它。"
+  ],
+  "setup.pages.nojekyll": [
+   "df70a052",
+   "它还会在你的仓库中添加一个名为 .nojekyll 的空文件，告诉 GitHub 完全按照 Pressless 生成的样子显示你网站的文件。"
+  ],
+  "setup.pick.new": [
+   "82f142a5",
+   "新建一个"
+  ],
+  "setup.pick.unlisted": [
+   "fb0e4c75",
+   "Pressless 无法列出你 GitHub 账号中已有的网站。要使用其中一个，请在下面输入它的名称。"
+  ],
+  "setup.pick.which": [
+   "a1d08a70",
+   "你的 GitHub 账号中已经有这些网站。选择一个导入 Pressless，或者新建一个。"
+  ],
+  "setup.picture.choose": [
+   "2132f604",
+   "选择图片"
+  ],
+  "setup.picture.remove": [
+   "c3812fc4",
+   "删除"
+  ],
+  "setup.privacy.failed": [
+   "04c085ed",
+   "你的设置已保存，但无法添加“隐私”页面或它的链接。再保存一次会重试。"
+  ],
+  "setup.privacy.link": [
+   "2a059c6a",
+   "你的页脚现在链接到“隐私”页面。"
+  ],
+  "setup.privacy.page": [
+   "bed484e7",
+   "你的网站现在有了一个“隐私”页面，说明它会记录访客的哪些信息。请从“你的页面”中打开它，加上别人联系你的方式。"
+  ],
+  "setup.repository": [
+   "ac7eb37f",
+   "仓库就是 GitHub 上存放你网站的文件夹。请创建一个："
+  ],
+  "setup.save": [
+   "bd10af12",
+   "重新检查仓库并保存"
+  ],
+  "setup.section.address": [
+   "a1143188",
+   "你网站的地址"
+  ],
+  "setup.section.address.holds": [
+   "ca8aed93",
+   "你的网站在网上的位置，以及你自己的域名。"
+  ],
+  "setup.section.assistant": [
+   "c22bf759",
+   "AI 助手"
+  ],
+  "setup.section.assistant.holds": [
+   "f9d558c0",
+   "让这台电脑上的 AI 应用处理你的网站。"
+  ],
+  "setup.section.computer": [
+   "26f9f95a",
+   "这台电脑"
+  ],
+  "setup.section.computer.holds": [
+   "d63a87a8",
+   "菜单和桌面上的 Pressless、重新启动、更新和 JPEG XL。"
+  ],
+  "setup.section.connection": [
+   "f911e414",
+   "GitHub"
+  ],
+  "setup.section.connection.holds": [
+   "23384fff",
+   "你的网站发布到的仓库，以及它的密钥。"
+  ],
+  "setup.section.elsewhere": [
+   "f9ae5003",
+   "未保存。请先在“{section}”中修改：{hint}"
+  ],
+  "setup.section.journal": [
+   "43b7c75d",
+   "日记"
+  ],
+  "setup.section.journal.holds": [
+   "fb93902b",
+   "按标签排除在日记之外的文章，以及点赞。"
+  ],
+  "setup.section.saved": [
+   "fca046cc",
+   "已保存。"
+  ],
+  "setup.section.site": [
+   "b4aa72b0",
+   "你网站的名称和图片"
+  ],
+  "setup.section.site.holds": [
+   "34c5f01c",
+   "它的名称、简介、图标和分享图片。"
+  ],
+  "setup.section.visitors": [
+   "60d3f52a",
+   "访客和 Google"
+  ],
+  "setup.section.visitors.holds": [
+   "57d91151",
+   "用 Google 统计访客，以及你的 YouTube 视频。"
+  ],
+  "setup.shortcuts.app_menu": [
+   "5c8d4186",
+   "你的应用菜单"
+  ],
+  "setup.shortcuts.desktop": [
+   "0b01fa67",
+   "在桌面上放一个 Pressless 图标"
+  ],
+  "setup.shortcuts.icon_added": [
+   "7a3baf14",
+   "你的桌面上有了一个 Pressless 图标。"
+  ],
+  "setup.shortcuts.icon_removed": [
+   "8af7b672",
+   "Pressless 图标已从你的桌面上移除。"
+  ],
+  "setup.shortcuts.menu": [
+   "b6510faf",
+   "把 Pressless 放到{menu}中"
+  ],
+  "setup.shortcuts.pinning": [
+   "760ee349",
+   "Pressless 已在你的应用菜单中。要把它添加到面板，请在菜单中找到它，右键点击并选择固定或添加到面板的选项。不同桌面环境中这个选项的名称不同。"
+  ],
+  "setup.shortcuts.pinning.windows": [
+   "e06d4168",
+   "Pressless 已在开始菜单中。要把它固定到任务栏，请在开始菜单中找到它，右键点击并选择“固定到任务栏”。"
+  ],
+  "setup.shortcuts.removed": [
+   "f98ec97d",
+   "Pressless 已不在{menu}中。"
+  ],
+  "setup.shortcuts.save": [
+   "f15a6c70",
+   "保存"
+  ],
+  "setup.shortcuts.start_menu": [
+   "c3e61eb1",
+   "开始菜单"
+  ],
+  "setup.shortcuts.title": [
+   "809c0f8f",
+   "应用菜单和桌面"
+  ],
+  "setup.shortcuts.title.windows": [
+   "63ae8b15",
+   "开始菜单和桌面"
+  ],
+  "setup.shortcuts.unavailable": [
+   "ee2f6fd2",
+   "只有从你下载的文件运行时，Pressless 才能把自己添加到菜单和桌面上。"
+  ],
+  "setup.shortcuts.unchanged": [
+   "3d4a49e6",
+   "没有需要更改的内容。"
+  ],
+  "setup.shortcuts.untick": [
+   "50cd5e85",
+   "取消勾选并保存，即可再次移除对应项目。"
+  ],
+  "setup.sign_up.1": [
+   "8d45e9d1",
+   "打开 <a href=\"https://github.com/signup\" target=\"_blank\" rel=\"noopener\">github.com/signup</a>。"
+  ],
+  "setup.sign_up.2": [
+   "d61a6c56",
+   "输入你的电子邮箱地址、密码和用户名，然后按照 GitHub 的步骤操作。它会往你的邮箱发送一个验证码，确认邮箱是你的。"
+  ],
+  "setup.sign_up.3": [
+   "d34536d5",
+   "GitHub 问你选择哪个方案时，选免费方案就够 Pressless 用了。"
+  ],
+  "setup.signed_in": [
+   "23eb87a8",
+   "Pressless 已登录 GitHub。在下面输入密钥会替换这个登录。<a href=\"/setup/github\">重新登录 GitHub</a>。"
+  ],
+  "setup.signin.account": [
+   "104b73d1",
+   "请输入你的网站所在的 GitHub 账号名称。如果你有多个账号，Pressless 会确认你登录的是这个账号。"
+  ],
+  "setup.signin.continue_as": [
+   "07863def",
+   "以 {account} 身份继续"
+  ],
+  "setup.signin.someone_else": [
+   "7fdf109b",
+   "以其他账号登录"
+  ],
+  "setup.signin.which": [
+   "06488a1f",
+   "你的另一个网站已经登录了 GitHub。"
+  ],
+  "setup.site": [
+   "b82de6bd",
+   "你网站的地址是 {link}。第一次发布后，可能要过几分钟才能显示出来。"
+  ],
+  "setup.site.finish": [
+   "6ff88876",
+   "点击“下一步”，最后一次在 GitHub 上检查所有内容，然后完成。"
+  ],
+  "setup.starter.box": [
+   "9c91ac53",
+   "从初始网站开始：包含首页、“关于”页面、菜单、页眉和页脚，你可以随意修改。"
+  ],
+  "setup.starter.box.empty": [
+   "f18aea9c",
+   "如果你要导入一个已有的网站，请不要勾选：导入需要一个空的 Pressless。"
+  ],
+  "setup.starter.look": [
+   "5f584679",
+   "它的外观（以后可以随时修改其中任何内容）"
+  ],
+  "setup.starter.publish": [
+   "758f0e48",
+   "要让它上线，请在<b>页面</b>中打开<b>首页</b>，然后点击<b>推送到网站</b>。"
+  ],
+  "setup.starter.unpublished": [
+   "abd9fb52",
+   "你的初始网站还没有上线。"
+  ],
+  "setup.step.account": [
+   "d9246f26",
+   "GitHub 账号"
+  ],
+  "setup.step.install": [
+   "5878fcbd",
+   "允许 Pressless 访问你的网站"
+  ],
+  "setup.step.key": [
+   "ba46cbad",
+   "给 Pressless 的密钥"
+  ],
+  "setup.step.pages": [
+   "38162e61",
+   "开启网站"
+  ],
+  "setup.step.repository": [
+   "e934e6e2",
+   "网站的家"
+  ],
+  "setup.step.site": [
+   "5af93124",
+   "你的网站"
+  ],
+  "setup.step.welcome": [
+   "68058b67",
+   "设置 Pressless"
+  ],
+  "setup.takein": [
+   "8bd007c8",
+   "这个仓库里已经有一个由 Pressless 生成的网站。Pressless 找到了："
+  ],
+  "setup.takein.comments": [
+   "cdedde3e",
+   "有评论的文章：{count}"
+  ],
+  "setup.takein.entries": [
+   "6f35b08c",
+   "已发布的文章：{count}"
+  ],
+  "setup.takein.files": [
+   "6cc1174c",
+   "其他文件：{count}"
+  ],
+  "setup.takein.finish": [
+   "eaed4741",
+   "点击“下一步”，把这个网站复制到这台电脑上的 Pressless 中并完成。GitHub 上的内容不会有任何变化。"
+  ],
+  "setup.takein.left": [
+   "d6714dd9",
+   "以下内容不会带过来："
+  ],
+  "setup.takein.left.path": [
+   "7cf3b401",
+   "{path}，Pressless 不使用它"
+  ],
+  "setup.takein.moved": [
+   "d17040b2",
+   "在 Pressless 显示你在 GitHub 上的网站之后，它又发生了变化。什么都没有复制。请点“上一步”回到 GitHub Pages 那一步，查看它现在的样子。"
+  ],
+  "setup.takein.name": [
+   "f692ce9a",
+   "网站名称：{name}"
+  ],
+  "setup.takein.never.drafts": [
+   "8c4bc8a8",
+   "你的草稿。GitHub 上从来没有它们，因为它们从未发布过。"
+  ],
+  "setup.takein.never.originals": [
+   "638dbdb7",
+   "原尺寸照片。GitHub 上保存的是你网站显示的较小副本，这些会带过来。"
+  ],
+  "setup.takein.never.settings": [
+   "e392377b",
+   "保存在你另一台电脑上的设置：Google Analytics 衡量 ID、Analytics 媒体资源、“赞”和“踩”按钮、YouTube 频道和 Daily Prompt 筛选条件。在你把任何内容推送到网站之前，请先在“设置”中重新设置它们：否则你下次发布时，每个页面上都不会有 Google Analytics 和“赞”“踩”按钮。"
+  ],
+  "setup.takein.pages": [
+   "45aba1a4",
+   "页面：{count}"
+  ],
+  "setup.takein.photographs": [
+   "6fb564f7",
+   "照片：{count}"
+  ],
+  "setup.takeover": [
+   "4d5bf7a4",
+   "这个网站由 GitHub Actions 根据仓库中的内容生成。Pressless 已从网站地址下载了网站，可以连同外观和地址一起接管这个生成过程。它找到了："
+  ],
+  "setup.takeover.limits": [
+   "5ff4f221",
+   "Pressless 只能找到链接能到达的内容，所以没有任何链接指向的页面不会被下载。由浏览器中的脚本生成的页面，带过来的只是那个脚本的空壳。请在第一次发布之前检查一遍你的页面。"
+  ],
+  "setup.takeover.owed": [
+   "ebb02d2c",
+   "你网上的网站仍来自 GitHub 的生成。"
+  ],
+  "setup.takeover.unread": [
+   "66194fc5",
+   "以下内容无法从网站读取，所以不会带过来："
+  ],
+  "setup.welcome": [
+   "9c5f9b94",
+   "Pressless 会把你的网站发布到 GitHub，GitHub 免费托管它。接下来的步骤会一屏一屏地带你做好准备。你需要一个电子邮箱地址，大约十五分钟时间。"
+  ],
+  "setup.welcome.beside": [
+   "3bc24a27",
+   "有些步骤要在 GitHub 自己的页面上完成。请让这个页面一直开着放在旁边。如果你中途关闭了 Pressless，它会从你离开的地方重新开始。"
+  ],
+  "setup.welcome.moving": [
+   "f14a1101",
+   "要把 Pressless 从另一台电脑搬过来？请在“网站列表”页面中，对你在那台电脑上保存的每个网站使用“打开网站文件”，而不是走这些步骤。"
+  ],
+  "setup.welcome.sites": [
+   "3c8d2fee",
+   "前往“网站列表”页面"
+  ],
+  "shortcuts.comment": [
+   "79219e42",
+   "撰写并发布你自己的网站"
+  ],
+  "site.all_entries": [
+   "7c4c8197",
+   "← 所有日记文章"
+  ],
+  "site.anonymous": [
+   "e7a8aa2d",
+   "匿名"
+  ],
+  "site.archive": [
+   "66f4804e",
+   "归档"
+  ],
+  "site.archive.description": [
+   "043c926a",
+   "按年份排列的全部 {entries}。"
+  ],
+  "site.archive.lead": [
+   "0ec795a8",
+   "全部 {entries}，从新到旧。"
+  ],
+  "site.category": [
+   "58fb160f",
+   "“{category}”分类中有 {entries}。"
+  ],
+  "site.comments": [
+   "355f79f2",
+   "评论"
+  ],
+  "site.comments.closed": [
+   "1972d498",
+   "目前不开放新评论。"
+  ],
+  "site.comments.kept": [
+   "b3749dde",
+   "来自原日记的评论，按原样保留。"
+  ],
+  "site.comments.many": [
+   "3af8a7b7",
+   "{count} 条评论"
+  ],
+  "site.comments.one": [
+   "e9791dd3",
+   "{count} 条评论"
+  ],
+  "site.entries.many": [
+   "d06542eb",
+   "{count} 篇文章"
+  ],
+  "site.entries.one": [
+   "c2448afb",
+   "{count} 篇文章"
+  ],
+  "site.eyebrow": [
+   "43b7c75d",
+   "日记"
+  ],
+  "site.journal": [
+   "0284923e",
+   "日记"
+  ],
+  "site.journal.none": [
+   "43cc5ef0",
+   "{entries}。"
+  ],
+  "site.journal.span": [
+   "6c21f3f9",
+   "{entries}，从 {first} 到 {last}。"
+  ],
+  "site.moved.entry": [
+   "8694a882",
+   "这篇文章已移到 <a href=\"{link}\">{title}</a>。"
+  ],
+  "site.moved.page": [
+   "689f7a36",
+   "这个页面已移到 <a href=\"{link}\">{title}</a>。"
+  ],
+  "site.newer": [
+   "71d4194e",
+   "← 较新"
+  ],
+  "site.older": [
+   "ea0de0a0",
+   "较旧 →"
+  ],
+  "site.page_of": [
+   "e212d603",
+   "第 {number} 页，共 {pages} 页"
+  ],
+  "site.pagination": [
+   "7b3f674b",
+   "分页"
+  ],
+  "site.tag": [
+   "fe4eb0ac",
+   "标签为“{tag}”的 {entries}。"
+  ],
+  "site.unchanged": [
+   "c5108391",
+   "你的网站没有变化。"
+  ],
+  "site.unknown": [
+   "906c50a7",
+   "Pressless 无法判断你的网站是否有变化。"
+  ],
+  "site.updated": [
+   "2a43a476",
+   "你的网站已更新。"
+  ],
+  "sites_screen.about": [
+   "0ac06d57",
+   "Pressless 可以管理多个网站。打开另一个网站会在新标签页中重新启动 Pressless，所以请先保存你正在写的内容。"
+  ],
+  "sites_screen.backups.about": [
+   "9eb6bbe3",
+   "Pressless 每天都会自动把每个网站保存为一个文件，每个网站保留最近七份。放在另一个硬盘、U 盘或云文件夹中的备份，即使这台电脑丢了也是安全的。"
+  ],
+  "sites_screen.backups.chosen": [
+   "299e603d",
+   "备份现在会保存到你选择的文件夹中。"
+  ],
+  "sites_screen.backups.chosen_folder": [
+   "90b0e09d",
+   "备份保存在你选择的文件夹中。"
+  ],
+  "sites_screen.backups.default_folder": [
+   "d4c31027",
+   "备份保存在程序旁边的 Pressless-backups 文件夹中。"
+  ],
+  "sites_screen.backups.folder": [
+   "60049b2d",
+   "其他文件夹：粘贴它的完整地址"
+  ],
+  "sites_screen.backups.not_a_folder": [
+   "e3b298bf",
+   "这不是文件夹的地址。请打开那个文件夹，复制它的完整地址，然后粘贴到这里。"
+  ],
+  "sites_screen.backups.title": [
+   "63289f00",
+   "每日备份"
+  ],
+  "sites_screen.backups.use": [
+   "30cbaeca",
+   "使用这个文件夹"
+  ],
+  "sites_screen.file_about": [
+   "f937fbbd",
+   "整个网站，包括文字、照片和设置，可以保存为一个文件。在这里或在另一台电脑上的 Pressless 中打开这个文件，它就会重新成为一个网站。发布密钥不在文件中，所以网站打开后，“设置”会要求你输入它。"
+  ],
+  "sites_screen.file_newer": [
+   "ad569715",
+   "这个文件是由更新版本的 Pressless 保存的。没有任何网站发生变化。请更新 Pressless，然后重新打开这个文件。"
+  ],
+  "sites_screen.file_refused": [
+   "d11408a7",
+   "这个文件无法作为网站打开。没有任何网站发生变化。请选择一个由 Pressless 保存的文件。"
+  ],
+  "sites_screen.file_title": [
+   "6b5eaf0e",
+   "保存或打开整个网站"
+  ],
+  "sites_screen.file_unnamed": [
+   "cc183fe4",
+   "Pressless 网站"
+  ],
+  "sites_screen.going": [
+   "5ce91cbb",
+   "它马上会在新标签页中重新打开。你可以关闭这个标签页。"
+  ],
+  "sites_screen.move.button": [
+   "8fb33101",
+   "把 Pressless 搬到新电脑"
+  ],
+  "sites_screen.move.carry": [
+   "77c69ecd",
+   "把文件复制到 U 盘，或者两台电脑都能访问的云文件夹中。然后在新电脑上下载 Pressless 并启动它。"
+  ],
+  "sites_screen.move.open": [
+   "aa1034d0",
+   "在新电脑上，前往“网站列表”页面，对每个文件使用“打开网站文件”。发布密钥从来不在文件中，所以每个网站打开后，请在“设置”中输入它。"
+  ],
+  "sites_screen.move.save": [
+   "ceb734ba",
+   "保存你要带走的每个网站。每个网站会下载为一个文件，通常在你的“下载”文件夹中。"
+  ],
+  "sites_screen.move.save_one": [
+   "45983840",
+   "保存 {site}"
+  ],
+  "sites_screen.move.step_carry": [
+   "8922df10",
+   "2. 把文件带到新电脑上"
+  ],
+  "sites_screen.move.step_open": [
+   "a837d971",
+   "3. 在新电脑上打开每个文件"
+  ],
+  "sites_screen.move.step_save": [
+   "95d1e75f",
+   "1. 把每个网站保存为文件"
+  ],
+  "sites_screen.move.title": [
+   "8fb33101",
+   "把 Pressless 搬到新电脑"
+  ],
+  "sites_screen.new": [
+   "f9269a4c",
+   "新建网站"
+  ],
+  "sites_screen.not_a_site": [
+   "d75ef7e8",
+   "那个网站已经不在这里了。请从列表中选择一个。"
+  ],
+  "sites_screen.open": [
+   "ed077f3d",
+   "打开"
+  ],
+  "sites_screen.open_file": [
+   "e946f62d",
+   "打开网站文件"
+  ],
+  "sites_screen.open_now": [
+   "7ffdd653",
+   "（当前打开）"
+  ],
+  "sites_screen.remove": [
+   "c3812fc4",
+   "移除"
+  ],
+  "sites_screen.remove.keep": [
+   "fdce5da2",
+   "保留"
+  ],
+  "sites_screen.remove.title": [
+   "ac34126b",
+   "要把 {site} 从这个列表中移除吗？"
+  ],
+  "sites_screen.remove.what": [
+   "4f9e84b3",
+   "Pressless 会先把它保存为一个文件，放在存放备份的 {folder} 文件夹中，然后从这台电脑上删除它。它在 GitHub 上的网站仍然在线。要找回它，请在这里打开那个文件。"
+  ],
+  "sites_screen.removed": [
+   "83cb53fb",
+   "已移除。它已保存为 {folder} 文件夹中的 {file}，你可以在这里打开它来找回。"
+  ],
+  "sites_screen.save": [
+   "73b9c22a",
+   "把这个网站保存为文件"
+  ],
+  "sites_screen.title": [
+   "775fb009",
+   "你的网站"
+  ],
+  "sites_screen.unnamed": [
+   "a379f8be",
+   "新网站"
+  ],
+  "starter.about": [
+   "4efca0d1",
+   "关于"
+  ],
+  "starter.about.title": [
+   "ad153adc",
+   "关于 — {name}"
+  ],
+  "starter.about.words": [
+   "d057efb3",
+   "说说你是谁，这个网站是做什么的。"
+  ],
+  "starter.footer_note": [
+   "b1cf29f0",
+   "网站的页脚：每个页面都会用到它。"
+  ],
+  "starter.header_note": [
+   "77817bca",
+   "网站的页眉：每个页面都会用到它。"
+  ],
+  "starter.home": [
+   "3a786953",
+   "首页"
+  ],
+  "starter.home.words": [
+   "b8f9a62c",
+   "这是你的首页。修改这些文字，说说你的网站是关于什么的。"
+  ],
+  "starter.menu": [
+   "efe10c80",
+   "主菜单"
+  ],
+  "starter.new_page.words": [
+   "3f4f4266",
+   "在这里写下这个页面的内容。"
+  ],
+  "starter.privacy": [
+   "54a57c31",
+   "隐私"
+  ],
+  "starter.privacy.counted": [
+   "a9e8897a",
+   "统计的内容：阅读的页面、访问来自的国家和地区，以及使用的设备和浏览器类型。这些统计数据只用于了解网站的阅读情况。"
+  ],
+  "starter.privacy.counting": [
+   "79964aa6",
+   "本网站使用 Google 运营的服务 Google Analytics 统计访问情况。Google Analytics 使用 Cookie（浏览器保存的小文件）来区分不同的访问。"
+  ],
+  "starter.privacy.policy": [
+   "fcdfae96",
+   "Google 自己的隐私政策说明了 Google 如何处理这些信息：<a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>。如果不想让 Google Analytics 统计你对任何网站的访问，可以安装 Google 的<a href=\"https://tools.google.com/dlpage/gaoptout\">停用浏览器插件</a>。"
+  ],
+  "starter.privacy.questions": [
+   "20d25518",
+   "关于你的信息的问题：请把这句话替换为联系本网站运营者的方式。"
+  ],
+  "starter.privacy.recaptcha": [
+   "a2a9b27c",
+   "为了阻止自动投票，每个文章页面在每次访问时都会加载 Google 的 reCAPTCHA 和 Firebase 的 App Check，即使还没有点击任何按钮。"
+  ],
+  "starter.privacy.title": [
+   "9cc8e601",
+   "隐私 — {name}"
+  ],
+  "starter.privacy.votes": [
+   "d4ef51df",
+   "本网站的文章有“赞”和“踩”按钮。点击其中一个，会在你的浏览器中保存一个随机 ID，并把你的投票保存在 Google Firebase 数据库中。任何人都能读取你的投票和这个随机 ID。"
+  ],
+  "starter.privacy.votes.who": [
+   "02450a8d",
+   "不涉及姓名、电子邮箱地址或账号。你点击按钮或查看计数时，Google 会看到你的 IP 地址。Google 自己的隐私政策说明了 Google 如何处理这些信息：<a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>。"
+  ],
+  "starter.this_site": [
+   "fb625242",
+   "本网站"
+  ],
+  "starter.welcome": [
+   "bfd3c224",
+   "欢迎来到 {name}"
+  ],
+  "takeover.added": [
+   "6a015ed7",
+   "Pressless 会添加一个空文件 .nojekyll，让 GitHub 原样显示你的页面。"
+  ],
+  "takeover.added_domain": [
+   "a2b63a32",
+   "Pressless 会确保 CNAME 文件中写有 {domain}，让网站继续使用这个域名。"
+  ],
+  "takeover.address": [
+   "bbd7659d",
+   "你的网站保留原来的地址 {address}。"
+  ],
+  "takeover.branch": [
+   "6fbe604a",
+   "分支 {branch} 会原样留在仓库中，但 GitHub Pages 不再使用它。"
+  ],
+  "takeover.changes": [
+   "fbabfeac",
+   "在你第一次发布之前，GitHub 上什么都不会改变，旧网站也会一直在线。到时 Pressless 会再问你一次。那次发布会改变以下内容："
+  ],
+  "takeover.domain": [
+   "88be4932",
+   "你的网站保留自己的域名 {domain}。"
+  ],
+  "takeover.file": [
+   "b53d2a4b",
+   "你要在 GitHub 上删除生成文件 {file}。它会保留在仓库的历史记录中。"
+  ],
+  "takeover.other_files": [
+   "90eec23e",
+   ".github/workflows 中的其他文件都会保留。"
+  ],
+  "takeover.pages": [
+   "62753140",
+   "GitHub Pages 会从使用生成结果切换为使用 Pressless 发布的内容。"
+  ],
+  "takeover.stale": [
+   "659f2614",
+   "Pressless 会删除 CNAME 文件，其中写的域名不是这个网站使用的。"
+  ],
+  "templates.about": [
+   "ea0a0d5b",
+   "模板 <strong>{name}</strong>。它绝不会作为页面\n放到你的网站上；新建内容时可以从它开始。"
+  ],
+  "templates.bin": [
+   "d753b8bf",
+   "把这个模板放进回收站"
+  ],
+  "templates.journal": [
+   "b3434c06",
+   "普通日记文章"
+  ],
+  "templates.journal.body": [
+   "e9d366dc",
+   "用你自己的话写下发生了什么。"
+  ],
+  "templates.lyric": [
+   "b405b979",
+   "分段的歌词"
+  ],
+  "templates.lyric.body": [
+   "47f51aa3",
+   "{{muted}}主歌 1{{/}}\n主歌的第一行\n下一行\n\n{{muted}}副歌{{/}}\n副歌，只写一次\n\n{{muted}}主歌 2{{/}}\n第二段主歌"
+  ],
+  "templates.name": [
+   "dcd1d522",
+   "名称"
+  ],
+  "templates.new": [
+   "30d87ec4",
+   "新模板"
+  ],
+  "templates.photograph": [
+   "6a640ac4",
+   "围绕一张照片的文章"
+  ],
+  "templates.photograph.body": [
+   "569e395d",
+   "{{photo: your-photograph.jpg | 照片的说明文字}}\n\n关于这张照片的几句话。"
+  ],
+  "templates.poem": [
+   "3af49622",
+   "一首诗"
+  ],
+  "templates.poem.body": [
+   "66c928ba",
+   "诗的第一行\n第二行\n\n空一行开始下一节。"
+  ],
+  "templates.save": [
+   "1509f561",
+   "保存"
+  ],
+  "templates.unreadable": [
+   "0a54f0e2",
+   "Pressless 无法打开你的模板文件夹。"
+  ],
+  "templates.yours": [
+   "bc183962",
+   "你的模板"
+  ],
+  "themes.blocky_overworld": [
+   "b3b39675",
+   "方块世界"
+  ],
+  "themes.bonfire": [
+   "f5d1dce6",
+   "篝火"
+  ],
+  "themes.bounty_hunter": [
+   "498f1172",
+   "赏金猎人"
+  ],
+  "themes.contrast_dark": [
+   "aee3457a",
+   "高对比度，深色"
+  ],
+  "themes.contrast_light": [
+   "85ca5680",
+   "高对比度，浅色"
+  ],
+  "themes.dark": [
+   "60acc53f",
+   "深色"
+  ],
+  "themes.desert_lab": [
+   "0b8e6c0e",
+   "沙漠实验室"
+  ],
+  "themes.digital_rain": [
+   "d6ccc2e6",
+   "数字雨"
+  ],
+  "themes.dream_house": [
+   "ae1b6a6b",
+   "梦想之家"
+  ],
+  "themes.follow": [
+   "bdc54772",
+   "跟随我的电脑"
+  ],
+  "themes.forest_hero": [
+   "60a9e311",
+   "森林英雄"
+  ],
+  "themes.group.basic": [
+   "0e35f6e9",
+   "基本"
+  ],
+  "themes.group.films": [
+   "ffac2ae2",
+   "电影灵感"
+  ],
+  "themes.group.games": [
+   "f43590e7",
+   "游戏灵感"
+  ],
+  "themes.group.tv": [
+   "ca7d7734",
+   "电视剧灵感"
+  ],
+  "themes.hyperspace": [
+   "919df005",
+   "超空间"
+  ],
+  "themes.label": [
+   "efb52e71",
+   "主题"
+  ],
+  "themes.light": [
+   "dbcd5e7b",
+   "浅色"
+  ],
+  "themes.middle_realm": [
+   "cd6ed488",
+   "中间之境"
+  ],
+  "themes.neon_city": [
+   "c92c1c20",
+   "霓虹都市"
+  ],
+  "themes.pipe_land": [
+   "40ee5503",
+   "水管王国"
+  ],
+  "themes.replicant_night": [
+   "1912dbeb",
+   "复制人之夜"
+  ],
+  "themes.ringworld": [
+   "9eba3257",
+   "环形世界"
+  ],
+  "themes.silver_sword": [
+   "2b22b355",
+   "银色之剑"
+  ],
+  "themes.size.label": [
+   "d68761cc",
+   "文字大小"
+  ],
+  "themes.size.large": [
+   "ab80540d",
+   "大"
+  ],
+  "themes.size.larger": [
+   "b05e2520",
+   "更大"
+  ],
+  "themes.size.largest": [
+   "5511a4b7",
+   "最大"
+  ],
+  "themes.size.normal": [
+   "a7248eeb",
+   "正常"
+  ],
+  "themes.speed_zone": [
+   "4846b5ee",
+   "极速地带"
+  ],
+  "themes.spice_desert": [
+   "fd4388f7",
+   "香料沙漠"
+  ],
+  "themes.test_chamber": [
+   "cbea25ce",
+   "测试室"
+  ],
+  "themes.time_box": [
+   "933be42a",
+   "时间盒子"
+  ],
+  "themes.upside_down": [
+   "f07f0eef",
+   "颠倒世界"
+  ],
+  "themes.valley_farm": [
+   "c0856021",
+   "山谷农场"
+  ],
+  "themes.wasteland": [
+   "5a2b4539",
+   "废土终端"
+  ],
+  "themes.winter_is_near": [
+   "068894ae",
+   "凛冬将近"
+  ],
+  "themes.yellow_town": [
+   "3861ac50",
+   "黄色小镇"
+  ],
+  "tray.open": [
+   "07d55f2a",
+   "打开 Pressless"
+  ],
+  "tray.restart": [
+   "6b983a81",
+   "重新启动"
+  ],
+  "tray.stop": [
+   "dc86111c",
+   "停止 Pressless"
+  ],
+  "tray.tooltip": [
+   "8afecbf2",
+   "Pressless 正在运行"
+  ],
+  "undo.demoted_many": [
+   "a23760ac",
+   "{count} 变回了草稿"
+  ],
+  "undo.demoted_one": [
+   "6eef5137",
+   "{count} 变回了草稿"
+  ],
+  "undo.entries": [
+   "d06542eb",
+   "{count} 篇文章"
+  ],
+  "undo.kept_many": [
+   "e44c9638",
+   "你自己对 {count} 的修改版本保留为草稿"
+  ],
+  "undo.kept_one": [
+   "fa733e32",
+   "你自己对 {count} 的修改版本保留为草稿"
+  ],
+  "undo.one_entry": [
+   "c2448afb",
+   "{count} 篇文章"
+  ],
+  "undo.one_page": [
+   "49bd2f7a",
+   "{count} 个页面"
+  ],
+  "undo.pages": [
+   "d46e57d6",
+   "{count} 个页面"
+  ],
+  "undo.restored": [
+   "e4cb041d",
+   "恢复了 {count}"
+  ],
+  "undo.summary": [
+   "4d7a1137",
+   "你的网站已恢复原样：{clauses}。"
+  ],
+  "undo.unchanged": [
+   "7714ec9e",
+   "你的网站已经是上次发布之前的样子了。"
+  ],
+  "undo.waiting": [
+   "ba5b2b2b",
+   "{count} 已从网站上撤下并保留待发布"
+  ],
+  "updating.changes": [
+   "9f0f4eb7",
+   "自 {version} 版以来的新内容"
+  ],
+  "updating.changes.version": [
+   "a1874512",
+   "{version} 版"
+  ],
+  "updating.checking": [
+   "8ab7260e",
+   "Pressless 每次启动时都会检查有没有新版本。"
+  ],
+  "updating.console": [
+   "7cfc5018",
+   "Pressless 正在更新。你可以关闭这个窗口。"
+  ],
+  "updating.installing": [
+   "72b6a77e",
+   "Pressless 正在安装 {version} 版，稍后会自动重新打开。它回来后，这个标签页会自动继续。如果打开了新标签页，请使用新的那个。"
+  ],
+  "updating.later": [
+   "73b6e48a",
+   "以后再说"
+  ],
+  "updating.look": [
+   "8c18e33f",
+   "Pressless 启动时检查"
+  ],
+  "updating.not_checking": [
+   "79f81c0f",
+   "Pressless 不会检查新版本。"
+  ],
+  "updating.not_reopened": [
+   "180977cd",
+   "Pressless 已更新到 {version} 版，但无法自动重新打开。请关闭它的窗口，然后重新启动它。"
+  ],
+  "updating.offer": [
+   "4fd99886",
+   "Pressless {version} 已可以安装。你的网站会保持原样。"
+  ],
+  "updating.skip": [
+   "6f4676c4",
+   "跳过这个版本"
+  ],
+  "updating.stop_looking": [
+   "86f92968",
+   "停止检查"
+  ],
+  "updating.update_now": [
+   "63bf0452",
+   "立即更新"
+  ],
+  "usage.agree": [
+   "ec54804e",
+   "发送匿名使用情况报告"
+  ],
+  "usage.explain": [
+   "a3875d82",
+   "Pressless 可以发送匿名报告，说明你用了哪些页面、设置在哪一步中断、出了什么问题，并附上它的版本和你的系统。这些报告能帮我们解决给大家造成困扰的问题。报告中绝不会包含你写的内容、你的页面名称、你网站的地址或你的文件。你可以在“使用情况报告”中查看发送过的每一份报告，并随时关闭。"
+  ],
+  "usage.no": [
+   "49780701",
+   "不用了，谢谢"
+  ],
+  "usage.none_sent": [
+   "25e7e466",
+   "还没有发送过任何报告。"
+  ],
+  "usage.off": [
+   "cb89d62a",
+   "使用情况报告已关闭。不会发送任何内容。"
+  ],
+  "usage.on": [
+   "a3936d8e",
+   "使用情况报告已开启。"
+  ],
+  "usage.sent": [
+   "209449f5",
+   "已发送的报告（从新到旧）"
+  ],
+  "usage.title": [
+   "accbe5ad",
+   "使用情况报告"
+  ],
+  "usage.turn_off": [
+   "bc9bff47",
+   "关闭使用情况报告"
+  ],
+  "usage.turn_on": [
+   "cc591c78",
+   "开启使用情况报告"
+  ],
+  "usage.unavailable": [
+   "244bbe61",
+   "这份 Pressless 不提供使用情况报告，所以不会发送任何内容。"
+  ],
+  "usage.yes": [
+   "c7f45be5",
+   "好的，发送"
+  ],
+  "votes.dislike": [
+   "119cec41",
+   "踩"
+  ],
+  "votes.like": [
+   "64f915cb",
+   "赞"
+  ],
+  "votes_setup.about": [
+   "618e5f62",
+   "计数保存在你自己的免费 Firebase 数据库中，由 Google 提供。下面的步骤会创建一个。你不需要结算账号，没有结算账号就不会产生任何费用。"
+  ],
+  "votes_setup.app_check": [
+   "ba5b1b80",
+   "App Check 能让人更难用脚本刷票，但它会在每个文章页面上放 Google 的 reCAPTCHA，每次访问都会消耗它每月 10,000 次检查的免费额度。没有结算账号的话，额度用完后按钮会停止工作，直到下个月。"
+  ],
+  "votes_setup.app_check.box": [
+   "64730ad2",
+   "reCAPTCHA Enterprise 网站密钥"
+  ],
+  "votes_setup.app_check.steps": [
+   "58f904e7",
+   "如果仍要使用，请在 Firebase 的 App Check 中用 reCAPTCHA Enterprise 注册你的网页应用，然后把网站密钥粘贴到下面。Pressless 无法在你的电脑上检查这一点。"
+  ],
+  "votes_setup.app_check.title": [
+   "070c78d8",
+   "可选，最好不开启：App Check"
+  ],
+  "votes_setup.back": [
+   "3f8e94e3",
+   "返回按钮页面"
+  ],
+  "votes_setup.box": [
+   "c86d1c3d",
+   "firebaseConfig 文字"
+  ],
+  "votes_setup.check": [
+   "6ba7dc7c",
+   "检查是否就绪"
+  ],
+  "votes_setup.check.anonymous": [
+   "faad4ebd",
+   "Google 拒绝了匿名登录。请开启 Anonymous（匿名）登录（第 4 步）。"
+  ],
+  "votes_setup.check.busy": [
+   "d33997f8",
+   "Google 要求 Pressless 稍等，所以目前还看不出问题。请过几分钟再试。"
+  ],
+  "votes_setup.check.database": [
+   "2056fe1c",
+   "还没有数据库。请创建一个（第 2 步）。"
+  ],
+  "votes_setup.check.key": [
+   "0b1873a7",
+   "Google 拒绝了这个项目的密钥。请重新粘贴 firebaseConfig 文字（第 5 步）。如果你在 Google Cloud 中限制了这个密钥，就无法在你的电脑上检查：请在已发布的网站上试试这些按钮。"
+  ],
+  "votes_setup.check.ready": [
+   "71067583",
+   "已就绪：Google 对每项检查的回复都正常。"
+  ],
+  "votes_setup.check.recaptcha": [
+   "c2f7daa2",
+   "开启 App Check 后，无法在你的电脑上检查。请在已发布的网站上试试这些按钮。"
+  ],
+  "votes_setup.check.rules": [
+   "b14c18b6",
+   "Google 拒绝了一次投票。请粘贴规则并发布（第 3 步）。"
+  ],
+  "votes_setup.check.rules_wrong": [
+   "c979c388",
+   "数据库的规则与显示的不一致。请替换后发布（第 3 步）。"
+  ],
+  "votes_setup.check.unreachable": [
+   "0141f235",
+   "Pressless 无法连接到 Google，所以目前还看不出问题。请稍后再试。"
+  ],
+  "votes_setup.copied": [
+   "d249818e",
+   "已复制。"
+  ],
+  "votes_setup.copy": [
+   "07234cc9",
+   "复制规则"
+  ],
+  "votes_setup.hint": [
+   "40ac60d2",
+   "这不是完整的 firebaseConfig 文字。它需要包含 Firebase 显示的 apiKey、projectId 和 appId。什么都没有保存。"
+  ],
+  "votes_setup.hint.recaptcha": [
+   "6bba5fc1",
+   "这不是 reCAPTCHA 网站密钥。除非你选择了 App Check，否则请让这个框留空。什么都没有保存。"
+  ],
+  "votes_setup.not_on": [
+   "248d7c45",
+   "按钮已关闭。在设置好之前，你的网站不会发布任何按钮。"
+  ],
+  "votes_setup.off": [
+   "404e7c33",
+   "关闭按钮"
+  ],
+  "votes_setup.off.done": [
+   "fccb1f9e",
+   "按钮会在你下次“推送到网站”时移除。投票会保留在你的数据库中，你的“隐私”页面的文字也会保留。"
+  ],
+  "votes_setup.on": [
+   "2e2d4600",
+   "按钮已开启，在 Firebase 项目 {project} 中计数。"
+  ],
+  "votes_setup.save": [
+   "0a9315c0",
+   "保存并检查"
+  ],
+  "votes_setup.saved": [
+   "814d3cca",
+   "按钮会在你下次“推送到网站”时出现，你的“隐私”页面会说明它们记录了什么。"
+  ],
+  "votes_setup.saved.title": [
+   "fca046cc",
+   "已保存。"
+  ],
+  "votes_setup.settings_link": [
+   "91ccf932",
+   "文章下方的“赞”和“踩”按钮（如果你需要）"
+  ],
+  "votes_setup.step.1": [
+   "28088834",
+   "打开 <a href=\"https://console.firebase.google.com\" target=\"_blank\" rel=\"noopener\">console.firebase.google.com</a> 并添加一个项目。拒绝任何付费方案。不需要 Google Analytics。"
+  ],
+  "votes_setup.step.2": [
+   "d2a1cf28",
+   "以生产模式创建一个 <b>Firestore</b> 数据库，位置选离你最近的。"
+  ],
+  "votes_setup.step.3": [
+   "2f4220a7",
+   "在数据库的 <b>Rules</b>（规则）中，把文字替换为下面的文字，然后发布。"
+  ],
+  "votes_setup.step.4": [
+   "5bb19f18",
+   "在 <b>Authentication</b>（身份验证）中，点击 <b>Get started</b>（开始），然后开启 <b>Anonymous</b>（匿名）登录方式。"
+  ],
+  "votes_setup.step.5": [
+   "df6ca418",
+   "在项目中添加一个网页应用，复制它显示的 <code>firebaseConfig</code> 文字，然后粘贴到下面的框中。"
+  ],
+  "votes_setup.title": [
+   "8fa25537",
+   "“赞”和“踩”按钮"
+  ],
+  "votes_setup.warning": [
+   "6ce429dc",
+   "你的网站发布后，GitHub 可能会标记那段文字中的密钥，Google 也可能会就此给你发邮件。这是正常的：Firebase 的网页密钥本来就是公开的。"
+  ],
+  "wizard.back": [
+   "76900f1b",
+   "上一步"
+  ],
+  "wizard.close": [
+   "7d9eb7ac",
+   "关闭"
+  ],
+  "wizard.happening": [
+   "336d92e9",
+   "这一步在做什么"
+  ],
+  "wizard.help": [
+   "7a753a07",
+   "帮助：{label}"
+  ],
+  "wizard.next": [
+   "1ff57a29",
+   "下一步"
+  ],
+  "wizard.step": [
+   "3dd79311",
+   "第 {number} 步，共 {total} 步"
+  ],
+  "youtube.about": [
+   "7ec6038b",
+   "约 {count}"
+  ],
+  "youtube.about_key": [
+   "3711154d",
+   "YouTube 会把它的公开数据提供给任何有密钥的人。你可以用你的 Google 账号自己创建一个，它只保存在这台电脑上。下面的步骤会创建一个。"
+  ],
+  "youtube.box.channel": [
+   "59277551",
+   "你频道的地址，比如 youtube.com/@yourname"
+  ],
+  "youtube.box.key": [
+   "9d9c9fa2",
+   "API 密钥"
+  ],
+  "youtube.card.ask": [
+   "91563a0d",
+   "<a href=\"{page}\">查看你频道的数据</a>。"
+  ],
+  "youtube.card.read": [
+   "4bb3fe2c",
+   "{title}：截至 {when}，{views} 次观看。<a href=\"{page}\">查看更多</a>。"
+  ],
+  "youtube.comments": [
+   "355f79f2",
+   "评论"
+  ],
+  "youtube.hidden": [
+   "e564b408",
+   "已隐藏"
+  ],
+  "youtube.hint.channel": [
+   "ea2afa8a",
+   "这不是频道的地址。请使用带有 @ 的地址，或者带有 /channel/ 的地址。"
+  ],
+  "youtube.hint.key": [
+   "07c97c64",
+   "请把 API 密钥也粘贴上。什么都没有保存。"
+  ],
+  "youtube.hint.not_found": [
+   "efa185e1",
+   "YouTube 上没有这个名称的频道。什么都没有保存。"
+  ],
+  "youtube.hint.refused": [
+   "3c2f21e2",
+   "YouTube 不接受这个密钥。请检查第 2 步和第 3 步。什么都没有保存。"
+  ],
+  "youtube.hint.unreachable": [
+   "2fbeee57",
+   "Pressless 无法向 YouTube 查询，所以什么都没有保存。请稍后再试。"
+  ],
+  "youtube.key_kept": [
+   "fe59f988",
+   "密钥留空即可保留你已有的密钥。"
+  ],
+  "youtube.likes": [
+   "cca0662f",
+   "赞"
+  ],
+  "youtube.not_on": [
+   "9721be43",
+   "还没有设置频道。"
+  ],
+  "youtube.not_removed": [
+   "490f0982",
+   "Pressless 无法删除它保存的所有内容。你也可以在 Google 控制台中删除这个密钥。"
+  ],
+  "youtube.off": [
+   "7563080d",
+   "还没有设置频道。<a href=\"{page}\">设置一个</a>即可查看它的数据。"
+  ],
+  "youtube.off.done": [
+   "e7e8e820",
+   "此功能已关闭。Pressless 已删除它保存的密钥和数据。"
+  ],
+  "youtube.on": [
+   "6e6accef",
+   "正在显示频道 {channel}。"
+  ],
+  "youtube.published": [
+   "2ef42ec2",
+   "发布时间"
+  ],
+  "youtube.save": [
+   "0a9315c0",
+   "保存并检查"
+  ],
+  "youtube.saved": [
+   "b52095e4",
+   "已保存。YouTube 认得频道 {title}。<a href=\"{page}\">查看它的数据</a>。"
+  ],
+  "youtube.settings_link": [
+   "3c7d0b22",
+   "你的 YouTube 频道的公开数据（如果你需要）"
+  ],
+  "youtube.some": [
+   "0752ea06",
+   "显示了读取到的 {read} 个中的 {shown} 个，频道共有 {total} 个。"
+  ],
+  "youtube.source": [
+   "eba3bcc2",
+   "来自 YouTube：这是它的公开数据，不是 Pressless 算出来的。"
+  ],
+  "youtube.stale": [
+   "6f57aa9a",
+   "无法向 YouTube 获取数据，所以这些是 {when} 的数据。"
+  ],
+  "youtube.step.1": [
+   "323eb62c",
+   "前往 <b>console.cloud.google.com</b>，用你的 Google 账号登录。点击左上角“Google Cloud”旁边的项目按钮，然后点击<b>新建项目</b>。随便起个名称，然后点击<b>创建</b>。准备好后，用同一个按钮选中它。你已有的项目也可以：改为选中它即可。"
+  ],
+  "youtube.step.2": [
+   "6186ff5d",
+   "在顶部的搜索框中输入 <b>YouTube Data API v3</b>，打开它，然后点击<b>启用</b>。"
+  ],
+  "youtube.step.3": [
+   "ee7bd5a4",
+   "在那个页面上，打开<b>凭据</b>标签页，点击<b>创建凭据</b>，然后选择 <b>API 密钥</b>，即使你已有其他密钥，也要新建一个。在“选择 API 限制”下，只勾选 <b>YouTube Data API v3</b>。让“应用限制”保持为<b>无</b>：Pressless 运行在你的电脑上，而不是网站上。点击<b>创建</b>，然后复制密钥。"
+  ],
+  "youtube.step.4": [
+   "14df0c94",
+   "把密钥和你频道的地址一起粘贴到下面，然后点击<b>保存并检查</b>。"
+  ],
+  "youtube.subscribers": [
+   "a344c89d",
+   "订阅者"
+  ],
+  "youtube.table": [
+   "3872f607",
+   "你观看次数最多的视频"
+  ],
+  "youtube.terms": [
+   "1901aa79",
+   "这里使用了 YouTube 自己的服务：请参阅 <a href=\"{terms}\">YouTube 服务条款</a>和 <a href=\"{privacy}\">Google 隐私权政策</a>。"
+  ],
+  "youtube.title": [
+   "fb7accff",
+   "YouTube"
+  ],
+  "youtube.to_setup": [
+   "65b266d1",
+   "更换频道或密钥"
+  ],
+  "youtube.turn_off": [
+   "1780e028",
+   "关闭此功能并删除密钥"
+  ],
+  "youtube.updated": [
+   "1563a89d",
+   "获取于 {when}。"
+  ],
+  "youtube.video": [
+   "d534be82",
+   "视频"
+  ],
+  "youtube.videos": [
+   "c9a96394",
+   "视频"
+  ],
+  "youtube.views": [
+   "69c40459",
+   "观看次数"
+  ]
+ }
+}

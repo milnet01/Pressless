@@ -1,0 +1,7297 @@
+{
+ "name": "한국어",
+ "one": [
+  1
+ ],
+ "thousands": ",",
+ "words": {
+  "about.independent": [
+   "db462f93",
+   "Pressless는 독립 프로젝트예요. GitHub, Google, WordPress가 만들거나, 제휴하거나, 보증한 것이 아니에요. 게시하는 내용과, 사이트를 호스팅하는 GitHub Pages의 이용 약관을 지키는 일은 사용자의 책임이에요."
+  ],
+  "about.licence": [
+   "1a5d3feb",
+   "MIT 라이선스에 따라 무료로 쓰고, 고치고, 나눌 수 있어요. 소스는 <a href=\"{address}\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub의 Pressless 페이지</a>에 있어요."
+  ],
+  "about.version": [
+   "1505db47",
+   "Pressless {version}이에요."
+  ],
+  "assistant.about": [
+   "832ce931",
+   "Claude 같은 이 컴퓨터의 AI 앱이 Pressless를 통해 사이트를 쓰고 고칠 수 있어요. Pressless에서 예를 누르기 전에는 아무것도 게시되거나, 되돌려지거나, 휴지통으로 가지 않아요. AI 앱은 키, 설정, 페이지의 코드에는 접근할 수 없어요."
+  ],
+  "assistant.app.claude_code": [
+   "246ef8c1",
+   "Claude Code"
+  ],
+  "assistant.app.claude_desktop": [
+   "6a7fb117",
+   "Claude Desktop"
+  ],
+  "assistant.app.other": [
+   "3ff585c5",
+   "다른 AI 앱"
+  ],
+  "assistant.bad_call": [
+   "12d8e751",
+   "그 호출은 실행할 수 없어요: {why}."
+  ],
+  "assistant.bad_data": [
+   "e221e284",
+   "파일 데이터가 base64가 아니에요."
+  ],
+  "assistant.block": [
+   "773d603f",
+   "또는 앱이 설정을 텍스트로 요청하는 경우:"
+  ],
+  "assistant.box.bin": [
+   "ba43bdf3",
+   "“{name}”을(를) 휴지통에 버려요."
+  ],
+  "assistant.box.discard": [
+   "aa257907",
+   "“{name}”에서 대기 중인 변경 내용을 버려요."
+  ],
+  "assistant.box.remove": [
+   "0843c732",
+   "지금 사이트에서 “{name}” 페이지를 삭제해요."
+  ],
+  "assistant.box.rename": [
+   "bfda25ea",
+   "지금 “{name}” 페이지의 이름을 “{to}”(으)로 바꿔요."
+  ],
+  "assistant.box.undo": [
+   "7d062601",
+   "사이트를 마지막 게시 전 상태로 되돌려요."
+  ],
+  "assistant.connect": [
+   "87973d1d",
+   "AI 앱 연결하기"
+  ],
+  "assistant.connect.about": [
+   "e6023283",
+   "Pressless가 Claude Desktop을 대신 연결해 줄 수 있어요. 버튼을 누르면 Claude Desktop의 설정 파일에 Pressless를 추가하고, 파일의 나머지 내용은 그대로 둬요. 원래 파일의 사본은 그 옆에 보관돼요."
+  ],
+  "assistant.connect.button": [
+   "e91e2794",
+   "Claude Desktop 연결"
+  ],
+  "assistant.connect.done": [
+   "f6e3aaf4",
+   "Claude Desktop이 연결됐어요. Claude Desktop을 완전히 종료하고 다시 시작하세요. 창만 닫으면 계속 실행 중일 수 있어요."
+  ],
+  "assistant.connect.not_found": [
+   "76f5992b",
+   "Pressless가 이 컴퓨터에서 Claude Desktop을 찾지 못해서 아무것도 바꾸지 않았어요. Claude Desktop을 설치하고 한 번 연 다음 버튼을 다시 누르세요."
+  ],
+  "assistant.connect.unreadable": [
+   "5b0e5bde",
+   "Pressless가 Claude Desktop의 설정 파일을 읽거나 바꿀 수 없어서 그대로 두었어요. 대신 아래 단계를 따르세요."
+  ],
+  "assistant.copy": [
+   "e21f935f",
+   "복사"
+  ],
+  "assistant.entry_or_page": [
+   "5c0632b3",
+   "글이나 페이지 중 하나만 지정하세요."
+  ],
+  "assistant.links_owed": [
+   "6d59398a",
+   "내비게이션에는 부분이 아니라 링크를 넣어요."
+  ],
+  "assistant.locked_section": [
+   "38507359",
+   "그 변경은 스크립트, 스타일 또는 코드 부분을 추가하거나, 바꾸거나, 옮기거나, 지우는데, AI 도우미는 그렇게 할 수 없어요. 잠긴 부분은 각각 그 자리에 그대로 두세요."
+  ],
+  "assistant.log": [
+   "b0fae8b7",
+   "Pressless 로그(프로그램 옆 Pressless-data 폴더의 {file})"
+  ],
+  "assistant.next.again": [
+   "e8a50681",
+   "다시 시도하세요. 계속 이런다면 작성자가 {log}을(를) 도와주는 분께 보낼 수 있어요."
+  ],
+  "assistant.next.again_later": [
+   "ee3f6ee1",
+   "나중에 다시 시도하세요. 계속 이런다면 작성자가 {log}을(를) 도와주는 분께 보낼 수 있어요."
+  ],
+  "assistant.next.build_stopped": [
+   "ec717dc2",
+   "{log}에 파일 이름이 있어요. 작성자가 그 파일을 확인한 다음 다시 요청하세요. 계속 이런다면 작성자가 로그를 도와주는 분께 보낼 수 있어요."
+  ],
+  "assistant.next.credential": [
+   "f4d3d78f",
+   "작성자의 키링이 잠겨 있다면 잠금을 푼 다음 다시 요청하세요. 그렇지 않다면 작성자가 Pressless 설정에서 다시 입력해요. 계속 이런다면 작성자가 {log}을(를) 도와주는 분께 보낼 수 있어요."
+  ],
+  "assistant.next.nothing_to_publish": [
+   "69522758",
+   "먼저 글을 게시하거나, 작성자가 Pressless의 저널 화면에서 저널을 꺼요. 글이 사라졌다면 작성자가 {log}을(를) 도와주는 분께 보낼 수 있어요."
+  ],
+  "assistant.next.send_log": [
+   "cd499ccb",
+   "작성자가 {log}을(를) 도와주는 분께 보낼 수 있어요."
+  ],
+  "assistant.next.settings": [
+   "f5f673f5",
+   "Pressless는 설정을 아무것도 바꾸지 않았어요. 작성자가 {log}을(를) 도와주는 분께 보낼 수 있어요."
+  ],
+  "assistant.next.takeover": [
+   "46936a2b",
+   "작성자가 Pressless에서 게시를 누르고 사이트를 Pressless로 바꾸기를 따라가요. 무엇이 바뀌는지 먼저 알려 줘요. 그다음 다시 게시를 요청하세요."
+  ],
+  "assistant.next.too_large": [
+   "c4293322",
+   "큰 파일을 추가했다면 지우거나 줄인 다음 다시 시도하세요. 계속 이런다면 작성자가 {log}을(를) 도와주는 분께 보낼 수 있어요."
+  ],
+  "assistant.next.unfetchable": [
+   "befb1dc5",
+   "{log}에 파일 이름이 있어요. 작성자가 사이트에서 그 파일의 이름을 바꾸고 게시한 다음 다시 요청하세요."
+  ],
+  "assistant.next.unforeseen": [
+   "09842849",
+   "다시 시도하세요. 작성자가 {log}을(를) 도와주는 분께 보낼 수 있어요."
+  ],
+  "assistant.next.would_replace": [
+   "992dcafe",
+   "작성자가 그 사이트를 바꾸려는 것이라면, Pressless에서 게시를 누르고 GitHub의 사이트 바꾸기를 골라요. 그다음 다시 게시를 요청하세요."
+  ],
+  "assistant.no_program": [
+   "663b312e",
+   "Pressless가 자기 프로그램이 어디 있는지 알 수 없어서, AI 앱이 실행할 것이 없어요. Pressless가 열려 있는 동안 옮겨졌거나 지워졌다면, 지금 있는 곳에서 다시 시작하세요."
+  ],
+  "assistant.not_json": [
+   "46e57d27",
+   "그 호출은 실행할 수 없어요: JSON 객체가 아니에요."
+  ],
+  "assistant.off": [
+   "0d2ca6ca",
+   "꺼짐: 어떤 AI 앱도 연결할 수 없어요."
+  ],
+  "assistant.on": [
+   "f6d08087",
+   "켜짐: Pressless가 열려 있는 동안 AI 앱이 연결할 수 있어요."
+  ],
+  "assistant.one_waiting": [
+   "3feee57b",
+   "이미 요청 하나가 작성자의 답을 기다리고 있어요. 답이 나올 때까지 request_status로 물어보세요."
+  ],
+  "assistant.open_pressless": [
+   "997d09a2",
+   "Pressless가 열려 있지 않거나 AI 도우미가 꺼져 있어요. 작성자에게 Pressless를 열고 AI 도우미를 켜 달라고 한 다음 다시 시도하세요."
+  ],
+  "assistant.own_stylesheets": [
+   "65e7dc90",
+   "이 사이트는 자체 스타일시트를 써서, 디자인은 AI 도우미가 아니라 Pressless의 디자인 화면에서 바꿔요."
+  ],
+  "assistant.program": [
+   "586765bd",
+   "AI 앱은 이 프로그램을 이 인수로 실행해요:"
+  ],
+  "assistant.restart_app": [
+   "e39dbe99",
+   "이 AI 앱이 도우미를 시작한 뒤에 Pressless가 업데이트되었어요. AI 앱을 다시 시작하세요."
+  ],
+  "assistant.sections_owed": [
+   "33c841df",
+   "페이지의 부분들을 주세요."
+  ],
+  "assistant.status.done": [
+   "ed251864",
+   "완료했어요."
+  ],
+  "assistant.status.expired": [
+   "078ba92d",
+   "30분 안에 아무도 답하지 않았어요. 아무것도 바뀌지 않았어요."
+  ],
+  "assistant.status.failed": [
+   "e478d55d",
+   "끝내지 못했어요."
+  ],
+  "assistant.status.refused": [
+   "b6688763",
+   "작성자가 나중에 하자고 했어요. 아무것도 바뀌지 않았어요."
+  ],
+  "assistant.status.running": [
+   "a6f05661",
+   "지금 실행 중이에요."
+  ],
+  "assistant.status.unknown": [
+   "4d86c1cb",
+   "Pressless가 그 요청을 알지 못해요. 그 뒤로 다시 시작되었을 수 있어요."
+  ],
+  "assistant.status.waiting": [
+   "c3801da7",
+   "Pressless 창에서 작성자의 답을 기다리는 중이에요. 작성자에게 알리고, 답했다고 하면 다시 물어보세요. 최대 30분까지 기다려요."
+  ],
+  "assistant.steps.claude_code": [
+   "30ef7965",
+   "이 줄을 복사해서 터미널에 붙여 넣고 Enter를 누르세요. 그러면 Claude Code는 어느 폴더에서 시작하든 Pressless를 찾아요."
+  ],
+  "assistant.steps.claude_desktop": [
+   "162c7571",
+   "직접 하려면: Settings, Desktop app을 차례로 여세요. 그 페이지 맨 아래의 Extensions 옆에서 Manage를 클릭한 다음 Edit config를 클릭하세요. 파일 하나가 선택된 폴더가 열려요: 그 파일을 텍스트 편집기로 여세요. 이미 있는 내용은 그대로 두고 위의 텍스트를 붙여 넣은 다음 저장하고 Claude Desktop을 다시 시작하세요."
+  ],
+  "assistant.steps.other": [
+   "91903512",
+   "로컬 MCP 서버를 실행할 수 있는 앱이라면 될 수도 있어요: 위의 프로그램과 인수를 알려 주세요. Pressless는 여기 나온 두 앱으로만 확인했어요."
+  ],
+  "assistant.still_working": [
+   "38bd395c",
+   "Pressless의 응답이 너무 늦어졌고, 아직 처리 중일 수 있어요. 다시 시도하기 전에 site_overview로, 요청이라면 request_status로 확인하세요."
+  ],
+  "assistant.switch_off": [
+   "73b18d52",
+   "끄기"
+  ],
+  "assistant.switch_on": [
+   "6d30f572",
+   "켜기"
+  ],
+  "assistant.title": [
+   "c22bf759",
+   "AI 도우미"
+  ],
+  "assistant.unopened": [
+   "ad8af321",
+   "Pressless가 자기 폴더에 AI 앱이 찾아올 때 쓰는 파일을 쓰지 못해서, AI 앱이 연결할 수 없어요. 그 폴더에 쓸 수 있는지 확인한 다음 도우미를 다시 켜세요."
+  ],
+  "assistant.why.items": [
+   "e72f0c6e",
+   "{argument}의 각 항목은 {type}이어야 해요"
+  ],
+  "assistant.why.needs": [
+   "5748723a",
+   "{tool}에는 {argument}이(가) 필요해요"
+  ],
+  "assistant.why.no_tool": [
+   "994fa304",
+   "{tool} 도구가 없어요"
+  ],
+  "assistant.why.not_object": [
+   "3d81c78c",
+   "인수가 객체가 아니에요"
+  ],
+  "assistant.why.one_of": [
+   "b66196ca",
+   "{argument}은(는) {choices} 중 하나여야 해요"
+  ],
+  "assistant.why.takes_no": [
+   "45e29d26",
+   "{tool}은(는) {argument}을(를) 받지 않아요"
+  ],
+  "assistant.why.type": [
+   "6b88340d",
+   "{argument}은(는) {type}이어야 해요"
+  ],
+  "assistant.why.whole_number": [
+   "c5a752f6",
+   "{argument}은(는) 정수여야 해요"
+  ],
+  "backups.trouble": [
+   "0bf0fd99",
+   "{folder} 폴더에 마지막 백업을 만들지 못했어요: {reason}."
+  ],
+  "cheatsheet.does": [
+   "c74ea9dc",
+   "하는 일"
+  ],
+  "cheatsheet.panel": [
+   "92850bf5",
+   "요약표: 글자를 꾸미는 방법"
+  ],
+  "cheatsheet.print": [
+   "8d32967d",
+   "인쇄용 페이지"
+  ],
+  "cheatsheet.title": [
+   "0a5c8a6c",
+   "Pressless 요약표"
+  ],
+  "cheatsheet.where": [
+   "ee932aa4",
+   "글을 쓰는 칸에 이렇게 입력하세요."
+  ],
+  "cheatsheet.you_type": [
+   "327280db",
+   "입력하는 것"
+  ],
+  "checklist.count": [
+   "79e658a3",
+   "{total}개 중 {done}개 완료."
+  ],
+  "checklist.describe": [
+   "7413d26e",
+   "사이트를 한 줄로 소개하기"
+  ],
+  "checklist.done": [
+   "11a6767d",
+   "완료"
+  ],
+  "checklist.home": [
+   "b437ac50",
+   "홈 페이지를 내 것으로 꾸미기"
+  ],
+  "checklist.icon": [
+   "b70602ac",
+   "사이트 아이콘 고르기"
+  ],
+  "checklist.menu": [
+   "ffa34423",
+   "메뉴 설정하기"
+  ],
+  "checklist.publish": [
+   "72c582e7",
+   "사이트를 웹에 올리기"
+  ],
+  "checklist.title": [
+   "51eb40d7",
+   "처음 준비 마치기"
+  ],
+  "checklist.to_do": [
+   "be2d4e04",
+   "남은 일"
+  ],
+  "country.AD": [
+   "3e340be4",
+   "안도라"
+  ],
+  "country.AE": [
+   "dd64913c",
+   "아랍에미리트"
+  ],
+  "country.AF": [
+   "5dbddf91",
+   "아프가니스탄"
+  ],
+  "country.AG": [
+   "100c4768",
+   "앤티가 바부다"
+  ],
+  "country.AI": [
+   "a4a0c7e7",
+   "앵귈라"
+  ],
+  "country.AL": [
+   "1af00b87",
+   "알바니아"
+  ],
+  "country.AM": [
+   "2ddc5634",
+   "아르메니아"
+  ],
+  "country.AO": [
+   "22b96532",
+   "앙골라"
+  ],
+  "country.AQ": [
+   "c43f33f0",
+   "남극"
+  ],
+  "country.AR": [
+   "ea0b937e",
+   "아르헨티나"
+  ],
+  "country.AS": [
+   "1eb48c03",
+   "아메리칸사모아"
+  ],
+  "country.AT": [
+   "c9cab023",
+   "오스트리아"
+  ],
+  "country.AU": [
+   "c1ef40ce",
+   "오스트레일리아"
+  ],
+  "country.AW": [
+   "b566255e",
+   "아루바"
+  ],
+  "country.AX": [
+   "6fc656b1",
+   "올란드 제도"
+  ],
+  "country.AZ": [
+   "efa9150a",
+   "아제르바이잔"
+  ],
+  "country.BA": [
+   "b0772b9c",
+   "보스니아 헤르체고비나"
+  ],
+  "country.BB": [
+   "8e8dfae9",
+   "바베이도스"
+  ],
+  "country.BD": [
+   "2f1d47eb",
+   "방글라데시"
+  ],
+  "country.BE": [
+   "348841ef",
+   "벨기에"
+  ],
+  "country.BF": [
+   "a564371a",
+   "부르키나파소"
+  ],
+  "country.BG": [
+   "66b86bf0",
+   "불가리아"
+  ],
+  "country.BH": [
+   "94b2859b",
+   "바레인"
+  ],
+  "country.BI": [
+   "c835bd1c",
+   "부룬디"
+  ],
+  "country.BJ": [
+   "69d0a7b8",
+   "베냉"
+  ],
+  "country.BL": [
+   "d47eb13f",
+   "생바르텔레미"
+  ],
+  "country.BM": [
+   "79c89fd4",
+   "버뮤다"
+  ],
+  "country.BN": [
+   "f196e55e",
+   "브루나이"
+  ],
+  "country.BO": [
+   "9621c073",
+   "볼리비아"
+  ],
+  "country.BQ": [
+   "c90faa11",
+   "보네르, 신트외스타티위스, 사바"
+  ],
+  "country.BR": [
+   "07f62b02",
+   "브라질"
+  ],
+  "country.BS": [
+   "58f91a2a",
+   "바하마"
+  ],
+  "country.BT": [
+   "d889e217",
+   "부탄"
+  ],
+  "country.BV": [
+   "f6b5c9fb",
+   "부베섬"
+  ],
+  "country.BW": [
+   "1672f60c",
+   "보츠와나"
+  ],
+  "country.BY": [
+   "4bef16df",
+   "벨라루스"
+  ],
+  "country.BZ": [
+   "71dc81f1",
+   "벨리즈"
+  ],
+  "country.CA": [
+   "be55ef3f",
+   "캐나다"
+  ],
+  "country.CC": [
+   "b8e56e41",
+   "코코스 제도"
+  ],
+  "country.CD": [
+   "098c6424",
+   "콩고 민주 공화국"
+  ],
+  "country.CF": [
+   "e509cda4",
+   "중앙아프리카 공화국"
+  ],
+  "country.CG": [
+   "7491ff18",
+   "콩고 공화국"
+  ],
+  "country.CH": [
+   "22755831",
+   "스위스"
+  ],
+  "country.CI": [
+   "95ffc51d",
+   "코트디부아르"
+  ],
+  "country.CK": [
+   "56850f3e",
+   "쿡 제도"
+  ],
+  "country.CL": [
+   "f5273e23",
+   "칠레"
+  ],
+  "country.CM": [
+   "085807f2",
+   "카메룬"
+  ],
+  "country.CN": [
+   "10436829",
+   "중국"
+  ],
+  "country.CO": [
+   "6b615adb",
+   "콜롬비아"
+  ],
+  "country.CP": [
+   "51814bd9",
+   "클리퍼턴섬"
+  ],
+  "country.CR": [
+   "e26742d7",
+   "코스타리카"
+  ],
+  "country.CU": [
+   "0d0b4e41",
+   "쿠바"
+  ],
+  "country.CV": [
+   "881f7fcc",
+   "카보베르데"
+  ],
+  "country.CW": [
+   "9b1d93b3",
+   "퀴라소"
+  ],
+  "country.CX": [
+   "10d025c2",
+   "크리스마스섬"
+  ],
+  "country.CY": [
+   "5f1162c5",
+   "키프로스"
+  ],
+  "country.CZ": [
+   "1c769ecb",
+   "체코"
+  ],
+  "country.DE": [
+   "80db4ccd",
+   "독일"
+  ],
+  "country.DG": [
+   "409d610c",
+   "디에고가르시아"
+  ],
+  "country.DJ": [
+   "4678a57b",
+   "지부티"
+  ],
+  "country.DK": [
+   "c5270975",
+   "덴마크"
+  ],
+  "country.DM": [
+   "be2a7f56",
+   "도미니카 연방"
+  ],
+  "country.DO": [
+   "81e884cb",
+   "도미니카 공화국"
+  ],
+  "country.DZ": [
+   "30e23022",
+   "알제리"
+  ],
+  "country.EC": [
+   "2ca26c60",
+   "에콰도르"
+  ],
+  "country.EE": [
+   "10aeba69",
+   "에스토니아"
+  ],
+  "country.EG": [
+   "557c1599",
+   "이집트"
+  ],
+  "country.EH": [
+   "89b94e52",
+   "서사하라"
+  ],
+  "country.ER": [
+   "01bc4009",
+   "에리트레아"
+  ],
+  "country.ES": [
+   "8ef41e6f",
+   "스페인"
+  ],
+  "country.ET": [
+   "7d94977e",
+   "에티오피아"
+  ],
+  "country.EU": [
+   "e595f45d",
+   "유럽"
+  ],
+  "country.FI": [
+   "aed8f531",
+   "핀란드"
+  ],
+  "country.FJ": [
+   "679c02dc",
+   "피지"
+  ],
+  "country.FK": [
+   "c387e2d5",
+   "포클랜드 제도"
+  ],
+  "country.FM": [
+   "14d55e84",
+   "미크로네시아 연방"
+  ],
+  "country.FO": [
+   "773ca4d6",
+   "페로 제도"
+  ],
+  "country.FR": [
+   "7a1ca4ef",
+   "프랑스"
+  ],
+  "country.GA": [
+   "7e222a78",
+   "가봉"
+  ],
+  "country.GB": [
+   "8d23a6e3",
+   "영국"
+  ],
+  "country.GD": [
+   "0593aa0c",
+   "그레나다"
+  ],
+  "country.GE": [
+   "46914921",
+   "조지아"
+  ],
+  "country.GF": [
+   "2b457cd8",
+   "프랑스령 기아나"
+  ],
+  "country.GG": [
+   "b9c48cb1",
+   "건지"
+  ],
+  "country.GH": [
+   "583201c1",
+   "가나"
+  ],
+  "country.GI": [
+   "097ced58",
+   "지브롤터"
+  ],
+  "country.GL": [
+   "48e10296",
+   "그린란드"
+  ],
+  "country.GM": [
+   "c6e681b1",
+   "감비아"
+  ],
+  "country.GN": [
+   "dd591d77",
+   "기니"
+  ],
+  "country.GP": [
+   "35c9de3c",
+   "과들루프"
+  ],
+  "country.GQ": [
+   "89946878",
+   "적도 기니"
+  ],
+  "country.GR": [
+   "9c93ad43",
+   "그리스"
+  ],
+  "country.GS": [
+   "baf802b2",
+   "사우스조지아 사우스샌드위치 제도"
+  ],
+  "country.GT": [
+   "45a15a24",
+   "과테말라"
+  ],
+  "country.GU": [
+   "5c4b321e",
+   "괌"
+  ],
+  "country.GW": [
+   "75e8f462",
+   "기니비사우"
+  ],
+  "country.GY": [
+   "ea3bfc26",
+   "가이아나"
+  ],
+  "country.HK": [
+   "1ed8c7e5",
+   "홍콩"
+  ],
+  "country.HM": [
+   "e3a00ae6",
+   "허드 맥도널드 제도"
+  ],
+  "country.HN": [
+   "b79b5f97",
+   "온두라스"
+  ],
+  "country.HR": [
+   "7328d3f8",
+   "크로아티아"
+  ],
+  "country.HT": [
+   "d090b87e",
+   "아이티"
+  ],
+  "country.HU": [
+   "504be308",
+   "헝가리"
+  ],
+  "country.IC": [
+   "a03ef3b6",
+   "카나리아 제도"
+  ],
+  "country.ID": [
+   "dbc74a36",
+   "인도네시아"
+  ],
+  "country.IE": [
+   "02bf1dfa",
+   "아일랜드"
+  ],
+  "country.IL": [
+   "3552ac0c",
+   "이스라엘"
+  ],
+  "country.IM": [
+   "34096f96",
+   "맨섬"
+  ],
+  "country.IN": [
+   "abd14921",
+   "인도"
+  ],
+  "country.IO": [
+   "397d494b",
+   "영국령 인도양 지역"
+  ],
+  "country.IQ": [
+   "de5008d1",
+   "이라크"
+  ],
+  "country.IR": [
+   "18d4e170",
+   "이란"
+  ],
+  "country.IS": [
+   "595d6d91",
+   "아이슬란드"
+  ],
+  "country.IT": [
+   "5a9cf672",
+   "이탈리아"
+  ],
+  "country.JE": [
+   "764a8c04",
+   "저지"
+  ],
+  "country.JM": [
+   "42c298ba",
+   "자메이카"
+  ],
+  "country.JO": [
+   "e8bfe1ed",
+   "요르단"
+  ],
+  "country.JP": [
+   "64729438",
+   "일본"
+  ],
+  "country.KE": [
+   "74e1891d",
+   "케냐"
+  ],
+  "country.KG": [
+   "6f189bf0",
+   "키르기스스탄"
+  ],
+  "country.KH": [
+   "0c2cb01a",
+   "캄보디아"
+  ],
+  "country.KI": [
+   "81912314",
+   "키리바시"
+  ],
+  "country.KM": [
+   "e814fdb4",
+   "코모로"
+  ],
+  "country.KN": [
+   "0e89123f",
+   "세인트키츠 네비스"
+  ],
+  "country.KP": [
+   "ae6175f1",
+   "북한"
+  ],
+  "country.KR": [
+   "c85329e3",
+   "대한민국"
+  ],
+  "country.KW": [
+   "10c3c2e2",
+   "쿠웨이트"
+  ],
+  "country.KY": [
+   "83f2b333",
+   "케이맨 제도"
+  ],
+  "country.KZ": [
+   "75c02b8d",
+   "카자흐스탄"
+  ],
+  "country.LA": [
+   "98e18f46",
+   "라오스"
+  ],
+  "country.LB": [
+   "e34dd616",
+   "레바논"
+  ],
+  "country.LC": [
+   "abe06aae",
+   "세인트루시아"
+  ],
+  "country.LI": [
+   "6ff080c0",
+   "리히텐슈타인"
+  ],
+  "country.LK": [
+   "07f8d114",
+   "스리랑카"
+  ],
+  "country.LR": [
+   "c9d2604d",
+   "라이베리아"
+  ],
+  "country.LS": [
+   "5c2e4745",
+   "레소토"
+  ],
+  "country.LT": [
+   "5c83a631",
+   "리투아니아"
+  ],
+  "country.LU": [
+   "ed76f191",
+   "룩셈부르크"
+  ],
+  "country.LV": [
+   "988c8160",
+   "라트비아"
+  ],
+  "country.LY": [
+   "2aa2fcef",
+   "리비아"
+  ],
+  "country.MA": [
+   "b675f5df",
+   "모로코"
+  ],
+  "country.MC": [
+   "935018cc",
+   "모나코"
+  ],
+  "country.MD": [
+   "14ad63a1",
+   "몰도바"
+  ],
+  "country.ME": [
+   "7ab597e1",
+   "몬테네그로"
+  ],
+  "country.MF": [
+   "00d7cbfb",
+   "생마르탱"
+  ],
+  "country.MG": [
+   "d6804464",
+   "마다가스카르"
+  ],
+  "country.MH": [
+   "fe33c925",
+   "마셜 제도"
+  ],
+  "country.MK": [
+   "cd847226",
+   "북마케도니아"
+  ],
+  "country.ML": [
+   "ee5721a5",
+   "말리"
+  ],
+  "country.MM": [
+   "ba2039a4",
+   "미얀마"
+  ],
+  "country.MN": [
+   "99a7c065",
+   "몽골"
+  ],
+  "country.MO": [
+   "a5e28dc5",
+   "마카오"
+  ],
+  "country.MP": [
+   "66545d35",
+   "북마리아나 제도"
+  ],
+  "country.MQ": [
+   "c65906dc",
+   "마르티니크"
+  ],
+  "country.MR": [
+   "bfb0c8d3",
+   "모리타니"
+  ],
+  "country.MS": [
+   "127bcfe9",
+   "몬트세랫"
+  ],
+  "country.MT": [
+   "71e9eb10",
+   "몰타"
+  ],
+  "country.MU": [
+   "aa8057ec",
+   "모리셔스"
+  ],
+  "country.MV": [
+   "8fb54471",
+   "몰디브"
+  ],
+  "country.MW": [
+   "611025cd",
+   "말라위"
+  ],
+  "country.MX": [
+   "a7d355b2",
+   "멕시코"
+  ],
+  "country.MY": [
+   "08450416",
+   "말레이시아"
+  ],
+  "country.MZ": [
+   "c9054826",
+   "모잠비크"
+  ],
+  "country.NA": [
+   "ea5bd398",
+   "나미비아"
+  ],
+  "country.NC": [
+   "be60011f",
+   "누벨칼레도니"
+  ],
+  "country.NE": [
+   "2cbebc54",
+   "니제르"
+  ],
+  "country.NF": [
+   "4d0dfb87",
+   "노퍽섬"
+  ],
+  "country.NG": [
+   "04952a0f",
+   "나이지리아"
+  ],
+  "country.NI": [
+   "94e6bd57",
+   "니카라과"
+  ],
+  "country.NL": [
+   "3a386c13",
+   "네덜란드"
+  ],
+  "country.NO": [
+   "bea54a34",
+   "노르웨이"
+  ],
+  "country.NP": [
+   "e15a18aa",
+   "네팔"
+  ],
+  "country.NR": [
+   "57e90088",
+   "나우루"
+  ],
+  "country.NU": [
+   "4956c209",
+   "니우에"
+  ],
+  "country.NZ": [
+   "2898e16d",
+   "뉴질랜드"
+  ],
+  "country.OM": [
+   "c3ce4bf8",
+   "오만"
+  ],
+  "country.PA": [
+   "c3668f58",
+   "파나마"
+  ],
+  "country.PC": [
+   "27b6b867",
+   "태평양 공동체"
+  ],
+  "country.PE": [
+   "508731a3",
+   "페루"
+  ],
+  "country.PF": [
+   "0b6e276f",
+   "프랑스령 폴리네시아"
+  ],
+  "country.PG": [
+   "c65742ce",
+   "파푸아뉴기니"
+  ],
+  "country.PH": [
+   "c3782c86",
+   "필리핀"
+  ],
+  "country.PK": [
+   "e2567312",
+   "파키스탄"
+  ],
+  "country.PL": [
+   "7f69649a",
+   "폴란드"
+  ],
+  "country.PM": [
+   "0d7ea61e",
+   "생피에르 미클롱"
+  ],
+  "country.PN": [
+   "0f8a1e6a",
+   "핏케언 제도"
+  ],
+  "country.PR": [
+   "d9aa43ea",
+   "푸에르토리코"
+  ],
+  "country.PS": [
+   "1d13389b",
+   "팔레스타인"
+  ],
+  "country.PT": [
+   "4c7de2c3",
+   "포르투갈"
+  ],
+  "country.PW": [
+   "7fa64773",
+   "팔라우"
+  ],
+  "country.PY": [
+   "7fb4d179",
+   "파라과이"
+  ],
+  "country.QA": [
+   "55ccc501",
+   "카타르"
+  ],
+  "country.RE": [
+   "7cdf573b",
+   "레위니옹"
+  ],
+  "country.RO": [
+   "ea23726d",
+   "루마니아"
+  ],
+  "country.RS": [
+   "e8739c83",
+   "세르비아"
+  ],
+  "country.RU": [
+   "33a3d8ed",
+   "러시아"
+  ],
+  "country.RW": [
+   "12c8f8f4",
+   "르완다"
+  ],
+  "country.SA": [
+   "ed9ad136",
+   "사우디아라비아"
+  ],
+  "country.SB": [
+   "cff4c58d",
+   "솔로몬 제도"
+  ],
+  "country.SC": [
+   "d1d63320",
+   "세이셸"
+  ],
+  "country.SD": [
+   "ed68d4de",
+   "수단"
+  ],
+  "country.SE": [
+   "85363713",
+   "스웨덴"
+  ],
+  "country.SG": [
+   "c96dd81d",
+   "싱가포르"
+  ],
+  "country.SH": [
+   "7a80d902",
+   "세인트헬레나, 어센션, 트리스탄다쿠냐"
+  ],
+  "country.SI": [
+   "56059e7f",
+   "슬로베니아"
+  ],
+  "country.SJ": [
+   "4bfb49f1",
+   "스발바르 얀마옌"
+  ],
+  "country.SK": [
+   "a2ea3384",
+   "슬로바키아"
+  ],
+  "country.SL": [
+   "f405b98d",
+   "시에라리온"
+  ],
+  "country.SM": [
+   "230450a2",
+   "산마리노"
+  ],
+  "country.SN": [
+   "364e5f65",
+   "세네갈"
+  ],
+  "country.SO": [
+   "bd05d324",
+   "소말리아"
+  ],
+  "country.SR": [
+   "b1cb8eac",
+   "수리남"
+  ],
+  "country.SS": [
+   "8fe5a931",
+   "남수단"
+  ],
+  "country.ST": [
+   "82204175",
+   "상투메 프린시페"
+  ],
+  "country.SV": [
+   "c408d26c",
+   "엘살바도르"
+  ],
+  "country.SX": [
+   "bba28b08",
+   "신트마르턴"
+  ],
+  "country.SY": [
+   "cf6ac29b",
+   "시리아"
+  ],
+  "country.SZ": [
+   "e0568e4c",
+   "에스와티니"
+  ],
+  "country.TC": [
+   "8cef06ec",
+   "터크스 케이커스 제도"
+  ],
+  "country.TD": [
+   "4256e512",
+   "차드"
+  ],
+  "country.TF": [
+   "e0591152",
+   "프랑스령 남방 및 남극 지역"
+  ],
+  "country.TG": [
+   "4080343e",
+   "토고"
+  ],
+  "country.TH": [
+   "6e49e650",
+   "태국"
+  ],
+  "country.TJ": [
+   "066b0213",
+   "타지키스탄"
+  ],
+  "country.TK": [
+   "39fc1503",
+   "토켈라우"
+  ],
+  "country.TL": [
+   "6303e847",
+   "동티모르"
+  ],
+  "country.TM": [
+   "b3dfc850",
+   "투르크메니스탄"
+  ],
+  "country.TN": [
+   "4609682a",
+   "튀니지"
+  ],
+  "country.TO": [
+   "310bc325",
+   "통가"
+  ],
+  "country.TR": [
+   "d15b2145",
+   "튀르키예"
+  ],
+  "country.TT": [
+   "0c0177b5",
+   "트리니다드 토바고"
+  ],
+  "country.TV": [
+   "30b1ff9a",
+   "투발루"
+  ],
+  "country.TW": [
+   "dd76af19",
+   "대만"
+  ],
+  "country.TZ": [
+   "9555664f",
+   "탄자니아"
+  ],
+  "country.UA": [
+   "580eedc6",
+   "우크라이나"
+  ],
+  "country.UG": [
+   "893d5385",
+   "우간다"
+  ],
+  "country.UM": [
+   "6691c798",
+   "미국령 군소 제도"
+  ],
+  "country.UN": [
+   "c3c27cfe",
+   "국제연합"
+  ],
+  "country.US": [
+   "dbab4112",
+   "미국"
+  ],
+  "country.UY": [
+   "fe2403f2",
+   "우루과이"
+  ],
+  "country.UZ": [
+   "4bc2f1c2",
+   "우즈베키스탄"
+  ],
+  "country.VA": [
+   "5683fdbf",
+   "바티칸"
+  ],
+  "country.VC": [
+   "b225fd33",
+   "세인트빈센트 그레나딘"
+  ],
+  "country.VE": [
+   "020e438b",
+   "베네수엘라"
+  ],
+  "country.VG": [
+   "9695b367",
+   "영국령 버진아일랜드"
+  ],
+  "country.VI": [
+   "d407b5fa",
+   "미국령 버진아일랜드"
+  ],
+  "country.VN": [
+   "2e5e8106",
+   "베트남"
+  ],
+  "country.VU": [
+   "c5b2a6de",
+   "바누아투"
+  ],
+  "country.WF": [
+   "a9f21d07",
+   "왈리스 푸투나"
+  ],
+  "country.WS": [
+   "0ea781cd",
+   "사모아"
+  ],
+  "country.XK": [
+   "4a867424",
+   "코소보"
+  ],
+  "country.XX": [
+   "b764cdc0",
+   "알 수 없음"
+  ],
+  "country.YE": [
+   "21c1903a",
+   "예멘"
+  ],
+  "country.YT": [
+   "d08b4a0f",
+   "마요트"
+  ],
+  "country.ZA": [
+   "3e049d78",
+   "남아프리카 공화국"
+  ],
+  "country.ZM": [
+   "b5f9221a",
+   "잠비아"
+  ],
+  "country.ZW": [
+   "c72199a8",
+   "짐바브웨"
+  ],
+  "dashboard.came_from": [
+   "9cf1e825",
+   "들어온 곳"
+  ],
+  "dashboard.channel.direct": [
+   "55728b07",
+   "주소를 입력하거나 즐겨찾기 사용"
+  ],
+  "dashboard.channel.email": [
+   "427a953c",
+   "이메일"
+  ],
+  "dashboard.channel.organic_search": [
+   "fbc631bc",
+   "검색 엔진"
+  ],
+  "dashboard.channel.organic_social": [
+   "b904a771",
+   "소셜 미디어"
+  ],
+  "dashboard.channel.organic_video": [
+   "4d718f6a",
+   "동영상 사이트"
+  ],
+  "dashboard.channel.paid_search": [
+   "32af1487",
+   "검색 광고"
+  ],
+  "dashboard.channel.paid_social": [
+   "24dc027d",
+   "소셜 미디어 광고"
+  ],
+  "dashboard.channel.referral": [
+   "a49859b9",
+   "다른 사이트의 링크"
+  ],
+  "dashboard.channel.unassigned": [
+   "bb76b66a",
+   "Google이 알 수 없음"
+  ],
+  "dashboard.count.many": [
+   "b7692abe",
+   "<b>{count}</b> <span>명이 {window} 동안 사이트를 읽었어요.</span>"
+  ],
+  "dashboard.count.none": [
+   "4bfdbbf9",
+   "Google이 아는 한, {window} 동안 사이트를 읽은 사람이 없어요."
+  ],
+  "dashboard.count.one": [
+   "473234ed",
+   "<b>{count}</b> <span>명이 {window} 동안 사이트를 읽었어요.</span>"
+  ],
+  "dashboard.country": [
+   "701d021d",
+   "나라"
+  ],
+  "dashboard.day": [
+   "89d27939",
+   "{day}: {people}"
+  ],
+  "dashboard.each_day": [
+   "3ec85e36",
+   "날마다 읽은 사람"
+  ],
+  "dashboard.each_month": [
+   "4db23579",
+   "달마다 읽은 사람"
+  ],
+  "dashboard.how": [
+   "e7e003e8",
+   "어떻게 찾아왔나요"
+  ],
+  "dashboard.minutes": [
+   "c4521614",
+   "{minutes}분 {seconds}초"
+  ],
+  "dashboard.nobody": [
+   "6382b3cc",
+   "없음"
+  ],
+  "dashboard.off": [
+   "49409ef6",
+   "방문자 수가 꺼져 있어요. Google로 로그인하면 Pressless가 Google 애널리틱스에서 읽어 올 수 있어요: <a href=\"{page}\">방문자 수 켜기</a>."
+  ],
+  "dashboard.page": [
+   "0a30a815",
+   "페이지"
+  ],
+  "dashboard.people": [
+   "7db20897",
+   "사람"
+  ],
+  "dashboard.people.many": [
+   "7dbd74fb",
+   "{count}명"
+  ],
+  "dashboard.people.one": [
+   "7af98524",
+   "{count}명"
+  ],
+  "dashboard.region": [
+   "7db4aedb",
+   "지역"
+  ],
+  "dashboard.seconds": [
+   "5307d20d",
+   "{seconds}초"
+  ],
+  "dashboard.sign_in_again": [
+   "621c7620",
+   "Google이 더 이상 로그인을 받아 주지 않으면 <a href=\"{page}\">다시 로그인하세요</a>."
+  ],
+  "dashboard.stale": [
+   "83994e7d",
+   "방금 Google이 새 수치를 주지 않아서, {when} 기준 수치예요."
+  ],
+  "dashboard.time_on_page": [
+   "b0a87c6b",
+   "페이지에 머문 시간"
+  ],
+  "dashboard.title": [
+   "ea6d49cb",
+   "누가 읽고 있나요"
+  ],
+  "dashboard.unknown_country": [
+   "6460bed6",
+   "Google이 알 수 없는 곳"
+  ],
+  "dashboard.updated": [
+   "ac49c7bf",
+   "마지막 업데이트: {when}."
+  ],
+  "dashboard.views": [
+   "69c40459",
+   "조회수"
+  ],
+  "dashboard.visits": [
+   "f514c310",
+   "방문"
+  ],
+  "dashboard.what": [
+   "9eec6ba2",
+   "무엇을 읽었나요"
+  ],
+  "dashboard.when": [
+   "71b4bbae",
+   "{date} {clock}"
+  ],
+  "dashboard.where": [
+   "a8609d48",
+   "어디에 있나요"
+  ],
+  "dashboard.where_within": [
+   "83dcd42c",
+   "어느 지역인가요"
+  ],
+  "dashboard.window.28": [
+   "91914158",
+   "지난 4주"
+  ],
+  "dashboard.window.28.phrase": [
+   "ae673a5d",
+   "지난 4주"
+  ],
+  "dashboard.window.365": [
+   "b77eef69",
+   "지난 12개월"
+  ],
+  "dashboard.window.365.phrase": [
+   "2ac8091b",
+   "지난 12개월"
+  ],
+  "dashboard.window.7": [
+   "0603deca",
+   "지난 7일"
+  ],
+  "dashboard.window.7.phrase": [
+   "0485c747",
+   "지난 7일"
+  ],
+  "date.day.0": [
+   "f40d7f51",
+   "월"
+  ],
+  "date.day.1": [
+   "d1eb39b0",
+   "화"
+  ],
+  "date.day.2": [
+   "58339f45",
+   "수"
+  ],
+  "date.day.3": [
+   "7da11212",
+   "목"
+  ],
+  "date.day.4": [
+   "66dab40c",
+   "금"
+  ],
+  "date.day.5": [
+   "fdeb71b5",
+   "토"
+  ],
+  "date.day.6": [
+   "db18f17f",
+   "일"
+  ],
+  "date.long": [
+   "ade39ee8",
+   "{year}년 {month} {day}일"
+  ],
+  "date.medium": [
+   "70fba1e6",
+   "{year}년 {mon} {day}일"
+  ],
+  "date.mon.1": [
+   "5c5db120",
+   "1월"
+  ],
+  "date.mon.10": [
+   "6877e849",
+   "10월"
+  ],
+  "date.mon.11": [
+   "3e630d29",
+   "11월"
+  ],
+  "date.mon.12": [
+   "f2a0cfbc",
+   "12월"
+  ],
+  "date.mon.2": [
+   "caf71b3f",
+   "2월"
+  ],
+  "date.mon.3": [
+   "b4b7d381",
+   "3월"
+  ],
+  "date.mon.4": [
+   "617531b4",
+   "4월"
+  ],
+  "date.mon.5": [
+   "8c78fe5b",
+   "5월"
+  ],
+  "date.mon.6": [
+   "b27fd46e",
+   "6월"
+  ],
+  "date.mon.7": [
+   "c43f56b9",
+   "7월"
+  ],
+  "date.mon.8": [
+   "41e1d82a",
+   "8월"
+  ],
+  "date.mon.9": [
+   "451e2b71",
+   "9월"
+  ],
+  "date.mon_year": [
+   "d5ea3a95",
+   "{year}년 {mon}"
+  ],
+  "date.month.1": [
+   "37082e68",
+   "1월"
+  ],
+  "date.month.10": [
+   "fdd79178",
+   "10월"
+  ],
+  "date.month.11": [
+   "9de6fe1d",
+   "11월"
+  ],
+  "date.month.12": [
+   "8fb204ca",
+   "12월"
+  ],
+  "date.month.2": [
+   "c877c6ff",
+   "2월"
+  ],
+  "date.month.3": [
+   "9d95a2cf",
+   "3월"
+  ],
+  "date.month.4": [
+   "4afe6ea1",
+   "4월"
+  ],
+  "date.month.5": [
+   "8c78fe5b",
+   "5월"
+  ],
+  "date.month.6": [
+   "d5808c0e",
+   "6월"
+  ],
+  "date.month.7": [
+   "e9cf7a1c",
+   "7월"
+  ],
+  "date.month.8": [
+   "a66d8970",
+   "8월"
+  ],
+  "date.month.9": [
+   "cd559ea0",
+   "9월"
+  ],
+  "date.month_year": [
+   "d2d73eec",
+   "{year}년 {month}"
+  ],
+  "date.of.1": [
+   "37082e68",
+   "1월"
+  ],
+  "date.of.10": [
+   "fdd79178",
+   "10월"
+  ],
+  "date.of.11": [
+   "9de6fe1d",
+   "11월"
+  ],
+  "date.of.12": [
+   "8fb204ca",
+   "12월"
+  ],
+  "date.of.2": [
+   "c877c6ff",
+   "2월"
+  ],
+  "date.of.3": [
+   "9d95a2cf",
+   "3월"
+  ],
+  "date.of.4": [
+   "4afe6ea1",
+   "4월"
+  ],
+  "date.of.5": [
+   "8c78fe5b",
+   "5월"
+  ],
+  "date.of.6": [
+   "d5808c0e",
+   "6월"
+  ],
+  "date.of.7": [
+   "e9cf7a1c",
+   "7월"
+  ],
+  "date.of.8": [
+   "a66d8970",
+   "8월"
+  ],
+  "date.of.9": [
+   "cd559ea0",
+   "9월"
+  ],
+  "date.short": [
+   "13346039",
+   "{mon} {day}일"
+  ],
+  "date.weekday": [
+   "4cb90d35",
+   "{mon} {day}일 ({weekday})"
+  ],
+  "domain.change": [
+   "38804fcf",
+   "다음을 누르면 GitHub에서 다음이 바뀌어요:"
+  ],
+  "domain.change.address": [
+   "c3689a57",
+   "사이트 주소가 {domain}(으)로 바뀌어요."
+  ],
+  "domain.change.file": [
+   "3b037137",
+   "Pressless가 {domain}이(가) 적힌 CNAME 파일을 추가해요. 저장소의 기록에 남아요."
+  ],
+  "domain.change.gap": [
+   "4ff78d25",
+   "예전 주소는 {domain}(으)로 연결돼요. 도메인 판매처에 아래 레코드를 넣기 전까지는 사이트에 들어갈 수 없으니, 바로 입력할 수 있게 준비해 두세요."
+  ],
+  "domain.change.next": [
+   "9cedfcec",
+   "준비되면 다음을 누르세요."
+  ],
+  "domain.change.ready": [
+   "7c32b914",
+   "도메인 판매처에서 입력할 내용이에요:"
+  ],
+  "domain.change.verify": [
+   "5cbbe037",
+   "GitHub은 다른 계정이 이 이름을 가져가지 못하도록 먼저 GitHub에서 이름을 인증하라고 권해요. 선택 사항이고, GitHub 계정의 Pages 설정에서 해요."
+  ],
+  "domain.done": [
+   "f788fa26",
+   "이제 사이트 주소는 {link}이고, 안전하게 열려요."
+  ],
+  "domain.done.heading": [
+   "e849d39d",
+   "사이트에 내 도메인 이름이 생겼어요"
+  ],
+  "domain.done.publish": [
+   "5228064b",
+   "검색 엔진용 사이트 지도와 연결 주소에 새 주소가 들어가도록 한 번 더 게시하세요."
+  ],
+  "domain.done.remove": [
+   "feae9791",
+   "이 이름을 그만 쓰려면 GitHub에서 저장소의 Pages 설정에서 이름을 지운 다음, 설정에서 사이트 주소를 바꾸세요."
+  ],
+  "domain.field": [
+   "4cbcc019",
+   "내 도메인 이름"
+  ],
+  "domain.hint.alphabet": [
+   "50e36ff0",
+   "Pressless는 아직 이 문자로 된 이름을 확인할 수 없어요. 도메인 판매처에 나오는 a~z 영문자 형태, 즉 xn--로 시작하는 형태로 입력하세요."
+  ],
+  "domain.hint.certificate_failed": [
+   "bcb86cb8",
+   "GitHub이 인증서를 만들지 못했어요. 도메인 판매처에 이전 단계에 나온 레코드만 있는지 확인한 다음, 기다렸다가 다음을 다시 누르세요."
+  ],
+  "domain.hint.certificate_wait": [
+   "10f9fd83",
+   "인증서가 아직 준비되지 않았어요. 문제는 없으니 나갔다가 다시 와도 돼요. GitHub에 따르면 최대 24시간이 걸릴 수 있어요."
+  ],
+  "domain.hint.name": [
+   "6689b686",
+   "산 이름을 입력하세요. 예: example.com"
+  ],
+  "domain.hint.not_serving": [
+   "8bdd65e1",
+   "GitHub Pages가 이 저장소의 기본 폴더를 보여 주고 있지 않아서, 도메인 이름이 사이트로 연결되지 않아요. 먼저 사이트를 게시한 다음 다시 오세요."
+  ],
+  "domain.hint.takeover": [
+   "b4dce39b",
+   "사이트가 아직 GitHub Actions로 만들어지고 있어요. 먼저 게시해서 Pressless로 바꾼 다음 다시 오세요."
+  ],
+  "domain.intro": [
+   "6b2d1229",
+   "example.com 같은 웹 주소를 샀다면 사이트가 그 주소에 나타나게 할 수 있어요. 아래에 입력하세요. 아직 아무것도 바뀌지 않아요."
+  ],
+  "domain.leave": [
+   "b1c80427",
+   "이 창을 닫았다가 다시 와도 돼요. 설정에서 내 도메인 이름 사용을 누르면 이 단계가 다시 열려요. 이름이 GitHub으로 연결되면 다음을 누르세요."
+  ],
+  "domain.records.name": [
+   "c7e114e7",
+   "이름 또는 호스트"
+  ],
+  "domain.records.part": [
+   "bdabd056",
+   "{domain}은(는) {bought}의 일부예요. {bought}을(를) 산 곳에 로그인해서 DNS 설정을 열고 이 항목을 추가하세요. 이름이 {part}인 다른 레코드는 보안 주소가 작동하지 않게 할 수 있으니 지우세요:"
+  ],
+  "domain.records.type": [
+   "baaddf70",
+   "유형"
+  ],
+  "domain.records.value": [
+   "99fad8cf",
+   "값 또는 대상"
+  ],
+  "domain.records.whole": [
+   "a0fcce1a",
+   "{domain}을(를) 산 곳에 로그인해서 DNS 설정을 열고 아래 항목을 하나씩 추가하세요. 이름이 @인 다른 A 또는 AAAA 레코드는 보안 주소가 작동하지 않게 할 수 있으니 지우세요:"
+  ],
+  "domain.records.www": [
+   "4ecab56c",
+   "{bought}을(를) 샀고 {domain}을(를) 원하시네요. 산 곳에 로그인해서 DNS 설정을 열고 아래 항목을 하나씩 추가하세요. 같은 이름의 다른 레코드는 보안 주소가 작동하지 않게 할 수 있으니 지우세요:"
+  ],
+  "domain.secure": [
+   "d79b33df",
+   "이제 GitHub이 {domain}의 보안 인증서를 만들어요. 인증서가 있어야 https로 열려요. 이름이 GitHub으로 연결된 뒤에도 시간이 좀 걸릴 수 있어요. 확인하려면 다음을 누르세요. 준비되었으면 Pressless가 보안 주소를 켜요."
+  ],
+  "domain.set": [
+   "a2ed1d0a",
+   "이제 GitHub은 사이트가 {domain}에 있다는 것을 알아요. 지금 도메인 판매처에 다음을 입력하세요:"
+  ],
+  "domain.settings_link": [
+   "9d3805b8",
+   "내 도메인 이름 사용"
+  ],
+  "domain.state.elsewhere": [
+   "229832ad",
+   "이름이 GitHub이 아닌 다른 곳으로 연결돼요. 사이트 앞에 Cloudflare 같은 서비스를 쓰는 게 아니라면 다른 레코드가 있는지 확인하세요."
+  ],
+  "domain.state.not_yet": [
+   "ca5b2e5d",
+   "이 컴퓨터에서는 아직 이름을 찾을 수 없어요. 레코드를 입력한 뒤 모든 곳에 퍼지기까지 최대 24시간이 걸릴 수 있어요."
+  ],
+  "domain.state.ready": [
+   "ecd13fe9",
+   "이 컴퓨터에서 보기에는 이제 이름이 GitHub으로 연결돼요."
+  ],
+  "domain.step.change": [
+   "6eb4bc42",
+   "바뀌는 것"
+  ],
+  "domain.step.name": [
+   "ce3be6a7",
+   "내 도메인 이름"
+  ],
+  "domain.step.records": [
+   "2dc2a535",
+   "도메인 판매처에 알리기"
+  ],
+  "domain.step.secure": [
+   "5ad14205",
+   "보안 주소"
+  ],
+  "editor.add_photograph": [
+   "c1bab482",
+   "사진 추가"
+  ],
+  "editor.address": [
+   "56ef8f20",
+   "주소"
+  ],
+  "editor.bin_proof": [
+   "21858b04",
+   "이 교정본 버리기"
+  ],
+  "editor.categories": [
+   "b8b1d894",
+   "카테고리"
+  ],
+  "editor.change_address": [
+   "924eb001",
+   "주소 바꾸기"
+  ],
+  "editor.hint.bad_address": [
+   "f5d480f3",
+   "주소에는 영문 소문자 a~z, 숫자 0~9, 그리고 -만 쓸 수 있어요."
+  ],
+  "editor.hint.forwarded": [
+   "5d0c22a4",
+   "다른 글의 예전 주소가 거기서 연결되고 있어요."
+  ],
+  "editor.hint.gone": [
+   "879ba4ad",
+   "이 글은 더 이상 없어요."
+  ],
+  "editor.hint.proof": [
+   "d3e0e4ad",
+   "교정본의 주소는 바꿀 수 없어요."
+  ],
+  "editor.hint.proof_waiting": [
+   "afef866f",
+   "변경 내용을 사이트에 올리거나 이 교정본을 버린 다음 주소를 바꾸세요."
+  ],
+  "editor.hint.taken": [
+   "17e5d79d",
+   "다른 글이 이미 그 주소를 쓰고 있어요."
+  ],
+  "editor.journal.kept_off": [
+   "8afafd72",
+   "이 글들은 여기에 보관되고, 저널이 꺼져 있는 동안에는 사이트에 나오지 않아요."
+  ],
+  "editor.journal.off": [
+   "8b8f6a27",
+   "저널이 꺼져 있어요. 저널은 블로그처럼 사이트에서 날짜가 붙는 부분이에요: 글마다 자기 페이지가 생기고, 저널에는 최신 글부터 목록이 나와요. 꺼져 있는 동안 글은 여기에 남아 있고 사이트에는 나오지 않아요. 메뉴에 저널 링크가 있다면, 페이지 화면의 머리글이나 내비게이션에서 지울 때까지 그 링크는 남아 있어요."
+  ],
+  "editor.journal.on": [
+   "d5265f93",
+   "저널이 켜져 있어요: 게시한 글마다 사이트에 자기 페이지가 생기고, 저널에는 최신 글부터 목록이 나와요."
+  ],
+  "editor.journal.on_published": [
+   "7c42bf2e",
+   "끄면 다음 게시 때 게시한 글이 사이트에서 내려가고, 다시 켜면 돌아와요."
+  ],
+  "editor.journal.turn_off": [
+   "96578d8e",
+   "저널 끄기"
+  ],
+  "editor.journal.turn_on": [
+   "a0e2064c",
+   "저널 켜기"
+  ],
+  "editor.list.add_home": [
+   "5deea97c",
+   "홈 페이지 추가"
+  ],
+  "editor.list.add_menu": [
+   "e949e9be",
+   "메뉴 추가"
+  ],
+  "editor.list.blank": [
+   "ccb49471",
+   "빈 글"
+  ],
+  "editor.list.carry_on": [
+   "134be546",
+   "이어서 하기:"
+  ],
+  "editor.list.changed": [
+   "766017a2",
+   "아직 사이트에 없는 변경 내용"
+  ],
+  "editor.list.drafts": [
+   "f592e6a4",
+   "초안"
+  ],
+  "editor.list.later_changes": [
+   "dc04a91e",
+   "나중에 한 변경 내용"
+  ],
+  "editor.list.new": [
+   "a62a7c03",
+   "새 글"
+  ],
+  "editor.list.new_page": [
+   "40126b0e",
+   "새 페이지"
+  ],
+  "editor.list.none": [
+   "bd3ce633",
+   "아직 없어요."
+  ],
+  "editor.list.on_site": [
+   "c9050e71",
+   "사이트에 있음"
+  ],
+  "editor.list.page_name": [
+   "25f322d1",
+   "페이지 이름"
+  ],
+  "editor.list.pages": [
+   "a14fbf2a",
+   "내 페이지"
+  ],
+  "editor.list.pages_unreadable": [
+   "f4cecabb",
+   "Pressless가 페이지 폴더를 열 수 없어요."
+  ],
+  "editor.list.parts": [
+   "fd83f20a",
+   "모든 페이지의 공통 부분"
+  ],
+  "editor.list.parts_note": [
+   "dc883e5f",
+   "여기서 하나를 바꾸면 사이트의 모든 페이지에 나타나요."
+  ],
+  "editor.list.start_from": [
+   "eb3f51dc",
+   "시작 바탕"
+  ],
+  "editor.list.undone": [
+   "b15b95cc",
+   "되돌리기로 사이트에서 내려감"
+  ],
+  "editor.list.unreadable": [
+   "bdfcabe9",
+   "Pressless가 이 파일을 열 수 없어요"
+  ],
+  "editor.list.untitled": [
+   "630c74b2",
+   "제목 없음"
+  ],
+  "editor.pages.footer": [
+   "26c87bb5",
+   "바닥글"
+  ],
+  "editor.pages.header": [
+   "ba5caa42",
+   "머리글"
+  ],
+  "editor.pages.home": [
+   "3a786953",
+   "홈"
+  ],
+  "editor.pages.navigation": [
+   "3db65f8c",
+   "내비게이션"
+  ],
+  "editor.panel.add": [
+   "f552a1e7",
+   "추가:"
+  ],
+  "editor.panel.add_button": [
+   "9fd728c6",
+   "추가"
+  ],
+  "editor.panel.bold": [
+   "94fee62e",
+   "굵게"
+  ],
+  "editor.panel.caption": [
+   "7e6568d1",
+   "설명(있다면)"
+  ],
+  "editor.panel.choose": [
+   "29afaa1f",
+   "사진 고르기"
+  ],
+  "editor.panel.colour.accent": [
+   "4caf506b",
+   "사이트 강조 색"
+  ],
+  "editor.panel.colour.muted": [
+   "00bc622b",
+   "사이트의 연한 글자 색"
+  ],
+  "editor.panel.colour.picked": [
+   "b0043728",
+   "원하는 색:"
+  ],
+  "editor.panel.colour.use": [
+   "a2b26ff7",
+   "이 색 사용"
+  ],
+  "editor.panel.italic": [
+   "9bf37cb5",
+   "기울임"
+  ],
+  "editor.panel.link": [
+   "a6a32dbc",
+   "링크"
+  ],
+  "editor.panel.marks": [
+   "f9b91c22",
+   "서식 기호"
+  ],
+  "editor.panel.marks_note": [
+   "098cc6aa",
+   "이 부분에는 무지개 글자나 자동으로 계산되는 햇수처럼, 입력하는 동안 페이지에 보여 줄 수 없는 서식 기호가 쓰였어요. 서식 기호는 여기서 바꾸세요."
+  ],
+  "editor.panel.move_down": [
+   "40bb50da",
+   "아래로"
+  ],
+  "editor.panel.move_up": [
+   "c66feb5e",
+   "위로"
+  ],
+  "editor.panel.photograph": [
+   "bb1de972",
+   "사진"
+  ],
+  "editor.panel.remove": [
+   "c3812fc4",
+   "삭제"
+  ],
+  "editor.panel.title": [
+   "b03b2a01",
+   "이 부분"
+  ],
+  "editor.press": [
+   "b277e095",
+   "사이트에 올리기"
+  ],
+  "editor.proof_title": [
+   "70b2a0d1",
+   "교정본(미리 보기)"
+  ],
+  "editor.show_marks": [
+   "7371b65a",
+   "서식 기호 보기"
+  ],
+  "editor.show_visual": [
+   "a49757bd",
+   "편집 화면 보기"
+  ],
+  "editor.site_line": [
+   "36c6c8e2",
+   "{address}의 <b>{name}</b> 편집 중"
+  ],
+  "editor.site_line.unnamed": [
+   "5af93124",
+   "내 사이트"
+  ],
+  "editor.standing.draft": [
+   "47021a76",
+   "초안이에요. 사이트에 없어요."
+  ],
+  "editor.standing.published": [
+   "b0a3405c",
+   "이 글은 사이트에 있어요. 변경 내용은 게시할 때까지 이 컴퓨터에만 있어요."
+  ],
+  "editor.standing.waiting": [
+   "05e9b3fa",
+   "이 변경 내용은 아직 사이트에 없어요."
+  ],
+  "editor.tags": [
+   "1331275b",
+   "태그"
+  ],
+  "editor.throw_draft": [
+   "02c6fc6a",
+   "이 초안 버리기"
+  ],
+  "editor.title": [
+   "7e8cd205",
+   "제목"
+  ],
+  "editor.undo": [
+   "99607c29",
+   "마지막으로 올린 것 되돌리기"
+  ],
+  "face.about": [
+   "4efca0d1",
+   "정보"
+  ],
+  "face.after_setup": [
+   "4ca59375",
+   "처음 준비를 마치면 사용할 수 있어요"
+  ],
+  "face.files": [
+   "abc7e989",
+   "파일"
+  ],
+  "face.forbidden": [
+   "78342a09",
+   "접근할 수 없어요"
+  ],
+  "face.help": [
+   "b79cac92",
+   "도움말"
+  ],
+  "face.journal": [
+   "43b7c75d",
+   "저널"
+  ],
+  "face.link_spent": [
+   "ea6f3577",
+   "이미 사용한 링크예요. 이 탭을 닫고 Pressless를 다시 시작하세요."
+  ],
+  "face.look": [
+   "a0de5719",
+   "디자인"
+  ],
+  "face.message.ok": [
+   "565339bc",
+   "확인"
+  ],
+  "face.more": [
+   "d47d7cb0",
+   "더보기"
+  ],
+  "face.not_found": [
+   "e3ebaa16",
+   "찾을 수 없어요"
+  ],
+  "face.pages": [
+   "9046da16",
+   "페이지"
+  ],
+  "face.report": [
+   "f9154cd7",
+   "제안 또는 문제 신고"
+  ],
+  "face.running": [
+   "3011c9a3",
+   "Pressless가 실행 중이에요."
+  ],
+  "face.settings": [
+   "74a883a0",
+   "설정"
+  ],
+  "face.sites": [
+   "9d769093",
+   "사이트"
+  ],
+  "face.true_colours": [
+   "971d676a",
+   "미리 보기를 실제 색으로 보기"
+  ],
+  "face.usage": [
+   "accbe5ad",
+   "사용 보고서"
+  ],
+  "face.view_site": [
+   "155a64f0",
+   "사이트 보기"
+  ],
+  "face.visitors": [
+   "68f7d7fb",
+   "방문자"
+  ],
+  "face.your_site": [
+   "5af93124",
+   "내 사이트"
+  ],
+  "failure.again": [
+   "aa3090fa",
+   "다시 시도해 보세요. 계속 이런다면 아래 세부 정보를 도와주는 분께 보내 주세요."
+  ],
+  "failure.assistant.Refused.next": [
+   "874ab5c8",
+   "아무것도 바뀌지 않았어요."
+  ],
+  "failure.assistant.Refused.what": [
+   "98146f33",
+   "{said}"
+  ],
+  "failure.blocks.SectionRefused.what": [
+   "8f76a556",
+   "Pressless가 페이지의 그 부분을 쓸 수 없어요."
+  ],
+  "failure.builder.BuildStopped.next": [
+   "24708dc0",
+   "아래 세부 정보에 나온 파일을 확인한 다음 다시 시도하세요. 계속 이런다면 세부 정보를 도와주는 분께 보내 주세요."
+  ],
+  "failure.builder.BuildStopped.what": [
+   "8b31515d",
+   "파일 하나 때문에 Pressless가 사이트를 만들 수 없어요."
+  ],
+  "failure.builder.SiteFolderUnusable.what": [
+   "950cabe7",
+   "Pressless가 사이트를 만드는 폴더에 쓸 수 없어요."
+  ],
+  "failure.copy_location": [
+   "83bb108f",
+   "위치 복사"
+  ],
+  "failure.credentials.CredentialError.next": [
+   "b9d9e5ef",
+   "키링이 잠겨 있다면 잠금을 풀고 다시 시도하세요. 그렇지 않다면 설정에서 다시 입력하세요. 계속 이런다면 아래 세부 정보를 도와주는 분께 보내 주세요."
+  ],
+  "failure.credentials.CredentialError.what": [
+   "60275a96",
+   "Pressless가 이 컴퓨터의 키링에서 {secret}에 안전하게 접근할 수 없어요."
+  ],
+  "failure.credentials.NoStore.next": [
+   "12d27946",
+   "아래 세부 정보를 도와주는 분께 보내 주세요."
+  ],
+  "failure.credentials.NoStore.what": [
+   "83315ee8",
+   "이 컴퓨터에서 {secret}을(를) 안전하게 보관할 곳을 찾지 못했어요."
+  ],
+  "failure.credentials.NotStored.next": [
+   "8dcf995c",
+   "설정에서 다시 입력하세요."
+  ],
+  "failure.credentials.NotStored.what": [
+   "c16ff192",
+   "Pressless에 아직 {secret}이(가) 없어요."
+  ],
+  "failure.editor.AddressRefused.next": [
+   "c47a6c9f",
+   "다른 주소를 고르거나 지금 주소를 그대로 두세요."
+  ],
+  "failure.editor.AddressRefused.what": [
+   "e8231168",
+   "{hint}"
+  ],
+  "failure.editor.BlocksUnreadable.next": [
+   "17fb3548",
+   "이 글을 다시 열어 이어서 하거나, 서식 기호 보기를 사용하세요."
+  ],
+  "failure.editor.BlocksUnreadable.what": [
+   "8761ef49",
+   "저장 안 됨: Pressless가 글의 문단을 남겨 둔 그대로 보관할 수 없어요."
+  ],
+  "failure.editor.ChangedElsewhere.next": [
+   "0fc7bebf",
+   "그 뒤로 입력한 내용을 복사한 다음 저널에서 글을 다시 여세요."
+  ],
+  "failure.editor.ChangedElsewhere.what": [
+   "c16d3e94",
+   "이 글이 다른 창에서나 Pressless 밖에서 바뀌어서, Pressless가 그 위에 저장하지 않았어요."
+  ],
+  "failure.editor.TooManyCopies.next": [
+   "67292a1b",
+   "Pressless-data 폴더를 열어 초안 하나만 남기고 나머지는 drafts 폴더 밖으로 옮기세요."
+  ],
+  "failure.editor.TooManyCopies.what": [
+   "624d68b1",
+   "이 글의 게시하지 않은 변경 내용을 담은 초안이 둘 이상이어서 Pressless가 글을 열지 않았어요."
+  ],
+  "failure.face.FolderNotOpened.next": [
+   "984dbe3d",
+   "대신 위치 복사를 사용해서 파일 관리자에 붙여 넣으세요."
+  ],
+  "failure.face.FolderNotOpened.what": [
+   "ac17c864",
+   "Pressless가 폴더를 열 수 없어요."
+  ],
+  "failure.face.NoRoom.next": [
+   "09cd5804",
+   "이 컴퓨터의 드라이브에 공간을 확보한 다음 파일을 다시 보내세요."
+  ],
+  "failure.face.NoRoom.what": [
+   "b7bce042",
+   "이 컴퓨터의 드라이브에 그 파일을 받을 만큼 빈 공간이 없어요."
+  ],
+  "failure.files.NotAllowed.next": [
+   "b8c81905",
+   "MP3, Ogg, WAV, M4A, MP4, WebM, PDF, ZIP 또는 일반 텍스트 파일을 그 종류에 맞는 확장자로 이름 붙여서 고르세요."
+  ],
+  "failure.files.NotAllowed.what": [
+   "8bb26fa2",
+   "그 파일은 Pressless가 사이트에 넣을 수 있는 종류가 아니거나, 이름이 내용과 맞지 않아서 추가하지 않았어요."
+  ],
+  "failure.files.TooLarge.next": [
+   "549bb90a",
+   "파일을 더 작게 만들거나, 다른 곳에 올리고 그 주소를 입력하세요."
+  ],
+  "failure.files.TooLarge.what": [
+   "e1d6166f",
+   "그 파일은 {mib} MiB(약 {mb} MB)보다 커서 추가하지 않았어요."
+  ],
+  "failure.files_screen.FileInUse.next": [
+   "328ea32a",
+   "먼저 그 페이지들에서 파일을 빼고, 아직 편집 중인 페이지는 게시하거나 버린 다음 지우세요."
+  ],
+  "failure.files_screen.FileInUse.what": [
+   "3b0a0c8f",
+   "그 파일은 {pages}에서 쓰이고 있어서 지우지 않았어요."
+  ],
+  "failure.github_signin.Declined.next": [
+   "21bc03fd",
+   "원할 때 언제든 설정에서 GitHub에 다시 로그인하세요."
+  ],
+  "failure.github_signin.Declined.what": [
+   "27af435a",
+   "GitHub에서 로그인이 취소되었어요."
+  ],
+  "failure.github_signin.Expired.next": [
+   "8ef472f6",
+   "설정에서 GitHub에 다시 로그인하세요."
+  ],
+  "failure.github_signin.Expired.what": [
+   "e815cc08",
+   "GitHub 로그인 코드의 유효 시간이 지났어요."
+  ],
+  "failure.github_signin.Pending.next": [
+   "9e9fd091",
+   "GitHub 페이지에 코드를 입력하고 Authorize를 클릭한 다음 다시 시도하세요."
+  ],
+  "failure.github_signin.Pending.what": [
+   "56f5cf02",
+   "GitHub이 아직 응답을 받지 못했어요."
+  ],
+  "failure.github_signin.SignedOut.link": [
+   "2e5f7935",
+   "GitHub에 다시 로그인"
+  ],
+  "failure.github_signin.SignedOut.next": [
+   "af9a7566",
+   "설정에서 GitHub에 다시 로그인한 다음 다시 시도하세요."
+  ],
+  "failure.github_signin.SignedOut.what": [
+   "5d4e3573",
+   "GitHub이 Pressless를 로그아웃시켰어요."
+  ],
+  "failure.google_signin.Declined.next": [
+   "4eda45a3",
+   "원할 때 언제든 설정에서 Google로 로그인하세요."
+  ],
+  "failure.google_signin.Declined.what": [
+   "4bdf3691",
+   "Pressless가 방문자 수를 읽지 않도록 선택했어요."
+  ],
+  "failure.google_signin.Expired.next": [
+   "3a295ead",
+   "설정에서 Google로 다시 로그인하세요."
+  ],
+  "failure.google_signin.Expired.what": [
+   "0330fd79",
+   "Google 로그인이 너무 오래 걸렸어요."
+  ],
+  "failure.insights.InsightsError.next": [
+   "43f14899",
+   "나중에 다시 시도하세요. 계속 이런다면 아래 세부 정보를 도와주는 분께 보내 주세요."
+  ],
+  "failure.insights.InsightsError.what": [
+   "6cd49fb1",
+   "Google이 Pressless가 사용할 수 없는 답을 보냈어요."
+  ],
+  "failure.insights.NotConfigured.next": [
+   "bf1da4d7",
+   "보고 싶다면 설정에서 대시보드를 설정하세요."
+  ],
+  "failure.insights.NotConfigured.what": [
+   "78e4e2f2",
+   "방문자 수가 설정되지 않았어요."
+  ],
+  "failure.insights.RateLimited.next": [
+   "ef7fbdb0",
+   "나중에 다시 시도하세요."
+  ],
+  "failure.insights.RateLimited.what": [
+   "b511ced8",
+   "Google이 다시 요청하기 전에 기다려 달라고 했어요."
+  ],
+  "failure.insights.Refused.next": [
+   "1d81187f",
+   "설정에서 Google에 다시 로그인하세요."
+  ],
+  "failure.insights.Refused.what": [
+   "7b8142da",
+   "Google이 Pressless가 방문자 수를 읽도록 허락하지 않았어요."
+  ],
+  "failure.insights.Unreachable.next": [
+   "176afd02",
+   "인터넷 연결을 확인하고 다시 시도하세요."
+  ],
+  "failure.insights.Unreachable.what": [
+   "c9bce398",
+   "Pressless가 Google에 연결할 수 없어요."
+  ],
+  "failure.installer.InstallFailed.next": [
+   "43f14899",
+   "나중에 다시 시도하세요. 계속 이런다면 아래 세부 정보를 도와주는 분께 보내 주세요."
+  ],
+  "failure.installer.InstallFailed.what": [
+   "53de59ca",
+   "Pressless가 새 버전을 설치할 수 없어요. 지금 버전은 그대로 설치되어 있어요."
+  ],
+  "failure.installer.UpdateError.next": [
+   "0081b8ae",
+   "이 버전을 계속 사용하고 나중에 다시 시도하세요."
+  ],
+  "failure.installer.UpdateError.what": [
+   "6ddd6d70",
+   "Pressless가 스스로 업데이트할 수 없어요."
+  ],
+  "failure.jpegxl.NotInstalled.next": [
+   "10d8e131",
+   "먼저 설정에서 JPEG XL 지원을 추가하세요."
+  ],
+  "failure.jpegxl.NotInstalled.what": [
+   "a88c9a6e",
+   "JPEG XL 사진이에요."
+  ],
+  "failure.log": [
+   "f9dbf2f5",
+   "로그는 {log}이고, 오래된 부분은 {old}예요. 둘 다 프로그램 옆의 Pressless-data 폴더에 있어요."
+  ],
+  "failure.look.LookUnreadable.next": [
+   "3cebd3fa",
+   "사이트는 지금 디자인을 그대로 유지해요. Pressless 폴더의 look/choices.json을 직접 고쳤다면 휴지통에서 이전 사본을 되돌려 놓으세요."
+  ],
+  "failure.look.LookUnreadable.what": [
+   "dfdee5ac",
+   "Pressless가 사이트 디자인을 이루는 설정을 읽을 수 없어서 아무것도 바꾸지 않았어요."
+  ],
+  "failure.look_screen.LookRefused.next": [
+   "61ccabad",
+   "디자인 화면을 다시 열고 한 번 더 고르세요."
+  ],
+  "failure.look_screen.LookRefused.what": [
+   "17d11667",
+   "디자인 선택 중 하나가 Pressless에서 제공하는 것이 아니어서 아무것도 저장하지 않았어요."
+  ],
+  "failure.main.PortHeld.next": [
+   "de9b2831",
+   "그 프로그램을 닫거나, {name} 없이 Pressless를 시작하세요."
+  ],
+  "failure.main.PortHeld.what": [
+   "6c330b98",
+   "{name}이(가) 요청하는 포트 {port}에서 Pressless를 시작할 수 없어요. 다른 프로그램이 그 포트를 쓰고 있어요."
+  ],
+  "failure.manual.ManualMissing.next": [
+   "7757150f",
+   "다른 기능은 모두 그대로 작동해요. 설명서를 되찾으려면 Pressless를 다시 내려받으세요."
+  ],
+  "failure.manual.ManualMissing.what": [
+   "7cd26e5c",
+   "Pressless가 설명서를 찾을 수 없어요. 이 Pressless가 손상되었을 수 있어요."
+  ],
+  "failure.marks.Unwritable.next": [
+   "952eae21",
+   "그 단어들의 서식을 없애거나, 서식 기호 보기로 확인하세요."
+  ],
+  "failure.marks.Unwritable.what": [
+   "4261755a",
+   "저장 안 됨: Pressless가 그 서식을 글의 서식 기호로 보관할 수 없어요."
+  ],
+  "failure.menu.Refused.next": [
+   "af80b8df",
+   "메뉴를 다시 열어 이어서 하거나, 코드 보기를 사용하세요."
+  ],
+  "failure.menu.Refused.what": [
+   "138dff01",
+   "저장 안 됨: Pressless가 메뉴의 링크를 남겨 둔 그대로 보관할 수 없어요."
+  ],
+  "failure.menu.Unusual.next": [
+   "31818ced",
+   "내비게이션의 코드에서 링크를 바꾸세요."
+  ],
+  "failure.menu.Unusual.what": [
+   "af84b27c",
+   "Pressless는 이런 구성의 메뉴를 편집하지 않아요."
+  ],
+  "failure.open_folder": [
+   "6a908402",
+   "폴더 열기"
+  ],
+  "failure.page_editor.NameRefused.next": [
+   "9e1a5957",
+   "다른 이름을 고르거나 페이지를 그대로 두세요."
+  ],
+  "failure.page_editor.NameRefused.what": [
+   "e8231168",
+   "{hint}"
+  ],
+  "failure.page_editor.SectionsUnreadable.next": [
+   "73a1edd3",
+   "이 페이지를 다시 열어 이어서 하거나, 코드 보기를 사용하세요."
+  ],
+  "failure.page_editor.SectionsUnreadable.what": [
+   "1793b273",
+   "저장 안 됨: Pressless가 페이지의 구역을 남겨 둔 그대로 보관할 수 없어요."
+  ],
+  "failure.paths.FolderUnusable.next": [
+   "5953cce2",
+   "파일을 저장할 수 있는 폴더로 Pressless를 옮긴 다음 다시 시작하세요."
+  ],
+  "failure.paths.FolderUnusable.what": [
+   "315082f2",
+   "Pressless가 Pressless-data 폴더를 만들거나 그 폴더에 쓸 수 없어요."
+  ],
+  "failure.paths.NotPackaged.next": [
+   "7ce1618e",
+   "내려받은 파일을 두 번 클릭해서 Pressless를 시작하세요."
+  ],
+  "failure.paths.NotPackaged.what": [
+   "c9e38700",
+   "Pressless가 어디에서 실행되고 있는지 알 수 없어요."
+  ],
+  "failure.photographs.NotAPhotograph.next": [
+   "8f81cdce",
+   "JPEG, PNG, WebP, GIF, AVIF 또는 JPEG XL 사진을 고르세요."
+  ],
+  "failure.photographs.NotAPhotograph.what": [
+   "51719a92",
+   "그 파일은 Pressless가 사이트에 넣을 수 있는 그림이 아니어서 추가하지 않았어요."
+  ],
+  "failure.pressless_import.ImportStopped.next": [
+   "ff3c92cb",
+   "이유는 아래 세부 정보에 있어요. 계속 이런다면 도와주는 분께 보내 주세요."
+  ],
+  "failure.pressless_import.ImportStopped.what": [
+   "2a198a6a",
+   "Pressless가 사이트를 가져올 수 없어요."
+  ],
+  "failure.publisher.Conflict.next": [
+   "a0c2cc13",
+   "다시 시도하세요."
+  ],
+  "failure.publisher.Conflict.what": [
+   "4c8f2731",
+   "Pressless가 게시하는 동안 GitHub의 사이트가 바뀌었어요."
+  ],
+  "failure.publisher.FetchNotWritten.next": [
+   "1cb6acfa",
+   "이 컴퓨터의 드라이브에 공간을 확보한 다음 다시 시도하세요."
+  ],
+  "failure.publisher.FetchNotWritten.what": [
+   "85fde611",
+   "Pressless가 이전 버전의 사이트를 이 컴퓨터에 저장할 수 없어요."
+  ],
+  "failure.publisher.NoPreviousState.next": [
+   "6755356e",
+   "되돌릴 것이 없어요."
+  ],
+  "failure.publisher.NoPreviousState.what": [
+   "3c441739",
+   "되돌아갈 이전 버전의 사이트가 없어요."
+  ],
+  "failure.publisher.OutcomeUnknown.next": [
+   "c2711176",
+   "인터넷 연결을 확인하고 사이트에 올리기를 다시 클릭하세요. 다시 게시해도 안전하고, 그러면 확실해져요."
+  ],
+  "failure.publisher.OutcomeUnknown.what": [
+   "68259b15",
+   "GitHub의 답만으로는 사이트가 업데이트되었는지 알 수 없어요."
+  ],
+  "failure.publisher.PublishError.what": [
+   "20bf4b5a",
+   "GitHub이 Pressless가 예상하지 못한 방식으로 답했어요."
+  ],
+  "failure.publisher.RateLimited.next": [
+   "2c75cedd",
+   "잠시 기다린 다음 다시 시도하세요."
+  ],
+  "failure.publisher.RateLimited.what": [
+   "0b19c178",
+   "GitHub이 Pressless에게 속도를 늦춰 달라고 했어요."
+  ],
+  "failure.publisher.Refused.next": [
+   "f0962cd9",
+   "설정에서 게시 키를 다시 입력한 다음 다시 시도하세요."
+  ],
+  "failure.publisher.Refused.what": [
+   "4783f1a5",
+   "GitHub이 게시 키를 받아 주지 않았어요."
+  ],
+  "failure.publisher.RemoteStateMissing.next": [
+   "a0c2cc13",
+   "다시 시도하세요."
+  ],
+  "failure.publisher.RemoteStateMissing.what": [
+   "a49acd0b",
+   "Pressless가 GitHub에서 필요로 하는 것이 없었어요."
+  ],
+  "failure.publisher.RepositoryMissing.next": [
+   "fd060be7",
+   "설정에서 저장소 이름을 확인한 다음 사이트에 올리기를 다시 클릭하세요."
+  ],
+  "failure.publisher.RepositoryMissing.what": [
+   "6fcb0f62",
+   "GitHub이 사이트의 저장소를 찾을 수 없어요."
+  ],
+  "failure.publisher.RepositoryMoved.next": [
+   "dc4e8915",
+   "설정에서 새 이름을 입력한 다음 사이트에 올리기를 다시 클릭하세요."
+  ],
+  "failure.publisher.RepositoryMoved.what": [
+   "10c7bf8a",
+   "GitHub에 따르면 사이트의 저장소 이름이 바뀌었거나 옮겨졌어요."
+  ],
+  "failure.publisher.SignInRefused.link": [
+   "2e5f7935",
+   "GitHub에 다시 로그인"
+  ],
+  "failure.publisher.SignInRefused.next": [
+   "af9a7566",
+   "설정에서 GitHub에 다시 로그인한 다음 다시 시도하세요."
+  ],
+  "failure.publisher.SignInRefused.what": [
+   "ceb97be0",
+   "GitHub이 Pressless의 로그인을 받아 주지 않았어요."
+  ],
+  "failure.publisher.SiteFolderMissing.next": [
+   "167dbc4d",
+   "사이트를 다시 만든 다음 사이트에 올리기를 다시 클릭하세요. 계속 이런다면 아래 세부 정보를 도와주는 분께 보내 주세요."
+  ],
+  "failure.publisher.SiteFolderMissing.what": [
+   "67f565b5",
+   "Pressless가 사이트를 만드는 폴더를 찾을 수 없어요."
+  ],
+  "failure.publisher.SiteWouldBeEmptied.next": [
+   "026bd2f4",
+   "사이트를 다시 만든 다음 사이트에 올리기를 다시 클릭하세요."
+  ],
+  "failure.publisher.SiteWouldBeEmptied.what": [
+   "6eb52f00",
+   "지금 게시하면 사이트가 비게 되어서 Pressless가 멈췄어요."
+  ],
+  "failure.publisher.StrayFile.next": [
+   "927f5f8e",
+   "사이트 폴더에서 그 파일을 지운 다음 사이트에 올리기를 다시 클릭하세요."
+  ],
+  "failure.publisher.StrayFile.what": [
+   "75614c06",
+   "사이트 폴더에 Pressless가 만들지 않은 파일이 있어요."
+  ],
+  "failure.publisher.TooLarge.next": [
+   "6cbc925f",
+   "큰 파일을 추가했다면 지우거나 줄이세요. 그다음 다시 시도하고, 계속 이런다면 아래 세부 정보를 도와주는 분께 보내 주세요."
+  ],
+  "failure.publisher.TooLarge.what": [
+   "bcfe21c5",
+   "게시하려는 것 중에 GitHub이 받아 주는 크기보다 큰 것이 있어요."
+  ],
+  "failure.publisher.UnfetchablePath.next": [
+   "fab9c9ab",
+   "사이트에서 아래에 나온 파일의 이름을 바꾸고 게시한 다음 다시 시도하세요."
+  ],
+  "failure.publisher.UnfetchablePath.what": [
+   "bd4cd389",
+   "이전 버전의 사이트에 이 컴퓨터가 담을 수 없는 파일 이름이 있어요."
+  ],
+  "failure.publisher.Unreachable.next": [
+   "176afd02",
+   "인터넷 연결을 확인하고 다시 시도하세요."
+  ],
+  "failure.publisher.Unreachable.what": [
+   "611332c7",
+   "Pressless가 GitHub에 연결할 수 없어요."
+  ],
+  "failure.publishing.JournalOff.next": [
+   "29c2c049",
+   "저널 화면에서 저널을 켠 다음 이 글을 다시 게시하세요."
+  ],
+  "failure.publishing.JournalOff.what": [
+   "378794e6",
+   "저널이 꺼져 있어서 글이 사이트에 없어요. 이 글은 여전히 초안으로 저장되어 있어요."
+  ],
+  "failure.publishing.KeptFolderBuilt.next": [
+   "8aefb81c",
+   "GitHub 저장소에서 {folder}의 이름을 바꾸거나 옮긴 다음, 설정 페이지를 다시 저장하고 게시하세요."
+  ],
+  "failure.publishing.KeptFolderBuilt.what": [
+   "306da5a1",
+   "이제 사이트가 {folder}을(를) 만드는데, 설정에서 GitHub의 {folder}을(를) 그대로 두도록 되어 있어서 게시하면 새 파일이 빠지게 돼요."
+  ],
+  "failure.publishing.NothingToPublish.next": [
+   "7e324b55",
+   "먼저 글을 게시하거나, 저널 화면에서 저널 끄기를 클릭하세요. 글이 사라졌다면 아래 세부 정보를 도와주는 분께 보내 주세요."
+  ],
+  "failure.publishing.NothingToPublish.what": [
+   "6dd87fa3",
+   "지금 게시하면 사이트에 글이 하나도 남지 않게 되어서 Pressless가 멈췄어요."
+  ],
+  "failure.publishing.TakeoverOwed.next": [
+   "b1442736",
+   "아래 링크를 따라가서 Pressless로 바꾸세요. 무엇이 바뀌는지 먼저 알려 드려요."
+  ],
+  "failure.publishing.TakeoverOwed.what": [
+   "bb3a951a",
+   "사이트가 아직 GitHub Actions로 만들어지고 있어서 아무것도 게시하지 않았어요."
+  ],
+  "failure.publishing.WouldReplaceASite.next": [
+   "2c432687",
+   "바꾸려는 것이 맞다면 아래에서 GitHub의 사이트 바꾸기를 고른 다음 다시 게시하세요."
+  ],
+  "failure.publishing.WouldReplaceASite.what": [
+   "66b01a4b",
+   "GitHub 저장소에 이미 웹사이트가 있고, 시작 사이트를 게시하면 그 사이트를 바꿔 버리게 되어서 Pressless가 멈췄어요."
+  ],
+  "failure.secret.github_sign_in": [
+   "8feb3d43",
+   "GitHub 로그인 정보"
+  ],
+  "failure.secret.google_sign_in": [
+   "31e7ed82",
+   "Google 로그인 정보"
+  ],
+  "failure.secret.publishing_key": [
+   "fb417fb1",
+   "게시 키"
+  ],
+  "failure.secret.youtube_key": [
+   "b91874e7",
+   "YouTube 키"
+  ],
+  "failure.sendlog.LogNotSent.next": [
+   "5bc3df77",
+   "이 컴퓨터가 인터넷에 연결되어 있는지 확인하고 몇 분 뒤에 다시 시도하세요."
+  ],
+  "failure.sendlog.LogNotSent.what": [
+   "293f0c8a",
+   "로그를 보내지 못했어요."
+  ],
+  "failure.settings.NotSetUp.next": [
+   "e625bb8c",
+   "먼저 처음 준비를 마치세요."
+  ],
+  "failure.settings.NotSetUp.what": [
+   "c9bc0ce4",
+   "Pressless가 아직 준비되지 않았어요."
+  ],
+  "failure.settings.SettingsError.next": [
+   "e48c19c8",
+   "Pressless는 설정을 아무것도 바꾸지 않았어요. 아래 세부 정보를 도와주는 분께 보내 주세요."
+  ],
+  "failure.settings.SettingsError.what": [
+   "a8a38f0a",
+   "Pressless가 설정을 읽거나 저장할 수 없어요."
+  ],
+  "failure.shortcuts.ShortcutError.what": [
+   "a0f1bcf8",
+   "Pressless가 메뉴나 바탕 화면의 바로 가기를 바꿀 수 없어요."
+  ],
+  "failure.show_details": [
+   "1af77ee2",
+   "세부 정보 보기"
+  ],
+  "failure.sitefile.Refused.next": [
+   "ce1f0a68",
+   "Pressless가 저장한 파일을 골라 다시 여세요."
+  ],
+  "failure.sitefile.Refused.what": [
+   "376d86f5",
+   "Pressless가 그 파일을 사이트로 열 수 없어요."
+  ],
+  "failure.store.DanglingReply.next": [
+   "12d27946",
+   "아래 세부 정보를 도와주는 분께 보내 주세요."
+  ],
+  "failure.store.DanglingReply.what": [
+   "37fd8092",
+   "답글이 가리키는 댓글이 없어서 아무것도 저장하지 않았어요."
+  ],
+  "failure.store.EntryNotFound.next": [
+   "ee32bee4",
+   "저널로 돌아가서 글을 다시 선택하세요."
+  ],
+  "failure.store.EntryNotFound.what": [
+   "439a6745",
+   "Pressless가 그 글을 찾을 수 없어요."
+  ],
+  "failure.store.SlugInUse.next": [
+   "75d7eb6e",
+   "다른 주소를 골라 다시 저장하세요."
+  ],
+  "failure.store.SlugInUse.what": [
+   "7bb388ea",
+   "다른 글이 이미 그 주소를 쓰고 있어서 아무것도 옮기지 않았어요."
+  ],
+  "failure.store.StoreError.what": [
+   "8715fc6e",
+   "Pressless가 파일 하나를 사용할 수 없어요."
+  ],
+  "failure.takein.TakeInStopped.next": [
+   "bd568bcf",
+   "아무것도 바뀌지 않았어요. 사이트 화면에서 그 사이트를 열거나, 이 사이트를 새 폴더에 준비하세요."
+  ],
+  "failure.takein.TakeInStopped.what": [
+   "0cd23c6d",
+   "Pressless가 이미 이 컴퓨터에 사이트를 갖고 있어서 이 사이트를 복사해 오지 않았어요."
+  ],
+  "failure.undo.FetchAreaInUse.next": [
+   "dd117890",
+   "다른 프로그램이 Pressless 폴더의 파일을 열고 있을 수 있어요. 그 프로그램을 닫은 다음 다시 시도하세요."
+  ],
+  "failure.undo.FetchAreaInUse.what": [
+   "04add40c",
+   "Pressless가 자기 작업 폴더를 비울 수 없어서 아무것도 바꾸지 않았어요."
+  ],
+  "failure.undo.NothingToUndo.next": [
+   "3c441739",
+   "되돌아갈 이전 버전의 사이트가 없어요."
+  ],
+  "failure.undo.NothingToUndo.what": [
+   "d42ccd28",
+   "Pressless는 맨 처음 게시를 되돌릴 수 없어요."
+  ],
+  "failure.unforeseen.next": [
+   "1cfd21ff",
+   "다시 시도하고, 아래 세부 정보를 도와주는 분께 보내 주세요."
+  ],
+  "failure.unforeseen.what": [
+   "3a35733a",
+   "Pressless가 예상하지 못한 문제가 생겼어요."
+  ],
+  "failure.unnamed_secret": [
+   "dca0d328",
+   "그 비밀 정보"
+  ],
+  "failure.updater.DiskFull.next": [
+   "fef6cb29",
+   "이 컴퓨터에 공간을 확보한 다음 지금 업데이트를 다시 클릭하세요."
+  ],
+  "failure.updater.DiskFull.what": [
+   "66e6055a",
+   "이 컴퓨터에 새 버전을 내려받을 공간이 부족해요."
+  ],
+  "failure.updater.DownloadEndedEarly.next": [
+   "00746f37",
+   "지금 업데이트를 다시 클릭하세요."
+  ],
+  "failure.updater.DownloadEndedEarly.what": [
+   "56b98f51",
+   "다운로드가 끝나기 전에 멈췄어요."
+  ],
+  "failure.updater.DownloadFailed.next": [
+   "8704c9b4",
+   "인터넷 연결을 확인하고 지금 업데이트를 다시 클릭하세요."
+  ],
+  "failure.updater.DownloadFailed.what": [
+   "e0e68c42",
+   "Pressless가 새 버전을 내려받을 수 없어요."
+  ],
+  "failure.updater.NotWritable.next": [
+   "701c1207",
+   "이 컴퓨터를 관리하는 분께 그 폴더를 바꿀 수 있게 해 달라고 한 다음 지금 업데이트를 다시 클릭하세요."
+  ],
+  "failure.updater.NotWritable.what": [
+   "1d081379",
+   "Pressless가 실행되는 폴더를 바꿀 수 없어서 새 버전을 저장할 수 없어요."
+  ],
+  "failure.updater.UpdateRejected.next": [
+   "4c1823b8",
+   "이 버전을 계속 사용하고, 아래 세부 정보를 도와주는 분께 보내 주세요."
+  ],
+  "failure.updater.UpdateRejected.what": [
+   "785916d9",
+   "다운로드한 파일이 Pressless에서 왔다는 것을 확인할 수 없어서 아무것도 설치하지 않았어요."
+  ],
+  "failure.youtube.ChannelNotFound.next": [
+   "0e55d9a8",
+   "YouTube 설정에서 채널 주소를 확인하세요."
+  ],
+  "failure.youtube.ChannelNotFound.what": [
+   "553c3a2f",
+   "YouTube에 그 이름의 채널이 없어요."
+  ],
+  "failure.youtube.RateLimited.next": [
+   "46b96bda",
+   "내일 다시 시도하세요."
+  ],
+  "failure.youtube.RateLimited.what": [
+   "94be8ad5",
+   "키의 오늘 허용량을 다 썼어요."
+  ],
+  "failure.youtube.Refused.next": [
+   "bb0a0036",
+   "YouTube 설정에서 키를 확인하세요. 세부 정보 보기에 YouTube의 답이 있어요."
+  ],
+  "failure.youtube.Refused.what": [
+   "848dc37c",
+   "YouTube가 키를 받아 주지 않았어요."
+  ],
+  "failure.youtube.Unreachable.next": [
+   "176afd02",
+   "인터넷 연결을 확인하고 다시 시도하세요."
+  ],
+  "failure.youtube.Unreachable.what": [
+   "08536e4d",
+   "Pressless가 YouTube에 연결할 수 없어요."
+  ],
+  "failure.youtube.YouTubeError.next": [
+   "4e983278",
+   "나중에 다시 시도하세요. 세부 정보 보기에 YouTube의 답이 있어요."
+  ],
+  "failure.youtube.YouTubeError.what": [
+   "af01c083",
+   "YouTube가 Pressless가 예상하지 못한 방식으로 답했어요."
+  ],
+  "files_screen.about": [
+   "c7dc8fdd",
+   "올린 노래, 동영상, PDF, ZIP 파일, 텍스트 파일이에요. 페이지에서 파일을 쓰면 그 파일이 웹사이트에 올라가요."
+  ],
+  "files_screen.bytes": [
+   "0d2a0d3c",
+   "{n}바이트"
+  ],
+  "files_screen.footer": [
+   "5bd1ea30",
+   "바닥글"
+  ],
+  "files_screen.header": [
+   "ea0d8b25",
+   "머리글"
+  ],
+  "files_screen.kb": [
+   "eb236725",
+   "{n} KB"
+  ],
+  "files_screen.look": [
+   "5e5076e7",
+   "디자인"
+  ],
+  "files_screen.mb": [
+   "47bee220",
+   "{n} MB"
+  ],
+  "files_screen.name": [
+   "50009ce1",
+   "파일"
+  ],
+  "files_screen.navigation": [
+   "b24ccab7",
+   "메뉴"
+  ],
+  "files_screen.none": [
+   "9998d7de",
+   "아직 올린 파일이 없어요. 페이지의 동영상, 음악, 다운로드 부분에서 올려 보세요."
+  ],
+  "files_screen.remove": [
+   "c3812fc4",
+   "삭제"
+  ],
+  "files_screen.removed": [
+   "6771fb4c",
+   "파일을 휴지통으로 옮겼어요."
+  ],
+  "files_screen.size": [
+   "1af85190",
+   "크기"
+  ],
+  "files_screen.title": [
+   "a2b8baaa",
+   "내 파일"
+  ],
+  "files_screen.unused": [
+   "bd1ead47",
+   "페이지 없음"
+  ],
+  "files_screen.used_by": [
+   "d5b46b2b",
+   "쓰인 곳"
+  ],
+  "github_setup.cancelled": [
+   "69deb0d4",
+   "GitHub에서 로그인이 취소되었어요. 다시 시작하려면 다음을 누르세요."
+  ],
+  "github_setup.cannot_write": [
+   "cc7b5b24",
+   "GitHub에 {signed_in}(으)로 로그인했는데, 그 계정은 {repository}을(를) 바꿀 수 없어요. 아무것도 저장하지 않았으니 이전 로그인은 그대로 작동해요. 다른 계정을 쓰려면 github.com에서 그 계정으로 바꾼 다음 다음을 눌러 다시 로그인하세요."
+  ],
+  "github_setup.code": [
+   "eeba8207",
+   "코드: <strong>{code}</strong>"
+  ],
+  "github_setup.how": [
+   "7e8447e8",
+   "Pressless는 비밀번호 대신 짧은 코드로 GitHub에 로그인해요."
+  ],
+  "github_setup.how.1": [
+   "d25e27d7",
+   "<b>다음</b>을 누르세요. Pressless가 코드와 GitHub 링크를 보여 줘요."
+  ],
+  "github_setup.how.2": [
+   "0510dd85",
+   "링크를 열고, GitHub이 요청하면 로그인한 다음 코드를 입력하세요."
+  ],
+  "github_setup.how.3": [
+   "53fb70b5",
+   "GitHub 페이지에서 <b>Authorize</b>를 클릭하세요."
+  ],
+  "github_setup.how.4": [
+   "ab21827c",
+   "여기로 돌아와서 <b>다음</b>을 다시 누르세요."
+  ],
+  "github_setup.not_heard": [
+   "4348ebc1",
+   "GitHub이 아직 응답을 받지 못했어요. GitHub 페이지에 코드를 입력하고 Authorize를 클릭한 다음, 여기서 다음을 누르세요."
+  ],
+  "github_setup.title": [
+   "47e9895d",
+   "GitHub에 로그인"
+  ],
+  "github_setup.type_at": [
+   "85e49155",
+   "{link}에서 입력하세요"
+  ],
+  "github_setup.type_it": [
+   "832b672d",
+   "GitHub 페이지에 이 코드를 입력하고 Authorize를 클릭한 다음, 여기서 다음을 누르세요."
+  ],
+  "github_setup.unavailable": [
+   "f1e70b95",
+   "이 Pressless는 GitHub에 로그인할 수 없어요. 대신 설정에 게시 키를 붙여 넣으세요."
+  ],
+  "google_setup.choose_hint": [
+   "0aa2b0d0",
+   "목록에서 사이트 하나를 고르세요."
+  ],
+  "google_setup.choose_other": [
+   "73a89b89",
+   "다른 사이트 고르기"
+  ],
+  "google_setup.continue": [
+   "31fbef16",
+   "계속"
+  ],
+  "google_setup.counting.also": [
+   "c0b6e864",
+   "Google에는 이 사이트에 대해 {ids}도 있어요."
+  ],
+  "google_setup.counting.failed": [
+   "95f74f14",
+   "Pressless가 Google에서 이 사이트의 집계 코드를 읽을 수 없어서 집계는 아직 꺼져 있어요. 설정 페이지에서 측정 ID를 직접 입력할 수 있어요."
+  ],
+  "google_setup.counting.failed_kept": [
+   "9ccadac8",
+   "Pressless가 Google에서 이 사이트의 집계 코드를 읽을 수 없어서 {id}(으)로 집계가 계속 켜져 있어요. 설정 페이지에서 바꿀 수 있어요."
+  ],
+  "google_setup.counting.found": [
+   "21e98d91",
+   "Pressless가 이 사이트의 집계 코드({id})를 찾았어요. 게시하는 모든 페이지에 넣을게요."
+  ],
+  "google_setup.counting.kept": [
+   "88d1f426",
+   "{id}(으)로 집계가 계속 켜져 있어요."
+  ],
+  "google_setup.counting.none": [
+   "536bd3ba",
+   "이 사이트는 아직 Google 애널리틱스에 웹 스트림이 없어서 집계가 꺼져 있어요. Google 애널리틱스에서 관리, 데이터 스트림, 스트림 추가를 차례로 열고, 웹을 골라 사이트 주소를 입력하세요. 그다음 나오는 측정 ID를 설정 페이지에 입력하세요."
+  ],
+  "google_setup.counting.removed": [
+   "da6716e9",
+   "Pressless가 이전 사이트의 집계 코드 {id}을(를) 지웠어요."
+  ],
+  "google_setup.counting.several": [
+   "348268f3",
+   "Google에 이 사이트의 웹 스트림이 여러 개 있어요: {ids}. 집계를 시작하려면 설정 페이지에서 알맞은 측정 ID를 입력하세요."
+  ],
+  "google_setup.list_expired": [
+   "a205914c",
+   "사이트 목록이 만료되어서 아무것도 바꾸지 않았어요. 아래에서 새 목록을 요청하세요."
+  ],
+  "google_setup.none_found": [
+   "8ec6329f",
+   "이 Google 계정으로는 볼 수 있는 Google 애널리틱스 속성이 없어요. 볼 수 있는 계정으로 로그인하세요."
+  ],
+  "google_setup.none_found.title": [
+   "58ad4b86",
+   "애널리틱스 사이트를 찾지 못했어요"
+  ],
+  "google_setup.not_forgotten": [
+   "bdf3c5b3",
+   "Pressless가 이전 속성의 방문자 수치를 이 컴퓨터에서 지우지 못해서, 다음에 Google에 물어보기 전까지 대시보드에 그 수치가 이 속성의 것처럼 나올 수 있어요."
+  ],
+  "google_setup.not_removed": [
+   "e86972b4",
+   "Pressless가 Google 키나 방문자 수치를 지우지 못해서, 아직 이 컴퓨터에 남아 있을 수 있어요."
+  ],
+  "google_setup.not_told": [
+   "92e357ae",
+   "Pressless가 Google에 권한을 없애 달라고 전하지 못했어요. {link}에서 직접 없앨 수 있어요."
+  ],
+  "google_setup.off": [
+   "401edb07",
+   "방문자 수가 꺼져 있어요."
+  ],
+  "google_setup.offer": [
+   "3e12a457",
+   "Pressless는 Google 애널리틱스에서 읽어 와서 몇 명이 어느 나라에서 사이트를 읽는지 보여 줄 수 있어요. 선택 사항이에요: 설정하지 않아도 방문자 수만 빠질 뿐이에요."
+  ],
+  "google_setup.privacy": [
+   "b5190c41",
+   "<a href=\"{url}\" target=\"_blank\" rel=\"noopener\">개인정보: Pressless가 Google 데이터를 다루는 방법</a>"
+  ],
+  "google_setup.privacy_failed": [
+   "92435822",
+   "방문자 집계는 켜졌지만 개인정보 페이지나 그 링크를 추가하지 못했어요. 설정을 저장하면 한 번 더 시도해요."
+  ],
+  "google_setup.reading": [
+   "a6e97bd0",
+   "Pressless는 애널리틱스 속성 {property}의 방문자 수를 읽어요."
+  ],
+  "google_setup.ready": [
+   "f8b7cb95",
+   "방문자 수가 준비됐어요."
+  ],
+  "google_setup.sign_in": [
+   "1dbcee68",
+   "Google로 로그인"
+  ],
+  "google_setup.sign_in_again": [
+   "51fbe1dc",
+   "다시 로그인"
+  ],
+  "google_setup.signed_in": [
+   "5cc04d1e",
+   "Google에 로그인되어 있어요."
+  ],
+  "google_setup.title": [
+   "a2768400",
+   "방문자 수"
+  ],
+  "google_setup.turn_off": [
+   "e7df10ea",
+   "방문자 수 끄기"
+  ],
+  "google_setup.unavailable": [
+   "8330b6b8",
+   "이 Pressless는 Google에 연결할 수 없어서 방문자 수를 보여 줄 수 없어요."
+  ],
+  "google_setup.unverified": [
+   "64e8c90d",
+   "Google이 아직 Pressless를 확인하고 있어서, 이 앱이 확인되지 않았다고 나올 거예요. Pressless는 방문자 수만 읽어요. 계속하려면 <strong>고급</strong>을 클릭한 다음 <strong>Pressless(으)로 이동</strong>을 클릭하세요."
+  ],
+  "google_setup.use": [
+   "f86b5282",
+   "이 사이트 사용"
+  ],
+  "google_setup.which": [
+   "9e6e2b7f",
+   "Pressless가 어느 사이트의 수치를 보여 줄까요?"
+  ],
+  "import.bring": [
+   "8f23e6f7",
+   "사이트를 가져오려면 다음을 누르세요. 한 번에 모두 쓰이고, 게시하기 전까지는 웹에 아무것도 없어요."
+  ],
+  "import.count.comments.many": [
+   "3af8a7b7",
+   "댓글 {count}개"
+  ],
+  "import.count.comments.one": [
+   "e9791dd3",
+   "댓글 {count}개"
+  ],
+  "import.count.drafts.many": [
+   "edbc8a6d",
+   "초안 {count}개"
+  ],
+  "import.count.drafts.one": [
+   "c18593b2",
+   "초안 {count}개"
+  ],
+  "import.count.files.many": [
+   "63352fdc",
+   "파일 {count}개"
+  ],
+  "import.count.files.one": [
+   "0358ab76",
+   "파일 {count}개"
+  ],
+  "import.count.held.many": [
+   "085f5ad3",
+   "사진과 파일 {count}개"
+  ],
+  "import.count.held.one": [
+   "af2d7ecf",
+   "사진 또는 파일 {count}개"
+  ],
+  "import.count.pages.many": [
+   "d46e57d6",
+   "페이지 {count}개"
+  ],
+  "import.count.pages.one": [
+   "49bd2f7a",
+   "페이지 {count}개"
+  ],
+  "import.count.photographs.many": [
+   "f2b1e954",
+   "사진 {count}장"
+  ],
+  "import.count.photographs.one": [
+   "ddd8b519",
+   "사진 {count}장"
+  ],
+  "import.count.posts.many": [
+   "c778d9da",
+   "게시물 {count}개"
+  ],
+  "import.count.posts.one": [
+   "dccc847f",
+   "게시물 {count}개"
+  ],
+  "import.count.published.many": [
+   "9afb20e3",
+   "게시된 글 {count}개"
+  ],
+  "import.count.published.one": [
+   "4f879548",
+   "게시된 글 {count}개"
+  ],
+  "import.export.1": [
+   "90374d51",
+   "<b>도구</b>, <b>내보내기</b>를 차례로 고르세요."
+  ],
+  "import.export.2": [
+   "1ebc2690",
+   "<b>모든 콘텐츠</b>를 고르세요."
+  ],
+  "import.export.3": [
+   "59d8bd83",
+   "<b>내보내기 파일 다운로드</b>를 누르세요. 브라우저가 .xml로 끝나는 파일을 저장해요."
+  ],
+  "import.export.choose": [
+   "1e8f4771",
+   "내보내기 파일 고르기"
+  ],
+  "import.export.held": [
+   "56822729",
+   "Pressless가 내보내기 파일을 받았어요. 다음을 누르세요."
+  ],
+  "import.export.how": [
+   "cfda5952",
+   "Pressless는 WordPress가 사이트 전체로 만든 파일을 읽어요. 그 파일을 만들려면 WordPress 사이트에 로그인해서:"
+  ],
+  "import.export.none": [
+   "3ca6e74c",
+   "먼저 WordPress 내보내기 파일을 고르세요."
+  ],
+  "import.export.refused": [
+   "d9b0aec7",
+   "그 파일은 Pressless가 읽을 수 있는 WordPress 내보내기 파일이 아니어서 보관하지 않았어요. WordPress가 만든 .xml 파일을 고르세요."
+  ],
+  "import.export.too_large": [
+   "da5e2ab9",
+   "그 파일은 Pressless가 읽는 어떤 WordPress 내보내기 파일보다도 커서 보관하지 않았어요."
+  ],
+  "import.fetch.why.answered": [
+   "e87f1b57",
+   "예전 사이트가 {status}(으)로 답했어요"
+  ],
+  "import.fetch.why.connection": [
+   "154bb526",
+   "연결에 실패했어요({what})"
+  ],
+  "import.fetch.why.cut_short": [
+   "d4619ed2",
+   "예전 사이트가 끝까지 보내기 전에 멈췄어요"
+  ],
+  "import.fetch.why.inside": [
+   "1dfb87e9",
+   "주소가 이 컴퓨터나 그 네트워크 안쪽을 가리켜요"
+  ],
+  "import.fetch.why.moved_nowhere": [
+   "4cd4c85c",
+   "예전 사이트가 {status}(으)로 답했고 주소를 알려 주지 않았어요"
+  ],
+  "import.fetch.why.no_room": [
+   "4de57391",
+   "이 드라이브에 남은 공간이 없었어요"
+  ],
+  "import.fetch.why.not_found": [
+   "842ad00e",
+   "예전 사이트의 이름을 찾을 수 없었어요"
+  ],
+  "import.fetch.why.not_web": [
+   "86aaf4e2",
+   "주소가 웹 주소가 아니에요"
+  ],
+  "import.fetch.why.out_of_the_site": [
+   "d7921a10",
+   "사이트 밖으로 넘어갔어요"
+  ],
+  "import.fetch.why.parent": [
+   "57b5e5e9",
+   "주소가 사이트 밖으로 올라가요"
+  ],
+  "import.fetch.why.port": [
+   "86292a9f",
+   "주소에 Pressless가 쓸 수 있는 포트가 없어요"
+  ],
+  "import.fetch.why.redirects": [
+   "c32123bd",
+   "예전 사이트가 {most}번 넘게 다른 곳으로 넘겼어요"
+  ],
+  "import.fetch.why.silent": [
+   "df9cb956",
+   "예전 사이트가 {seconds}초 동안 아무것도 보내지 않았어요"
+  ],
+  "import.fetch.why.too_many": [
+   "2a24a50b",
+   "사이트에 파일이 너무 많아서 통째로 가져올 수 없어요"
+  ],
+  "import.fetch.why.too_slow": [
+   "c1037c24",
+   "{minutes}분이 지나도 아직 받는 중이었어요"
+  ],
+  "import.folder.base": [
+   "6cd52d56",
+   "링크의 의미를 바꾸는 base 요소가 있어서 링크를 원래 쓰인 그대로 두었어요"
+  ],
+  "import.folder.built": [
+   "dd3eb83b",
+   "이 폴더에는 사이트의 웹 페이지가 아니라 도구가 사이트를 만드는 재료가 들어 있어요. 그 도구로 사이트를 만든 다음, 만들어진 페이지 폴더를 고르세요."
+  ],
+  "import.folder.carried_link": [
+   "4be8d77e",
+   "{path}(으)로 가는 링크. 이것은 링크로 갈 수 있는 파일이 아니라, 그것을 쓰는 페이지 안에만 들어왔어요"
+  ],
+  "import.folder.choose": [
+   "3edeb529",
+   "ZIP 파일 고르기"
+  ],
+  "import.folder.choose_folder": [
+   "10471dd3",
+   "폴더 고르기"
+  ],
+  "import.folder.counts": [
+   "3d4857a9",
+   "Pressless가 {pages}, {photographs}, {files}을(를) 찾았어요."
+  ],
+  "import.folder.current_marks": [
+   "573c5d29",
+   "이제 Pressless가 현재 링크를 aria-current로 표시해서, 사이트 자체의 active, current, selected 클래스 규칙은 더 이상 적용되지 않아요"
+  ],
+  "import.folder.front": [
+   "ae6d9a46",
+   "index 페이지가 없어서 {path}이(가) 첫 페이지가 됐어요"
+  ],
+  "import.folder.held": [
+   "930feb46",
+   "Pressless가 폴더를 받았어요. 다음을 누르세요."
+  ],
+  "import.folder.how": [
+   "3785612a",
+   "사이트 폴더를 고르세요. 이미 ZIP 파일로 묶여 있다면 그 파일을 고르세요."
+  ],
+  "import.folder.left": [
+   "d6714dd9",
+   "다음은 가져오지 않아요:"
+  ],
+  "import.folder.linux": [
+   "33108959",
+   "Linux에서는 파일 관리자에서 폴더를 마우스 오른쪽 버튼으로 클릭하고 <b>압축</b>을 고른 다음 형식을 <b>.zip</b>으로 하세요."
+  ],
+  "import.folder.look": [
+   "feb5fef5",
+   "사이트는 자기 디자인을 그대로 유지해요. 스타일시트는 사이트의 스타일 코드가 되고, 나중에 바꿀 수 있어요."
+  ],
+  "import.folder.make_zip": [
+   "4337c9ec",
+   "ZIP 파일 만드는 방법"
+  ],
+  "import.folder.marks": [
+   "b7d46752",
+   "Pressless가 직접 쓰는 표시가 들어 있어서 지웠어요"
+  ],
+  "import.folder.menu_stays": [
+   "5eec02f2",
+   "메뉴가 각 페이지 안에 남아 있어서 메뉴 화면에서 바꿔도 사이트에 보이는 것이 바뀌지 않아요"
+  ],
+  "import.folder.menu_unusual": [
+   "5d4d5d6c",
+   "이 메뉴는 원래 쓰인 그대로 보관돼서, 새 페이지가 저절로 메뉴에 들어가지 않아요"
+  ],
+  "import.folder.no_footer": [
+   "40f1fa1a",
+   "페이지들이 같은 바닥글을 쓰지 않아서 따로 떼어 내지 않았어요"
+  ],
+  "import.folder.no_header": [
+   "cd9b8841",
+   "페이지들이 같은 머리글을 쓰지 않아서 따로 떼어 내지 않았어요"
+  ],
+  "import.folder.no_main": [
+   "8fe5dc2a",
+   "본문 부분을 표시할 수 없어서 편집 화면에서 다룰 수 없어요"
+  ],
+  "import.folder.no_menu": [
+   "91dd0aec",
+   "페이지들이 같은 메뉴를 쓰지 않아서 메뉴 화면에서 바꿔도 보이는 것이 바뀌지 않아요"
+  ],
+  "import.folder.no_page": [
+   "914dc77d",
+   "그 ZIP 파일이나 폴더에는 웹 페이지가 없어서 아무것도 보관하지 않았어요."
+  ],
+  "import.folder.none": [
+   "fe39b0e2",
+   "먼저 사이트 폴더를 고르세요."
+  ],
+  "import.folder.not_carried": [
+   "cac9e024",
+   "가져오지 못한 {path}(으)로 가는 링크"
+  ],
+  "import.folder.older": [
+   "34901c38",
+   "예전 인코딩이었는데 이제 UTF-8이에요"
+  ],
+  "import.folder.own_footer": [
+   "38f5be2c",
+   "자기 바닥글을 그대로 써요"
+  ],
+  "import.folder.own_header": [
+   "e1f065e3",
+   "자기 머리글을 그대로 써요"
+  ],
+  "import.folder.own_menu": [
+   "90670c30",
+   "자기 메뉴를 그대로 써요. 메뉴 화면에서는 바뀌지 않아요"
+  ],
+  "import.folder.refused": [
+   "7fa4d4aa",
+   "Pressless가 그 ZIP 파일이나 폴더를 읽을 수 없거나, 이 드라이브에 다 담을 수 없거나, 폴더 밖의 파일을 가리키고 있어요. 아무것도 보관하지 않았어요."
+  ],
+  "import.folder.unnamed": [
+   "b0c4c598",
+   "이 파일을 가리키는 곳이 없어서 보관만 하고 게시하지 않아요"
+  ],
+  "import.folder.up": [
+   "5db71ae7",
+   "{{{{UP}}}}이라는 글자가 있어요. Pressless는 여기에 사이트의 맨 위로 가는 경로를 채워요"
+  ],
+  "import.folder.why.cname": [
+   "01f497cc",
+   "GitHub이 어떤 웹 주소를 보여 줄지 정하는 파일이라 GitHub에 남아요"
+  ],
+  "import.folder.why.deep": [
+   "71bd5cbb",
+   "스타일시트가 다음 스타일시트를 불러오는 단계를 {most}개 넘게 거쳐야만 닿을 수 있어요"
+  ],
+  "import.folder.why.dot": [
+   "90b99ce2",
+   "이름이 점으로 시작해요. 사이트용이 아닌 파일이라는 표시예요"
+  ],
+  "import.folder.why.kind": [
+   "b07ad1ff",
+   "Pressless가 보관하는 종류의 파일이 아니에요"
+  ],
+  "import.folder.why.large": [
+   "3187c5a1",
+   "Pressless가 보관하는 {mib} MiB보다 커요"
+  ],
+  "import.folder.why.long": [
+   "6155c9d9",
+   "경로에 Linux가 담을 수 없을 만큼 긴 이름이 있어요"
+  ],
+  "import.folder.why.lost": [
+   "49f54f84",
+   "GitHub이 없는 주소마다 이 파일을 보여 주게 되는데, 그러면 예전 주소의 연결이 끝없이 다시 불러와져요"
+  ],
+  "import.folder.why.script": [
+   "3f26aa83",
+   "Pressless가 페이지 안에 담을 수 있는 방식으로 이 스크립트를 쓰는 페이지가 없어요"
+  ],
+  "import.folder.why.segment": [
+   "403b1edc",
+   "Windows에서 쓸 수 없는 이름이 경로에 있어요"
+  ],
+  "import.folder.why.sheet": [
+   "39b94d10",
+   "이 스타일시트에 링크하는 페이지가 없어요"
+  ],
+  "import.folder.why.svg": [
+   "25d2e9f8",
+   "Pressless는 페이지에 보이는 작은 그림인 SVG만 보관하는데, 이건 그런 그림이 아니에요"
+  ],
+  "import.folder.why.too_long": [
+   "b3faceea",
+   "전체 경로가 이 컴퓨터가 담을 수 없을 만큼 길어요"
+  ],
+  "import.folder.why.twin": [
+   "2414e117",
+   "대소문자만 다르고 이름이 같은 파일이 또 있어요"
+  ],
+  "import.folder.why.twin_folder": [
+   "475aeb5d",
+   "경로에 있는 폴더 중 대소문자만 다르고 이름이 같은 폴더가 또 있어요"
+  ],
+  "import.folder.why.unwritable": [
+   "174f1c23",
+   "이 컴퓨터가 거기에 쓸 수 없었어요({why})"
+  ],
+  "import.folder.why.verification": [
+   "fa79a2f4",
+   "사이트가 내 것임을 검색 엔진에 증명하는 파일이에요"
+  ],
+  "import.folder.windows": [
+   "542703ba",
+   "Windows에서는 파일 탐색기에서 폴더를 마우스 오른쪽 버튼으로 클릭하고 <b>보내기</b>, <b>압축(ZIP) 폴더</b>를 차례로 고르세요. Windows 11에서는 먼저 <b>추가 옵션 표시</b>를 고르세요."
+  ],
+  "import.gaps.choose": [
+   "d4d9d3c5",
+   "ZIP 파일 고르기"
+  ],
+  "import.gaps.damaged": [
+   "393e8288",
+   "그 ZIP 파일이 중간부터 손상되어서 Pressless가 파일 가져오기를 멈췄어요. 가져온 파일은 보관돼요."
+  ],
+  "import.gaps.filled.many": [
+   "4ca9a647",
+   "{count}개를 ZIP 파일에서 가져왔어요."
+  ],
+  "import.gaps.filled.one": [
+   "34ef5956",
+   "{count}개를 ZIP 파일에서 가져왔어요."
+  ],
+  "import.gaps.how": [
+   "dc8a1199",
+   "할 수 있다면 웹 호스팅에서 <b>wp-content/uploads</b> 폴더를 ZIP 파일 하나로 내려받으세요: 대부분의 호스팅 파일 관리자는 폴더를 압축해서 내려받을 수 있어요. 그다음 여기서 그 ZIP 파일을 고르면 Pressless가 빠진 것을 거기서 가져와요. 아니면 다음을 눌러 그것 없이 진행하세요. 빠진 것은 마지막에 하나하나 나와요."
+  ],
+  "import.gaps.list.many": [
+   "a43304cc",
+   "다음 {count}개를 예전 사이트에서 복사하지 못했어요:"
+  ],
+  "import.gaps.list.one": [
+   "0c1288f4",
+   "{count}개를 예전 사이트에서 복사하지 못했어요:"
+  ],
+  "import.gaps.none": [
+   "c0d48da8",
+   "빠진 것이 없어요. 다음을 누르세요."
+  ],
+  "import.gaps.refused": [
+   "319be7f2",
+   "그 파일은 쓸 수 없어요. uploads 폴더의 ZIP 파일을 고르세요."
+  ],
+  "import.gaps.unwritten": [
+   "64ef27d2",
+   "Pressless가 그 ZIP 파일의 파일을 이 컴퓨터에 모두 저장하지는 못했어요: {why}. 저장한 파일은 보관돼요."
+  ],
+  "import.look": [
+   "67434d3f",
+   "WordPress 테마는 가져오지 않으니 사이트 디자인을 고르세요. 나중에 디자인 화면에서 바꿀 수 있어요."
+  ],
+  "import.look.choose": [
+   "7411e643",
+   "디자인 하나를 고르세요."
+  ],
+  "import.media.counts": [
+   "0b20c718",
+   "내보내기 파일에는 {posts}, {pages}, {files}이(가) 들어 있어요."
+  ],
+  "import.media.done": [
+   "5f99519b",
+   "사진과 파일을 모두 가져왔어요. 다음을 누르세요."
+  ],
+  "import.media.fetching": [
+   "d06e32f7",
+   "Pressless가 예전 사이트에서 복사하는 중이에요: 지금까지 {total}개 중 {done}개. 이 페이지를 열어 두세요. Pressless가 닫혀도 다음에 여기서부터 이어서 해요."
+  ],
+  "import.media.missing": [
+   "5aef11ef",
+   "{count}개를 예전 사이트에서 복사하지 못했어요. 어떤 것인지 보려면 다음을 누르세요."
+  ],
+  "import.media.retry": [
+   "fb63b71f",
+   "다시 복사해 보려면 다음을 누르세요."
+  ],
+  "import.media.wait": [
+   "dde03850",
+   "Pressless가 아직 복사하는 중이에요. 끝났다고 나올 때까지 기다리세요."
+  ],
+  "import.offer": [
+   "94356e3e",
+   "WordPress 사이트가 있나요? <a href=\"{link}\">Pressless로 가져오기</a>: 게시물, 페이지, 메뉴, 댓글, 사진, 파일을 가져와요."
+  ],
+  "import.offer.folder": [
+   "77aa4a88",
+   "사이트가 웹 페이지 폴더인가요? <a href=\"{link}\">대신 그걸 가져오기</a>: 디자인과 주소가 그대로 유지돼요."
+  ],
+  "import.report.about": [
+   "7edf5467",
+   "가져온 것과, 원래 쓰인 그대로 가져오지 못한 모든 것이에요. import 폴더에 report.txt로도 보관돼요."
+  ],
+  "import.report.counts": [
+   "d60f6022",
+   "{published}, {drafts}, {comments}, {photographs}, {files}."
+  ],
+  "import.report.counts.folder": [
+   "885f596d",
+   "{photographs}, {files}."
+  ],
+  "import.report.dropped": [
+   "7b407092",
+   "{where}: {what}."
+  ],
+  "import.report.inside": [
+   "a2d5be15",
+   "{path}은(는) 이제 그것을 쓰던 각 페이지의 일부예요. 스크립트가 아직 작동하는지 확인하세요: 예전 주소로 파일을 가리키는 스크립트는 그 파일을 찾지 못해요."
+  ],
+  "import.report.menu": [
+   "2686a43e",
+   "메뉴는 {menu}에서 가져왔어요."
+  ],
+  "import.report.moved": [
+   "da71dcaf",
+   "{path}은(는) 이제 {name} 페이지예요. 예전 주소는 이 페이지로 연결돼요."
+  ],
+  "import.report.other_menus": [
+   "92a1b068",
+   "가져오지 않은 다른 메뉴: {menus}."
+  ],
+  "import.report.other_type.many": [
+   "3c06ea61",
+   "{kind} 종류의 항목 {count}개를 가져오지 않았어요."
+  ],
+  "import.report.other_type.one": [
+   "0f26d13c",
+   "{kind} 종류의 항목 {count}개를 가져오지 않았어요."
+  ],
+  "import.report.pages": [
+   "d36f7d8d",
+   "페이지: {pages}."
+  ],
+  "import.report.renamed": [
+   "812d7e68",
+   "{wanted}은(는) 이미 쓰이고 있어서 이제 {given}이에요."
+  ],
+  "import.report.renamed_file": [
+   "b964c619",
+   "{place}은(는) 이름이 겹쳐서 이제 {name}이에요."
+  ],
+  "import.report.review": [
+   "e83e7e06",
+   "{slug}은(는) 검토를 기다리던 글이라 초안으로 들어왔어요."
+  ],
+  "import.report.scheduled": [
+   "e81370f7",
+   "{slug}은(는) {date}에 예약된 글이라 초안으로 들어왔어요."
+  ],
+  "import.report.sheet_for_some": [
+   "49622ea1",
+   "{path}은(는) 일부 페이지에서만 쓰였어요. 이제 그 규칙이 모든 페이지에 적용돼요."
+  ],
+  "import.report.title": [
+   "1776f776",
+   "사이트가 Pressless에 들어왔어요"
+  ],
+  "import.report.unfetched": [
+   "e35892ce",
+   "{place}을(를) 가져오지 못했어요: {why}."
+  ],
+  "import.step.bring": [
+   "321f12cb",
+   "가져오기"
+  ],
+  "import.step.export": [
+   "6f0ef038",
+   "WordPress 내보내기 파일"
+  ],
+  "import.step.folder": [
+   "ecf42c87",
+   "웹 페이지 폴더"
+  ],
+  "import.step.found": [
+   "89853bc6",
+   "가져올 것"
+  ],
+  "import.step.gaps": [
+   "a8b1908a",
+   "빠진 것"
+  ],
+  "import.step.look": [
+   "d130118b",
+   "디자인"
+  ],
+  "import.step.media": [
+   "09a4ac0b",
+   "사진과 파일"
+  ],
+  "jpegxl.add": [
+   "dd145d3e",
+   "JPEG XL 지원 추가({size} MB)"
+  ],
+  "jpegxl.disk_full": [
+   "fcb76801",
+   "이 컴퓨터에 JPEG XL 지원을 넣을 공간이 부족해요. 공간을 확보한 다음 다시 시도하세요."
+  ],
+  "jpegxl.line": [
+   "334e81e8",
+   "JPEG XL 사진: 아직 추가하지 않았어요."
+  ],
+  "jpegxl.no_connection": [
+   "ad13ac93",
+   "JPEG XL 지원을 내려받지 못했어요. 인터넷 연결을 확인하고 다시 시도하세요."
+  ],
+  "jpegxl.no_decoder": [
+   "5d310a82",
+   "이 컴퓨터에서는 JPEG XL 사진을 읽을 수 없어요. Pressless의 디코더는 Windows와, 64비트 Intel 또는 AMD의 Linux에서 실행돼요."
+  ],
+  "jpegxl.not_writable": [
+   "7c1f60df",
+   "Pressless가 실행되는 폴더를 바꿀 수 없어서 JPEG XL 지원을 저장하지 못했어요."
+  ],
+  "jpegxl.ready": [
+   "15422327",
+   "JPEG XL 사진: 준비됐어요."
+  ],
+  "jpegxl.rejected": [
+   "1481ac92",
+   "내려받은 것이 예상한 파일이 아니어서 버렸어요."
+  ],
+  "languages.follow": [
+   "e2332d2a",
+   "컴퓨터 설정 따르기"
+  ],
+  "languages.label": [
+   "a4fe6526",
+   "언어"
+  ],
+  "languages.offer": [
+   "dd7d8951",
+   "Pressless가 컴퓨터의 언어를 알 수 없어요. 하나를 고르세요:"
+  ],
+  "look.extra_note": [
+   "c283ab80",
+   "디자인 화면 맨 아래 칸에 넣은 직접 만든 CSS."
+  ],
+  "look.journal_note": [
+   "9d714014",
+   "저널을 켰을 때의 저널 페이지."
+  ],
+  "look.style_note": [
+   "c9e85910",
+   "Pressless의 디자인 화면에서 만든 사이트 디자인이에요. 거기서 바꾸세요: 여기서 직접 바꾼 내용은 다음에 저장할 때 바뀌고, 사본은 휴지통에 보관돼요."
+  ],
+  "look_screen.about": [
+   "b4bb3417",
+   "선택을 바꾸면 옆의 미리 보기에 바로 나타나요. 저장하면 여기에 보관되고, 디자인을 사이트에 올리면 웹사이트에 나타나요."
+  ],
+  "look_screen.back": [
+   "a008eb46",
+   "이걸 사이트에 올리면 자체 스타일시트가 돌아와요. Pressless는 지금 스타일 코드의 사본을 휴지통에 보관해요."
+  ],
+  "look_screen.bin": [
+   "b3893164",
+   "이 디자인 버리기"
+  ],
+  "look_screen.body_font": [
+   "b39fa052",
+   "본문 글꼴"
+  ],
+  "look_screen.colour.accent": [
+   "7c97e7df",
+   "메뉴 표시"
+  ],
+  "look_screen.colour.band": [
+   "488d5d16",
+   "머리글 배경"
+  ],
+  "look_screen.colour.band-soft": [
+   "3bb2865a",
+   "머리글 소개"
+  ],
+  "look_screen.colour.foot": [
+   "a750600f",
+   "바닥글 배경"
+  ],
+  "look_screen.colour.foot-link": [
+   "b8e78ad4",
+   "바닥글 링크"
+  ],
+  "look_screen.colour.heading": [
+   "a3e7821c",
+   "제목"
+  ],
+  "look_screen.colour.ink": [
+   "71988c4d",
+   "글자"
+  ],
+  "look_screen.colour.line": [
+   "3b26a542",
+   "선"
+  ],
+  "look_screen.colour.link": [
+   "9024c197",
+   "링크"
+  ],
+  "look_screen.colour.on-band": [
+   "a16987ba",
+   "머리글 글자"
+  ],
+  "look_screen.colour.on-foot": [
+   "0b02725a",
+   "바닥글 글자"
+  ],
+  "look_screen.colour.paper": [
+   "54962022",
+   "페이지 배경"
+  ],
+  "look_screen.colour.soft": [
+   "4ef09d1d",
+   "연한 글자"
+  ],
+  "look_screen.colours": [
+   "88f20221",
+   "색"
+  ],
+  "look_screen.colours.about": [
+   "b314f30c",
+   "방문자의 컴퓨터가 밝은 모드면 밝은 색을, 어두운 모드면 어두운 색을 써요."
+  ],
+  "look_screen.colours_kept": [
+   "15250786",
+   "다른 레이아웃을 골라도 색은 그대로예요."
+  ],
+  "look_screen.effect.lift": [
+   "197eaec4",
+   "포인터를 올리면 그림이 살짝 떠올라요"
+  ],
+  "look_screen.effect.reveal": [
+   "540695d2",
+   "페이지의 각 부분이 스크롤해서 보일 때 서서히 나타나요"
+  ],
+  "look_screen.effect.smooth": [
+   "3a0ef598",
+   "페이지 안의 링크가 뚝 건너뛰지 않고 부드럽게 이동해요"
+  ],
+  "look_screen.effects": [
+   "358511c8",
+   "효과"
+  ],
+  "look_screen.effects.about": [
+   "84859946",
+   "컴퓨터에서 움직임 줄이기를 설정한 방문자에게는 이 효과가 하나도 보이지 않아요."
+  ],
+  "look_screen.extra": [
+   "7551db76",
+   "직접 만든 CSS"
+  ],
+  "look_screen.extra.about": [
+   "7b9a3fe8",
+   "CSS를 아는 분을 위한 칸: 위의 모든 것 다음, 맨 마지막에 추가돼요."
+  ],
+  "look_screen.extra.own_about": [
+   "4755b1e0",
+   "CSS를 아는 분을 위한 칸: 사이트 자체 스타일시트 뒤에 추가돼요."
+  ],
+  "look_screen.font.humanist": [
+   "679370d4",
+   "둥글고 친근한 글꼴"
+  ],
+  "look_screen.font.mono": [
+   "b15b792b",
+   "타자기 글꼴"
+  ],
+  "look_screen.font.serif": [
+   "0aac3dba",
+   "클래식한 명조체"
+  ],
+  "look_screen.font.system": [
+   "1bd1b9ff",
+   "방문자 컴퓨터의 기본 글꼴"
+  ],
+  "look_screen.heading_font": [
+   "070d746c",
+   "제목 글꼴"
+  ],
+  "look_screen.layout": [
+   "a5119091",
+   "레이아웃"
+  ],
+  "look_screen.live": [
+   "18237b48",
+   "지금 사이트의 디자인이에요. 변경 내용은 디자인을 사이트에 올릴 때까지 이 컴퓨터에만 있어요."
+  ],
+  "look_screen.own_colours": [
+   "eac98611",
+   "이 레이아웃 고유의 색 사용"
+  ],
+  "look_screen.preview_title": [
+   "d00c21c9",
+   "이 디자인을 적용한 홈 페이지"
+  ],
+  "look_screen.replaces": [
+   "d05dc3a7",
+   "이걸 사이트에 올리면 지금 스타일 코드가 이 선택으로 만든 코드로 바뀌어요. Pressless는 지금 코드의 사본을 휴지통에 보관해요."
+  ],
+  "look_screen.restart": [
+   "b1cbeef3",
+   "여기서 레이아웃을 고르면 그 레이아웃 고유의 색과 글꼴로 다시 시작해요."
+  ],
+  "look_screen.route": [
+   "df81de8b",
+   "사이트를 꾸미는 방식"
+  ],
+  "look_screen.route.own": [
+   "813b0220",
+   "자체 스타일시트를 유지하고 그 위에 CSS 추가"
+  ],
+  "look_screen.route.pressless": [
+   "b0545604",
+   "Pressless 디자인 사용"
+  ],
+  "look_screen.save": [
+   "1509f561",
+   "저장"
+  ],
+  "look_screen.saved": [
+   "39d4e96b",
+   "저장했어요. 이 디자인을 사이트에 올리기 전까지 웹사이트는 지금 디자인을 유지해요."
+  ],
+  "look_screen.size.large": [
+   "ab80540d",
+   "크게"
+  ],
+  "look_screen.size.larger": [
+   "b05e2520",
+   "더 크게"
+  ],
+  "look_screen.size.normal": [
+   "a7248eeb",
+   "보통"
+  ],
+  "look_screen.style.coral": [
+   "56ac628a",
+   "산호"
+  ],
+  "look_screen.style.coral.about": [
+   "ab93e345",
+   "가족이나 어린이 모임"
+  ],
+  "look_screen.style.harbour": [
+   "d712d28b",
+   "항구"
+  ],
+  "look_screen.style.harbour.about": [
+   "b89a4307",
+   "뉴스나 소식지"
+  ],
+  "look_screen.style.ink": [
+   "f089d622",
+   "먹물"
+  ],
+  "look_screen.style.ink.about": [
+   "94b4e64f",
+   "어떤 사이트든, 가장 읽기 쉬움"
+  ],
+  "look_screen.style.meadow": [
+   "02957438",
+   "초원"
+  ],
+  "look_screen.style.meadow.about": [
+   "baaed471",
+   "시나 이야기 같은 글쓰기"
+  ],
+  "look_screen.style.night": [
+   "4e9f8db8",
+   "밤"
+  ],
+  "look_screen.style.night.about": [
+   "f477b3c2",
+   "밴드나 저녁 행사"
+  ],
+  "look_screen.style.plum": [
+   "c8b2fae9",
+   "자두"
+  ],
+  "look_screen.style.plum.about": [
+   "8ddf1b92",
+   "예술가나 공예가"
+  ],
+  "look_screen.style.sand": [
+   "82855c11",
+   "모래"
+  ],
+  "look_screen.style.sand.about": [
+   "dacc7088",
+   "카페, 가게, 공방"
+  ],
+  "look_screen.style.sky": [
+   "b72804af",
+   "하늘"
+  ],
+  "look_screen.style.sky.about": [
+   "a600c739",
+   "학교나 지역 모임"
+  ],
+  "look_screen.style.slate": [
+   "10ad4c38",
+   "슬레이트"
+  ],
+  "look_screen.style.slate.about": [
+   "96339945",
+   "회사나 서비스"
+  ],
+  "look_screen.style.sunrise": [
+   "9c7c53e8",
+   "해돋이"
+  ],
+  "look_screen.style.sunrise.about": [
+   "6829eb08",
+   "개인 사이트나 일기"
+  ],
+  "look_screen.style.teal": [
+   "fa15a5c1",
+   "청록"
+  ],
+  "look_screen.style.teal.about": [
+   "f0b585ef",
+   "건강이나 웰빙"
+  ],
+  "look_screen.styles": [
+   "296ebb48",
+   "색 스타일"
+  ],
+  "look_screen.styles.about": [
+   "7263bc04",
+   "하나를 고르면 아래 색 칸이 채워져요. 그다음 어떤 색이든 바꿀 수 있어요."
+  ],
+  "look_screen.text_size": [
+   "d68761cc",
+   "글자 크기"
+  ],
+  "look_screen.title": [
+   "517f6627",
+   "사이트 디자인"
+  ],
+  "look_screen.type": [
+   "38ecfc9a",
+   "글자와 너비"
+  ],
+  "look_screen.waiting": [
+   "22516bb0",
+   "이 디자인은 아직 사이트에 없어요."
+  ],
+  "look_screen.width": [
+   "217fbef1",
+   "페이지 너비"
+  ],
+  "look_screen.width.medium": [
+   "07b6af29",
+   "레이아웃 기본값"
+  ],
+  "look_screen.width.narrow": [
+   "ba227109",
+   "좁게"
+  ],
+  "look_screen.width.wide": [
+   "147170e7",
+   "넓게"
+  ],
+  "main.already": [
+   "b4dff8ff",
+   "Pressless가 이미 실행 중이에요. Pressless가 연 브라우저 탭을 쓰거나, 창을 닫고 다시 시작하세요."
+  ],
+  "main.could_not_start": [
+   "f2983d0b",
+   "Pressless를 시작할 수 없어요({kind}). 이 창을 닫고 Pressless를 다시 시작하세요. 계속 이런다면 그 이름을 도와주는 분께 보내 주세요."
+  ],
+  "main.moving_in": [
+   "75b96938",
+   "Pressless가 사이트를 {folder} 폴더의 sites 폴더로 옮기지 못했어요: {reason}. 잃어버린 것은 없어요. 그 폴더를 쓰는 프로그램을 모두 닫고 Pressless를 다시 시작하세요."
+  ],
+  "main.open_link": [
+   "b07fafb2",
+   "브라우저에서 이 링크를 여세요: {link}"
+  ],
+  "main.port_unusable": [
+   "343ea1db",
+   "{name}은(는) 1부터 65535까지의 포트 번호여야 하는데, 지금은 {value}이에요. 고치거나, {name} 없이 Pressless를 시작하세요."
+  ],
+  "main.running": [
+   "c37fe663",
+   "Pressless가 실행 중이에요. 쓰는 동안 이 창을 열어 두고, Pressless를 끄려면 창을 닫으세요."
+  ],
+  "manual.search": [
+   "34259ab4",
+   "설명서 검색"
+  ],
+  "manual.title": [
+   "754d8e78",
+   "Pressless 설명서"
+  ],
+  "mark.accent": [
+   "65483a56",
+   "사이트의 강조 색."
+  ],
+  "mark.accent.example": [
+   "b529bbbe",
+   "{{accent}}his own name{{/}}"
+  ],
+  "mark.bold": [
+   "6141b6af",
+   "굵게: 더 크게 말하고 싶은 단어에."
+  ],
+  "mark.bold.example": [
+   "19877635",
+   "**said out loud**"
+  ],
+  "mark.colour": [
+   "19ccb079",
+   "원하는 아무 색: # 다음에 16진수 코드로 써요."
+  ],
+  "mark.colour.example": [
+   "8e1e21d0",
+   "{{#c0453a}}the red line{{/}}"
+  ],
+  "mark.italic": [
+   "f27a25b6",
+   "기울임: 나머지와 다르게 기울어진 단어에."
+  ],
+  "mark.italic.example": [
+   "2007e7f6",
+   "*whispered*"
+  ],
+  "mark.link": [
+   "9bfb74bd",
+   "링크: 주소, 그다음 읽는 사람이 클릭할 말."
+  ],
+  "mark.link.example": [
+   "7a42826e",
+   "{{link: https://example.org}}the words{{/}}"
+  ],
+  "mark.muted": [
+   "0f5519f8",
+   "사이트의 연한 글자 색: 한발 물러선 줄에."
+  ],
+  "mark.muted.example": [
+   "0fbc2df8",
+   "{{muted}}a quieter aside{{/}}"
+  ],
+  "mark.photo": [
+   "5023f781",
+   "한 줄을 차지하는 사진. 원하면 설명을 붙여요."
+  ],
+  "mark.photo.example": [
+   "7e40d8ea",
+   "{{photo: seaside.jpg | Late light}}"
+  ],
+  "mark.quote": [
+   "3e49953a",
+   "인용문: 각 줄을 >로 시작해요. 빈 줄을 넣으면 끝나요."
+  ],
+  "mark.quote.example": [
+   "04352220",
+   "> a line someone else wrote"
+  ],
+  "mark.rainbow": [
+   "087840aa",
+   "글자마다 다른 색. 안에 넣은 서식 기호는 입력한 그대로 남아요."
+  ],
+  "mark.rainbow.example": [
+   "c02e1315",
+   "{{rainbow}}every colour at once{{/}}"
+  ],
+  "mark.years_since": [
+   "c8c6cebe",
+   "어떤 날짜부터 몇 년이 지났는지, 게시할 때마다 새로 계산해요."
+  ],
+  "mark.years_since.example": [
+   "0388bfb8",
+   "{{years_since: 2010-01-01}}"
+  ],
+  "notice.editor.left_out.categories": [
+   "316ba6c1",
+   "“{name}”은(는) 카테고리에서 빠졌어요: Pressless가 웹 주소의 일부로 만들 수 없어요. 다른 이름을 붙여 주세요."
+  ],
+  "notice.editor.left_out.tags": [
+   "ba2839a2",
+   "“{name}”은(는) 태그에서 빠졌어요: Pressless가 웹 주소의 일부로 만들 수 없어요. 다른 이름을 붙여 주세요."
+  ],
+  "notice.look_screen.kept": [
+   "b05c6afb",
+   "디자인은 게시되었지만 대기 중인 사본이 그대로 남아 있어요. 휴지통에 버려도 돼요."
+  ],
+  "notice.look_screen.kept_unknown": [
+   "b5f4fc6b",
+   "디자인이 게시되었는지 Pressless가 알 수 없고, 대기 중인 사본이 그대로 남아 있어요. 휴지통에 버려도 돼요."
+  ],
+  "notice.next": [
+   "913ee744",
+   "잃어버린 것은 없어요. 예상하지 못한 일이라면 도와주는 분께 이 내용을 보내 주세요."
+  ],
+  "notice.page_editor.code_only": [
+   "883f03e3",
+   "Pressless가 이 페이지에서 편집할 본문을 찾을 수 없어서 코드로 열어요."
+  ],
+  "notice.page_editor.furniture_code_only": [
+   "f8d01dc5",
+   "Pressless가 사이트의 이 부분이 어디서 시작하고 끝나는지 찾을 수 없어서 코드로 열어요."
+  ],
+  "notice.page_editor.kept_copy": [
+   "11f4425e",
+   "변경 내용은 게시되었지만 대기 중인 사본이 그대로 남아 있어요. 버려도 돼요."
+  ],
+  "notice.page_editor.kept_copy_unknown": [
+   "33d1142b",
+   "변경 내용이 게시되었는지 Pressless가 알 수 없고, 대기 중인 사본이 그대로 남아 있어요. 버려도 돼요."
+  ],
+  "notice.page_editor.menu_code_only": [
+   "b52a0c7c",
+   "Pressless는 링크 목록 하나로 된 메뉴만 편집해요. 이 메뉴는 다르게 구성되어 있어서 코드로 열어요."
+  ],
+  "notice.page_editor.stray": [
+   "59086b9c",
+   "머리글이나 바닥글 표시 사이에 넣은 글은 사이트를 만들 때 하나뿐인 머리글이나 바닥글의 내용으로 바뀌어요. 대신 머리글이나 바닥글을 편집하세요."
+  ],
+  "notice.pages.menu_unusual": [
+   "6303364a",
+   "메뉴가 Pressless가 편집하지 않는 방식으로 구성되어 있어서 그대로 두었어요. 내비게이션의 코드에서 이 페이지로 가는 링크를 바꾸세요."
+  ],
+  "notice.pages.no_link": [
+   "6afda825",
+   "Pressless가 메뉴에서 이 페이지로 가는 링크를 찾지 못했어요. 내비게이션의 코드를 확인하세요."
+  ],
+  "notice.pages.other_links": [
+   "65333654",
+   "머리글이나 바닥글에 아직 이 페이지로 가는 링크가 있어요. 그 코드에서 링크를 지우세요."
+  ],
+  "notice.publishing.import_kept": [
+   "c7aba2f0",
+   "사이트가 이제 게시되었다는 것을 Pressless가 기록하지 못해서, 다음 게시 전까지 처음 준비 마치기에 웹에 올리기가 계속 남아 있어요."
+  ],
+  "notice.publishing.kept_copy": [
+   "5b858eb6",
+   "이번 게시의 대기 중인 초안이 게시 뒤에도 그대로 남아 있어요. 버려도 돼요."
+  ],
+  "notice.publishing.kept_copy_unknown": [
+   "8b5b0692",
+   "변경 내용이 게시되었는지 Pressless가 알 수 없고, 이번 게시의 대기 중인 초안이 그대로 남아 있어요. 버려도 돼요."
+  ],
+  "notice.publishing.starter_kept": [
+   "448962aa",
+   "시작 사이트가 이제 게시되었다는 것을 Pressless가 기록하지 못해서, 다음 게시 때 사이트를 바꾸기 전에 한 번 더 물어봐요."
+  ],
+  "notice.publishing.takeover_kept": [
+   "ab9b83b0",
+   "GitHub Actions에서 바꾸는 일이 끝났다는 것을 Pressless가 기록하지 못해서, 다음 게시 때 그 화면으로 다시 안내해요. 마무리하려면 거기서 한 번 더 누르세요."
+  ],
+  "notice.settings.not_private": [
+   "9827a6cb",
+   "설정 파일을 비공개로 만들 수 없어요: 이 파일 시스템이 소유자 전용 대신 {mode} 모드를 주어서, 이 컴퓨터에 계정이 있는 다른 사람이 읽을 수 있어요"
+  ],
+  "notice.store.not_private": [
+   "da4be8e5",
+   "{file}을(를) 비공개로 만들 수 없어요: 이 파일 시스템이 소유자 전용 대신 {mode} 모드를 주어서, 이 컴퓨터에 계정이 있는 다른 사람이 읽을 수 있어요"
+  ],
+  "notice.store.passed_over": [
+   "7ba27a7c",
+   "{file}을(를) 건너뛰었어요: {reason}"
+  ],
+  "notice.store.twin": [
+   "d1a4edf9",
+   "{twin}은(는) {target}과(와) 같은 글을 가리키지만 Pressless가 읽는 파일이 아니에요. 이번 이동 뒤에는 폴더에 둘 다 있게 되고, {twin}은(는) 이름을 바꿔야만 열 수 있어요"
+  ],
+  "notice.undo.look_kept": [
+   "9440d3d3",
+   "되돌린 상태의 디자인을 읽을 수 없어서 사이트는 지금 디자인을 유지해요. 나머지는 모두 되돌렸어요"
+  ],
+  "overview.drafts.many": [
+   "edbc8a6d",
+   "초안 {count}개"
+  ],
+  "overview.drafts.one": [
+   "c18593b2",
+   "초안 {count}개"
+  ],
+  "overview.files.many": [
+   "3a8e322e",
+   "파일 {count}개."
+  ],
+  "overview.files.one": [
+   "b8f4c600",
+   "파일 {count}개."
+  ],
+  "overview.journal.figures": [
+   "231f47fc",
+   "사이트에 {published}, {drafts}."
+  ],
+  "overview.journal.off": [
+   "c1fc792d",
+   "꺼짐."
+  ],
+  "overview.open_files": [
+   "433fa20d",
+   "파일 열기"
+  ],
+  "overview.open_journal": [
+   "d2fb3b68",
+   "저널 열기"
+  ],
+  "overview.open_look": [
+   "5b28e28a",
+   "디자인 바꾸기"
+  ],
+  "overview.open_pages": [
+   "7320e4c5",
+   "페이지 열기"
+  ],
+  "overview.open_visitors": [
+   "37a424fe",
+   "누가 읽는지 보기"
+  ],
+  "overview.parts": [
+   "b5c74681",
+   "메뉴, 머리글, 바닥글"
+  ],
+  "overview.parts.none": [
+   "a833973d",
+   "아직 설정하지 않았어요."
+  ],
+  "overview.publish": [
+   "859390eb",
+   "게시"
+  ],
+  "overview.publish.nothing.many": [
+   "de5c4903",
+   "사이트에서 바뀌는 것이 없어요. 변경 {count}건이 아직 사이트에 없어요: {kinds}. 게시가 아니라 각 항목의 사이트에 올리기 버튼으로 올라가요."
+  ],
+  "overview.publish.nothing.one": [
+   "4d4075d7",
+   "사이트에서 바뀌는 것이 없어요. 변경 {count}건이 아직 사이트에 없어요: {kinds}. 게시가 아니라 그 항목의 사이트에 올리기 버튼으로 올라가요."
+  ],
+  "overview.visitors.none_yet": [
+   "8f22773e",
+   "아직 수치가 없어요."
+  ],
+  "overview.visitors.not_set_up": [
+   "a833973d",
+   "아직 설정하지 않았어요."
+  ],
+  "overview.visitors.read": [
+   "05085723",
+   "{window} 동안 {people}이 사이트를 읽었어요."
+  ],
+  "overview.waiting.entries.many": [
+   "e5e8e1c7",
+   "저널 글 {count}개"
+  ],
+  "overview.waiting.entries.one": [
+   "fdb3e667",
+   "저널 글 {count}개"
+  ],
+  "overview.waiting.look": [
+   "5e5076e7",
+   "디자인"
+  ],
+  "overview.waiting.many": [
+   "20f7e292",
+   "변경 {count}건이 아직 사이트에 없어요: {kinds}. 각 항목의 사이트에 올리기 버튼으로 올라가요."
+  ],
+  "overview.waiting.one": [
+   "0c5488d8",
+   "변경 {count}건이 아직 사이트에 없어요: {kinds}. 그 항목의 사이트에 올리기 버튼으로 올라가요."
+  ],
+  "overview.waiting.pages.many": [
+   "d46e57d6",
+   "페이지 {count}개"
+  ],
+  "overview.waiting.pages.one": [
+   "49bd2f7a",
+   "페이지 {count}개"
+  ],
+  "overview.waiting.parts.many": [
+   "1e920871",
+   "모든 페이지의 공통 부분 {count}개"
+  ],
+  "overview.waiting.parts.one": [
+   "0af6f024",
+   "모든 페이지의 공통 부분 {count}개"
+  ],
+  "page_editor.drag": [
+   "442e96ec",
+   "끌기"
+  ],
+  "page_editor.menu.add": [
+   "b1109578",
+   "링크 추가"
+  ],
+  "page_editor.menu.address": [
+   "c485e60e",
+   "연결할 곳"
+  ],
+  "page_editor.menu.title": [
+   "5dcb3d37",
+   "메뉴의 링크"
+  ],
+  "page_editor.menu.words": [
+   "0a8be89a",
+   "표시할 글자"
+  ],
+  "page_editor.newest": [
+   "7de8a7df",
+   "최신 글"
+  ],
+  "page_editor.panel.add": [
+   "f552a1e7",
+   "추가:"
+  ],
+  "page_editor.panel.add_button": [
+   "9fd728c6",
+   "추가"
+  ],
+  "page_editor.panel.add_file": [
+   "e44f3a85",
+   "파일 올리기"
+  ],
+  "page_editor.panel.add_picture": [
+   "4058365d",
+   "그림 추가"
+  ],
+  "page_editor.panel.add_question": [
+   "8d62c67a",
+   "질문 추가"
+  ],
+  "page_editor.panel.add_to_column": [
+   "f6aec72a",
+   "{number}열에 추가"
+  ],
+  "page_editor.panel.address": [
+   "56ef8f20",
+   "주소"
+  ],
+  "page_editor.panel.alt": [
+   "2a65964d",
+   "그림을 설명하는 말"
+  ],
+  "page_editor.panel.bold": [
+   "94fee62e",
+   "굵게"
+  ],
+  "page_editor.panel.caption": [
+   "7e6568d1",
+   "설명(있다면)"
+  ],
+  "page_editor.panel.code": [
+   "4395a602",
+   "코드"
+  ],
+  "page_editor.panel.columns": [
+   "7cf5c34b",
+   "열 개수"
+  ],
+  "page_editor.panel.ends": [
+   "866e3f08",
+   "끝나는 때"
+  ],
+  "page_editor.panel.italic": [
+   "9bf37cb5",
+   "기울임"
+  ],
+  "page_editor.panel.label": [
+   "bf27dd42",
+   "표시할 글자"
+  ],
+  "page_editor.panel.level": [
+   "18720478",
+   "제목 크기(1이 가장 큼)"
+  ],
+  "page_editor.panel.link": [
+   "a6a32dbc",
+   "링크"
+  ],
+  "page_editor.panel.move": [
+   "6ecc3df6",
+   "옮기기"
+  ],
+  "page_editor.panel.move_down": [
+   "40bb50da",
+   "아래로"
+  ],
+  "page_editor.panel.move_to": [
+   "beb8194b",
+   "옮길 곳"
+  ],
+  "page_editor.panel.move_up": [
+   "c66feb5e",
+   "위로"
+  ],
+  "page_editor.panel.photograph": [
+   "d377becb",
+   "가지고 있는 사진 또는 주소"
+  ],
+  "page_editor.panel.remove": [
+   "c3812fc4",
+   "삭제"
+  ],
+  "page_editor.panel.style_note": [
+   "f80c0b0f",
+   "이 코드는 자기가 있는 페이지 전체를 꾸며요. 머리글이나 바닥글에 있으면 모든 페이지를 꾸며요. 다른 웹사이트의 그림과 글꼴은 여기가 아니라 게시된 사이트에서 보여요."
+  ],
+  "page_editor.panel.title": [
+   "b03b2a01",
+   "이 부분"
+  ],
+  "page_editor.remove": [
+   "1ec1e329",
+   "이 페이지 삭제"
+  ],
+  "page_editor.rename": [
+   "1d8a5510",
+   "이 페이지 이름 바꾸기"
+  ],
+  "page_editor.show_code": [
+   "76a1de59",
+   "코드 보기"
+  ],
+  "page_editor.show_on": [
+   "eae20d52",
+   "보여 줄 곳:"
+  ],
+  "page_editor.show_visual": [
+   "a49757bd",
+   "편집 화면 보기"
+  ],
+  "page_editor.standing": [
+   "541b7167",
+   "변경 내용은 이 페이지를 게시할 때까지 이 컴퓨터에만 있어요."
+  ],
+  "page_editor.video_title": [
+   "4d78938a",
+   "YouTube 동영상"
+  ],
+  "page_hint.changes": [
+   "0ee20088",
+   "변경 내용을 사이트에 올리거나 버린 다음 이 페이지의 이름을 바꾸세요."
+  ],
+  "page_hint.empty": [
+   "5a0e0f80",
+   "글자나 숫자가 하나 이상 들어간 페이지 이름을 붙여 주세요."
+  ],
+  "page_hint.forwarded": [
+   "f24e9067",
+   "이름을 바꾼 페이지의 예전 주소가 거기서 연결되고 있어요. 다른 이름을 고르세요."
+  ],
+  "page_hint.home": [
+   "e4233998",
+   "홈 페이지는 지우거나 이름을 바꿀 수 없어요."
+  ],
+  "page_hint.menu_empty": [
+   "2a98e168",
+   "메뉴는 사이트의 페이지를 이어 줘요. 페이지를 만들어 사이트에 올린 다음 메뉴를 추가하세요."
+  ],
+  "page_hint.not_on_site": [
+   "0b77c7e9",
+   "이 페이지는 아직 사이트에 없어요. 지우려면 변경 내용을 버리세요."
+  ],
+  "page_hint.privacy_remove": [
+   "03b0bd55",
+   "사이트에서 방문자를 세거나 좋아요와 싫어요 버튼이 있는 동안에는 개인정보 페이지가 남아 있어요."
+  ],
+  "page_hint.privacy_rename": [
+   "7b088b06",
+   "개인정보 페이지는 이름이 그대로예요: Pressless가 그 이름으로 찾아요."
+  ],
+  "page_hint.taken": [
+   "0b818bf4",
+   "그 이름의 페이지가 이미 있어요."
+  ],
+  "page_hint.unusable": [
+   "7be6636a",
+   "그 이름은 페이지 주소가 될 수 없어요. 다른 이름을 고르세요."
+  ],
+  "progress.bare": [
+   "b21944cb",
+   "{what}."
+  ],
+  "progress.bringing": [
+   "34c2391a",
+   "사이트를 가져오는 중"
+  ],
+  "progress.building": [
+   "5062673c",
+   "페이지를 만드는 중"
+  ],
+  "progress.checking": [
+   "979ee491",
+   "바뀐 파일을 확인하는 중"
+  ],
+  "progress.downloading": [
+   "becedb76",
+   "사이트를 내려받는 중"
+  ],
+  "progress.line": [
+   "db0373f5",
+   "{what}: {parts}."
+  ],
+  "progress.of": [
+   "305d3a3d",
+   "파일 {total}개 중 {done}개"
+  ],
+  "progress.packing": [
+   "d706dcd8",
+   "사이트 파일로 묶는 중"
+  ],
+  "progress.photographs": [
+   "1b76bb3b",
+   "사진을 웹에 맞게 준비하는 중"
+  ],
+  "progress.sending": [
+   "cacd2f5e",
+   "사이트를 GitHub에 보내는 중"
+  ],
+  "progress.size_of": [
+   "a8168903",
+   "{whole} 중 {size}"
+  ],
+  "progress.so_far": [
+   "bf528546",
+   "지금까지 파일 {done}개"
+  ],
+  "progress.unpacking": [
+   "b017713c",
+   "사이트 파일을 푸는 중"
+  ],
+  "progress.updating": [
+   "8de06159",
+   "새 버전을 내려받는 중"
+  ],
+  "progress.waiting": [
+   "090cb4fd",
+   "GitHub의 시간당 허용량을 다 썼어요. {left} 뒤에 이어서 해요."
+  ],
+  "publishing.hint": [
+   "9567d670",
+   "위에 보이는 그대로 저장소 이름을 입력하세요."
+  ],
+  "publishing.keep": [
+   "3efb0275",
+   "Pressless는 이것들을 건드리지 않아요. 예전 사이트에서 없앨 것은 체크를 해제하세요:"
+  ],
+  "publishing.keep_none": [
+   "5c37018b",
+   "그대로 둘 것으로 표시된 것이 없어요."
+  ],
+  "publishing.nothing": [
+   "f7494b96",
+   "사이트가 이미 게시되었어요."
+  ],
+  "publishing.nothing.heading": [
+   "c7a8ce9a",
+   "바꿀 것이 없어요"
+  ],
+  "publishing.ready": [
+   "a134c216",
+   "이제 하던 곳에서 다시 게시하세요. 시작 사이트가 {repository}의 사이트를 대신하게 돼요."
+  ],
+  "publishing.ready.heading": [
+   "5e14676a",
+   "사이트를 바꿀 준비가 됐어요"
+  ],
+  "publishing.replace": [
+   "e1fbba80",
+   "GitHub의 사이트 바꾸기"
+  ],
+  "publishing.replace.button": [
+   "7485abff",
+   "바꾸기"
+  ],
+  "publishing.replace.confirm": [
+   "3bdb95cf",
+   "확인하려면 <strong>{repository}</strong>을(를) 입력하세요"
+  ],
+  "publishing.replace.intro": [
+   "baaf948a",
+   "저장소 {repository}에 이미 웹사이트가 있어요. 시작 사이트를 게시하면 그 페이지들이 내 페이지로 바뀌어요."
+  ],
+  "publishing.takeover": [
+   "3471ff25",
+   "사이트를 Pressless로 바꾸기"
+  ],
+  "publishing.takeover.already.elsewhere": [
+   "5c77340c",
+   "GitHub Pages가 이미 바뀌어서 지금은 다른 폴더나 브랜치를 보여 줘요. 다시 바꾸기 전까지는 Pressless가 게시한 것이 웹에 나오지 않아요."
+  ],
+  "publishing.takeover.already.off": [
+   "df092691",
+   "GitHub Pages가 이미 바뀌어서 지금은 꺼져 있어요. 다시 켜기 전까지는 Pressless가 게시한 것이 웹에 나오지 않아요."
+  ],
+  "publishing.takeover.already.root": [
+   "adb40c6f",
+   "GitHub Pages가 이미 바뀌어서 지금은 이 저장소의 기본 폴더를 보여 줘요. 앞으로 Pressless가 거기에 게시해요."
+  ],
+  "publishing.takeover.button": [
+   "c771c27e",
+   "게시하고 Pressless로 바꾸기"
+  ],
+  "publishing.takeover.delete": [
+   "ea357dfe",
+   "GitHub에서 {file} 지우기"
+  ],
+  "publishing.takeover.done.added": [
+   "79ded52e",
+   "Pressless가 빈 파일 .nojekyll을 추가했어요."
+  ],
+  "publishing.takeover.done.added_domain": [
+   "702f68e4",
+   "Pressless가 CNAME 파일에 그 도메인이 들어 있도록 했어요."
+  ],
+  "publishing.takeover.done.address": [
+   "0f9f32ba",
+   "사이트 주소는 {address} 그대로예요."
+  ],
+  "publishing.takeover.done.branch": [
+   "bd1298dc",
+   "{branch} 브랜치는 저장소에 그대로 있고, GitHub Pages는 더 이상 그 브랜치를 보여 주지 않아요."
+  ],
+  "publishing.takeover.done.counts": [
+   "4dd3d07c",
+   "{uploaded}, {removed}. 모두 저장소의 기록에 남아 있어요."
+  ],
+  "publishing.takeover.done.domain": [
+   "6d5f2f68",
+   "사이트는 자기 도메인 {domain}을(를) 그대로 유지해요."
+  ],
+  "publishing.takeover.done.earlier": [
+   "bbf100ac",
+   "이전에 올린 게시로 이미 사이트가 게시되었어요."
+  ],
+  "publishing.takeover.done.file": [
+   "a0b4d87f",
+   "{file}은(는) 지워졌고, 저장소의 기록에는 남아 있어요."
+  ],
+  "publishing.takeover.done.heading": [
+   "ecce9eac",
+   "이제 사이트가 Pressless에서 게시돼요"
+  ],
+  "publishing.takeover.done.pages": [
+   "d2781d2d",
+   "GitHub Pages가 Pressless가 게시하는 것으로 바뀌었어요."
+  ],
+  "publishing.takeover.done.removed.many": [
+   "7b37e3b6",
+   "{count}개를 지웠어요"
+  ],
+  "publishing.takeover.done.removed.one": [
+   "83be9a5a",
+   "{count}개를 지웠어요"
+  ],
+  "publishing.takeover.done.stale": [
+   "610ee8cf",
+   "Pressless가 이 사이트에서 쓰지 않는 도메인이 적힌 CNAME 파일을 지웠어요."
+  ],
+  "publishing.takeover.done.uploaded.many": [
+   "4912dda6",
+   "파일 {count}개를 올리거나 바꿨어요"
+  ],
+  "publishing.takeover.done.uploaded.one": [
+   "b3b2f3e4",
+   "파일 {count}개를 올리거나 바꿨어요"
+  ],
+  "publishing.takeover.done.wait": [
+   "d27310c9",
+   "GitHub이 처음 사이트를 만드는 데 몇 분이 걸려서, 그동안은 예전 사이트가 보일 수 있어요."
+  ],
+  "publishing.takeover.intro": [
+   "6c1f862c",
+   "웹에 있는 사이트는 아직 GitHub Actions가 {repository}에서 만든 것이에요. Pressless로 바꾸면 다음이 바뀌어요:"
+  ],
+  "publishing.takeover.not_switched": [
+   "6a9a7a18",
+   "새 사이트가 GitHub에 올라갔지만, GitHub Pages가 바뀌지 않아서 아직 웹에는 없어요. 예전 사이트가 그대로 떠 있어요. 버튼을 다시 누르세요."
+  ],
+  "publishing.takeover.removed": [
+   "a5b82e3f",
+   "빌드 파일이 저장소에서 지워져서 준비가 끝났어요."
+  ],
+  "publishing.takeover.steps": [
+   "022b8a72",
+   "먼저 빌드 파일을 직접 지우세요. Pressless는 그 파일을 바꿀 수 없어요. 아래 링크를 하나씩 누르세요. 새 탭에서 GitHub이 열려요. 거기서 Commit changes를 누른 다음 여기로 돌아오세요."
+  ],
+  "publishing.takeover.still_there": [
+   "385d298e",
+   "빌드 파일이 아직 저장소에 있어요. 먼저 GitHub에서 지우세요. 아무것도 바뀌지 않았어요."
+  ],
+  "report.log": [
+   "3e2038c6",
+   "문제가 생겼나요? 개발자가 무슨 일이 있었는지 볼 수 있도록 로그도 보내 주세요."
+  ],
+  "report.open": [
+   "cdf87d16",
+   "<a href=\"{address}\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub에서 신고 열기</a>"
+  ],
+  "report.public": [
+   "cb233f0a",
+   "<strong>이슈는 공개돼요</strong>: 누구나 읽을 수 있어요. 사이트 주소, 내가 쓴 글, 게시 키는 넣지 마세요."
+  ],
+  "report.security": [
+   "6e122766",
+   "보안 문제를 찾았나요? 여기에는 신고하지 마세요. 대신 GitHub의 <a href=\"{address}\" target=\"_blank\" rel=\"noopener noreferrer\">비공개 신고</a>를 사용하세요."
+  ],
+  "report.what": [
+   "b5ef92b1",
+   "GitHub의 Pressless 페이지에 새 이슈를 열고, 짧은 양식을 미리 채워 둬요: 쓰고 있는 Pressless, 실행 중인 시스템, 그리고 답해 줄 질문 세 개예요. 그 밖에는 아무것도 보내지 않고, 제출하기 전에 모두 읽고 바꿀 수 있어요."
+  ],
+  "restarting.ask": [
+   "6d878e2f",
+   "Pressless가 닫혔다가 다시 열려요. 지금 열린 Pressless 탭은 다시 열리면 이어지지만, 다른 탭에서 입력하고 저장하지 않은 내용은 사라지니 먼저 저장하세요."
+  ],
+  "restarting.ask.title": [
+   "bcdf11e1",
+   "Pressless를 다시 시작할까요?"
+  ],
+  "restarting.back": [
+   "be7700e4",
+   "설정으로 돌아가기"
+  ],
+  "restarting.going": [
+   "cd0a86e9",
+   "Pressless가 다시 열리면 이 탭도 저절로 이어져요. 대신 새 탭이 열리면 그 탭을 쓰세요."
+  ],
+  "restarting.going.title": [
+   "56281953",
+   "Pressless를 다시 시작하는 중이에요."
+  ],
+  "restarting.link": [
+   "510b6dc6",
+   "Pressless 다시 시작"
+  ],
+  "restarting.restart": [
+   "6b983a81",
+   "다시 시작"
+  ],
+  "script.assistant.go": [
+   "8d7dd5ec",
+   "네, 바꿔 주세요"
+  ],
+  "script.assistant.title": [
+   "76730b3b",
+   "AI 도우미가 사이트를 바꾸자고 해요"
+  ],
+  "script.assistant.wait": [
+   "a9549d7d",
+   "나중에"
+  ],
+  "script.editor.adding_file": [
+   "cc95c83a",
+   "파일 추가 중…"
+  ],
+  "script.editor.adding_photograph": [
+   "5788f365",
+   "사진 추가 중…"
+  ],
+  "script.editor.confirm_address": [
+   "4f36dc2c",
+   "이 글의 주소를 바꿀까요? Pressless-data 폴더에서는 지금 옮겨지고, 사이트에서는 다음에 사이트에 올릴 때 옮겨져요. 예전 주소로 들어오는 링크도 계속 연결돼요."
+  ],
+  "script.editor.confirm_throw_draft": [
+   "e8e53920",
+   "이 초안을 버릴까요? Pressless-data 폴더의 휴지통으로 옮겨져요."
+  ],
+  "script.editor.confirm_throw_entry": [
+   "ad76485e",
+   "이 글을 버릴까요? 지금 Pressless-data 폴더의 휴지통으로 옮겨지고, 다음에 사이트에 올릴 때 사이트에서 내려가요. 그 뒤에는 마지막으로 올린 것 되돌리기로 되살릴 수 있어요."
+  ],
+  "script.editor.missing_many": [
+   "fc2de995",
+   "없는 사진: {names}. 올리기 전에 사진 추가로 하나씩 넣거나 이름을 고치세요."
+  ],
+  "script.editor.missing_one": [
+   "c81fdd69",
+   "없는 사진: {names}. 올리기 전에 사진 추가로 넣거나 이름을 고치세요."
+  ],
+  "script.editor.not_saved": [
+   "22b3467c",
+   "저장 안 됨"
+  ],
+  "script.editor.photograph_added": [
+   "a73d8b5a",
+   "{name}을(를) 추가했어요."
+  ],
+  "script.editor.saved": [
+   "b5c120b3",
+   "저장됨"
+  ],
+  "script.editor.saving": [
+   "096b7362",
+   "저장 중"
+  ],
+  "script.editor.throw_entry": [
+   "9ef7fd7e",
+   "이 글 버리기"
+  ],
+  "script.entry.below": [
+   "5ca94fe2",
+   "고른 부분 아래에 들어가요."
+  ],
+  "script.entry.end": [
+   "97ee0fe2",
+   "글의 맨 끝에 들어가요."
+  ],
+  "script.entry.kind.paragraph": [
+   "c3b03dd2",
+   "문단"
+  ],
+  "script.entry.kind.photo": [
+   "bb1de972",
+   "사진"
+  ],
+  "script.entry.kind.quote": [
+   "0d0c6df9",
+   "인용문"
+  ],
+  "script.entry.link_refused": [
+   "233e03c6",
+   "글 속 링크의 주소는 https:// 또는 http://로 시작해야 해요."
+  ],
+  "script.entry.nothing": [
+   "162851ff",
+   "바꾸려면 문단, 사진 또는 인용문을 클릭하세요."
+  ],
+  "script.entry.unpaired": [
+   "7936f3df",
+   "Pressless가 페이지에서 글의 문단을 찾을 수 없어서 대신 서식 기호를 보여 줘요."
+  ],
+  "script.file_box.sending_folder": [
+   "e1c27aa7",
+   "폴더를 보내는 중…"
+  ],
+  "script.file_box.too_large": [
+   "db7ad1af",
+   "그 폴더는 한 번에 보내기에 너무 커서 아무것도 보내지 않았어요. ZIP 파일로 묶은 다음 그 파일을 고르세요."
+  ],
+  "script.file_box.unreachable": [
+   "ca9944b0",
+   "Pressless가 자기 자신에게 연결할 수 없어서 파일을 보내지 못했어요. 아무것도 바뀌지 않았어요. Pressless가 아직 실행 중인지 확인한 다음 다시 시도하세요."
+  ],
+  "script.file_box.unreadable": [
+   "e72cc64e",
+   "Pressless가 그 폴더의 파일을 읽을 수 없어서 아무것도 보내지 않았어요. 폴더가 아직 있는지 확인한 다음 다시 시도하세요."
+  ],
+  "script.look.dark": [
+   "60acc53f",
+   "어두운 모드"
+  ],
+  "script.look.light": [
+   "dbcd5e7b",
+   "밝은 모드"
+  ],
+  "script.look.no_preview": [
+   "d2f46949",
+   "미리 보기에 마지막 변경 내용을 보여 줄 수 없어요. 고른 것은 그대로 있고, 저장하면 남아요."
+  ],
+  "script.look.warning": [
+   "4d9e62a6",
+   "{scheme}에서 읽기 어려워요: {background} 위의 {text}는 {ratio}:1로, 4.5:1보다 낮아요."
+  ],
+  "script.manual.found": [
+   "0f76bd3e",
+   "맞는 항목이 {count}개 있어요."
+  ],
+  "script.manual.found_one": [
+   "a29bee0f",
+   "맞는 항목이 {count}개 있어요."
+  ],
+  "script.manual.none": [
+   "1cbdd43e",
+   "맞는 항목이 없어요. 단어를 줄여 보세요."
+  ],
+  "script.message.ok": [
+   "565339bc",
+   "확인"
+  ],
+  "script.opening": [
+   "c926c2c5",
+   "여는 중…"
+  ],
+  "script.page.unreachable": [
+   "e852d035",
+   "Pressless가 응답하지 않아서 이 페이지가 저장을 멈췄어요. Pressless가 아직 실행 중인지 확인한 다음 페이지를 다시 여세요."
+  ],
+  "script.pages.ask_rename": [
+   "a36a0f29",
+   "이 페이지의 이름을 무엇으로 할까요? 사이트는 지금 바뀌고, 예전 주소로도 계속 이 페이지에 올 수 있어요."
+  ],
+  "script.pages.confirm_remove": [
+   "a9f578f4",
+   "이 페이지를 삭제할까요? 게시하지 않은 변경 내용과 함께 Pressless-data 폴더의 휴지통으로 옮겨져요. 지금 사이트와 메뉴에서 빠져요."
+  ],
+  "script.plan.added": [
+   "8fe2f752",
+   "다른 파일 {count}개가 추가되거나 바뀌어요."
+  ],
+  "script.plan.added_one": [
+   "b0b4a9d0",
+   "다른 파일 {count}개가 추가되거나 바뀌어요."
+  ],
+  "script.plan.go": [
+   "bf74ddc5",
+   "지금 게시"
+  ],
+  "script.plan.nothing": [
+   "ea6ac433",
+   "사이트에서 바뀌는 것이 없어요."
+  ],
+  "script.plan.pages": [
+   "89ec71ff",
+   "이 페이지들이 바뀌어요:"
+  ],
+  "script.plan.removed": [
+   "0a1e9a88",
+   "파일 {count}개가 지워져요."
+  ],
+  "script.plan.removed_one": [
+   "cda6069c",
+   "파일 {count}개가 지워져요."
+  ],
+  "script.plan.title": [
+   "8c9c9b01",
+   "사이트가 바뀌기 전에"
+  ],
+  "script.plan.wait": [
+   "a9549d7d",
+   "나중에"
+  ],
+  "script.press.checking": [
+   "d5331b91",
+   "사이트에서 무엇이 바뀌는지 확인하는 중…"
+  ],
+  "script.press.not_published": [
+   "a2223bc0",
+   "게시하지 못했어요. 이유는 아래에 있어요."
+  ],
+  "script.press.not_undone": [
+   "e4fedb6b",
+   "사이트를 되돌리지 못했어요. 이유는 아래에 있어요."
+  ],
+  "script.press.published": [
+   "3b1e53b9",
+   "게시했어요. 몇 분 안에 사이트에 나타나요."
+  ],
+  "script.press.publishing": [
+   "8689979a",
+   "게시하는 중… 처음에는 몇 분 걸릴 수 있어요."
+  ],
+  "script.press.undoing": [
+   "7c922372",
+   "사이트를 되돌리는 중… 몇 분 걸릴 수 있어요."
+  ],
+  "script.press.undone": [
+   "99bc4b8f",
+   "사이트를 되돌렸어요."
+  ],
+  "script.press.unreachable": [
+   "79b80f2b",
+   "Pressless가 자기 자신에게 연결할 수 없어서, 이 페이지에서는 게시가 어떻게 끝났는지 알 수 없어요. Pressless가 아직 실행 중인지 확인하세요."
+  ],
+  "script.sendlog.unreachable": [
+   "25bb1978",
+   "Pressless가 자기 자신에게 연결할 수 없어요. 로그를 보내지 못했어요."
+  ],
+  "script.sites.opening": [
+   "c926c2c5",
+   "여는 중…"
+  ],
+  "script.standing.changes": [
+   "007d0282",
+   "아직 게시하지 않은 변경 내용"
+  ],
+  "script.standing.off_site": [
+   "57163c8f",
+   "아직 사이트에 없음"
+  ],
+  "script.standing.on_site": [
+   "c9050e71",
+   "사이트에 있음"
+  ],
+  "script.undo.back": [
+   "78cc4f9e",
+   "내 사이트로 돌아가기"
+  ],
+  "script.undo.unreachable": [
+   "478fff3b",
+   "Pressless가 자기 자신에게 연결할 수 없어요. 사이트는 바뀌지 않았어요."
+  ],
+  "script.visual.ask_link": [
+   "4127c879",
+   "링크할 주소:"
+  ],
+  "script.visual.below": [
+   "fb30d1a5",
+   "고른 부분 아래에 들어가요."
+  ],
+  "script.visual.caption_linked": [
+   "d44678b2",
+   "이 설명에는 링크가 들어 있어요. 링크가 남도록 코드 보기에서 바꾸세요."
+  ],
+  "script.visual.end": [
+   "941ec19a",
+   "페이지의 맨 끝에 들어가요."
+  ],
+  "script.visual.fewer_columns": [
+   "733b3608",
+   "먼저 마지막 열에 있는 것을 옮기거나 지우세요."
+  ],
+  "script.visual.file_too_large": [
+   "9094961b",
+   "그 파일은 {mib} MiB(약 {mb} MB)보다 커서 보내지 않았어요."
+  ],
+  "script.visual.kind.button": [
+   "707eab0c",
+   "버튼"
+  ],
+  "script.visual.kind.code": [
+   "340f4630",
+   "코드"
+  ],
+  "script.visual.kind.columns": [
+   "53aade77",
+   "열"
+  ],
+  "script.visual.kind.countdown": [
+   "a9b7f3f1",
+   "카운트다운"
+  ],
+  "script.visual.kind.download": [
+   "d6eafe82",
+   "다운로드"
+  ],
+  "script.visual.kind.enlarge": [
+   "236ca859",
+   "크게 보는 그림"
+  ],
+  "script.visual.kind.heading": [
+   "b34f17f0",
+   "제목"
+  ],
+  "script.visual.kind.music": [
+   "6eb00b4b",
+   "음악"
+  ],
+  "script.visual.kind.picture": [
+   "9a1c54f5",
+   "그림"
+  ],
+  "script.visual.kind.pictures": [
+   "385434f2",
+   "그림 한 줄"
+  ],
+  "script.visual.kind.questions": [
+   "402ad619",
+   "펼쳐지는 질문"
+  ],
+  "script.visual.kind.script": [
+   "382b5dc6",
+   "직접 만든 스크립트"
+  ],
+  "script.visual.kind.slideshow": [
+   "dee52690",
+   "그림 슬라이드쇼"
+  ],
+  "script.visual.kind.style": [
+   "7551db76",
+   "직접 만든 CSS"
+  ],
+  "script.visual.kind.text": [
+   "c3b03dd2",
+   "문단"
+  ],
+  "script.visual.kind.top": [
+   "b05d95c6",
+   "맨 위로"
+  ],
+  "script.visual.kind.video": [
+   "d534be82",
+   "동영상"
+  ],
+  "script.visual.link_refused": [
+   "9a39afe8",
+   "그 주소로는 링크할 수 없어요. https://, http:// 또는 mailto:로 시작하는 주소를 쓰세요."
+  ],
+  "script.visual.move.below": [
+   "ad9341ca",
+   "열 아래"
+  ],
+  "script.visual.move.column": [
+   "e9a03bca",
+   "{number}열"
+  ],
+  "script.visual.move.nowhere": [
+   "67d34be5",
+   "다른 곳 없음"
+  ],
+  "script.visual.needs_address": [
+   "243ea7f3",
+   "먼저 주소를 입력하세요."
+  ],
+  "script.visual.nothing": [
+   "7ef07750",
+   "바꾸려면 페이지의 제목, 문단 또는 다른 부분을 클릭하세요."
+  ],
+  "script.visual.picked": [
+   "fcb745d7",
+   "바꾸는 중: {kind}"
+  ],
+  "script.visual.top_label": [
+   "b05d95c6",
+   "맨 위로"
+  ],
+  "script.working": [
+   "b3abb348",
+   "작업 중… 몇 분 걸릴 수 있어요. 이 페이지를 열어 두세요."
+  ],
+  "sendlog.button": [
+   "1b42f5b6",
+   "내 로그 보내기"
+  ],
+  "sendlog.holds": [
+   "ee8a8fe5",
+   "로그에는 Pressless가 한 일과 잘못된 일이 적혀 있어요. 사이트, 페이지, 파일의 이름이 들어 있어요. 키, 비밀번호, 계정 이름, 전체 경로는 빼고 쓰도록 되어 있어요. Google이 요청을 거부했다면 Google의 짧은 오류 메시지가 그대로 남는데, 여기에 애널리틱스 속성이나 YouTube 채널 이름이 들어 있을 수 있어요."
+  ],
+  "sendlog.not_now": [
+   "a0e63d7c",
+   "지금은 안 함"
+  ],
+  "sendlog.send": [
+   "f6f4688f",
+   "보내기"
+  ],
+  "sendlog.sent": [
+   "dc0e7de1",
+   "보냈어요. 고마워요. 이 일로 개발자에게 연락할 때는 참조 번호 <strong>{reference}</strong>를 알려 주세요."
+  ],
+  "sendlog.what": [
+   "36a0c73b",
+   "Pressless의 로그 파일 두 개를 Pressless 버전과 시스템 이름과 함께 개발자에게 보내요."
+  ],
+  "sendlog.where": [
+   "0cf316ab",
+   "Cloudflare와 GitHub을 거쳐 개발자에게만 비공개로 전달되고, 개발자만 읽을 수 있는 곳에 보관돼요."
+  ],
+  "setup.account.have": [
+   "535869e2",
+   "이미 GitHub 계정이 있다면 아래에 이름을 입력하세요."
+  ],
+  "setup.account.make": [
+   "16ab0ad1",
+   "없다면 하나 만드세요:"
+  ],
+  "setup.account.need": [
+   "047d4fd4",
+   "GitHub 계정이 필요해요. 아직 없다면 지금 만드세요:"
+  ],
+  "setup.back": [
+   "ea37ec29",
+   "설정으로 돌아가기"
+  ],
+  "setup.bringin": [
+   "917d90cb",
+   "이 저장소에는 Pressless가 만들지 않은 웹 페이지로 된 사이트가 있어요. Pressless는 그 디자인과 주소를 그대로 살려서 가져올 수 있어요. 찾은 것:"
+  ],
+  "setup.bringin.gone": [
+   "4e4715ac",
+   "그중 다음은 가져오지 않아서, 그 게시 때 바뀌거나 지워져요:"
+  ],
+  "setup.bringin.kept": [
+   "813a6bbb",
+   "그중 다음은 Pressless로 가져오지 않아요:"
+  ],
+  "setup.bringin.link": [
+   "dd55503b",
+   "{page}이(가) {path}에 링크하고 있어서, 그 링크는 작동하지 않게 돼요."
+  ],
+  "setup.bringin.not_kept": [
+   "7b69093f",
+   "다음은 Pressless로 가져오지 않아요:"
+  ],
+  "setup.bringin.publish": [
+   "46f25722",
+   "그러면 다음 게시 때 GitHub에서 다음이 바뀌어요. 예전 페이지는 새 주소로 연결되고, 여기 있는 나머지는 바뀌거나 지워져요. 모두 저장소의 기록에 남아요:"
+  ],
+  "setup.bringin.stays": [
+   "ad43d80d",
+   "다음은 GitHub에 남고, Pressless가 건드리지 않아요:"
+  ],
+  "setup.cannot_finish": [
+   "52812e2c",
+   "이 컴퓨터에서는 처음 준비를 마칠 수 없어요."
+  ],
+  "setup.done": [
+   "d5a378c4",
+   "처음 준비가 끝났어요."
+  ],
+  "setup.done.address": [
+   "c90b949f",
+   "사이트 주소는 {link}예요."
+  ],
+  "setup.done.brought": [
+   "a514cc23",
+   "사이트를 가져왔어요. 가져온 것은 다음과 같아요:"
+  ],
+  "setup.done.in_a_file": [
+   "fce09c97",
+   "이 컴퓨터에서 키링을 찾지 못해서, Pressless-data 폴더 안에 내 계정만 읽을 수 있는 파일로 보관돼요."
+  ],
+  "setup.done.kept_key": [
+   "291dca5b",
+   "게시 키는 {store}에 보관돼요."
+  ],
+  "setup.done.kept_sign_in": [
+   "657cea78",
+   "GitHub 로그인 정보는 {store}에 보관돼요."
+  ],
+  "setup.done.left_alone": [
+   "e1932b2a",
+   "Pressless는 사이트에서 다음을 건드리지 않아요:"
+  ],
+  "setup.done.nothing_left_alone": [
+   "6368d046",
+   "Pressless가 사이트에서 그대로 둬야 할 것을 찾지 못했어요."
+  ],
+  "setup.done.starter": [
+   "ec2b499e",
+   "시작 사이트가 준비됐어요. 게시하기 전까지는 웹에 없어요."
+  ],
+  "setup.done.take_over": [
+   "7115c440",
+   "웹에 있는 사이트는 바뀌지 않았어요. 먼저 여기서 페이지를 살펴보세요. 처음 게시할 때 빌드 파일을 지우라고 안내하고, 그다음 사이트를 Pressless로 바꿔요."
+  ],
+  "setup.done.taken_in": [
+   "c638685b",
+   "GitHub에서 사이트를 가져왔어요. 이제 Pressless에 있는 것:"
+  ],
+  "setup.field.account": [
+   "2f6afca6",
+   "GitHub 계정 이름"
+  ],
+  "setup.field.daily_prompt_filter": [
+   "f0faec9c",
+   "이런 태그가 붙은 글은 빼기(선택, 예: dailyprompt-*)"
+  ],
+  "setup.field.home_name": [
+   "80be9928",
+   "이름"
+  ],
+  "setup.field.key": [
+   "5eea8cc6",
+   "게시 키"
+  ],
+  "setup.field.measurement_id": [
+   "33131be3",
+   "방문자를 세는 Google 측정 ID(선택, G-로 시작)"
+  ],
+  "setup.field.paste_key": [
+   "e2ef3c9c",
+   "여기에 키를 붙여 넣으세요"
+  ],
+  "setup.field.repository": [
+   "197019fd",
+   "GitHub의 사이트 저장소(소유자/이름)"
+  ],
+  "setup.field.repository_name": [
+   "c201b15b",
+   "저장소 이름"
+  ],
+  "setup.field.site_address": [
+   "a1143188",
+   "사이트 주소"
+  ],
+  "setup.field.site_description": [
+   "704e2ae9",
+   "사이트 짧은 소개(선택)"
+  ],
+  "setup.field.site_icon": [
+   "0f8bf84f",
+   "사이트 아이콘(선택)"
+  ],
+  "setup.field.site_language": [
+   "e35b28cd",
+   "사이트 언어"
+  ],
+  "setup.field.site_name": [
+   "9f3726d0",
+   "사이트 이름"
+  ],
+  "setup.field.site_picture": [
+   "b8efe721",
+   "사이트 공유 그림(선택)"
+  ],
+  "setup.first": [
+   "3c5ad849",
+   "먼저 <a href=\"/setup\">처음 준비 페이지</a>에서 Pressless를 준비하세요."
+  ],
+  "setup.google.offer": [
+   "229c3d44",
+   "선택 사항: Google 애널리틱스로 <a href=\"/setup/google\">몇 명이 사이트를 읽는지 보기</a>."
+  ],
+  "setup.google.on": [
+   "07b16a0e",
+   "방문자 수가 켜져 있어요: <a href=\"/setup/google\">사이트를 바꾸거나 끄기</a>."
+  ],
+  "setup.help.daily_prompt_filter": [
+   "6c89385c",
+   "Pressless는 여기에 맞는 태그가 붙은 글을 모두 사이트에서 빼요. <b>*</b>는 아무 글자나 뜻해서, <b>dailyprompt-*</b>는 dailyprompt-1과 dailyprompt-2024에 맞아요. 대문자와 소문자도 맞아야 해요."
+  ],
+  "setup.help.daily_prompt_filter.empty": [
+   "cbecb753",
+   "모든 글을 남기려면 비워 두세요."
+  ],
+  "setup.help.key": [
+   "ae329dc4",
+   "이 키로 Pressless는 사이트의 저장소와 그 설정만 바꿀 수 있고, 다른 저장소는 바꿀 수 없어요. Pressless에 이미 있는 키를 그대로 쓰려면 칸을 비워 두세요. 새 키를 만들려면:"
+  ],
+  "setup.help.measurement_id": [
+   "b5787eb4",
+   "Google 애널리틱스에서 방문자를 어느 카운터로 셀지 알려 줘요. 비워 두면 Pressless는 사이트에 집계 코드를 넣지 않아요. 찾는 방법:"
+  ],
+  "setup.help.measurement_id.1": [
+   "1b5db3bc",
+   "<a href=\"https://analytics.google.com\" target=\"_blank\" rel=\"noopener\">analytics.google.com</a>을 열고 로그인하세요."
+  ],
+  "setup.help.measurement_id.2": [
+   "79104a28",
+   "왼쪽 아래 톱니바퀴인 <b>관리</b>를 클릭하세요."
+  ],
+  "setup.help.measurement_id.3": [
+   "34eb63d7",
+   "<b>데이터 수집 및 수정</b> 아래에서 <b>데이터 스트림</b>을 클릭한 다음 사이트의 스트림을 클릭하세요. 없다면 <b>스트림 추가</b>, <b>웹</b>을 차례로 클릭하고 사이트 주소를 입력하세요."
+  ],
+  "setup.help.measurement_id.4": [
+   "e70ce3b9",
+   "<b>측정 ID</b>를 복사하세요. G-로 시작해요."
+  ],
+  "setup.help.repository": [
+   "79cec522",
+   "저장소 페이지 맨 위에 GitHub이 보여 주는 대로, 소유자와 이름 사이에 빗금을 넣어 입력하세요: <b>소유자/이름</b>. 그 페이지 주소에서 github.com/ 뒤에 오는 부분이기도 해요."
+  ],
+  "setup.help.repository.new": [
+   "0806c9e0",
+   "새 저장소를 만들려면:"
+  ],
+  "setup.help.site_address": [
+   "1a26d74f",
+   "사람들이 사이트에 오려고 입력하는 주소로, https://로 시작해요. GitHub에서 사이트의 저장소를 열고 <b>Settings</b>, <b>Pages</b>를 차례로 클릭하세요: 사이트가 공개되면 거기에 주소가 나와요."
+  ],
+  "setup.help.site_address.named": [
+   "0ff3494b",
+   "이름이 <b>your-name.github.io</b>인 저장소의 주소는 https://your-name.github.io예요. 다른 이름이면 https://your-name.github.io/<i>그-이름</i>/이에요. 그 페이지의 <b>Custom domain</b>에서 사이트에 내 도메인을 정했다면 그 주소를 입력하세요."
+  ],
+  "setup.help.site_description": [
+   "50d940f5",
+   "사이트에 대한 한 줄 소개를 내 말로 쓰세요. Pressless는 사이트의 머리글과 바닥글에 자리가 있으면 거기에 넣어요. 필요 없으면 비워 두세요."
+  ],
+  "setup.help.site_icon": [
+   "e23d01dd",
+   "브라우저 탭에서 사이트 이름 옆에 나오는 작은 그림이에요. Pressless는 그림의 가운데를 정사각형으로 잘라서, 주인공이 가운데 있는 그림이 가장 잘 어울려요."
+  ],
+  "setup.help.site_language": [
+   "8be30159",
+   "날짜나 “이전 글 →”처럼 Pressless가 사이트에 쓰는 말의 언어예요. 이 화면들의 언어는 따로, 더보기에서 골라요."
+  ],
+  "setup.help.site_name": [
+   "5194ca7e",
+   "원하는 대로 정하세요. Pressless는 사이트의 머리글과 바닥글에 사이트 이름 자리가 있으면 거기에 넣어요."
+  ],
+  "setup.help.site_picture": [
+   "4cddcb86",
+   "사이트 링크가 Facebook 같은 곳에 공유될 때 옆에 보이는 그림이에요. 가로로 긴 그림이 가장 잘 어울려요. 이미 자기 공유 그림이 정해진 페이지는 그 그림을 그대로 써요."
+  ],
+  "setup.hint.add_to_app": [
+   "f73a10d7",
+   "Pressless가 저장소를 만들었지만 Pressless 앱이 아직 접근할 수 없어요. GitHub에서 내 사진, Settings, Applications를 차례로 클릭하세요. Pressless App 옆의 Configure를 클릭하고 Select repositories를 클릭한 다음 {repository}를 골라 Save를 클릭하세요. 그다음 다음을 다시 누르세요."
+  ],
+  "setup.hint.app_cannot_reach": [
+   "ed150a81",
+   "Pressless 앱이 이 저장소에 접근할 수 없어요. GitHub에서 내 사진, Settings, Applications를 차례로 클릭하고, Pressless App의 설치 범위에 이 저장소가 들어 있는지 확인하세요. 그다음 다음을 다시 누르세요."
+  ],
+  "setup.hint.elsewhere": [
+   "6ce5b053",
+   "이 저장소는 이미 다른 방식으로 사이트를 웹에 올리고 있어서 Pressless가 게시할 수 없어요. 뒤로를 누르고 다른 새 저장소를 고르세요. 이 저장소의 GitHub Pages 설정은 그대로 두세요: 바꾸면 이미 있는 사이트가 웹에서 내려가요."
+  ],
+  "setup.hint.key_malformed": [
+   "48b5bf5b",
+   "게시 키에는 공백이나 줄 바꿈이 없어요. 다시 붙여 넣으세요."
+  ],
+  "setup.hint.key_missing": [
+   "a6d5102c",
+   "게시 키를 붙여 넣으세요."
+  ],
+  "setup.hint.key_not_granted": [
+   "9be0608c",
+   "이 키로는 그 저장소에 접근할 수 없어요. GitHub에서 키를 편집해서 Repository access 아래에서 사이트의 저장소를 고르세요."
+  ],
+  "setup.hint.made_elsewhere": [
+   "1bce5cca",
+   "이 저장소에는 사이트의 웹 페이지가 아니라 도구가 사이트를 만드는 재료가 들어 있고, Pressless는 아직 그걸 가져올 수 없어요. 뒤로를 누르고 다른 저장소를 고르세요."
+  ],
+  "setup.hint.measurement_id": [
+   "800be4bf",
+   "측정 ID를 Google에 나오는 대로 입력하세요: G- 뒤에 대문자와 숫자가 붙어요. 비워 둬도 돼요."
+  ],
+  "setup.hint.name_alone": [
+   "dc6f333b",
+   "GitHub에서 계정 이름 뒤에 나오는 저장소 이름만 입력하세요."
+  ],
+  "setup.hint.no_account": [
+   "4d954191",
+   "GitHub에 그 이름의 계정이 없어요. 철자를 확인하거나, 먼저 계정 만들기를 마치세요."
+  ],
+  "setup.hint.no_pages_read": [
+   "8019e313",
+   "이 키로는 GitHub Pages를 볼 수 없어요. GitHub에서 키를 편집해서 Repository permissions 아래의 Pages를 Read and write로 설정하세요."
+  ],
+  "setup.hint.no_pages_write": [
+   "05f5ce77",
+   "이 키로는 GitHub Pages를 켤 수 없어요. GitHub에서 키를 편집해서 Repository permissions 아래의 Pages와 Administration을 Read and write로 설정한 다음 다음을 다시 누르세요."
+  ],
+  "setup.hint.no_such_repository": [
+   "8fe6ccf9",
+   "GitHub에 이 키로 접근할 수 있는 그 이름의 저장소가 없어요."
+  ],
+  "setup.hint.not_installed": [
+   "d861b927",
+   "GitHub에 아직 계정에 설치된 Pressless 앱이 없어요. 위의 단계를 따른 다음 다음을 다시 누르세요."
+  ],
+  "setup.hint.not_public": [
+   "18a10e42",
+   "GitHub에 그 이름의 공개 저장소가 없어요. 철자를 확인하고, 만들 때 Public을 골랐는지 확인하세요."
+  ],
+  "setup.hint.other_account": [
+   "942815db",
+   "GitHub에 {typed}이(가) 아니라 {signed_in}(으)로 로그인했어요. {typed}을(를) 쓰려면 github.com에서 그 계정으로 바꾸거나 위의 이름을 고치세요. 그다음 다음을 눌러 다시 로그인하세요."
+  ],
+  "setup.hint.repository": [
+   "6b113953",
+   "GitHub에 나오는 대로 소유자/이름 형태로 입력하세요."
+  ],
+  "setup.hint.sign_in_gone": [
+   "16636b4d",
+   "그 로그인은 더 이상 이 컴퓨터에 없어요. 아래에서 다른 계정으로 로그인하세요."
+  ],
+  "setup.hint.site_address": [
+   "b257ed1d",
+   "https://로 시작하는 사이트 전체 주소를 입력하세요."
+  ],
+  "setup.hint.site_description": [
+   "aee6cfa0",
+   "소개를 한 줄로 쓰거나 비워 두세요."
+  ],
+  "setup.hint.site_icon": [
+   "bfd99683",
+   "그림을 다시 고르거나 지우세요."
+  ],
+  "setup.hint.site_language": [
+   "08376646",
+   "제공되는 언어 중 하나를 고르세요."
+  ],
+  "setup.hint.site_name": [
+   "7dd593dd",
+   "사이트 이름을 한 줄로 입력하세요."
+  ],
+  "setup.hint.site_picture": [
+   "bfd99683",
+   "그림을 다시 고르거나 지우세요."
+  ],
+  "setup.hint.site_unreadable": [
+   "d1b6e116",
+   "GitHub Actions가 이 저장소의 사이트를 만들지만, Pressless가 그 주소에서 첫 페이지를 읽을 수 없었어요. 브라우저에서 사이트가 열리는지 확인한 다음 다음을 다시 누르세요. 열리지 않으면 뒤로를 누르고 다른 저장소를 고르세요. 아무것도 바뀌지 않았어요."
+  ],
+  "setup.hint.taken": [
+   "e0d73217",
+   "계정에 그 이름의 저장소가 이미 있어요. 다른 이름을 고르세요."
+  ],
+  "setup.hint.type_account": [
+   "a7a0a5f3",
+   "GitHub에 나오는 대로 GitHub 계정 이름을 입력하세요."
+  ],
+  "setup.install": [
+   "2bccb307",
+   "사이트는 무료로 호스팅해 주는 GitHub에 있게 돼요. Pressless가 거기에 올릴 수 있도록 권한을 주세요:"
+  ],
+  "setup.install.1": [
+   "6057c012",
+   "{link}을(를) 여세요."
+  ],
+  "setup.install.2": [
+   "83eadfbb",
+   "GitHub이 사용자를 고르라고 하면 <b>{account}</b> 옆의 <b>Continue</b>를 클릭하세요."
+  ],
+  "setup.install.3": [
+   "ac4ea87e",
+   "<b>for these repositories</b> 아래에서 <b>All repositories</b>를 그대로 두세요. 마지막에 Pressless가 범위를 좁혀요."
+  ],
+  "setup.install.4": [
+   "4d18a292",
+   "<b>Install</b>을 클릭한 다음 여기로 돌아와서 <b>다음</b>을 누르세요."
+  ],
+  "setup.install.already": [
+   "758303b8",
+   "GitHub에 <b>Install</b> 버튼 없이 설정 화면이 나온다면 Pressless에 이미 권한이 있어요. 여기로 돌아와서 <b>다음</b>을 누르세요."
+  ],
+  "setup.install.happening": [
+   "a77c1b3c",
+   "Pressless는 GitHub에 있는 자체 앱 Pressless App을 통해 일하고, 이 앱은 허락한 저장소에만 접근해요. 저장소는 GitHub에서 사이트가 들어 있는 폴더예요. 다음에 Pressless가 사이트의 저장소를 만들고, 마지막에 앱이 그 저장소에만 접근하게 하는 방법을 알려 드려요."
+  ],
+  "setup.key": [
+   "5b5a0c9e",
+   "Pressless에는 사이트의 저장소에만 접근하는 키가 필요해요. 하나 만드세요:"
+  ],
+  "setup.key.kept": [
+   "55a05d66",
+   "Pressless에 이미 받은 키가 있어요. 그대로 쓰려면 칸을 비워 두고, 아니면 새 키를 붙여 넣으세요."
+  ],
+  "setup.key.safe": [
+   "d1680310",
+   "Pressless는 키를 컴퓨터의 안전한 저장소에 보관하고, 누구에게 보여 주는 파일에는 절대 넣지 않아요."
+  ],
+  "setup.key_kept": [
+   "a8bb39cc",
+   "Pressless에 이미 있는 키를 그대로 쓰려면 키 칸을 비워 두세요."
+  ],
+  "setup.look.commons": [
+   "6aa9f1a4",
+   "광장"
+  ],
+  "setup.look.commons.about": [
+   "eb83496f",
+   "동호회나 커뮤니티"
+  ],
+  "setup.look.harbour": [
+   "d712d28b",
+   "항구"
+  ],
+  "setup.look.harbour.about": [
+   "b89a4307",
+   "뉴스나 소식지"
+  ],
+  "setup.look.letter": [
+   "1bf163f2",
+   "편지"
+  ],
+  "setup.look.letter.about": [
+   "d0b465c6",
+   "단순한 문서"
+  ],
+  "setup.look.market": [
+   "5238d9bd",
+   "시장"
+  ],
+  "setup.look.market.about": [
+   "4ca6b44b",
+   "작은 가게나 사업"
+  ],
+  "setup.look.meadow": [
+   "02957438",
+   "초원"
+  ],
+  "setup.look.meadow.about": [
+   "baaed471",
+   "시나 이야기 같은 글쓰기"
+  ],
+  "setup.look.stage": [
+   "de838855",
+   "무대"
+  ],
+  "setup.look.stage.about": [
+   "d27c3b28",
+   "음악가나 밴드"
+  ],
+  "setup.look.studio": [
+   "0aa91af2",
+   "스튜디오"
+  ],
+  "setup.look.studio.about": [
+   "a9b0755b",
+   "포트폴리오"
+  ],
+  "setup.look.sunrise": [
+   "9c7c53e8",
+   "해돋이"
+  ],
+  "setup.look.sunrise.about": [
+   "6829eb08",
+   "개인 사이트나 일기"
+  ],
+  "setup.name_not_moved": [
+   "4c459c5c",
+   "Pressless가 사이트 이름을 사이트 자체 파일로 옮기지 못했어요. 다음에 시작할 때 다시 시도해요: {reason}"
+  ],
+  "setup.narrow": [
+   "22dac239",
+   "Pressless 앱은 계정의 모든 저장소에 접근할 수 있어요. 사이트의 저장소에만 접근하게 하려면: GitHub에서 내 사진, <b>Settings</b>, <b>Applications</b>를 차례로 클릭하세요. <b>Pressless App</b> 옆의 <b>Configure</b>를 클릭하고, <b>Only select repositories</b>를 고른 다음 <b>{repository}</b>를 골라 <b>Save</b>를 클릭하세요."
+  ],
+  "setup.new_key.1": [
+   "e7612ac1",
+   "GitHub 오른쪽 위의 내 사진을 클릭한 다음 <b>Settings</b>를 클릭하세요."
+  ],
+  "setup.new_key.2": [
+   "1ff5c047",
+   "왼쪽 목록 맨 아래의 <b>Developer settings</b>, <b>Personal access tokens</b>, <b>Fine-grained tokens</b>를 차례로 클릭하세요."
+  ],
+  "setup.new_key.3": [
+   "0e2c490e",
+   "<b>Generate new token</b>을 클릭하세요. 이름을 <b>Pressless</b>로 하고 사용 기간을 고르세요. 기간이 끝나면 같은 방법으로 새 키를 만들어 설정에 붙여 넣으세요."
+  ],
+  "setup.new_key.4": [
+   "0cc91817",
+   "<b>Repository access</b> 아래에서 <b>Only select repositories</b>를 고르고, 사이트의 저장소를 고르세요."
+  ],
+  "setup.new_key.5": [
+   "a2b102d9",
+   "<b>Repository permissions</b> 아래에서 <b>Contents</b>, <b>Pages</b>, <b>Administration</b>을 각각 <b>Read and write</b>로 설정하세요. Pressless가 사이트를 켜려면 Administration이 필요해요."
+  ],
+  "setup.new_key.6": [
+   "a2d8db20",
+   "<b>Generate token</b>을 클릭한 다음 복사하세요. GitHub은 한 번만 보여 줘요."
+  ],
+  "setup.new_repository": [
+   "5a37d17f",
+   "이제 Pressless가 GitHub에 사이트가 살 곳을 만들어요. 그 이름으로 사이트 주소가 정해져요."
+  ],
+  "setup.new_repository.1": [
+   "696c612a",
+   "<a href=\"https://github.com/new\" target=\"_blank\" rel=\"noopener\">github.com/new</a>을 여세요. 또는 GitHub 오른쪽 위의 <b>+</b>를 클릭한 다음 <b>New repository</b>를 클릭하세요."
+  ],
+  "setup.new_repository.2": [
+   "9c107e11",
+   "<b>Repository name</b> 아래에 <b>{account}.github.io</b>를 입력하세요. 그러면 사이트 주소는 https://{account}.github.io가 돼요. 다른 이름도 괜찮고, 그러면 https://{account}.github.io/<i>그-이름</i>/이 돼요."
+  ],
+  "setup.new_repository.3": [
+   "fa131e81",
+   "<b>Public</b>을 고르세요. GitHub은 공개 저장소의 사이트만 무료로 호스팅해요."
+  ],
+  "setup.new_repository.4": [
+   "bad217a0",
+   "<b>Create repository</b>를 클릭하세요. 나머지는 모두 그대로 두세요."
+  ],
+  "setup.new_repository.happening": [
+   "cc93ef31",
+   "사이트가 살 곳은 저장소, 즉 GitHub에서 사이트가 들어 있는 폴더예요. GitHub은 공개 저장소의 사이트만 무료로 호스팅하기 때문에 Pressless는 저장소를 Public으로 만들어요."
+  ],
+  "setup.new_repository.named": [
+   "39156c52",
+   "이름을 <b>{account}.github.io</b>로 하면 사이트 주소는 https://{account}.github.io가 돼요. 다른 이름도 괜찮고, 그러면 https://{account}.github.io/<i>그-이름</i>/이 돼요."
+  ],
+  "setup.onward": [
+   "8b7290b0",
+   "내 사이트로 가기"
+  ],
+  "setup.pages": [
+   "49266583",
+   "다음을 누르면 Pressless가 GitHub에서 사이트를 확인해요. 아직 웹에 없다면 Pressless가 사이트를 켜고, 사이트가 사는 곳에 이미 있는 것도 함께 웹에 올라가요. 이미 웹에 있는 사이트는 그대로 둬요."
+  ],
+  "setup.pages.happening": [
+   "5719890f",
+   "GitHub Pages는 저장소를 웹에 올려 주는 기능이에요. Pressless가 확인하고, 꺼져 있으면 켜요."
+  ],
+  "setup.pages.nojekyll": [
+   "df70a052",
+   "또 저장소에 .nojekyll이라는 빈 파일을 추가해요. 이 파일은 GitHub이 사이트의 파일을 Pressless가 만든 그대로 보여 주게 해요."
+  ],
+  "setup.pick.new": [
+   "82f142a5",
+   "새로 만들기"
+  ],
+  "setup.pick.unlisted": [
+   "fb0e4c75",
+   "Pressless가 GitHub 계정에 있는 사이트 목록을 가져오지 못했어요. 그중 하나를 쓰려면 아래에 이름을 입력하세요."
+  ],
+  "setup.pick.which": [
+   "a1d08a70",
+   "GitHub 계정에 이미 이 사이트들이 있어요. Pressless로 가져올 사이트를 하나 고르거나 새로 만드세요."
+  ],
+  "setup.picture.choose": [
+   "2132f604",
+   "그림 고르기"
+  ],
+  "setup.picture.remove": [
+   "c3812fc4",
+   "지우기"
+  ],
+  "setup.privacy.failed": [
+   "04c085ed",
+   "설정은 저장되었지만 개인정보 페이지나 그 링크를 추가하지 못했어요. 다시 저장하면 한 번 더 시도해요."
+  ],
+  "setup.privacy.link": [
+   "2a059c6a",
+   "이제 바닥글에 개인정보 페이지 링크가 있어요."
+  ],
+  "setup.privacy.page": [
+   "bed484e7",
+   "이제 사이트에 방문자에 대해 무엇을 기록하는지 알려 주는 개인정보 페이지가 있어요. 내 페이지에서 열고, 사람들이 연락할 방법을 적어 주세요."
+  ],
+  "setup.repository": [
+   "ac7eb37f",
+   "저장소는 GitHub에서 사이트가 들어 있는 폴더예요. 하나 만드세요:"
+  ],
+  "setup.save": [
+   "bd10af12",
+   "저장소를 다시 확인하고 저장"
+  ],
+  "setup.section.address": [
+   "a1143188",
+   "사이트 주소"
+  ],
+  "setup.section.address.holds": [
+   "ca8aed93",
+   "웹에서 사이트가 있는 곳과 내 도메인 이름."
+  ],
+  "setup.section.assistant": [
+   "c22bf759",
+   "AI 도우미"
+  ],
+  "setup.section.assistant.holds": [
+   "f9d558c0",
+   "이 컴퓨터의 AI 앱이 사이트 작업을 하게 하기."
+  ],
+  "setup.section.computer": [
+   "26f9f95a",
+   "이 컴퓨터"
+  ],
+  "setup.section.computer.holds": [
+   "d63a87a8",
+   "메뉴와 바탕 화면의 Pressless, 다시 시작, 업데이트, JPEG XL."
+  ],
+  "setup.section.connection": [
+   "f911e414",
+   "GitHub"
+  ],
+  "setup.section.connection.holds": [
+   "23384fff",
+   "사이트가 게시되는 저장소와 그 키."
+  ],
+  "setup.section.elsewhere": [
+   "f9ae5003",
+   "저장 안 됨. 먼저 {section}에서 이것을 바꾸세요: {hint}"
+  ],
+  "setup.section.journal": [
+   "43b7c75d",
+   "저널"
+  ],
+  "setup.section.journal.holds": [
+   "fb93902b",
+   "태그로 저널에서 뺄 글, 그리고 좋아요."
+  ],
+  "setup.section.saved": [
+   "fca046cc",
+   "저장했어요."
+  ],
+  "setup.section.site": [
+   "b4aa72b0",
+   "사이트 이름과 그림"
+  ],
+  "setup.section.site.holds": [
+   "34c5f01c",
+   "이름, 소개 한 줄, 아이콘, 공유 그림."
+  ],
+  "setup.section.visitors": [
+   "60d3f52a",
+   "방문자와 Google"
+  ],
+  "setup.section.visitors.holds": [
+   "57d91151",
+   "Google로 방문자 세기, 그리고 YouTube 동영상."
+  ],
+  "setup.shortcuts.app_menu": [
+   "5c8d4186",
+   "앱 메뉴"
+  ],
+  "setup.shortcuts.desktop": [
+   "0b01fa67",
+   "바탕 화면에 Pressless 아이콘 넣기"
+  ],
+  "setup.shortcuts.icon_added": [
+   "7a3baf14",
+   "바탕 화면에 Pressless 아이콘이 있어요."
+  ],
+  "setup.shortcuts.icon_removed": [
+   "8af7b672",
+   "바탕 화면에서 Pressless 아이콘이 없어졌어요."
+  ],
+  "setup.shortcuts.menu": [
+   "b6510faf",
+   "{menu}에 Pressless 넣기"
+  ],
+  "setup.shortcuts.pinning": [
+   "760ee349",
+   "Pressless가 앱 메뉴에 있어요. 패널에 추가하려면 메뉴에서 찾아 마우스 오른쪽 버튼으로 클릭하고, 고정하거나 패널에 추가하는 항목을 고르세요. 그 이름은 데스크톱 환경마다 달라요."
+  ],
+  "setup.shortcuts.pinning.windows": [
+   "e06d4168",
+   "Pressless가 시작 메뉴에 있어요. 작업 표시줄에 고정하려면 시작 메뉴에서 찾아 마우스 오른쪽 버튼으로 클릭하고 작업 표시줄에 고정을 고르세요."
+  ],
+  "setup.shortcuts.removed": [
+   "f98ec97d",
+   "Pressless가 더 이상 {menu}에 없어요."
+  ],
+  "setup.shortcuts.save": [
+   "f15a6c70",
+   "저장"
+  ],
+  "setup.shortcuts.start_menu": [
+   "c3e61eb1",
+   "시작 메뉴"
+  ],
+  "setup.shortcuts.title": [
+   "809c0f8f",
+   "앱 메뉴와 바탕 화면"
+  ],
+  "setup.shortcuts.title.windows": [
+   "63ae8b15",
+   "시작 메뉴와 바탕 화면"
+  ],
+  "setup.shortcuts.unavailable": [
+   "ee2f6fd2",
+   "Pressless는 내려받은 파일로 실행될 때만 메뉴와 바탕 화면에 자신을 추가할 수 있어요."
+  ],
+  "setup.shortcuts.unchanged": [
+   "3d4a49e6",
+   "바꿀 것이 없었어요."
+  ],
+  "setup.shortcuts.untick": [
+   "50cd5e85",
+   "다시 없애려면 체크를 해제하고 저장하세요."
+  ],
+  "setup.sign_up.1": [
+   "8d45e9d1",
+   "<a href=\"https://github.com/signup\" target=\"_blank\" rel=\"noopener\">github.com/signup</a>을 여세요."
+  ],
+  "setup.sign_up.2": [
+   "d61a6c56",
+   "이메일 주소, 비밀번호, 사용자 이름을 입력하고 GitHub의 안내를 따르세요. 본인 이메일인지 확인하려고 코드를 보내요."
+  ],
+  "setup.sign_up.3": [
+   "d34536d5",
+   "GitHub이 요금제를 물으면, Pressless에는 무료 요금제면 충분해요."
+  ],
+  "setup.signed_in": [
+   "23eb87a8",
+   "Pressless가 GitHub에 로그인되어 있어요. 아래에 키를 입력하면 로그인 대신 그 키를 써요. <a href=\"/setup/github\">GitHub에 다시 로그인</a>."
+  ],
+  "setup.signin.account": [
+   "104b73d1",
+   "사이트가 들어갈 GitHub 계정의 이름을 입력하세요. 계정이 여러 개라면 Pressless가 이 계정으로 로그인하는지 확인해요."
+  ],
+  "setup.signin.continue_as": [
+   "07863def",
+   "{account}(으)로 계속"
+  ],
+  "setup.signin.someone_else": [
+   "7fdf109b",
+   "다른 계정으로 로그인"
+  ],
+  "setup.signin.which": [
+   "06488a1f",
+   "다른 사이트 하나가 이미 GitHub에 로그인되어 있어요."
+  ],
+  "setup.site": [
+   "b82de6bd",
+   "사이트 주소는 {link}예요. 처음 게시한 뒤 나타나기까지 몇 분 걸릴 수 있어요."
+  ],
+  "setup.site.finish": [
+   "6ff88876",
+   "다음을 누르면 마지막으로 GitHub에서 모든 것을 확인하고 마쳐요."
+  ],
+  "setup.starter.box": [
+   "9c91ac53",
+   "시작 사이트로 시작하기: 홈 페이지, 소개 페이지, 메뉴, 머리글, 바닥글이 준비되어 있어서 바로 고칠 수 있어요."
+  ],
+  "setup.starter.box.empty": [
+   "f18aea9c",
+   "이미 있는 사이트를 가져올 거라면 체크하지 마세요: 그러려면 비어 있는 Pressless가 필요해요."
+  ],
+  "setup.starter.look": [
+   "5f584679",
+   "디자인(나중에 무엇이든 바꿀 수 있어요)"
+  ],
+  "setup.starter.publish": [
+   "758f0e48",
+   "웹에 올리려면 <b>페이지</b> 화면에서 <b>홈</b>을 열고 <b>사이트에 올리기</b>를 누르세요."
+  ],
+  "setup.starter.unpublished": [
+   "abd9fb52",
+   "시작 사이트는 아직 웹에 없어요."
+  ],
+  "setup.step.account": [
+   "d9246f26",
+   "GitHub 계정"
+  ],
+  "setup.step.install": [
+   "5878fcbd",
+   "Pressless가 사이트에 접근하게 하기"
+  ],
+  "setup.step.key": [
+   "ba46cbad",
+   "Pressless용 키"
+  ],
+  "setup.step.pages": [
+   "38162e61",
+   "사이트 켜기"
+  ],
+  "setup.step.repository": [
+   "e934e6e2",
+   "사이트가 살 곳"
+  ],
+  "setup.step.site": [
+   "5af93124",
+   "내 사이트"
+  ],
+  "setup.step.welcome": [
+   "68058b67",
+   "Pressless 준비하기"
+  ],
+  "setup.takein": [
+   "8bd007c8",
+   "이 저장소에는 이미 Pressless가 만든 사이트가 있어요. Pressless가 찾은 것:"
+  ],
+  "setup.takein.comments": [
+   "cdedde3e",
+   "댓글이 있는 글: {count}"
+  ],
+  "setup.takein.entries": [
+   "6f35b08c",
+   "게시된 글: {count}"
+  ],
+  "setup.takein.files": [
+   "6cc1174c",
+   "기타 파일: {count}"
+  ],
+  "setup.takein.finish": [
+   "eaed4741",
+   "다음을 누르면 이 사이트를 이 컴퓨터의 Pressless로 복사하고 마쳐요. GitHub에서는 아무것도 바뀌지 않아요."
+  ],
+  "setup.takein.left": [
+   "d6714dd9",
+   "다음은 가져오지 않아요:"
+  ],
+  "setup.takein.left.path": [
+   "7cf3b401",
+   "{path}: Pressless가 쓰지 않아요"
+  ],
+  "setup.takein.moved": [
+   "d17040b2",
+   "Pressless가 보여 준 뒤에 GitHub의 사이트가 바뀌었어요. 아무것도 복사하지 않았어요. 지금 상태를 보려면 뒤로를 눌러 GitHub Pages 단계로 가세요."
+  ],
+  "setup.takein.name": [
+   "f692ce9a",
+   "사이트 이름: {name}"
+  ],
+  "setup.takein.never.drafts": [
+   "8c4bc8a8",
+   "초안. 게시된 적이 없어서 GitHub에는 초안이 없어요."
+  ],
+  "setup.takein.never.originals": [
+   "638dbdb7",
+   "원본 크기 사진. GitHub에는 사이트에 보이는 작은 사본이 있고, 그건 가져와요."
+  ],
+  "setup.takein.never.settings": [
+   "e392377b",
+   "다른 컴퓨터에 있는 설정: Google 애널리틱스 측정 ID, 애널리틱스 속성, 좋아요와 싫어요 버튼, YouTube 채널, Daily Prompt 필터. 사이트에 무엇이든 올리기 전에 설정에서 다시 맞추세요: 그때까지는 다음 게시 때 모든 페이지에서 Google 애널리틱스와 좋아요·싫어요 버튼이 빠져요."
+  ],
+  "setup.takein.pages": [
+   "45aba1a4",
+   "페이지: {count}"
+  ],
+  "setup.takein.photographs": [
+   "6fb564f7",
+   "사진: {count}"
+  ],
+  "setup.takeover": [
+   "4d5bf7a4",
+   "GitHub Actions가 이 저장소의 내용으로 이 사이트를 만들어요. Pressless는 사이트 주소에서 사이트를 내려받았고, 디자인과 주소를 그대로 살려서 그 빌드를 대신할 수 있어요. 찾은 것:"
+  ],
+  "setup.takeover.limits": [
+   "5ff4f221",
+   "Pressless는 링크로 갈 수 있는 것만 찾을 수 있어서, 아무 데서도 링크하지 않는 페이지는 내려받지 못했어요. 브라우저에서 스크립트가 만드는 페이지는 그 스크립트의 빈 껍데기로 들어왔어요. 처음 게시하기 전에 페이지를 살펴보세요."
+  ],
+  "setup.takeover.owed": [
+   "ebb02d2c",
+   "웹에 있는 사이트는 아직 GitHub의 빌드에서 나와요."
+  ],
+  "setup.takeover.unread": [
+   "66194fc5",
+   "다음은 사이트에서 읽을 수 없어서 가져오지 않아요:"
+  ],
+  "setup.welcome": [
+   "9c5f9b94",
+   "Pressless는 사이트를 무료로 호스팅해 주는 GitHub에 게시해요. 이 단계들은 한 화면씩 준비 과정을 안내해요. 이메일 주소와 15분 정도의 시간이 필요해요."
+  ],
+  "setup.welcome.beside": [
+   "3bc24a27",
+   "일부 단계는 GitHub 페이지에서 진행돼요. 이 페이지를 옆에 열어 두세요. 중간에 Pressless를 닫아도 멈춘 곳에서 다시 시작해요."
+  ],
+  "setup.welcome.moving": [
+   "f14a1101",
+   "다른 컴퓨터에서 Pressless를 옮겨 오나요? 이 단계 대신, 거기서 저장한 사이트마다 사이트 화면의 사이트 파일 열기를 사용하세요."
+  ],
+  "setup.welcome.sites": [
+   "3c8d2fee",
+   "사이트 화면으로 가기"
+  ],
+  "shortcuts.comment": [
+   "79219e42",
+   "내 사이트를 직접 쓰고 게시하세요"
+  ],
+  "site.all_entries": [
+   "7c4c8197",
+   "← 모든 저널 글"
+  ],
+  "site.anonymous": [
+   "e7a8aa2d",
+   "익명"
+  ],
+  "site.archive": [
+   "66f4804e",
+   "보관함"
+  ],
+  "site.archive.description": [
+   "043c926a",
+   "{entries} 전체, 연도별."
+  ],
+  "site.archive.lead": [
+   "0ec795a8",
+   "{entries} 전체, 최신순."
+  ],
+  "site.category": [
+   "58fb160f",
+   "{category} 카테고리의 {entries}."
+  ],
+  "site.comments": [
+   "355f79f2",
+   "댓글"
+  ],
+  "site.comments.closed": [
+   "1972d498",
+   "지금은 새 댓글을 받지 않아요."
+  ],
+  "site.comments.kept": [
+   "b3749dde",
+   "원래 저널의 댓글을 쓰인 그대로 보관했어요."
+  ],
+  "site.comments.many": [
+   "3af8a7b7",
+   "댓글 {count}개"
+  ],
+  "site.comments.one": [
+   "e9791dd3",
+   "댓글 {count}개"
+  ],
+  "site.entries.many": [
+   "d06542eb",
+   "글 {count}개"
+  ],
+  "site.entries.one": [
+   "c2448afb",
+   "글 {count}개"
+  ],
+  "site.eyebrow": [
+   "43b7c75d",
+   "저널"
+  ],
+  "site.journal": [
+   "0284923e",
+   "저널"
+  ],
+  "site.journal.none": [
+   "43cc5ef0",
+   "{entries}."
+  ],
+  "site.journal.span": [
+   "6c21f3f9",
+   "{entries}, {first}부터 {last}까지."
+  ],
+  "site.moved.entry": [
+   "8694a882",
+   "이 글은 <a href=\"{link}\">{title}</a>(으)로 옮겨졌어요."
+  ],
+  "site.moved.page": [
+   "689f7a36",
+   "이 페이지는 <a href=\"{link}\">{title}</a>(으)로 옮겨졌어요."
+  ],
+  "site.newer": [
+   "71d4194e",
+   "← 최신 글"
+  ],
+  "site.older": [
+   "ea0de0a0",
+   "이전 글 →"
+  ],
+  "site.page_of": [
+   "e212d603",
+   "{pages}쪽 중 {number}쪽"
+  ],
+  "site.pagination": [
+   "7b3f674b",
+   "페이지 이동"
+  ],
+  "site.tag": [
+   "fe4eb0ac",
+   "“{tag}” 태그가 붙은 {entries}."
+  ],
+  "site.unchanged": [
+   "c5108391",
+   "사이트는 바뀌지 않았어요."
+  ],
+  "site.unknown": [
+   "906c50a7",
+   "사이트가 바뀌었는지 Pressless가 알 수 없어요."
+  ],
+  "site.updated": [
+   "2a43a476",
+   "사이트가 업데이트되었어요."
+  ],
+  "sites_screen.about": [
+   "0ac06d57",
+   "Pressless는 웹사이트를 여러 개 관리할 수 있어요. 다른 사이트를 열면 Pressless가 새 탭에서 다시 시작하니, 쓰고 있는 것이 있으면 먼저 저장하세요."
+  ],
+  "sites_screen.backups.about": [
+   "9eb6bbe3",
+   "Pressless는 날마다 모든 사이트를 저절로 파일로 저장하고, 사이트마다 최근 7개를 보관해요. 다른 드라이브, USB 메모리, 클라우드 폴더에 있는 백업은 이 컴퓨터를 잃어버려도 안전해요."
+  ],
+  "sites_screen.backups.chosen": [
+   "299e603d",
+   "이제 백업은 고른 폴더에 저장돼요."
+  ],
+  "sites_screen.backups.chosen_folder": [
+   "90b0e09d",
+   "백업은 고른 폴더에 저장돼요."
+  ],
+  "sites_screen.backups.default_folder": [
+   "d4c31027",
+   "백업은 프로그램 옆의 Pressless-backups 폴더에 저장돼요."
+  ],
+  "sites_screen.backups.folder": [
+   "60049b2d",
+   "다른 폴더: 전체 주소를 붙여 넣으세요"
+  ],
+  "sites_screen.backups.not_a_folder": [
+   "e3b298bf",
+   "폴더 주소가 아니에요. 폴더를 열어 전체 주소를 복사한 다음 여기에 붙여 넣으세요."
+  ],
+  "sites_screen.backups.title": [
+   "63289f00",
+   "매일 백업"
+  ],
+  "sites_screen.backups.use": [
+   "30cbaeca",
+   "이 폴더 사용"
+  ],
+  "sites_screen.file_about": [
+   "f937fbbd",
+   "사이트 전체, 즉 글과 사진과 설정이 파일 하나로 저장돼요. 그 파일을 여기서나 다른 컴퓨터의 Pressless에서 열면 다시 사이트가 돼요. 게시 키는 파일에 들어가지 않아서, 사이트가 열리면 설정에서 한 번 물어봐요."
+  ],
+  "sites_screen.file_newer": [
+   "ad569715",
+   "더 새로운 Pressless가 저장한 파일이에요. 바뀐 사이트는 없어요. Pressless를 업데이트한 다음 파일을 다시 여세요."
+  ],
+  "sites_screen.file_refused": [
+   "d11408a7",
+   "그 파일을 사이트로 열 수 없어요. 바뀐 사이트는 없어요. Pressless가 저장한 파일을 고르세요."
+  ],
+  "sites_screen.file_title": [
+   "6b5eaf0e",
+   "사이트 전체를 저장하거나 열기"
+  ],
+  "sites_screen.file_unnamed": [
+   "cc183fe4",
+   "Pressless 사이트"
+  ],
+  "sites_screen.going": [
+   "5ce91cbb",
+   "잠시 뒤 새 탭에서 다시 열려요. 이 탭은 닫아도 돼요."
+  ],
+  "sites_screen.move.button": [
+   "8fb33101",
+   "Pressless를 새 컴퓨터로 옮기기"
+  ],
+  "sites_screen.move.carry": [
+   "77c69ecd",
+   "파일을 USB 메모리나 두 컴퓨터 모두에서 열 수 있는 클라우드 폴더에 복사하세요. 그다음 새 컴퓨터에서 Pressless를 내려받아 시작하세요."
+  ],
+  "sites_screen.move.open": [
+   "aa1034d0",
+   "새 컴퓨터에서 사이트 화면으로 가서 파일마다 사이트 파일 열기를 사용하세요. 게시 키는 파일에 절대 들어가지 않으니, 사이트가 열릴 때마다 설정에서 입력하세요."
+  ],
+  "sites_screen.move.save": [
+   "ceb734ba",
+   "가져갈 사이트를 모두 저장하세요. 사이트마다 파일 하나로 내려받아지고, 보통 다운로드 폴더에 들어가요."
+  ],
+  "sites_screen.move.save_one": [
+   "45983840",
+   "{site} 저장"
+  ],
+  "sites_screen.move.step_carry": [
+   "8922df10",
+   "2. 파일을 새 컴퓨터로 가져가기"
+  ],
+  "sites_screen.move.step_open": [
+   "a837d971",
+   "3. 거기서 파일을 하나씩 열기"
+  ],
+  "sites_screen.move.step_save": [
+   "95d1e75f",
+   "1. 사이트마다 파일로 저장하기"
+  ],
+  "sites_screen.move.title": [
+   "8fb33101",
+   "Pressless를 새 컴퓨터로 옮기기"
+  ],
+  "sites_screen.new": [
+   "f9269a4c",
+   "새 사이트 시작"
+  ],
+  "sites_screen.not_a_site": [
+   "d75ef7e8",
+   "그 사이트는 더 이상 여기에 없어요. 목록에서 하나를 고르세요."
+  ],
+  "sites_screen.open": [
+   "ed077f3d",
+   "열기"
+  ],
+  "sites_screen.open_file": [
+   "e946f62d",
+   "사이트 파일 열기"
+  ],
+  "sites_screen.open_now": [
+   "7ffdd653",
+   "(지금 열림)"
+  ],
+  "sites_screen.remove": [
+   "c3812fc4",
+   "삭제"
+  ],
+  "sites_screen.remove.keep": [
+   "fdce5da2",
+   "그대로 두기"
+  ],
+  "sites_screen.remove.title": [
+   "ac34126b",
+   "{site}을(를) 이 목록에서 삭제할까요?"
+  ],
+  "sites_screen.remove.what": [
+   "4f9e84b3",
+   "Pressless는 먼저 백업이 저장되는 {folder} 폴더에 사이트를 파일 하나로 저장한 다음, 이 컴퓨터에서 지워요. GitHub의 사이트는 웹에 그대로 남아요. 되살리려면 여기서 그 파일을 여세요."
+  ],
+  "sites_screen.removed": [
+   "83cb53fb",
+   "삭제했어요. {folder} 폴더에 {file}(으)로 저장되어 있어서, 여기서 열면 되살릴 수 있어요."
+  ],
+  "sites_screen.save": [
+   "73b9c22a",
+   "이 사이트를 파일로 저장"
+  ],
+  "sites_screen.title": [
+   "775fb009",
+   "내 사이트"
+  ],
+  "sites_screen.unnamed": [
+   "a379f8be",
+   "새 사이트"
+  ],
+  "starter.about": [
+   "4efca0d1",
+   "소개"
+  ],
+  "starter.about.title": [
+   "ad153adc",
+   "소개 — {name}"
+  ],
+  "starter.about.words": [
+   "d057efb3",
+   "내가 누구인지, 이 사이트가 무엇을 위한 곳인지 알려 주세요."
+  ],
+  "starter.footer_note": [
+   "b1cf29f0",
+   "사이트의 바닥글: 모든 페이지가 이것으로 만들어져요."
+  ],
+  "starter.header_note": [
+   "77817bca",
+   "사이트의 머리글: 모든 페이지가 이것으로 만들어져요."
+  ],
+  "starter.home": [
+   "3a786953",
+   "홈"
+  ],
+  "starter.home.words": [
+   "b8f9a62c",
+   "여기는 홈 페이지예요. 이 글을 바꿔서 사이트가 무엇에 관한 곳인지 알려 주세요."
+  ],
+  "starter.menu": [
+   "efe10c80",
+   "기본 메뉴"
+  ],
+  "starter.new_page.words": [
+   "3f4f4266",
+   "이 페이지의 내용을 여기에 쓰세요."
+  ],
+  "starter.privacy": [
+   "54a57c31",
+   "개인정보"
+  ],
+  "starter.privacy.counted": [
+   "a9e8897a",
+   "세는 것: 읽은 페이지, 방문한 나라와 지역, 사용한 기기와 브라우저의 종류. 이 수치는 사이트가 어떻게 읽히는지 보는 데만 쓰여요."
+  ],
+  "starter.privacy.counting": [
+   "79964aa6",
+   "이 사이트는 Google이 운영하는 서비스인 Google 애널리틱스로 방문을 세요. Google 애널리틱스는 방문을 서로 구별하려고 브라우저에 저장되는 작은 파일인 쿠키를 사용해요."
+  ],
+  "starter.privacy.policy": [
+   "fcdfae96",
+   "Google이 이 정보로 무엇을 하는지는 Google의 개인정보처리방침에 나와 있어요: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Google 애널리틱스가 어느 사이트에서든 내 방문을 세지 않게 하려면 Google의 <a href=\"https://tools.google.com/dlpage/gaoptout\">차단 브라우저 부가 기능</a>을 설치할 수 있어요."
+  ],
+  "starter.privacy.questions": [
+   "20d25518",
+   "내 정보에 관한 질문: 이 문장을 사이트 운영자에게 연락하는 방법으로 바꿔 주세요."
+  ],
+  "starter.privacy.recaptcha": [
+   "a2a9b27c",
+   "자동 투표를 막기 위해, 모든 글 페이지는 방문할 때마다 버튼을 누르기 전부터 Google의 reCAPTCHA와 Firebase의 App Check를 불러와요."
+  ],
+  "starter.privacy.title": [
+   "9cc8e601",
+   "개인정보 — {name}"
+  ],
+  "starter.privacy.votes": [
+   "d4ef51df",
+   "이 사이트의 글에는 좋아요와 싫어요 버튼이 있어요. 버튼을 누르면 브라우저에 무작위 ID가, Google Firebase 데이터베이스에 내 투표가 저장돼요. 내 투표와 무작위 ID는 누구나 읽을 수 있어요."
+  ],
+  "starter.privacy.votes.who": [
+   "02450a8d",
+   "이름, 이메일 주소, 계정은 쓰이지 않아요. 버튼을 누르거나 수치를 읽을 때 Google은 내 인터넷 주소를 보게 돼요. Google이 이 정보로 무엇을 하는지는 Google의 개인정보처리방침에 나와 있어요: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>."
+  ],
+  "starter.this_site": [
+   "fb625242",
+   "이 사이트"
+  ],
+  "starter.welcome": [
+   "bfd3c224",
+   "{name}에 오신 것을 환영해요"
+  ],
+  "takeover.added": [
+   "6a015ed7",
+   "GitHub이 페이지를 그대로 보여 주도록 Pressless가 빈 파일 .nojekyll을 추가해요."
+  ],
+  "takeover.added_domain": [
+   "a2b63a32",
+   "Pressless가 CNAME 파일에 {domain}이(가) 들어 있게 해서 사이트가 그 도메인을 유지하게 해요."
+  ],
+  "takeover.address": [
+   "bbd7659d",
+   "사이트 주소는 {address} 그대로예요."
+  ],
+  "takeover.branch": [
+   "6fbe604a",
+   "{branch} 브랜치는 저장소에 그대로 있지만, GitHub Pages는 더 이상 그 브랜치를 보여 주지 않아요."
+  ],
+  "takeover.changes": [
+   "fbabfeac",
+   "처음 게시하기 전까지는 GitHub에서 아무것도 바뀌지 않고 예전 사이트도 그대로 있어요. 그때 Pressless가 다시 물어봐요. 그 게시 때 다음이 바뀌어요:"
+  ],
+  "takeover.domain": [
+   "88be4932",
+   "사이트는 자기 도메인 {domain}을(를) 그대로 유지해요."
+  ],
+  "takeover.file": [
+   "b53d2a4b",
+   "GitHub에서 빌드 파일 {file}을(를) 직접 지워요. 저장소의 기록에는 남아요."
+  ],
+  "takeover.other_files": [
+   "90eec23e",
+   ".github/workflows의 다른 파일은 그대로 남아요."
+  ],
+  "takeover.pages": [
+   "62753140",
+   "GitHub Pages가 빌드 대신 Pressless가 게시하는 것을 보여 줘요."
+  ],
+  "takeover.stale": [
+   "659f2614",
+   "Pressless가 이 사이트에서 쓰지 않는 도메인이 적힌 CNAME 파일을 지워요."
+  ],
+  "templates.about": [
+   "ea0a0d5b",
+   "<strong>{name}</strong> 템플릿이에요. 사이트에 페이지로\n올라가지 않아요. 새로운 것을 시작할 때 이 템플릿에서 시작할 수 있어요."
+  ],
+  "templates.bin": [
+   "d753b8bf",
+   "이 템플릿 버리기"
+  ],
+  "templates.journal": [
+   "b3434c06",
+   "평범한 저널 글"
+  ],
+  "templates.journal.body": [
+   "e9d366dc",
+   "있었던 일을 내 말로 써 보세요."
+  ],
+  "templates.lyric": [
+   "b405b979",
+   "절이 있는 노랫말"
+  ],
+  "templates.lyric.body": [
+   "47f51aa3",
+   "{{muted}}1절{{/}}\n절의 첫 줄\n다음 줄\n\n{{muted}}후렴{{/}}\n후렴은 한 번만 써요\n\n{{muted}}2절{{/}}\n둘째 절"
+  ],
+  "templates.name": [
+   "dcd1d522",
+   "이름"
+  ],
+  "templates.new": [
+   "30d87ec4",
+   "새 템플릿"
+  ],
+  "templates.photograph": [
+   "6a640ac4",
+   "사진 한 장에 대한 글"
+  ],
+  "templates.photograph.body": [
+   "569e395d",
+   "{{photo: your-photograph.jpg | 사진 설명}}\n\n사진에 대한 몇 줄."
+  ],
+  "templates.poem": [
+   "3af49622",
+   "시"
+  ],
+  "templates.poem.body": [
+   "66c928ba",
+   "시의 첫 줄\n둘째 줄\n\n빈 줄을 넣으면 다음 연이 시작돼요."
+  ],
+  "templates.save": [
+   "1509f561",
+   "저장"
+  ],
+  "templates.unreadable": [
+   "0a54f0e2",
+   "Pressless가 템플릿 폴더를 열 수 없어요."
+  ],
+  "templates.yours": [
+   "bc183962",
+   "내 템플릿"
+  ],
+  "themes.blocky_overworld": [
+   "b3b39675",
+   "블록 세상"
+  ],
+  "themes.bonfire": [
+   "f5d1dce6",
+   "모닥불"
+  ],
+  "themes.bounty_hunter": [
+   "498f1172",
+   "현상금 사냥꾼"
+  ],
+  "themes.contrast_dark": [
+   "aee3457a",
+   "고대비, 어둡게"
+  ],
+  "themes.contrast_light": [
+   "85ca5680",
+   "고대비, 밝게"
+  ],
+  "themes.dark": [
+   "60acc53f",
+   "어둡게"
+  ],
+  "themes.desert_lab": [
+   "0b8e6c0e",
+   "사막 실험실"
+  ],
+  "themes.digital_rain": [
+   "d6ccc2e6",
+   "디지털 비"
+  ],
+  "themes.dream_house": [
+   "ae1b6a6b",
+   "꿈의 집"
+  ],
+  "themes.follow": [
+   "bdc54772",
+   "내 컴퓨터 설정 따르기"
+  ],
+  "themes.forest_hero": [
+   "60a9e311",
+   "숲의 영웅"
+  ],
+  "themes.group.basic": [
+   "0e35f6e9",
+   "기본"
+  ],
+  "themes.group.films": [
+   "ffac2ae2",
+   "영화에서 영감"
+  ],
+  "themes.group.games": [
+   "f43590e7",
+   "게임에서 영감"
+  ],
+  "themes.group.tv": [
+   "ca7d7734",
+   "TV에서 영감"
+  ],
+  "themes.hyperspace": [
+   "919df005",
+   "초공간"
+  ],
+  "themes.label": [
+   "efb52e71",
+   "테마"
+  ],
+  "themes.light": [
+   "dbcd5e7b",
+   "밝게"
+  ],
+  "themes.middle_realm": [
+   "cd6ed488",
+   "가운데 왕국"
+  ],
+  "themes.neon_city": [
+   "c92c1c20",
+   "네온 도시"
+  ],
+  "themes.pipe_land": [
+   "40ee5503",
+   "파이프 나라"
+  ],
+  "themes.replicant_night": [
+   "1912dbeb",
+   "리플리컨트의 밤"
+  ],
+  "themes.ringworld": [
+   "9eba3257",
+   "링월드"
+  ],
+  "themes.silver_sword": [
+   "2b22b355",
+   "은빛 검"
+  ],
+  "themes.size.label": [
+   "d68761cc",
+   "글자 크기"
+  ],
+  "themes.size.large": [
+   "ab80540d",
+   "크게"
+  ],
+  "themes.size.larger": [
+   "b05e2520",
+   "더 크게"
+  ],
+  "themes.size.largest": [
+   "5511a4b7",
+   "가장 크게"
+  ],
+  "themes.size.normal": [
+   "a7248eeb",
+   "보통"
+  ],
+  "themes.speed_zone": [
+   "4846b5ee",
+   "스피드 존"
+  ],
+  "themes.spice_desert": [
+   "fd4388f7",
+   "향신료 사막"
+  ],
+  "themes.test_chamber": [
+   "cbea25ce",
+   "실험실"
+  ],
+  "themes.time_box": [
+   "933be42a",
+   "시간 상자"
+  ],
+  "themes.upside_down": [
+   "f07f0eef",
+   "뒤집힌 세계"
+  ],
+  "themes.valley_farm": [
+   "c0856021",
+   "골짜기 농장"
+  ],
+  "themes.wasteland": [
+   "5a2b4539",
+   "황무지 터미널"
+  ],
+  "themes.winter_is_near": [
+   "068894ae",
+   "겨울이 다가온다"
+  ],
+  "themes.yellow_town": [
+   "3861ac50",
+   "노란 마을"
+  ],
+  "tray.open": [
+   "07d55f2a",
+   "Pressless 열기"
+  ],
+  "tray.restart": [
+   "6b983a81",
+   "다시 시작"
+  ],
+  "tray.stop": [
+   "dc86111c",
+   "Pressless 끄기"
+  ],
+  "tray.tooltip": [
+   "8afecbf2",
+   "Pressless 실행 중"
+  ],
+  "undo.demoted_many": [
+   "a23760ac",
+   "{count} 초안으로 되돌림"
+  ],
+  "undo.demoted_one": [
+   "6eef5137",
+   "{count} 초안으로 되돌림"
+  ],
+  "undo.entries": [
+   "d06542eb",
+   "글 {count}개"
+  ],
+  "undo.kept_many": [
+   "e44c9638",
+   "직접 고친 {count}은(는) 초안으로 보관"
+  ],
+  "undo.kept_one": [
+   "fa733e32",
+   "직접 고친 {count}은(는) 초안으로 보관"
+  ],
+  "undo.one_entry": [
+   "c2448afb",
+   "글 {count}개"
+  ],
+  "undo.one_page": [
+   "49bd2f7a",
+   "페이지 {count}개"
+  ],
+  "undo.pages": [
+   "d46e57d6",
+   "페이지 {count}개"
+  ],
+  "undo.restored": [
+   "e4cb041d",
+   "{count} 되살림"
+  ],
+  "undo.summary": [
+   "4d7a1137",
+   "사이트를 이전 상태로 되돌렸어요: {clauses}."
+  ],
+  "undo.unchanged": [
+   "7714ec9e",
+   "사이트는 이미 마지막 게시 전 상태였어요."
+  ],
+  "undo.waiting": [
+   "ba5b2b2b",
+   "{count} 사이트에서 내리고 대기 중"
+  ],
+  "updating.changes": [
+   "9f0f4eb7",
+   "{version} 버전 이후 새로운 점"
+  ],
+  "updating.changes.version": [
+   "a1874512",
+   "{version} 버전"
+  ],
+  "updating.checking": [
+   "8ab7260e",
+   "Pressless는 시작할 때마다 새 버전을 찾아요."
+  ],
+  "updating.console": [
+   "7cfc5018",
+   "Pressless를 업데이트하는 중이에요. 이 창은 닫아도 돼요."
+  ],
+  "updating.installing": [
+   "72b6a77e",
+   "Pressless가 {version} 버전을 설치하고 있어요. 잠시 뒤에 저절로 다시 열려요. 다시 열리면 이 탭도 저절로 이어져요. 대신 새 탭이 열리면 그 탭을 쓰세요."
+  ],
+  "updating.later": [
+   "73b6e48a",
+   "나중에"
+  ],
+  "updating.look": [
+   "8c18e33f",
+   "Pressless를 시작할 때 찾기"
+  ],
+  "updating.not_checking": [
+   "79f81c0f",
+   "Pressless는 새 버전을 찾지 않아요."
+  ],
+  "updating.not_reopened": [
+   "180977cd",
+   "Pressless가 {version} 버전으로 업데이트되었지만 저절로 다시 열리지 못했어요. 창을 닫고 다시 시작하세요."
+  ],
+  "updating.offer": [
+   "4fd99886",
+   "Pressless {version}을(를) 설치할 준비가 됐어요. 사이트는 그대로 있어요."
+  ],
+  "updating.skip": [
+   "6f4676c4",
+   "이 버전 건너뛰기"
+  ],
+  "updating.stop_looking": [
+   "86f92968",
+   "찾지 않기"
+  ],
+  "updating.update_now": [
+   "63bf0452",
+   "지금 업데이트"
+  ],
+  "usage.agree": [
+   "ec54804e",
+   "익명 사용 보고서 보내기"
+  ],
+  "usage.explain": [
+   "a3875d82",
+   "Pressless는 어떤 화면을 쓰는지, 처음 준비가 어디서 멈추는지, 무엇이 잘못되는지를 버전과 시스템 정보와 함께 익명 보고서로 보낼 수 있어요. 사람들이 막히는 부분을 고치는 데 도움이 돼요. 내가 쓴 글, 페이지 이름, 사이트 주소, 파일은 절대 들어가지 않아요. 보낸 보고서는 모두 사용 보고서에서 볼 수 있고, 언제든 끌 수 있어요."
+  ],
+  "usage.no": [
+   "49780701",
+   "괜찮아요"
+  ],
+  "usage.none_sent": [
+   "25e7e466",
+   "보낸 보고서가 없어요."
+  ],
+  "usage.off": [
+   "cb89d62a",
+   "사용 보고서가 꺼져 있어요. 아무것도 보내지 않아요."
+  ],
+  "usage.on": [
+   "a3936d8e",
+   "사용 보고서가 켜져 있어요."
+  ],
+  "usage.sent": [
+   "209449f5",
+   "보낸 보고서(최신순)"
+  ],
+  "usage.title": [
+   "accbe5ad",
+   "사용 보고서"
+  ],
+  "usage.turn_off": [
+   "bc9bff47",
+   "사용 보고서 끄기"
+  ],
+  "usage.turn_on": [
+   "cc591c78",
+   "사용 보고서 켜기"
+  ],
+  "usage.unavailable": [
+   "244bbe61",
+   "이 Pressless에서는 사용 보고서를 쓸 수 없어서 아무것도 보내지 않아요."
+  ],
+  "usage.yes": [
+   "c7f45be5",
+   "네, 보낼게요"
+  ],
+  "votes.dislike": [
+   "119cec41",
+   "싫어요"
+  ],
+  "votes.like": [
+   "64f915cb",
+   "좋아요"
+  ],
+  "votes_setup.about": [
+   "618e5f62",
+   "수치는 Google의 무료 Firebase 데이터베이스, 즉 내 데이터베이스에 저장돼요. 아래 단계로 하나 만들어요. 결제 계정은 필요 없고, 결제 계정이 없으면 돈이 들 일도 없어요."
+  ],
+  "votes_setup.app_check": [
+   "ba5b1b80",
+   "App Check는 스크립트로 투표하기 어렵게 만들지만, 모든 글 페이지에 Google의 reCAPTCHA를 넣고, 방문할 때마다 한 달 무료 허용량 10,000회를 써요. 결제 계정이 없으면 그때부터 다음 달까지 버튼이 작동하지 않아요."
+  ],
+  "votes_setup.app_check.box": [
+   "64730ad2",
+   "reCAPTCHA Enterprise 사이트 키"
+  ],
+  "votes_setup.app_check.steps": [
+   "58f904e7",
+   "그래도 쓰려면 Firebase의 App Check에서 reCAPTCHA Enterprise로 웹 앱을 등록하고, 아래에 사이트 키를 붙여 넣으세요. Pressless는 내 컴퓨터에서 이걸 확인할 수 없어요."
+  ],
+  "votes_setup.app_check.title": [
+   "070c78d8",
+   "선택 사항이며 꺼 두는 게 좋아요: App Check"
+  ],
+  "votes_setup.back": [
+   "3f8e94e3",
+   "버튼 페이지로 돌아가기"
+  ],
+  "votes_setup.box": [
+   "c86d1c3d",
+   "firebaseConfig 텍스트"
+  ],
+  "votes_setup.check": [
+   "6ba7dc7c",
+   "준비됐는지 확인"
+  ],
+  "votes_setup.check.anonymous": [
+   "faad4ebd",
+   "Google이 익명 로그인을 거부했어요. 익명 로그인을 켜세요(4단계)."
+  ],
+  "votes_setup.check.busy": [
+   "d33997f8",
+   "Google이 기다려 달라고 했어요. 아직 잘못된 건 없어요. 몇 분 뒤에 다시 시도하세요."
+  ],
+  "votes_setup.check.database": [
+   "2056fe1c",
+   "아직 데이터베이스가 없어요. 만드세요(2단계)."
+  ],
+  "votes_setup.check.key": [
+   "0b1873a7",
+   "Google이 프로젝트 키를 거부했어요. firebaseConfig 텍스트를 다시 붙여 넣으세요(5단계). Google Cloud에서 키를 제한했다면 내 컴퓨터에서는 확인할 수 없어요: 게시된 사이트에서 버튼을 눌러 보세요."
+  ],
+  "votes_setup.check.ready": [
+   "71067583",
+   "준비됐어요: Google이 모든 확인에 제대로 답했어요."
+  ],
+  "votes_setup.check.recaptcha": [
+   "c2f7daa2",
+   "App Check가 켜져 있으면 내 컴퓨터에서는 확인할 수 없어요. 게시된 사이트에서 버튼을 눌러 보세요."
+  ],
+  "votes_setup.check.rules": [
+   "b14c18b6",
+   "Google이 투표를 거부했어요. 규칙을 붙여 넣고 게시하세요(3단계)."
+  ],
+  "votes_setup.check.rules_wrong": [
+   "c979c388",
+   "데이터베이스의 규칙이 보여 준 것과 달라요. 바꾸고 게시하세요(3단계)."
+  ],
+  "votes_setup.check.unreachable": [
+   "0141f235",
+   "Pressless가 Google에 연결할 수 없었어요. 아직 잘못된 건 없어요. 나중에 다시 시도하세요."
+  ],
+  "votes_setup.copied": [
+   "d249818e",
+   "복사했어요."
+  ],
+  "votes_setup.copy": [
+   "07234cc9",
+   "규칙 복사"
+  ],
+  "votes_setup.hint": [
+   "40ac60d2",
+   "firebaseConfig 텍스트 전체가 아니에요. Firebase에 나오는 대로 apiKey, projectId, appId가 들어 있어야 해요. 아무것도 저장하지 않았어요."
+  ],
+  "votes_setup.hint.recaptcha": [
+   "6bba5fc1",
+   "reCAPTCHA 사이트 키가 아니에요. App Check를 고른 게 아니라면 칸을 비워 두세요. 아무것도 저장하지 않았어요."
+  ],
+  "votes_setup.not_on": [
+   "248d7c45",
+   "버튼이 꺼져 있어요. 이 설정을 마치기 전까지는 사이트에 버튼이 게시되지 않아요."
+  ],
+  "votes_setup.off": [
+   "404e7c33",
+   "버튼 끄기"
+  ],
+  "votes_setup.off.done": [
+   "fccb1f9e",
+   "다음에 사이트에 올리기를 하면 버튼이 없어져요. 투표는 데이터베이스에 남고, 개인정보 페이지의 내용도 그대로예요."
+  ],
+  "votes_setup.on": [
+   "2e2d4600",
+   "버튼이 켜져 있고, Firebase 프로젝트 {project}에서 세고 있어요."
+  ],
+  "votes_setup.save": [
+   "0a9315c0",
+   "저장하고 확인"
+  ],
+  "votes_setup.saved": [
+   "814d3cca",
+   "다음에 사이트에 올리기를 하면 버튼이 나타나고, 개인정보 페이지에 버튼이 무엇을 기록하는지 나와요."
+  ],
+  "votes_setup.saved.title": [
+   "fca046cc",
+   "저장했어요."
+  ],
+  "votes_setup.settings_link": [
+   "91ccf932",
+   "원한다면 글 아래에 좋아요와 싫어요 버튼 넣기"
+  ],
+  "votes_setup.step.1": [
+   "28088834",
+   "<a href=\"https://console.firebase.google.com\" target=\"_blank\" rel=\"noopener\">console.firebase.google.com</a>을 열고 프로젝트를 추가하세요. 유료 요금제 제안은 모두 거절하세요. Google 애널리틱스는 필요 없어요."
+  ],
+  "votes_setup.step.2": [
+   "d2a1cf28",
+   "가장 가까운 위치에 프로덕션 모드로 <b>Firestore</b> 데이터베이스를 만드세요."
+  ],
+  "votes_setup.step.3": [
+   "2f4220a7",
+   "데이터베이스의 <b>규칙</b>에서 텍스트를 아래 텍스트로 바꾸고 게시하세요."
+  ],
+  "votes_setup.step.4": [
+   "5bb19f18",
+   "<b>Authentication</b>에서 <b>시작하기</b>를 누른 다음 <b>익명</b> 로그인 방법을 켜세요."
+  ],
+  "votes_setup.step.5": [
+   "df6ca418",
+   "프로젝트에 웹 앱을 추가하고, 나오는 <code>firebaseConfig</code> 텍스트를 복사해서 아래 칸에 붙여 넣으세요."
+  ],
+  "votes_setup.title": [
+   "8fa25537",
+   "좋아요와 싫어요 버튼"
+  ],
+  "votes_setup.warning": [
+   "6ce429dc",
+   "사이트가 게시되면 GitHub이 그 텍스트의 키에 경고를 표시하고, Google이 그 일로 이메일을 보낼 수 있어요. 예상된 일이에요: Firebase의 웹 키는 원래 공개되도록 만들어졌어요."
+  ],
+  "wizard.back": [
+   "76900f1b",
+   "뒤로"
+  ],
+  "wizard.close": [
+   "7d9eb7ac",
+   "닫기"
+  ],
+  "wizard.happening": [
+   "336d92e9",
+   "무슨 일이 일어나나요"
+  ],
+  "wizard.help": [
+   "7a753a07",
+   "도움말: {label}"
+  ],
+  "wizard.next": [
+   "1ff57a29",
+   "다음"
+  ],
+  "wizard.step": [
+   "3dd79311",
+   "{total}단계 중 {number}단계"
+  ],
+  "youtube.about": [
+   "7ec6038b",
+   "약 {count}"
+  ],
+  "youtube.about_key": [
+   "3711154d",
+   "YouTube는 키가 있는 사람 누구에게나 공개 수치를 줘요. 키는 내 Google 계정에서 직접 만들고, 이 컴퓨터에만 보관돼요. 아래 단계로 하나 만들어요."
+  ],
+  "youtube.box.channel": [
+   "59277551",
+   "채널 주소(예: youtube.com/@yourname)"
+  ],
+  "youtube.box.key": [
+   "9d9c9fa2",
+   "API 키"
+  ],
+  "youtube.card.ask": [
+   "91563a0d",
+   "<a href=\"{page}\">채널 수치 보기</a>."
+  ],
+  "youtube.card.read": [
+   "4bb3fe2c",
+   "{title}: 조회수 {views}회, {when} 기준. <a href=\"{page}\">더 보기</a>."
+  ],
+  "youtube.comments": [
+   "355f79f2",
+   "댓글"
+  ],
+  "youtube.hidden": [
+   "e564b408",
+   "숨김"
+  ],
+  "youtube.hint.channel": [
+   "ea2afa8a",
+   "채널 주소가 아니에요. @가 들어간 주소나 /channel/이 들어간 주소를 쓰세요."
+  ],
+  "youtube.hint.key": [
+   "07c97c64",
+   "API 키도 붙여 넣으세요. 아무것도 저장하지 않았어요."
+  ],
+  "youtube.hint.not_found": [
+   "efa185e1",
+   "YouTube에 그 이름의 채널이 없어요. 아무것도 저장하지 않았어요."
+  ],
+  "youtube.hint.refused": [
+   "3c2f21e2",
+   "YouTube가 그 키를 받아 주지 않았어요. 2단계와 3단계를 확인하세요. 아무것도 저장하지 않았어요."
+  ],
+  "youtube.hint.unreachable": [
+   "2fbeee57",
+   "Pressless가 YouTube에 물어볼 수 없어서 아무것도 저장하지 않았어요. 나중에 다시 시도하세요."
+  ],
+  "youtube.key_kept": [
+   "fe59f988",
+   "지금 키를 그대로 쓰려면 키 칸을 비워 두세요."
+  ],
+  "youtube.likes": [
+   "cca0662f",
+   "좋아요"
+  ],
+  "youtube.not_on": [
+   "9721be43",
+   "설정된 채널이 없어요."
+  ],
+  "youtube.not_removed": [
+   "490f0982",
+   "Pressless가 보관하던 것을 모두 지우지는 못했어요. Google 콘솔에서 키를 직접 지울 수도 있어요."
+  ],
+  "youtube.off": [
+   "7563080d",
+   "설정된 채널이 없어요. 수치를 보려면 <a href=\"{page}\">채널을 설정하세요</a>."
+  ],
+  "youtube.off.done": [
+   "e7e8e820",
+   "꺼졌어요. Pressless가 보관하던 키와 수치를 지웠어요."
+  ],
+  "youtube.on": [
+   "6e6accef",
+   "{channel} 채널을 보여 줘요."
+  ],
+  "youtube.published": [
+   "2ef42ec2",
+   "게시일"
+  ],
+  "youtube.save": [
+   "0a9315c0",
+   "저장하고 확인"
+  ],
+  "youtube.saved": [
+   "b52095e4",
+   "저장했어요. YouTube가 {title} 채널을 찾았어요. <a href=\"{page}\">수치 보기</a>."
+  ],
+  "youtube.settings_link": [
+   "3c7d0b22",
+   "원한다면 YouTube 채널의 공개 수치 보기"
+  ],
+  "youtube.some": [
+   "0752ea06",
+   "채널의 {total}개 중 읽은 {read}개에서 {shown}개를 보여 줘요."
+  ],
+  "youtube.source": [
+   "eba3bcc2",
+   "YouTube에서 가져온 공개 수치예요. Pressless가 계산한 것이 아니에요."
+  ],
+  "youtube.stale": [
+   "6f57aa9a",
+   "YouTube에 물어볼 수 없어서, {when} 기준 수치예요."
+  ],
+  "youtube.step.1": [
+   "323eb62c",
+   "<b>console.cloud.google.com</b>에 가서 Google 계정으로 로그인하세요. 왼쪽 위 \"Google Cloud\" 옆의 프로젝트 버튼을 클릭한 다음 <b>새 프로젝트</b>를 클릭하세요. 아무 이름이나 붙이고 <b>만들기</b>를 누르세요. 준비되면 같은 버튼으로 그 프로젝트를 고르세요. 이미 있는 프로젝트를 써도 돼요: 대신 그걸 고르세요."
+  ],
+  "youtube.step.2": [
+   "6186ff5d",
+   "맨 위 검색창에 <b>YouTube Data API v3</b>를 입력해서 열고 <b>사용</b>을 누르세요."
+  ],
+  "youtube.step.3": [
+   "ee7bd5a4",
+   "그 페이지에서 <b>사용자 인증 정보</b> 탭을 열고 <b>사용자 인증 정보 만들기</b>, <b>API 키</b>를 차례로 누르세요. 다른 키가 있어도 새로 만드세요. \"API 제한사항 선택\" 아래에서 <b>YouTube Data API v3</b>만 체크하세요. \"애플리케이션 제한사항\"은 <b>없음</b>으로 두세요: Pressless는 웹사이트가 아니라 내 컴퓨터에서 실행돼요. <b>만들기</b>를 누른 다음 키를 복사하세요."
+  ],
+  "youtube.step.4": [
+   "14df0c94",
+   "아래에 키와 채널 주소를 붙여 넣고 <b>저장하고 확인</b>을 누르세요."
+  ],
+  "youtube.subscribers": [
+   "a344c89d",
+   "구독자"
+  ],
+  "youtube.table": [
+   "3872f607",
+   "가장 많이 본 동영상"
+  ],
+  "youtube.terms": [
+   "1901aa79",
+   "YouTube의 서비스를 사용해요: <a href=\"{terms}\">YouTube 서비스 약관</a>과 <a href=\"{privacy}\">Google 개인정보처리방침</a>을 보세요."
+  ],
+  "youtube.title": [
+   "fb7accff",
+   "YouTube"
+  ],
+  "youtube.to_setup": [
+   "65b266d1",
+   "채널이나 키 바꾸기"
+  ],
+  "youtube.turn_off": [
+   "1780e028",
+   "끄고 키 지우기"
+  ],
+  "youtube.updated": [
+   "1563a89d",
+   "{when}에 가져왔어요."
+  ],
+  "youtube.video": [
+   "d534be82",
+   "동영상"
+  ],
+  "youtube.videos": [
+   "c9a96394",
+   "동영상"
+  ],
+  "youtube.views": [
+   "69c40459",
+   "조회수"
+  ]
+ }
+}

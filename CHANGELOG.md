@@ -14,6 +14,13 @@ The `[Unreleased]` block stays at the top, always, even when empty.
 
 ### Added
 
+- **Pressless in Chinese, Japanese and Korean** (PRESS-0499)
+  The screens, the manual and its video captions, in Simplified
+  Chinese, Traditional Chinese, Japanese and Korean, with dates as each
+  writes them ("2026年3月5日"). Pressless uses them on a computer set to
+  one of these languages, telling Traditional Chinese (Taiwan, Hong
+  Kong, Macau) from Simplified, and each can be chosen under More.
+
 - **Pressless in Russian, Polish and Ukrainian** (PRESS-0498)
   The screens, the manual and its video captions, in Russian, Polish
   and Ukrainian, counting things as each language does ("1 файл,

@@ -1,0 +1,7297 @@
+{
+ "name": "日本語",
+ "one": [
+  1
+ ],
+ "thousands": ",",
+ "words": {
+  "about.independent": [
+   "db462f93",
+   "Pressless は独立したプロジェクトです。GitHub、Google、WordPress が作ったものではなく、提携や推奨を受けたものでもありません。公開する内容と、サイトを公開している GitHub Pages の利用規約を守ることについては、ご自身の責任となります。"
+  ],
+  "about.licence": [
+   "1a5d3feb",
+   "MIT ライセンスのもとで、自由に使用、変更、共有できます。ソースは <a href=\"{address}\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub 上の Pressless のページ</a>にあります。"
+  ],
+  "about.version": [
+   "1505db47",
+   "これは Pressless {version} です。"
+  ],
+  "assistant.about": [
+   "832ce931",
+   "Claude など、このコンピューターの AI アプリが Pressless を通じてサイトを書いたり編集したりできます。Pressless で「はい」を押すまで、公開、元に戻す、ごみ箱に入れるといった操作は行われません。キー、設定、ページのコードにはアクセスできません。"
+  ],
+  "assistant.app.claude_code": [
+   "246ef8c1",
+   "Claude Code"
+  ],
+  "assistant.app.claude_desktop": [
+   "6a7fb117",
+   "Claude Desktop"
+  ],
+  "assistant.app.other": [
+   "3ff585c5",
+   "ほかの AI アプリ"
+  ],
+  "assistant.bad_call": [
+   "12d8e751",
+   "その呼び出しは実行できません：{why}。"
+  ],
+  "assistant.bad_data": [
+   "e221e284",
+   "ファイルのデータが base64 ではありません。"
+  ],
+  "assistant.block": [
+   "773d603f",
+   "または、アプリが設定をテキストで求める場合："
+  ],
+  "assistant.box.bin": [
+   "ba43bdf3",
+   "「{name}」をごみ箱に入れます。"
+  ],
+  "assistant.box.discard": [
+   "aa257907",
+   "「{name}」で待機中の変更を破棄します。"
+  ],
+  "assistant.box.remove": [
+   "0843c732",
+   "ページ「{name}」を今すぐサイトから削除します。"
+  ],
+  "assistant.box.rename": [
+   "bfda25ea",
+   "ページ「{name}」の名前を今すぐ「{to}」に変更します。"
+  ],
+  "assistant.box.undo": [
+   "7d062601",
+   "サイトを前回の公開前の状態に戻します。"
+  ],
+  "assistant.connect": [
+   "87973d1d",
+   "AI アプリの接続"
+  ],
+  "assistant.connect.about": [
+   "e6023283",
+   "Pressless は Claude Desktop を代わりに接続できます。このボタンは Claude Desktop の設定ファイルに Pressless を追加し、ほかの内容はそのまま残します。元の状態のファイルのコピーがその隣に保存されます。"
+  ],
+  "assistant.connect.button": [
+   "e91e2794",
+   "Claude Desktop を接続"
+  ],
+  "assistant.connect.done": [
+   "f6e3aaf4",
+   "Claude Desktop を接続しました。Claude Desktop を完全に終了してから、もう一度起動してください。ウィンドウを閉じただけでは動作し続けることがあります。"
+  ],
+  "assistant.connect.not_found": [
+   "76f5992b",
+   "このコンピューターで Claude Desktop が見つからなかったため、何も変更していません。Claude Desktop をインストールして一度開いてから、もう一度ボタンを押してください。"
+  ],
+  "assistant.connect.unreadable": [
+   "5b0e5bde",
+   "Pressless は Claude Desktop の設定ファイルを読み込むか変更することができなかったため、ファイルは元のままです。代わりに下の手順に従ってください。"
+  ],
+  "assistant.copy": [
+   "e21f935f",
+   "コピー"
+  ],
+  "assistant.entry_or_page": [
+   "5c0632b3",
+   "記事かページのどちらか一方を指定してください。"
+  ],
+  "assistant.links_owed": [
+   "6d59398a",
+   "ナビゲーションにはセクションではなくリンクを指定します。"
+  ],
+  "assistant.locked_section": [
+   "38507359",
+   "その変更はスクリプト、スタイル、コードのセクションを追加、変更、移動、削除するもので、AI アシスタントには許可されていません。ロックされたセクションはそれぞれ、そのままの場所に残してください。"
+  ],
+  "assistant.log": [
+   "b0fae8b7",
+   "Pressless のログ（プログラムの隣の Pressless-data フォルダーにある {file}）"
+  ],
+  "assistant.next.again": [
+   "e8a50681",
+   "もう一度試してください。何度も起きる場合は、書き手が {log} をサポートしてくれる人に送れます。"
+  ],
+  "assistant.next.again_later": [
+   "ee3f6ee1",
+   "しばらくしてからもう一度試してください。何度も起きる場合は、書き手が {log} をサポートしてくれる人に送れます。"
+  ],
+  "assistant.next.build_stopped": [
+   "ec717dc2",
+   "{log} にファイル名が書かれています。書き手がそれを確認してから、もう一度依頼してください。何度も起きる場合は、書き手がログをサポートしてくれる人に送れます。"
+  ],
+  "assistant.next.credential": [
+   "f4d3d78f",
+   "書き手のキーリングがロックされている場合は、書き手がロックを解除してから、もう一度依頼してください。そうでない場合は、書き手が Pressless の設定でもう一度入力します。何度も起きる場合は、書き手が {log} をサポートしてくれる人に送れます。"
+  ],
+  "assistant.next.nothing_to_publish": [
+   "69522758",
+   "先に記事を公開するか、書き手が Pressless のジャーナル画面でジャーナルをオフにします。記事がなくなってしまった場合は、書き手が {log} をサポートしてくれる人に送れます。"
+  ],
+  "assistant.next.send_log": [
+   "cd499ccb",
+   "書き手が {log} をサポートしてくれる人に送れます。"
+  ],
+  "assistant.next.settings": [
+   "f5f673f5",
+   "Pressless は設定を何も変更していません。書き手が {log} をサポートしてくれる人に送れます。"
+  ],
+  "assistant.next.takeover": [
+   "46936a2b",
+   "書き手が Pressless で「公開」を押し、「サイトを Pressless に切り替える」に従います。何が変わるかは先に表示されます。その後、もう一度公開を依頼してください。"
+  ],
+  "assistant.next.too_large": [
+   "c4293322",
+   "大きなファイルが追加された場合は、削除するか小さくしてから、もう一度試してください。何度も起きる場合は、書き手が {log} をサポートしてくれる人に送れます。"
+  ],
+  "assistant.next.unfetchable": [
+   "befb1dc5",
+   "{log} にファイル名が書かれています。書き手がサイト上でその名前を変えて公開します。その後、もう一度依頼してください。"
+  ],
+  "assistant.next.unforeseen": [
+   "09842849",
+   "もう一度試してください。また、書き手が {log} をサポートしてくれる人に送れます。"
+  ],
+  "assistant.next.would_replace": [
+   "992dcafe",
+   "書き手が置き換えるつもりなら、Pressless で「公開」を押して「GitHub のサイトを置き換える」を選びます。その後、もう一度公開を依頼してください。"
+  ],
+  "assistant.no_program": [
+   "663b312e",
+   "Pressless は自分のプログラムの場所を判断できないため、AI アプリが起動できるものがありません。開いている間に Pressless を移動または削除した場合は、今ある場所からもう一度起動してください。"
+  ],
+  "assistant.not_json": [
+   "46e57d27",
+   "その呼び出しは実行できません：JSON オブジェクトではありません。"
+  ],
+  "assistant.off": [
+   "0d2ca6ca",
+   "オフ：AI アプリは接続できません。"
+  ],
+  "assistant.on": [
+   "f6d08087",
+   "オン：Pressless が開いている間、AI アプリが接続できます。"
+  ],
+  "assistant.one_waiting": [
+   "3feee57b",
+   "すでに書き手の返事を待っている依頼があります。返事があるまで request_status で確認してください。"
+  ],
+  "assistant.open_pressless": [
+   "997d09a2",
+   "Pressless が開いていないか、AI アシスタントがオフになっています。書き手に Pressless を開いて AI アシスタントをオンにするよう頼んでから、もう一度試してください。"
+  ],
+  "assistant.own_stylesheets": [
+   "65e7dc90",
+   "このサイトは独自のスタイルシートを使っているため、外観は AI アシスタントではなく、Pressless の外観画面で変更します。"
+  ],
+  "assistant.program": [
+   "586765bd",
+   "AI アプリは、次の引数でこのプログラムを起動します："
+  ],
+  "assistant.restart_app": [
+   "e39dbe99",
+   "この AI アプリがアシスタントを起動した後に Pressless が更新されました。AI アプリを再起動してください。"
+  ],
+  "assistant.sections_owed": [
+   "33c841df",
+   "ページのセクションを指定してください。"
+  ],
+  "assistant.status.done": [
+   "ed251864",
+   "完了しました。"
+  ],
+  "assistant.status.expired": [
+   "078ba92d",
+   "30 分以内に返事がありませんでした。何も変わっていません。"
+  ],
+  "assistant.status.failed": [
+   "e478d55d",
+   "完了しませんでした。"
+  ],
+  "assistant.status.refused": [
+   "b6688763",
+   "書き手は「まだしない」を選びました。何も変わっていません。"
+  ],
+  "assistant.status.running": [
+   "a6f05661",
+   "実行中です。"
+  ],
+  "assistant.status.unknown": [
+   "4d86c1cb",
+   "Pressless はその依頼を把握していません。その後に再起動したのかもしれません。"
+  ],
+  "assistant.status.waiting": [
+   "c3801da7",
+   "Pressless のウィンドウで書き手の返事を待っています。書き手に伝え、返事をしたと言われたらもう一度確認してください。最大 30 分待ちます。"
+  ],
+  "assistant.steps.claude_code": [
+   "30ef7965",
+   "この行をコピーしてターミナルに貼り付け、Enter キーを押してください。これで Claude Code は、どのフォルダーで起動しても Pressless を見つけられます。"
+  ],
+  "assistant.steps.claude_desktop": [
+   "162c7571",
+   "手作業で行う場合：Settings を開き、Desktop app を開きます。そのページの下にある Extensions の横の Manage をクリックし、Edit config をクリックします。ファイルが選択された状態でフォルダーが開くので、そのファイルをテキストエディターで開きます。すでにある内容は残したまま上のテキストを貼り付けて保存し、Claude Desktop をもう一度起動してください。"
+  ],
+  "assistant.steps.other": [
+   "91903512",
+   "ローカルの MCP サーバーを起動できるアプリなら、ほかのものでも使えるかもしれません。上のプログラムと引数を指定してください。Pressless の動作を確認しているのは、ここに挙げた二つのアプリだけです。"
+  ],
+  "assistant.still_working": [
+   "38bd395c",
+   "Pressless の応答に時間がかかりすぎました。まだ処理中かもしれません。もう一度試す前に、site_overview で、依頼の場合は request_status で確認してください。"
+  ],
+  "assistant.switch_off": [
+   "73b18d52",
+   "オフにする"
+  ],
+  "assistant.switch_on": [
+   "6d30f572",
+   "オンにする"
+  ],
+  "assistant.title": [
+   "c22bf759",
+   "AI アシスタント"
+  ],
+  "assistant.unopened": [
+   "ad8af321",
+   "Pressless は、AI アプリが Pressless を見つけるためのファイルを Pressless 自身のフォルダーに書き込めなかったため、AI アプリは接続できません。フォルダーに書き込めるか確認してから、もう一度アシスタントをオンにしてください。"
+  ],
+  "assistant.why.items": [
+   "e72f0c6e",
+   "{argument} の各項目は {type} でなければなりません"
+  ],
+  "assistant.why.needs": [
+   "5748723a",
+   "{tool} には {argument} が必要です"
+  ],
+  "assistant.why.no_tool": [
+   "994fa304",
+   "ツール {tool} はありません"
+  ],
+  "assistant.why.not_object": [
+   "3d81c78c",
+   "引数がオブジェクトではありません"
+  ],
+  "assistant.why.one_of": [
+   "b66196ca",
+   "{argument} は {choices} のいずれかでなければなりません"
+  ],
+  "assistant.why.takes_no": [
+   "45e29d26",
+   "{tool} は {argument} を受け付けません"
+  ],
+  "assistant.why.type": [
+   "6b88340d",
+   "{argument} は {type} でなければなりません"
+  ],
+  "assistant.why.whole_number": [
+   "c5a752f6",
+   "{argument} は整数でなければなりません"
+  ],
+  "backups.trouble": [
+   "0bf0fd99",
+   "{folder} フォルダーに前回のバックアップを作成できませんでした：{reason}。"
+  ],
+  "cheatsheet.does": [
+   "c74ea9dc",
+   "効果"
+  ],
+  "cheatsheet.panel": [
+   "92850bf5",
+   "早見表：文字の飾り方"
+  ],
+  "cheatsheet.print": [
+   "8d32967d",
+   "印刷用のページ"
+  ],
+  "cheatsheet.title": [
+   "0a5c8a6c",
+   "Pressless 早見表"
+  ],
+  "cheatsheet.where": [
+   "ee932aa4",
+   "記事を書く欄にこれを入力してください。"
+  ],
+  "cheatsheet.you_type": [
+   "327280db",
+   "入力するもの"
+  ],
+  "checklist.count": [
+   "79e658a3",
+   "{total}個中{done}個完了。"
+  ],
+  "checklist.describe": [
+   "7413d26e",
+   "サイトの説明を一行で書く"
+  ],
+  "checklist.done": [
+   "11a6767d",
+   "完了"
+  ],
+  "checklist.home": [
+   "b437ac50",
+   "ホームページを自分らしくする"
+  ],
+  "checklist.icon": [
+   "b70602ac",
+   "サイトのアイコンを選ぶ"
+  ],
+  "checklist.menu": [
+   "ffa34423",
+   "メニューを設定する"
+  ],
+  "checklist.publish": [
+   "72c582e7",
+   "サイトをウェブに公開する"
+  ],
+  "checklist.title": [
+   "51eb40d7",
+   "セットアップを完了する"
+  ],
+  "checklist.to_do": [
+   "be2d4e04",
+   "未完了"
+  ],
+  "country.AD": [
+   "3e340be4",
+   "アンドラ"
+  ],
+  "country.AE": [
+   "dd64913c",
+   "アラブ首長国連邦"
+  ],
+  "country.AF": [
+   "5dbddf91",
+   "アフガニスタン"
+  ],
+  "country.AG": [
+   "100c4768",
+   "アンティグア・バーブーダ"
+  ],
+  "country.AI": [
+   "a4a0c7e7",
+   "アンギラ"
+  ],
+  "country.AL": [
+   "1af00b87",
+   "アルバニア"
+  ],
+  "country.AM": [
+   "2ddc5634",
+   "アルメニア"
+  ],
+  "country.AO": [
+   "22b96532",
+   "アンゴラ"
+  ],
+  "country.AQ": [
+   "c43f33f0",
+   "南極"
+  ],
+  "country.AR": [
+   "ea0b937e",
+   "アルゼンチン"
+  ],
+  "country.AS": [
+   "1eb48c03",
+   "米領サモア"
+  ],
+  "country.AT": [
+   "c9cab023",
+   "オーストリア"
+  ],
+  "country.AU": [
+   "c1ef40ce",
+   "オーストラリア"
+  ],
+  "country.AW": [
+   "b566255e",
+   "アルバ"
+  ],
+  "country.AX": [
+   "6fc656b1",
+   "オーランド諸島"
+  ],
+  "country.AZ": [
+   "efa9150a",
+   "アゼルバイジャン"
+  ],
+  "country.BA": [
+   "b0772b9c",
+   "ボスニア・ヘルツェゴビナ"
+  ],
+  "country.BB": [
+   "8e8dfae9",
+   "バルバドス"
+  ],
+  "country.BD": [
+   "2f1d47eb",
+   "バングラデシュ"
+  ],
+  "country.BE": [
+   "348841ef",
+   "ベルギー"
+  ],
+  "country.BF": [
+   "a564371a",
+   "ブルキナファソ"
+  ],
+  "country.BG": [
+   "66b86bf0",
+   "ブルガリア"
+  ],
+  "country.BH": [
+   "94b2859b",
+   "バーレーン"
+  ],
+  "country.BI": [
+   "c835bd1c",
+   "ブルンジ"
+  ],
+  "country.BJ": [
+   "69d0a7b8",
+   "ベナン"
+  ],
+  "country.BL": [
+   "d47eb13f",
+   "サン・バルテルミー"
+  ],
+  "country.BM": [
+   "79c89fd4",
+   "バミューダ"
+  ],
+  "country.BN": [
+   "f196e55e",
+   "ブルネイ"
+  ],
+  "country.BO": [
+   "9621c073",
+   "ボリビア"
+  ],
+  "country.BQ": [
+   "c90faa11",
+   "ボネール、シント・ユースタティウスおよびサバ"
+  ],
+  "country.BR": [
+   "07f62b02",
+   "ブラジル"
+  ],
+  "country.BS": [
+   "58f91a2a",
+   "バハマ"
+  ],
+  "country.BT": [
+   "d889e217",
+   "ブータン"
+  ],
+  "country.BV": [
+   "f6b5c9fb",
+   "ブーベ島"
+  ],
+  "country.BW": [
+   "1672f60c",
+   "ボツワナ"
+  ],
+  "country.BY": [
+   "4bef16df",
+   "ベラルーシ"
+  ],
+  "country.BZ": [
+   "71dc81f1",
+   "ベリーズ"
+  ],
+  "country.CA": [
+   "be55ef3f",
+   "カナダ"
+  ],
+  "country.CC": [
+   "b8e56e41",
+   "ココス（キーリング）諸島"
+  ],
+  "country.CD": [
+   "098c6424",
+   "コンゴ民主共和国"
+  ],
+  "country.CF": [
+   "e509cda4",
+   "中央アフリカ共和国"
+  ],
+  "country.CG": [
+   "7491ff18",
+   "コンゴ共和国"
+  ],
+  "country.CH": [
+   "22755831",
+   "スイス"
+  ],
+  "country.CI": [
+   "95ffc51d",
+   "コートジボワール"
+  ],
+  "country.CK": [
+   "56850f3e",
+   "クック諸島"
+  ],
+  "country.CL": [
+   "f5273e23",
+   "チリ"
+  ],
+  "country.CM": [
+   "085807f2",
+   "カメルーン"
+  ],
+  "country.CN": [
+   "10436829",
+   "中国"
+  ],
+  "country.CO": [
+   "6b615adb",
+   "コロンビア"
+  ],
+  "country.CP": [
+   "51814bd9",
+   "クリッパートン島"
+  ],
+  "country.CR": [
+   "e26742d7",
+   "コスタリカ"
+  ],
+  "country.CU": [
+   "0d0b4e41",
+   "キューバ"
+  ],
+  "country.CV": [
+   "881f7fcc",
+   "カーボベルデ"
+  ],
+  "country.CW": [
+   "9b1d93b3",
+   "キュラソー"
+  ],
+  "country.CX": [
+   "10d025c2",
+   "クリスマス島"
+  ],
+  "country.CY": [
+   "5f1162c5",
+   "キプロス"
+  ],
+  "country.CZ": [
+   "1c769ecb",
+   "チェコ"
+  ],
+  "country.DE": [
+   "80db4ccd",
+   "ドイツ"
+  ],
+  "country.DG": [
+   "409d610c",
+   "ディエゴガルシア島"
+  ],
+  "country.DJ": [
+   "4678a57b",
+   "ジブチ"
+  ],
+  "country.DK": [
+   "c5270975",
+   "デンマーク"
+  ],
+  "country.DM": [
+   "be2a7f56",
+   "ドミニカ国"
+  ],
+  "country.DO": [
+   "81e884cb",
+   "ドミニカ共和国"
+  ],
+  "country.DZ": [
+   "30e23022",
+   "アルジェリア"
+  ],
+  "country.EC": [
+   "2ca26c60",
+   "エクアドル"
+  ],
+  "country.EE": [
+   "10aeba69",
+   "エストニア"
+  ],
+  "country.EG": [
+   "557c1599",
+   "エジプト"
+  ],
+  "country.EH": [
+   "89b94e52",
+   "西サハラ"
+  ],
+  "country.ER": [
+   "01bc4009",
+   "エリトリア"
+  ],
+  "country.ES": [
+   "8ef41e6f",
+   "スペイン"
+  ],
+  "country.ET": [
+   "7d94977e",
+   "エチオピア"
+  ],
+  "country.EU": [
+   "e595f45d",
+   "ヨーロッパ"
+  ],
+  "country.FI": [
+   "aed8f531",
+   "フィンランド"
+  ],
+  "country.FJ": [
+   "679c02dc",
+   "フィジー"
+  ],
+  "country.FK": [
+   "c387e2d5",
+   "フォークランド諸島"
+  ],
+  "country.FM": [
+   "14d55e84",
+   "ミクロネシア連邦"
+  ],
+  "country.FO": [
+   "773ca4d6",
+   "フェロー諸島"
+  ],
+  "country.FR": [
+   "7a1ca4ef",
+   "フランス"
+  ],
+  "country.GA": [
+   "7e222a78",
+   "ガボン"
+  ],
+  "country.GB": [
+   "8d23a6e3",
+   "イギリス"
+  ],
+  "country.GD": [
+   "0593aa0c",
+   "グレナダ"
+  ],
+  "country.GE": [
+   "46914921",
+   "ジョージア"
+  ],
+  "country.GF": [
+   "2b457cd8",
+   "フランス領ギアナ"
+  ],
+  "country.GG": [
+   "b9c48cb1",
+   "ガーンジー"
+  ],
+  "country.GH": [
+   "583201c1",
+   "ガーナ"
+  ],
+  "country.GI": [
+   "097ced58",
+   "ジブラルタル"
+  ],
+  "country.GL": [
+   "48e10296",
+   "グリーンランド"
+  ],
+  "country.GM": [
+   "c6e681b1",
+   "ガンビア"
+  ],
+  "country.GN": [
+   "dd591d77",
+   "ギニア"
+  ],
+  "country.GP": [
+   "35c9de3c",
+   "グアドループ"
+  ],
+  "country.GQ": [
+   "89946878",
+   "赤道ギニア"
+  ],
+  "country.GR": [
+   "9c93ad43",
+   "ギリシャ"
+  ],
+  "country.GS": [
+   "baf802b2",
+   "サウスジョージア・サウスサンドウィッチ諸島"
+  ],
+  "country.GT": [
+   "45a15a24",
+   "グアテマラ"
+  ],
+  "country.GU": [
+   "5c4b321e",
+   "グアム"
+  ],
+  "country.GW": [
+   "75e8f462",
+   "ギニアビサウ"
+  ],
+  "country.GY": [
+   "ea3bfc26",
+   "ガイアナ"
+  ],
+  "country.HK": [
+   "1ed8c7e5",
+   "香港"
+  ],
+  "country.HM": [
+   "e3a00ae6",
+   "ハード島・マクドナルド諸島"
+  ],
+  "country.HN": [
+   "b79b5f97",
+   "ホンジュラス"
+  ],
+  "country.HR": [
+   "7328d3f8",
+   "クロアチア"
+  ],
+  "country.HT": [
+   "d090b87e",
+   "ハイチ"
+  ],
+  "country.HU": [
+   "504be308",
+   "ハンガリー"
+  ],
+  "country.IC": [
+   "a03ef3b6",
+   "カナリア諸島"
+  ],
+  "country.ID": [
+   "dbc74a36",
+   "インドネシア"
+  ],
+  "country.IE": [
+   "02bf1dfa",
+   "アイルランド"
+  ],
+  "country.IL": [
+   "3552ac0c",
+   "イスラエル"
+  ],
+  "country.IM": [
+   "34096f96",
+   "マン島"
+  ],
+  "country.IN": [
+   "abd14921",
+   "インド"
+  ],
+  "country.IO": [
+   "397d494b",
+   "英領インド洋地域"
+  ],
+  "country.IQ": [
+   "de5008d1",
+   "イラク"
+  ],
+  "country.IR": [
+   "18d4e170",
+   "イラン"
+  ],
+  "country.IS": [
+   "595d6d91",
+   "アイスランド"
+  ],
+  "country.IT": [
+   "5a9cf672",
+   "イタリア"
+  ],
+  "country.JE": [
+   "764a8c04",
+   "ジャージー"
+  ],
+  "country.JM": [
+   "42c298ba",
+   "ジャマイカ"
+  ],
+  "country.JO": [
+   "e8bfe1ed",
+   "ヨルダン"
+  ],
+  "country.JP": [
+   "64729438",
+   "日本"
+  ],
+  "country.KE": [
+   "74e1891d",
+   "ケニア"
+  ],
+  "country.KG": [
+   "6f189bf0",
+   "キルギス"
+  ],
+  "country.KH": [
+   "0c2cb01a",
+   "カンボジア"
+  ],
+  "country.KI": [
+   "81912314",
+   "キリバス"
+  ],
+  "country.KM": [
+   "e814fdb4",
+   "コモロ"
+  ],
+  "country.KN": [
+   "0e89123f",
+   "セントクリストファー・ネーヴィス"
+  ],
+  "country.KP": [
+   "ae6175f1",
+   "北朝鮮"
+  ],
+  "country.KR": [
+   "c85329e3",
+   "韓国"
+  ],
+  "country.KW": [
+   "10c3c2e2",
+   "クウェート"
+  ],
+  "country.KY": [
+   "83f2b333",
+   "ケイマン諸島"
+  ],
+  "country.KZ": [
+   "75c02b8d",
+   "カザフスタン"
+  ],
+  "country.LA": [
+   "98e18f46",
+   "ラオス"
+  ],
+  "country.LB": [
+   "e34dd616",
+   "レバノン"
+  ],
+  "country.LC": [
+   "abe06aae",
+   "セントルシア"
+  ],
+  "country.LI": [
+   "6ff080c0",
+   "リヒテンシュタイン"
+  ],
+  "country.LK": [
+   "07f8d114",
+   "スリランカ"
+  ],
+  "country.LR": [
+   "c9d2604d",
+   "リベリア"
+  ],
+  "country.LS": [
+   "5c2e4745",
+   "レソト"
+  ],
+  "country.LT": [
+   "5c83a631",
+   "リトアニア"
+  ],
+  "country.LU": [
+   "ed76f191",
+   "ルクセンブルク"
+  ],
+  "country.LV": [
+   "988c8160",
+   "ラトビア"
+  ],
+  "country.LY": [
+   "2aa2fcef",
+   "リビア"
+  ],
+  "country.MA": [
+   "b675f5df",
+   "モロッコ"
+  ],
+  "country.MC": [
+   "935018cc",
+   "モナコ"
+  ],
+  "country.MD": [
+   "14ad63a1",
+   "モルドバ"
+  ],
+  "country.ME": [
+   "7ab597e1",
+   "モンテネグロ"
+  ],
+  "country.MF": [
+   "00d7cbfb",
+   "サン・マルタン"
+  ],
+  "country.MG": [
+   "d6804464",
+   "マダガスカル"
+  ],
+  "country.MH": [
+   "fe33c925",
+   "マーシャル諸島"
+  ],
+  "country.MK": [
+   "cd847226",
+   "北マケドニア"
+  ],
+  "country.ML": [
+   "ee5721a5",
+   "マリ"
+  ],
+  "country.MM": [
+   "ba2039a4",
+   "ミャンマー"
+  ],
+  "country.MN": [
+   "99a7c065",
+   "モンゴル"
+  ],
+  "country.MO": [
+   "a5e28dc5",
+   "マカオ"
+  ],
+  "country.MP": [
+   "66545d35",
+   "北マリアナ諸島"
+  ],
+  "country.MQ": [
+   "c65906dc",
+   "マルティニーク"
+  ],
+  "country.MR": [
+   "bfb0c8d3",
+   "モーリタニア"
+  ],
+  "country.MS": [
+   "127bcfe9",
+   "モントセラト"
+  ],
+  "country.MT": [
+   "71e9eb10",
+   "マルタ"
+  ],
+  "country.MU": [
+   "aa8057ec",
+   "モーリシャス"
+  ],
+  "country.MV": [
+   "8fb54471",
+   "モルディブ"
+  ],
+  "country.MW": [
+   "611025cd",
+   "マラウイ"
+  ],
+  "country.MX": [
+   "a7d355b2",
+   "メキシコ"
+  ],
+  "country.MY": [
+   "08450416",
+   "マレーシア"
+  ],
+  "country.MZ": [
+   "c9054826",
+   "モザンビーク"
+  ],
+  "country.NA": [
+   "ea5bd398",
+   "ナミビア"
+  ],
+  "country.NC": [
+   "be60011f",
+   "ニューカレドニア"
+  ],
+  "country.NE": [
+   "2cbebc54",
+   "ニジェール"
+  ],
+  "country.NF": [
+   "4d0dfb87",
+   "ノーフォーク島"
+  ],
+  "country.NG": [
+   "04952a0f",
+   "ナイジェリア"
+  ],
+  "country.NI": [
+   "94e6bd57",
+   "ニカラグア"
+  ],
+  "country.NL": [
+   "3a386c13",
+   "オランダ"
+  ],
+  "country.NO": [
+   "bea54a34",
+   "ノルウェー"
+  ],
+  "country.NP": [
+   "e15a18aa",
+   "ネパール"
+  ],
+  "country.NR": [
+   "57e90088",
+   "ナウル"
+  ],
+  "country.NU": [
+   "4956c209",
+   "ニウエ"
+  ],
+  "country.NZ": [
+   "2898e16d",
+   "ニュージーランド"
+  ],
+  "country.OM": [
+   "c3ce4bf8",
+   "オマーン"
+  ],
+  "country.PA": [
+   "c3668f58",
+   "パナマ"
+  ],
+  "country.PC": [
+   "27b6b867",
+   "太平洋共同体"
+  ],
+  "country.PE": [
+   "508731a3",
+   "ペルー"
+  ],
+  "country.PF": [
+   "0b6e276f",
+   "フランス領ポリネシア"
+  ],
+  "country.PG": [
+   "c65742ce",
+   "パプアニューギニア"
+  ],
+  "country.PH": [
+   "c3782c86",
+   "フィリピン"
+  ],
+  "country.PK": [
+   "e2567312",
+   "パキスタン"
+  ],
+  "country.PL": [
+   "7f69649a",
+   "ポーランド"
+  ],
+  "country.PM": [
+   "0d7ea61e",
+   "サンピエール島・ミクロン島"
+  ],
+  "country.PN": [
+   "0f8a1e6a",
+   "ピトケアン諸島"
+  ],
+  "country.PR": [
+   "d9aa43ea",
+   "プエルトリコ"
+  ],
+  "country.PS": [
+   "1d13389b",
+   "パレスチナ"
+  ],
+  "country.PT": [
+   "4c7de2c3",
+   "ポルトガル"
+  ],
+  "country.PW": [
+   "7fa64773",
+   "パラオ"
+  ],
+  "country.PY": [
+   "7fb4d179",
+   "パラグアイ"
+  ],
+  "country.QA": [
+   "55ccc501",
+   "カタール"
+  ],
+  "country.RE": [
+   "7cdf573b",
+   "レユニオン"
+  ],
+  "country.RO": [
+   "ea23726d",
+   "ルーマニア"
+  ],
+  "country.RS": [
+   "e8739c83",
+   "セルビア"
+  ],
+  "country.RU": [
+   "33a3d8ed",
+   "ロシア"
+  ],
+  "country.RW": [
+   "12c8f8f4",
+   "ルワンダ"
+  ],
+  "country.SA": [
+   "ed9ad136",
+   "サウジアラビア"
+  ],
+  "country.SB": [
+   "cff4c58d",
+   "ソロモン諸島"
+  ],
+  "country.SC": [
+   "d1d63320",
+   "セーシェル"
+  ],
+  "country.SD": [
+   "ed68d4de",
+   "スーダン"
+  ],
+  "country.SE": [
+   "85363713",
+   "スウェーデン"
+  ],
+  "country.SG": [
+   "c96dd81d",
+   "シンガポール"
+  ],
+  "country.SH": [
+   "7a80d902",
+   "セントヘレナ・アセンションおよびトリスタンダクーニャ"
+  ],
+  "country.SI": [
+   "56059e7f",
+   "スロベニア"
+  ],
+  "country.SJ": [
+   "4bfb49f1",
+   "スバールバル諸島およびヤンマイエン島"
+  ],
+  "country.SK": [
+   "a2ea3384",
+   "スロバキア"
+  ],
+  "country.SL": [
+   "f405b98d",
+   "シエラレオネ"
+  ],
+  "country.SM": [
+   "230450a2",
+   "サンマリノ"
+  ],
+  "country.SN": [
+   "364e5f65",
+   "セネガル"
+  ],
+  "country.SO": [
+   "bd05d324",
+   "ソマリア"
+  ],
+  "country.SR": [
+   "b1cb8eac",
+   "スリナム"
+  ],
+  "country.SS": [
+   "8fe5a931",
+   "南スーダン"
+  ],
+  "country.ST": [
+   "82204175",
+   "サントメ・プリンシペ"
+  ],
+  "country.SV": [
+   "c408d26c",
+   "エルサルバドル"
+  ],
+  "country.SX": [
+   "bba28b08",
+   "シント・マールテン"
+  ],
+  "country.SY": [
+   "cf6ac29b",
+   "シリア"
+  ],
+  "country.SZ": [
+   "e0568e4c",
+   "エスワティニ"
+  ],
+  "country.TC": [
+   "8cef06ec",
+   "タークス・カイコス諸島"
+  ],
+  "country.TD": [
+   "4256e512",
+   "チャド"
+  ],
+  "country.TF": [
+   "e0591152",
+   "フランス領南方・南極地域"
+  ],
+  "country.TG": [
+   "4080343e",
+   "トーゴ"
+  ],
+  "country.TH": [
+   "6e49e650",
+   "タイ"
+  ],
+  "country.TJ": [
+   "066b0213",
+   "タジキスタン"
+  ],
+  "country.TK": [
+   "39fc1503",
+   "トケラウ"
+  ],
+  "country.TL": [
+   "6303e847",
+   "東ティモール"
+  ],
+  "country.TM": [
+   "b3dfc850",
+   "トルクメニスタン"
+  ],
+  "country.TN": [
+   "4609682a",
+   "チュニジア"
+  ],
+  "country.TO": [
+   "310bc325",
+   "トンガ"
+  ],
+  "country.TR": [
+   "d15b2145",
+   "トルコ"
+  ],
+  "country.TT": [
+   "0c0177b5",
+   "トリニダード・トバゴ"
+  ],
+  "country.TV": [
+   "30b1ff9a",
+   "ツバル"
+  ],
+  "country.TW": [
+   "dd76af19",
+   "台湾"
+  ],
+  "country.TZ": [
+   "9555664f",
+   "タンザニア"
+  ],
+  "country.UA": [
+   "580eedc6",
+   "ウクライナ"
+  ],
+  "country.UG": [
+   "893d5385",
+   "ウガンダ"
+  ],
+  "country.UM": [
+   "6691c798",
+   "合衆国領有小離島"
+  ],
+  "country.UN": [
+   "c3c27cfe",
+   "国際連合"
+  ],
+  "country.US": [
+   "dbab4112",
+   "アメリカ合衆国"
+  ],
+  "country.UY": [
+   "fe2403f2",
+   "ウルグアイ"
+  ],
+  "country.UZ": [
+   "4bc2f1c2",
+   "ウズベキスタン"
+  ],
+  "country.VA": [
+   "5683fdbf",
+   "バチカン"
+  ],
+  "country.VC": [
+   "b225fd33",
+   "セントビンセント・グレナディーン"
+  ],
+  "country.VE": [
+   "020e438b",
+   "ベネズエラ"
+  ],
+  "country.VG": [
+   "9695b367",
+   "英領ヴァージン諸島"
+  ],
+  "country.VI": [
+   "d407b5fa",
+   "米領ヴァージン諸島"
+  ],
+  "country.VN": [
+   "2e5e8106",
+   "ベトナム"
+  ],
+  "country.VU": [
+   "c5b2a6de",
+   "バヌアツ"
+  ],
+  "country.WF": [
+   "a9f21d07",
+   "ウォリス・フツナ"
+  ],
+  "country.WS": [
+   "0ea781cd",
+   "サモア"
+  ],
+  "country.XK": [
+   "4a867424",
+   "コソボ"
+  ],
+  "country.XX": [
+   "b764cdc0",
+   "不明"
+  ],
+  "country.YE": [
+   "21c1903a",
+   "イエメン"
+  ],
+  "country.YT": [
+   "d08b4a0f",
+   "マヨット"
+  ],
+  "country.ZA": [
+   "3e049d78",
+   "南アフリカ"
+  ],
+  "country.ZM": [
+   "b5f9221a",
+   "ザンビア"
+  ],
+  "country.ZW": [
+   "c72199a8",
+   "ジンバブエ"
+  ],
+  "dashboard.came_from": [
+   "9cf1e825",
+   "経路"
+  ],
+  "dashboard.channel.direct": [
+   "55728b07",
+   "アドレスの入力またはブックマーク"
+  ],
+  "dashboard.channel.email": [
+   "427a953c",
+   "メール"
+  ],
+  "dashboard.channel.organic_search": [
+   "fbc631bc",
+   "検索エンジン"
+  ],
+  "dashboard.channel.organic_social": [
+   "b904a771",
+   "ソーシャルメディア"
+  ],
+  "dashboard.channel.organic_video": [
+   "4d718f6a",
+   "動画サイト"
+  ],
+  "dashboard.channel.paid_search": [
+   "32af1487",
+   "検索広告"
+  ],
+  "dashboard.channel.paid_social": [
+   "24dc027d",
+   "ソーシャルメディアの広告"
+  ],
+  "dashboard.channel.referral": [
+   "a49859b9",
+   "ほかのサイトのリンク"
+  ],
+  "dashboard.channel.unassigned": [
+   "bb76b66a",
+   "Google で判別できず"
+  ],
+  "dashboard.count.many": [
+   "b7692abe",
+   "<b>{count}</b> <span>人が{window}にサイトを読みました。</span>"
+  ],
+  "dashboard.count.none": [
+   "4bfdbbf9",
+   "Google で確認できる限り、{window}にサイトを読んだ人はいません。"
+  ],
+  "dashboard.count.one": [
+   "473234ed",
+   "<b>{count}</b> <span>人が{window}にサイトを読みました。</span>"
+  ],
+  "dashboard.country": [
+   "701d021d",
+   "国"
+  ],
+  "dashboard.day": [
+   "89d27939",
+   "{day}：{people}"
+  ],
+  "dashboard.each_day": [
+   "3ec85e36",
+   "1日ごとの人数"
+  ],
+  "dashboard.each_month": [
+   "4db23579",
+   "1か月ごとの人数"
+  ],
+  "dashboard.how": [
+   "e7e003e8",
+   "サイトを見つけた方法"
+  ],
+  "dashboard.minutes": [
+   "c4521614",
+   "{minutes}分{seconds}秒"
+  ],
+  "dashboard.nobody": [
+   "6382b3cc",
+   "0人"
+  ],
+  "dashboard.off": [
+   "49409ef6",
+   "訪問者数はオフです。Google でサインインすると、Pressless が Google アナリティクスから読み取れます：<a href=\"{page}\">訪問者数をオンにする</a>。"
+  ],
+  "dashboard.page": [
+   "0a30a815",
+   "ページ"
+  ],
+  "dashboard.people": [
+   "7db20897",
+   "人数"
+  ],
+  "dashboard.people.many": [
+   "7dbd74fb",
+   "{count}人"
+  ],
+  "dashboard.people.one": [
+   "7af98524",
+   "{count}人"
+  ],
+  "dashboard.region": [
+   "7db4aedb",
+   "都道府県・州"
+  ],
+  "dashboard.seconds": [
+   "5307d20d",
+   "{seconds}秒"
+  ],
+  "dashboard.sign_in_again": [
+   "621c7620",
+   "Google がサインインを受け付けなくなった場合は、<a href=\"{page}\">もう一度サインイン</a>してください。"
+  ],
+  "dashboard.stale": [
+   "83994e7d",
+   "今は Google から新しい数値が届かなかったため、{when}時点の数値を表示しています。"
+  ],
+  "dashboard.time_on_page": [
+   "b0a87c6b",
+   "ページの滞在時間"
+  ],
+  "dashboard.title": [
+   "ea6d49cb",
+   "読んでいる人"
+  ],
+  "dashboard.unknown_country": [
+   "6460bed6",
+   "Google で判別できなかった場所"
+  ],
+  "dashboard.updated": [
+   "ac49c7bf",
+   "最終更新：{when}。"
+  ],
+  "dashboard.views": [
+   "69c40459",
+   "表示回数"
+  ],
+  "dashboard.visits": [
+   "f514c310",
+   "訪問数"
+  ],
+  "dashboard.what": [
+   "9eec6ba2",
+   "読まれたもの"
+  ],
+  "dashboard.when": [
+   "71b4bbae",
+   "{date} {clock}"
+  ],
+  "dashboard.where": [
+   "a8609d48",
+   "読んでいる人の場所"
+  ],
+  "dashboard.where_within": [
+   "83dcd42c",
+   "都道府県・州"
+  ],
+  "dashboard.window.28": [
+   "91914158",
+   "過去4週間"
+  ],
+  "dashboard.window.28.phrase": [
+   "ae673a5d",
+   "過去4週間"
+  ],
+  "dashboard.window.365": [
+   "b77eef69",
+   "過去12か月"
+  ],
+  "dashboard.window.365.phrase": [
+   "2ac8091b",
+   "過去12か月"
+  ],
+  "dashboard.window.7": [
+   "0603deca",
+   "過去7日間"
+  ],
+  "dashboard.window.7.phrase": [
+   "0485c747",
+   "過去7日間"
+  ],
+  "date.day.0": [
+   "f40d7f51",
+   "月"
+  ],
+  "date.day.1": [
+   "d1eb39b0",
+   "火"
+  ],
+  "date.day.2": [
+   "58339f45",
+   "水"
+  ],
+  "date.day.3": [
+   "7da11212",
+   "木"
+  ],
+  "date.day.4": [
+   "66dab40c",
+   "金"
+  ],
+  "date.day.5": [
+   "fdeb71b5",
+   "土"
+  ],
+  "date.day.6": [
+   "db18f17f",
+   "日"
+  ],
+  "date.long": [
+   "ade39ee8",
+   "{year}年{month}{day}日"
+  ],
+  "date.medium": [
+   "70fba1e6",
+   "{year}年{mon}{day}日"
+  ],
+  "date.mon.1": [
+   "5c5db120",
+   "1月"
+  ],
+  "date.mon.10": [
+   "6877e849",
+   "10月"
+  ],
+  "date.mon.11": [
+   "3e630d29",
+   "11月"
+  ],
+  "date.mon.12": [
+   "f2a0cfbc",
+   "12月"
+  ],
+  "date.mon.2": [
+   "caf71b3f",
+   "2月"
+  ],
+  "date.mon.3": [
+   "b4b7d381",
+   "3月"
+  ],
+  "date.mon.4": [
+   "617531b4",
+   "4月"
+  ],
+  "date.mon.5": [
+   "8c78fe5b",
+   "5月"
+  ],
+  "date.mon.6": [
+   "b27fd46e",
+   "6月"
+  ],
+  "date.mon.7": [
+   "c43f56b9",
+   "7月"
+  ],
+  "date.mon.8": [
+   "41e1d82a",
+   "8月"
+  ],
+  "date.mon.9": [
+   "451e2b71",
+   "9月"
+  ],
+  "date.mon_year": [
+   "d5ea3a95",
+   "{year}年{mon}"
+  ],
+  "date.month.1": [
+   "37082e68",
+   "1月"
+  ],
+  "date.month.10": [
+   "fdd79178",
+   "10月"
+  ],
+  "date.month.11": [
+   "9de6fe1d",
+   "11月"
+  ],
+  "date.month.12": [
+   "8fb204ca",
+   "12月"
+  ],
+  "date.month.2": [
+   "c877c6ff",
+   "2月"
+  ],
+  "date.month.3": [
+   "9d95a2cf",
+   "3月"
+  ],
+  "date.month.4": [
+   "4afe6ea1",
+   "4月"
+  ],
+  "date.month.5": [
+   "8c78fe5b",
+   "5月"
+  ],
+  "date.month.6": [
+   "d5808c0e",
+   "6月"
+  ],
+  "date.month.7": [
+   "e9cf7a1c",
+   "7月"
+  ],
+  "date.month.8": [
+   "a66d8970",
+   "8月"
+  ],
+  "date.month.9": [
+   "cd559ea0",
+   "9月"
+  ],
+  "date.month_year": [
+   "d2d73eec",
+   "{year}年{month}"
+  ],
+  "date.of.1": [
+   "37082e68",
+   "1月"
+  ],
+  "date.of.10": [
+   "fdd79178",
+   "10月"
+  ],
+  "date.of.11": [
+   "9de6fe1d",
+   "11月"
+  ],
+  "date.of.12": [
+   "8fb204ca",
+   "12月"
+  ],
+  "date.of.2": [
+   "c877c6ff",
+   "2月"
+  ],
+  "date.of.3": [
+   "9d95a2cf",
+   "3月"
+  ],
+  "date.of.4": [
+   "4afe6ea1",
+   "4月"
+  ],
+  "date.of.5": [
+   "8c78fe5b",
+   "5月"
+  ],
+  "date.of.6": [
+   "d5808c0e",
+   "6月"
+  ],
+  "date.of.7": [
+   "e9cf7a1c",
+   "7月"
+  ],
+  "date.of.8": [
+   "a66d8970",
+   "8月"
+  ],
+  "date.of.9": [
+   "cd559ea0",
+   "9月"
+  ],
+  "date.short": [
+   "13346039",
+   "{mon}{day}日"
+  ],
+  "date.weekday": [
+   "4cb90d35",
+   "{mon}{day}日（{weekday}）"
+  ],
+  "domain.change": [
+   "38804fcf",
+   "「次へ」を押すと、GitHub 上の次のものが変わります："
+  ],
+  "domain.change.address": [
+   "c3689a57",
+   "サイトのアドレスが {domain} になります。"
+  ],
+  "domain.change.file": [
+   "3b037137",
+   "Pressless は {domain} を書いた CNAME ファイルを追加します。これはリポジトリの履歴に残ります。"
+  ],
+  "domain.change.gap": [
+   "4ff78d25",
+   "古いアドレスは {domain} に転送されます。ドメインの販売元に下のレコードが設定されるまではサイトにたどり着けないため、すぐに入力できるよう準備しておいてください。"
+  ],
+  "domain.change.next": [
+   "9cedfcec",
+   "準備ができたら「次へ」を押してください。"
+  ],
+  "domain.change.ready": [
+   "7c32b914",
+   "ドメインの販売元で入力する内容は次のとおりです："
+  ],
+  "domain.change.verify": [
+   "5cbbe037",
+   "GitHub は、ほかのアカウントがその名前を使えないよう、先に GitHub で名前を確認することを勧めています。これは任意で、GitHub アカウントの Pages の設定で行います。"
+  ],
+  "domain.done": [
+   "f788fa26",
+   "サイトのアドレスは {link} になり、安全に開けます。"
+  ],
+  "domain.done.heading": [
+   "e849d39d",
+   "サイトに独自ドメインが設定されました"
+  ],
+  "domain.done.publish": [
+   "5228064b",
+   "サイトの検索エンジン向けの地図と転送に新しいアドレスが入るよう、もう一度公開してください。"
+  ],
+  "domain.done.remove": [
+   "feae9791",
+   "この名前の使用をやめるには、GitHub のリポジトリの Pages の設定で削除してから、設定でサイトのアドレスを変更してください。"
+  ],
+  "domain.field": [
+   "4cbcc019",
+   "ドメイン名"
+  ],
+  "domain.hint.alphabet": [
+   "50e36ff0",
+   "Pressless はこの文字で書かれた名前をまだ確認できません。ドメインの販売元が a から z の文字で表示している、xn-- で始まる形で入力してください。"
+  ],
+  "domain.hint.certificate_failed": [
+   "bcb86cb8",
+   "GitHub は証明書を作成できませんでした。ドメインの販売元に前のステップで示したレコードだけがあることを確認してから、少し待ってもう一度「次へ」を押してください。"
+  ],
+  "domain.hint.certificate_wait": [
+   "10f9fd83",
+   "証明書はまだ準備できていません。問題はないので、いったん離れて後で戻ってきてもかまいません。GitHub によると、最大 24 時間かかることがあります。"
+  ],
+  "domain.hint.name": [
+   "6689b686",
+   "example.com のように、購入した名前を入力してください。"
+  ],
+  "domain.hint.not_serving": [
+   "8bdd65e1",
+   "GitHub Pages がこのリポジトリのメインのフォルダーを公開していないため、ドメイン名を設定してもサイトにたどり着けません。先にサイトを公開してから、戻ってきてください。"
+  ],
+  "domain.hint.takeover": [
+   "b4dce39b",
+   "サイトはまだ GitHub Actions で作成されています。先に公開して Pressless に切り替えてから、戻ってきてください。"
+  ],
+  "domain.intro": [
+   "6b2d1229",
+   "example.com のようなウェブアドレスを購入している場合は、サイトをそのアドレスで表示できます。下に入力してください。まだ何も変わりません。"
+  ],
+  "domain.leave": [
+   "b1c80427",
+   "ここで閉じて、後で戻ってきてもかまいません。設定の「独自ドメインを使う」から、このステップをもう一度開けます。名前が GitHub につながったら「次へ」を押してください。"
+  ],
+  "domain.records.name": [
+   "c7e114e7",
+   "名前またはホスト"
+  ],
+  "domain.records.part": [
+   "bdabd056",
+   "{domain} は {bought} の一部です。{bought} の購入先にログインして DNS の設定を開き、次のものを追加してください。名前が {part} のほかのレコードは削除してください。安全なアドレスが使えなくなることがあります："
+  ],
+  "domain.records.type": [
+   "baaddf70",
+   "種類"
+  ],
+  "domain.records.value": [
+   "99fad8cf",
+   "値または参照先"
+  ],
+  "domain.records.whole": [
+   "a0fcce1a",
+   "{domain} の購入先にログインして DNS の設定を開き、次のものをそれぞれ追加してください。名前が @ のほかの A レコードや AAAA レコードは削除してください。安全なアドレスが使えなくなることがあります："
+  ],
+  "domain.records.www": [
+   "4ecab56c",
+   "購入したのは {bought} で、使いたいのは {domain} です。購入先にログインして DNS の設定を開き、次のものをそれぞれ追加してください。同じ名前のほかのレコードは削除してください。安全なアドレスが使えなくなることがあります："
+  ],
+  "domain.secure": [
+   "d79b33df",
+   "GitHub が {domain} のセキュリティ証明書を作成しています。これにより https で開けるようになります。名前が GitHub につながってから、しばらくかかることがあります。「次へ」を押して確認してください。準備ができていれば、Pressless が安全なアドレスをオンにします。"
+  ],
+  "domain.set": [
+   "a2ed1d0a",
+   "GitHub は、サイトが {domain} にあることを認識しました。今すぐドメインの販売元で次のものを入力してください："
+  ],
+  "domain.settings_link": [
+   "9d3805b8",
+   "独自ドメインを使う"
+  ],
+  "domain.state.elsewhere": [
+   "229832ad",
+   "その名前は GitHub 以外の場所につながっています。Cloudflare のようなサービスをサイトの前に置いている場合を除き、ほかのレコードがないか確認してください。"
+  ],
+  "domain.state.not_yet": [
+   "ca5b2e5d",
+   "このコンピューターからはまだその名前が見つかりません。レコードを入力してから世界中に行き渡るまで、最大 24 時間かかることがあります。"
+  ],
+  "domain.state.ready": [
+   "ecd13fe9",
+   "このコンピューターから見る限り、その名前は GitHub につながっています。"
+  ],
+  "domain.step.change": [
+   "6eb4bc42",
+   "変わること"
+  ],
+  "domain.step.name": [
+   "ce3be6a7",
+   "独自ドメイン"
+  ],
+  "domain.step.records": [
+   "2dc2a535",
+   "ドメインの販売元での設定"
+  ],
+  "domain.step.secure": [
+   "5ad14205",
+   "安全なアドレス"
+  ],
+  "editor.add_photograph": [
+   "c1bab482",
+   "写真を追加"
+  ],
+  "editor.address": [
+   "56ef8f20",
+   "アドレス"
+  ],
+  "editor.bin_proof": [
+   "21858b04",
+   "この校正刷りを削除"
+  ],
+  "editor.categories": [
+   "b8b1d894",
+   "カテゴリー"
+  ],
+  "editor.change_address": [
+   "924eb001",
+   "アドレスを変更"
+  ],
+  "editor.hint.bad_address": [
+   "f5d480f3",
+   "アドレスに使えるのは、a から z の文字、0 から 9 の数字、- だけです。"
+  ],
+  "editor.hint.forwarded": [
+   "5d0c22a4",
+   "ほかの記事の古いアドレスがそこから転送されています。"
+  ],
+  "editor.hint.gone": [
+   "879ba4ad",
+   "この記事はもうありません。"
+  ],
+  "editor.hint.proof": [
+   "d3e0e4ad",
+   "校正刷りのアドレスは変更できません。"
+  ],
+  "editor.hint.proof_waiting": [
+   "afef866f",
+   "変更をサイトに反映するか、この校正刷りを削除してから、アドレスを変更してください。"
+  ],
+  "editor.hint.taken": [
+   "17e5d79d",
+   "そのアドレスはほかの記事が使っています。"
+  ],
+  "editor.journal.kept_off": [
+   "8afafd72",
+   "これらの記事はここに保管されています。ジャーナルがオフの間はサイトに載りません。"
+  ],
+  "editor.journal.off": [
+   "8b8f6a27",
+   "ジャーナルはオフです。ジャーナルとは、ブログのように日付の付いたサイトの一部です。記事はそれぞれ専用のページを持ち、ジャーナルには新しい順に一覧が表示されます。オフの間、記事はここに残り、サイトには載りません。メニューにジャーナルへのリンクがある場合は、ページ画面でヘッダーやナビゲーションから削除するまでリンクが残ります。"
+  ],
+  "editor.journal.on": [
+   "d5265f93",
+   "ジャーナルはオンです。公開した記事はそれぞれサイト上に専用のページを持ち、ジャーナルには新しい順に一覧が表示されます。"
+  ],
+  "editor.journal.on_published": [
+   "7c42bf2e",
+   "オフにすると、次回の公開で公開済みの記事がサイトから外れます。もう一度オンにすると元に戻ります。"
+  ],
+  "editor.journal.turn_off": [
+   "96578d8e",
+   "ジャーナルをオフにする"
+  ],
+  "editor.journal.turn_on": [
+   "a0e2064c",
+   "ジャーナルをオンにする"
+  ],
+  "editor.list.add_home": [
+   "5deea97c",
+   "ホームページを追加"
+  ],
+  "editor.list.add_menu": [
+   "e949e9be",
+   "メニューを追加"
+  ],
+  "editor.list.blank": [
+   "ccb49471",
+   "白紙の記事"
+  ],
+  "editor.list.carry_on": [
+   "134be546",
+   "続きを編集："
+  ],
+  "editor.list.changed": [
+   "766017a2",
+   "まだサイトに反映されていない変更"
+  ],
+  "editor.list.drafts": [
+   "f592e6a4",
+   "下書き"
+  ],
+  "editor.list.later_changes": [
+   "dc04a91e",
+   "その後の変更"
+  ],
+  "editor.list.new": [
+   "a62a7c03",
+   "新しい記事"
+  ],
+  "editor.list.new_page": [
+   "40126b0e",
+   "新しいページ"
+  ],
+  "editor.list.none": [
+   "bd3ce633",
+   "まだありません。"
+  ],
+  "editor.list.on_site": [
+   "c9050e71",
+   "サイトに公開中"
+  ],
+  "editor.list.page_name": [
+   "25f322d1",
+   "ページ名"
+  ],
+  "editor.list.pages": [
+   "a14fbf2a",
+   "ページ一覧"
+  ],
+  "editor.list.pages_unreadable": [
+   "f4cecabb",
+   "Pressless はページのフォルダーを開けません。"
+  ],
+  "editor.list.parts": [
+   "fd83f20a",
+   "全ページ共通の部分"
+  ],
+  "editor.list.parts_note": [
+   "dc883e5f",
+   "ここでの変更は、サイトのすべてのページに表示されます。"
+  ],
+  "editor.list.start_from": [
+   "eb3f51dc",
+   "ひな形から始める"
+  ],
+  "editor.list.undone": [
+   "b15b95cc",
+   "「元に戻す」でサイトから外されました"
+  ],
+  "editor.list.unreadable": [
+   "bdfcabe9",
+   "Pressless はこのファイルを開けません"
+  ],
+  "editor.list.untitled": [
+   "630c74b2",
+   "無題"
+  ],
+  "editor.pages.footer": [
+   "26c87bb5",
+   "フッター"
+  ],
+  "editor.pages.header": [
+   "ba5caa42",
+   "ヘッダー"
+  ],
+  "editor.pages.home": [
+   "3a786953",
+   "ホーム"
+  ],
+  "editor.pages.navigation": [
+   "3db65f8c",
+   "ナビゲーション"
+  ],
+  "editor.panel.add": [
+   "f552a1e7",
+   "追加："
+  ],
+  "editor.panel.add_button": [
+   "9fd728c6",
+   "追加"
+  ],
+  "editor.panel.bold": [
+   "94fee62e",
+   "太字"
+  ],
+  "editor.panel.caption": [
+   "7e6568d1",
+   "キャプション（任意）"
+  ],
+  "editor.panel.choose": [
+   "29afaa1f",
+   "写真を選ぶ"
+  ],
+  "editor.panel.colour.accent": [
+   "4caf506b",
+   "サイトの強調色"
+  ],
+  "editor.panel.colour.muted": [
+   "00bc622b",
+   "サイトの控えめな文字色"
+  ],
+  "editor.panel.colour.picked": [
+   "b0043728",
+   "好きな色："
+  ],
+  "editor.panel.colour.use": [
+   "a2b26ff7",
+   "この色を使う"
+  ],
+  "editor.panel.italic": [
+   "9bf37cb5",
+   "斜体"
+  ],
+  "editor.panel.link": [
+   "a6a32dbc",
+   "リンク"
+  ],
+  "editor.panel.marks": [
+   "f9b91c22",
+   "この部分の記号"
+  ],
+  "editor.panel.marks_note": [
+   "098cc6aa",
+   "この部分には、虹色の文字や自動で計算される年数など、入力中のページでは表示できない記号が使われています。記号はここで変更してください。"
+  ],
+  "editor.panel.move_down": [
+   "40bb50da",
+   "下へ移動"
+  ],
+  "editor.panel.move_up": [
+   "c66feb5e",
+   "上へ移動"
+  ],
+  "editor.panel.photograph": [
+   "bb1de972",
+   "写真"
+  ],
+  "editor.panel.remove": [
+   "c3812fc4",
+   "削除"
+  ],
+  "editor.panel.title": [
+   "b03b2a01",
+   "このセクション"
+  ],
+  "editor.press": [
+   "b277e095",
+   "サイトに反映"
+  ],
+  "editor.proof_title": [
+   "70b2a0d1",
+   "校正刷り（プレビュー）"
+  ],
+  "editor.show_marks": [
+   "7371b65a",
+   "記号を表示"
+  ],
+  "editor.show_visual": [
+   "a49757bd",
+   "ビジュアル編集"
+  ],
+  "editor.site_line": [
+   "36c6c8e2",
+   "<b>{name}</b>（{address}）を編集中"
+  ],
+  "editor.site_line.unnamed": [
+   "5af93124",
+   "マイサイト"
+  ],
+  "editor.standing.draft": [
+   "47021a76",
+   "下書きです。サイトには載っていません。"
+  ],
+  "editor.standing.published": [
+   "b0a3405c",
+   "この記事はサイトに公開されています。変更は公開するまでこのコンピューターに保存されます。"
+  ],
+  "editor.standing.waiting": [
+   "05e9b3fa",
+   "これらの変更はまだサイトに反映されていません。"
+  ],
+  "editor.tags": [
+   "1331275b",
+   "タグ"
+  ],
+  "editor.throw_draft": [
+   "02c6fc6a",
+   "この下書きを破棄"
+  ],
+  "editor.title": [
+   "7e8cd205",
+   "タイトル"
+  ],
+  "editor.undo": [
+   "99607c29",
+   "前回の反映を元に戻す"
+  ],
+  "face.about": [
+   "4efca0d1",
+   "Pressless について"
+  ],
+  "face.after_setup": [
+   "4ca59375",
+   "セットアップ完了後に使えます"
+  ],
+  "face.files": [
+   "abc7e989",
+   "ファイル"
+  ],
+  "face.forbidden": [
+   "78342a09",
+   "アクセスできません"
+  ],
+  "face.help": [
+   "b79cac92",
+   "ヘルプ"
+  ],
+  "face.journal": [
+   "43b7c75d",
+   "ジャーナル"
+  ],
+  "face.link_spent": [
+   "ea6f3577",
+   "このリンクはすでに使われています。このタブを閉じて、もう一度 Pressless を起動してください。"
+  ],
+  "face.look": [
+   "a0de5719",
+   "外観"
+  ],
+  "face.message.ok": [
+   "565339bc",
+   "OK"
+  ],
+  "face.more": [
+   "d47d7cb0",
+   "その他"
+  ],
+  "face.not_found": [
+   "e3ebaa16",
+   "見つかりません"
+  ],
+  "face.pages": [
+   "9046da16",
+   "ページ"
+  ],
+  "face.report": [
+   "f9154cd7",
+   "提案・問題の報告"
+  ],
+  "face.running": [
+   "3011c9a3",
+   "Pressless は動作中です。"
+  ],
+  "face.settings": [
+   "74a883a0",
+   "設定"
+  ],
+  "face.sites": [
+   "9d769093",
+   "サイト一覧"
+  ],
+  "face.true_colours": [
+   "971d676a",
+   "プレビューを本来の色で表示"
+  ],
+  "face.usage": [
+   "accbe5ad",
+   "利用状況レポート"
+  ],
+  "face.view_site": [
+   "155a64f0",
+   "サイトを見る"
+  ],
+  "face.visitors": [
+   "68f7d7fb",
+   "訪問者"
+  ],
+  "face.your_site": [
+   "5af93124",
+   "マイサイト"
+  ],
+  "failure.again": [
+   "aa3090fa",
+   "もう一度お試しください。何度も起きる場合は、下の詳細をサポートしてくれる人に送ってください。"
+  ],
+  "failure.assistant.Refused.next": [
+   "874ab5c8",
+   "何も変わっていません。"
+  ],
+  "failure.assistant.Refused.what": [
+   "98146f33",
+   "{said}"
+  ],
+  "failure.blocks.SectionRefused.what": [
+   "8f76a556",
+   "Pressless はページのその部分を書き込めませんでした。"
+  ],
+  "failure.builder.BuildStopped.next": [
+   "24708dc0",
+   "下の詳細に書かれたファイルを確認して、もう一度お試しください。何度も起きる場合は、詳細をサポートしてくれる人に送ってください。"
+  ],
+  "failure.builder.BuildStopped.what": [
+   "8b31515d",
+   "ファイルの一つが原因で、Pressless はサイトを作成できませんでした。"
+  ],
+  "failure.builder.SiteFolderUnusable.what": [
+   "950cabe7",
+   "Pressless はサイトを作成するフォルダーに書き込めませんでした。"
+  ],
+  "failure.copy_location": [
+   "83bb108f",
+   "場所をコピー"
+  ],
+  "failure.credentials.CredentialError.next": [
+   "b9d9e5ef",
+   "キーリングがロックされている場合は、ロックを解除してもう一度お試しください。そうでない場合は、設定でもう一度入力してください。何度も起きる場合は、下の詳細をサポートしてくれる人に送ってください。"
+  ],
+  "failure.credentials.CredentialError.what": [
+   "60275a96",
+   "Pressless はこのコンピューターのキーリングにある {secret} に安全にアクセスできませんでした。"
+  ],
+  "failure.credentials.NoStore.next": [
+   "12d27946",
+   "下の詳細をサポートしてくれる人に送ってください。"
+  ],
+  "failure.credentials.NoStore.what": [
+   "83315ee8",
+   "このコンピューターには {secret} を安全に保管できる場所が見つかりませんでした。"
+  ],
+  "failure.credentials.NotStored.next": [
+   "8dcf995c",
+   "設定でもう一度入力してください。"
+  ],
+  "failure.credentials.NotStored.what": [
+   "c16ff192",
+   "Pressless にはまだ {secret} がありません。"
+  ],
+  "failure.editor.AddressRefused.next": [
+   "c47a6c9f",
+   "別のアドレスを選ぶか、今のアドレスのままにしてください。"
+  ],
+  "failure.editor.AddressRefused.what": [
+   "e8231168",
+   "{hint}"
+  ],
+  "failure.editor.BlocksUnreadable.next": [
+   "17fb3548",
+   "この記事をもう一度開いて続けるか、「記号を表示」を使ってください。"
+  ],
+  "failure.editor.BlocksUnreadable.what": [
+   "8761ef49",
+   "保存されていません：Pressless は記事の段落を元のとおりに保てませんでした。"
+  ],
+  "failure.editor.ChangedElsewhere.next": [
+   "0fc7bebf",
+   "その後に入力した内容をコピーしてから、ジャーナルから記事をもう一度開いてください。"
+  ],
+  "failure.editor.ChangedElsewhere.what": [
+   "c16d3e94",
+   "この記事は別のウィンドウか Pressless の外で変更されたため、Pressless は上書き保存しませんでした。"
+  ],
+  "failure.editor.TooManyCopies.next": [
+   "67292a1b",
+   "Pressless-data フォルダーを開き、それらの下書きを一つだけ残して、ほかは drafts フォルダーの外に移動してください。"
+  ],
+  "failure.editor.TooManyCopies.what": [
+   "624d68b1",
+   "この記事の未公開の変更を持つ下書きが複数あるため、Pressless は記事を開きませんでした。"
+  ],
+  "failure.face.FolderNotOpened.next": [
+   "984dbe3d",
+   "代わりに「場所をコピー」を使い、ファイルマネージャーに貼り付けてください。"
+  ],
+  "failure.face.FolderNotOpened.what": [
+   "ac17c864",
+   "Pressless はフォルダーを開けませんでした。"
+  ],
+  "failure.face.NoRoom.next": [
+   "09cd5804",
+   "このコンピューターのドライブの空き容量を増やしてから、もう一度ファイルを送ってください。"
+  ],
+  "failure.face.NoRoom.what": [
+   "b7bce042",
+   "このコンピューターのドライブには、そのファイルを入れる空き容量が足りません。"
+  ],
+  "failure.files.NotAllowed.next": [
+   "b8c81905",
+   "MP3、Ogg、WAV、M4A、MP4、WebM、PDF、ZIP、テキストのいずれかのファイルを、種類に合った拡張子の名前で選んでください。"
+  ],
+  "failure.files.NotAllowed.what": [
+   "8bb26fa2",
+   "そのファイルは Pressless がサイトに載せられる種類ではないか、名前が中身と合っていないため、追加しませんでした。"
+  ],
+  "failure.files.TooLarge.next": [
+   "549bb90a",
+   "ファイルを小さくするか、別の場所に置いてそのアドレスを入力してください。"
+  ],
+  "failure.files.TooLarge.what": [
+   "e1d6166f",
+   "そのファイルは {mib} MiB（約 {mb} MB）を超えているため、追加しませんでした。"
+  ],
+  "failure.files_screen.FileInUse.next": [
+   "328ea32a",
+   "先にそれらのページからファイルを外し、編集中のページは公開するか破棄してから、削除してください。"
+  ],
+  "failure.files_screen.FileInUse.what": [
+   "3b0a0c8f",
+   "そのファイルは {pages} で使われているため、削除しませんでした。"
+  ],
+  "failure.github_signin.Declined.next": [
+   "21bc03fd",
+   "いつでも設定から GitHub にもう一度サインインできます。"
+  ],
+  "failure.github_signin.Declined.what": [
+   "27af435a",
+   "GitHub でサインインがキャンセルされました。"
+  ],
+  "failure.github_signin.Expired.next": [
+   "8ef472f6",
+   "設定から GitHub にもう一度サインインしてください。"
+  ],
+  "failure.github_signin.Expired.what": [
+   "e815cc08",
+   "GitHub にサインインするためのコードの期限が切れました。"
+  ],
+  "failure.github_signin.Pending.next": [
+   "9e9fd091",
+   "GitHub のページでコードを入力し、Authorize をクリックしてから、もう一度お試しください。"
+  ],
+  "failure.github_signin.Pending.what": [
+   "56f5cf02",
+   "GitHub ではまだ操作が完了していません。"
+  ],
+  "failure.github_signin.SignedOut.link": [
+   "2e5f7935",
+   "GitHub にもう一度サインイン"
+  ],
+  "failure.github_signin.SignedOut.next": [
+   "af9a7566",
+   "設定で GitHub にもう一度サインインしてから、もう一度お試しください。"
+  ],
+  "failure.github_signin.SignedOut.what": [
+   "5d4e3573",
+   "GitHub が Pressless をサインアウトさせました。"
+  ],
+  "failure.google_signin.Declined.next": [
+   "4eda45a3",
+   "いつでも設定から Google でサインインできます。"
+  ],
+  "failure.google_signin.Declined.what": [
+   "4bdf3691",
+   "訪問者数の読み取りを Pressless に許可しないことを選びました。"
+  ],
+  "failure.google_signin.Expired.next": [
+   "3a295ead",
+   "設定からもう一度 Google でサインインしてください。"
+  ],
+  "failure.google_signin.Expired.what": [
+   "0330fd79",
+   "Google でのサインインに時間がかかりすぎました。"
+  ],
+  "failure.insights.InsightsError.next": [
+   "43f14899",
+   "しばらくしてからもう一度お試しください。何度も起きる場合は、下の詳細をサポートしてくれる人に送ってください。"
+  ],
+  "failure.insights.InsightsError.what": [
+   "6cd49fb1",
+   "Google から Pressless が使えない応答が返ってきました。"
+  ],
+  "failure.insights.NotConfigured.next": [
+   "bf1da4d7",
+   "表示したい場合は、設定でダッシュボードを設定してください。"
+  ],
+  "failure.insights.NotConfigured.what": [
+   "78e4e2f2",
+   "訪問者数の表示が設定されていません。"
+  ],
+  "failure.insights.RateLimited.next": [
+   "ef7fbdb0",
+   "しばらくしてからもう一度お試しください。"
+  ],
+  "failure.insights.RateLimited.what": [
+   "b511ced8",
+   "Google から、少し待ってから問い合わせるよう求められました。"
+  ],
+  "failure.insights.Refused.next": [
+   "1d81187f",
+   "設定から Google にもう一度サインインしてください。"
+  ],
+  "failure.insights.Refused.what": [
+   "7b8142da",
+   "Google が訪問者数の読み取りを Pressless に許可しませんでした。"
+  ],
+  "failure.insights.Unreachable.next": [
+   "176afd02",
+   "インターネット接続を確認して、もう一度お試しください。"
+  ],
+  "failure.insights.Unreachable.what": [
+   "c9bce398",
+   "Pressless は Google に接続できませんでした。"
+  ],
+  "failure.installer.InstallFailed.next": [
+   "43f14899",
+   "しばらくしてからもう一度お試しください。何度も起きる場合は、下の詳細をサポートしてくれる人に送ってください。"
+  ],
+  "failure.installer.InstallFailed.what": [
+   "53de59ca",
+   "Pressless は新しいバージョンを配置できませんでした。今のバージョンはインストールされたままです。"
+  ],
+  "failure.installer.UpdateError.next": [
+   "0081b8ae",
+   "このバージョンをそのまま使い、しばらくしてからもう一度お試しください。"
+  ],
+  "failure.installer.UpdateError.what": [
+   "6ddd6d70",
+   "Pressless は自分自身を更新できませんでした。"
+  ],
+  "failure.jpegxl.NotInstalled.next": [
+   "10d8e131",
+   "先に設定から JPEG XL のサポートを追加してください。"
+  ],
+  "failure.jpegxl.NotInstalled.what": [
+   "a88c9a6e",
+   "これは JPEG XL の写真です。"
+  ],
+  "failure.log": [
+   "f9dbf2f5",
+   "ログはプログラムの隣の Pressless-data フォルダーにある {log} で、古い部分は {old} にあります。"
+  ],
+  "failure.look.LookUnreadable.next": [
+   "3cebd3fa",
+   "サイトは今の外観のままです。Pressless 自身のフォルダーにある look/choices.json を手で編集した場合は、ごみ箱から以前のものを戻してください。"
+  ],
+  "failure.look.LookUnreadable.what": [
+   "dfdee5ac",
+   "Pressless はサイトの外観のもとになる設定を読み込めなかったため、何も変更しませんでした。"
+  ],
+  "failure.look_screen.LookRefused.next": [
+   "61ccabad",
+   "外観画面をもう一度開いて、選び直してください。"
+  ],
+  "failure.look_screen.LookRefused.what": [
+   "17d11667",
+   "外観の選択の中に Pressless が用意していないものがあるため、何も保存しませんでした。"
+  ],
+  "failure.main.PortHeld.next": [
+   "de9b2831",
+   "そのプログラムを閉じるか、{name} なしで Pressless を起動してください。"
+  ],
+  "failure.main.PortHeld.what": [
+   "6c330b98",
+   "{name} が求めるポート {port} はほかのプログラムが使っているため、Pressless を起動できませんでした。"
+  ],
+  "failure.manual.ManualMissing.next": [
+   "7757150f",
+   "ほかの機能はそのまま使えます。マニュアルを元に戻すには、Pressless をもう一度ダウンロードしてください。"
+  ],
+  "failure.manual.ManualMissing.what": [
+   "7cd26e5c",
+   "Pressless はマニュアルを見つけられませんでした。この Pressless は壊れているかもしれません。"
+  ],
+  "failure.marks.Unwritable.next": [
+   "952eae21",
+   "その言葉の書式を外すか、「記号を表示」で記号を確認してください。"
+  ],
+  "failure.marks.Unwritable.what": [
+   "4261755a",
+   "保存されていません：Pressless はその書式を記事の記号で表せません。"
+  ],
+  "failure.menu.Refused.next": [
+   "af80b8df",
+   "メニューをもう一度開いて続けるか、「コードを表示」を使ってください。"
+  ],
+  "failure.menu.Refused.what": [
+   "138dff01",
+   "保存されていません：Pressless はメニューのリンクを元のとおりに保てませんでした。"
+  ],
+  "failure.menu.Unusual.next": [
+   "31818ced",
+   "ナビゲーションのコードでリンクを変更してください。"
+  ],
+  "failure.menu.Unusual.what": [
+   "af84b27c",
+   "Pressless は、このような構成のメニューは編集できません。"
+  ],
+  "failure.open_folder": [
+   "6a908402",
+   "フォルダーを開く"
+  ],
+  "failure.page_editor.NameRefused.next": [
+   "9e1a5957",
+   "別の名前を選ぶか、ページをそのままにしてください。"
+  ],
+  "failure.page_editor.NameRefused.what": [
+   "e8231168",
+   "{hint}"
+  ],
+  "failure.page_editor.SectionsUnreadable.next": [
+   "73a1edd3",
+   "このページをもう一度開いて続けるか、「コードを表示」を使ってください。"
+  ],
+  "failure.page_editor.SectionsUnreadable.what": [
+   "1793b273",
+   "保存されていません：Pressless はページのセクションを元のとおりに保てませんでした。"
+  ],
+  "failure.paths.FolderUnusable.next": [
+   "5953cce2",
+   "ファイルを保存できるフォルダーに Pressless を移動して、もう一度起動してください。"
+  ],
+  "failure.paths.FolderUnusable.what": [
+   "315082f2",
+   "Pressless は Pressless-data フォルダーを作成または書き込みできませんでした。"
+  ],
+  "failure.paths.NotPackaged.next": [
+   "7ce1618e",
+   "ダウンロードしたファイルをダブルクリックして Pressless を起動してください。"
+  ],
+  "failure.paths.NotPackaged.what": [
+   "c9e38700",
+   "Pressless はどこから起動されたのかを判断できませんでした。"
+  ],
+  "failure.photographs.NotAPhotograph.next": [
+   "8f81cdce",
+   "JPEG、PNG、WebP、GIF、AVIF、JPEG XL のいずれかの写真を選んでください。"
+  ],
+  "failure.photographs.NotAPhotograph.what": [
+   "51719a92",
+   "そのファイルは Pressless がサイトに載せられる画像ではないため、追加しませんでした。"
+  ],
+  "failure.pressless_import.ImportStopped.next": [
+   "ff3c92cb",
+   "理由は下の詳細に書かれています。何度も起きる場合は、それをサポートしてくれる人に送ってください。"
+  ],
+  "failure.pressless_import.ImportStopped.what": [
+   "2a198a6a",
+   "Pressless はサイトを取り込めませんでした。"
+  ],
+  "failure.publisher.Conflict.next": [
+   "a0c2cc13",
+   "もう一度お試しください。"
+  ],
+  "failure.publisher.Conflict.what": [
+   "4c8f2731",
+   "Pressless が公開している間に、GitHub 上のサイトが変更されました。"
+  ],
+  "failure.publisher.FetchNotWritten.next": [
+   "1cb6acfa",
+   "このコンピューターのドライブの空き容量を増やしてから、もう一度お試しください。"
+  ],
+  "failure.publisher.FetchNotWritten.what": [
+   "85fde611",
+   "Pressless は以前のバージョンのサイトをこのコンピューターに保存できませんでした。"
+  ],
+  "failure.publisher.NoPreviousState.next": [
+   "6755356e",
+   "元に戻す必要のあるものはありません。"
+  ],
+  "failure.publisher.NoPreviousState.what": [
+   "3c441739",
+   "戻せる以前のバージョンのサイトがありません。"
+  ],
+  "failure.publisher.OutcomeUnknown.next": [
+   "c2711176",
+   "インターネット接続を確認して、もう一度「サイトに反映」をクリックしてください。もう一度公開しても問題はなく、それで確定します。"
+  ],
+  "failure.publisher.OutcomeUnknown.what": [
+   "68259b15",
+   "GitHub の応答からは、サイトが更新されたかどうかがわかりませんでした。"
+  ],
+  "failure.publisher.PublishError.what": [
+   "20bf4b5a",
+   "GitHub から Pressless が想定していない応答が返ってきました。"
+  ],
+  "failure.publisher.RateLimited.next": [
+   "2c75cedd",
+   "しばらく待ってから、もう一度お試しください。"
+  ],
+  "failure.publisher.RateLimited.what": [
+   "0b19c178",
+   "GitHub から、ペースを落とすよう求められました。"
+  ],
+  "failure.publisher.Refused.next": [
+   "f0962cd9",
+   "設定で公開キーをもう一度入力してから、もう一度お試しください。"
+  ],
+  "failure.publisher.Refused.what": [
+   "4783f1a5",
+   "GitHub が公開キーを受け付けませんでした。"
+  ],
+  "failure.publisher.RemoteStateMissing.next": [
+   "a0c2cc13",
+   "もう一度お試しください。"
+  ],
+  "failure.publisher.RemoteStateMissing.what": [
+   "a49acd0b",
+   "Pressless が GitHub から必要としていたものがありませんでした。"
+  ],
+  "failure.publisher.RepositoryMissing.next": [
+   "fd060be7",
+   "設定でリポジトリ名を確認してから、もう一度「サイトに反映」をクリックしてください。"
+  ],
+  "failure.publisher.RepositoryMissing.what": [
+   "6fcb0f62",
+   "GitHub でサイトのリポジトリが見つかりませんでした。"
+  ],
+  "failure.publisher.RepositoryMoved.next": [
+   "dc4e8915",
+   "設定で新しい名前を入力してから、もう一度「サイトに反映」をクリックしてください。"
+  ],
+  "failure.publisher.RepositoryMoved.what": [
+   "10c7bf8a",
+   "GitHub によると、サイトのリポジトリは名前が変わったか移動されました。"
+  ],
+  "failure.publisher.SignInRefused.link": [
+   "2e5f7935",
+   "GitHub にもう一度サインイン"
+  ],
+  "failure.publisher.SignInRefused.next": [
+   "af9a7566",
+   "設定で GitHub にもう一度サインインしてから、もう一度お試しください。"
+  ],
+  "failure.publisher.SignInRefused.what": [
+   "ceb97be0",
+   "GitHub が Pressless のサインインを受け付けませんでした。"
+  ],
+  "failure.publisher.SiteFolderMissing.next": [
+   "167dbc4d",
+   "サイトをもう一度作成してから、もう一度「サイトに反映」をクリックしてください。何度も起きる場合は、下の詳細をサポートしてくれる人に送ってください。"
+  ],
+  "failure.publisher.SiteFolderMissing.what": [
+   "67f565b5",
+   "Pressless はサイトを作成するフォルダーを見つけられませんでした。"
+  ],
+  "failure.publisher.SiteWouldBeEmptied.next": [
+   "026bd2f4",
+   "サイトをもう一度作成してから、もう一度「サイトに反映」をクリックしてください。"
+  ],
+  "failure.publisher.SiteWouldBeEmptied.what": [
+   "6eb52f00",
+   "今公開するとサイトが空になってしまうため、Pressless は中止しました。"
+  ],
+  "failure.publisher.StrayFile.next": [
+   "927f5f8e",
+   "そのファイルをサイトのフォルダーから取り除いてから、もう一度「サイトに反映」をクリックしてください。"
+  ],
+  "failure.publisher.StrayFile.what": [
+   "75614c06",
+   "サイトのフォルダーに、Pressless が作っていないファイルがあります。"
+  ],
+  "failure.publisher.TooLarge.next": [
+   "6cbc925f",
+   "大きなファイルを追加した場合は、削除するか小さくしてください。それからもう一度お試しください。何度も起きる場合は、下の詳細をサポートしてくれる人に送ってください。"
+  ],
+  "failure.publisher.TooLarge.what": [
+   "bcfe21c5",
+   "公開しようとしているものの中に、GitHub が受け付けるサイズを超えるものがあります。"
+  ],
+  "failure.publisher.UnfetchablePath.next": [
+   "fab9c9ab",
+   "サイト上の下に示したファイルの名前を変えて公開してから、もう一度お試しください。"
+  ],
+  "failure.publisher.UnfetchablePath.what": [
+   "bd4cd389",
+   "以前のバージョンのサイトに、このコンピューターでは扱えない名前のファイルがあります。"
+  ],
+  "failure.publisher.Unreachable.next": [
+   "176afd02",
+   "インターネット接続を確認して、もう一度お試しください。"
+  ],
+  "failure.publisher.Unreachable.what": [
+   "611332c7",
+   "Pressless は GitHub に接続できませんでした。"
+  ],
+  "failure.publishing.JournalOff.next": [
+   "29c2c049",
+   "ジャーナル画面でジャーナルをオンにしてから、この記事をもう一度公開してください。"
+  ],
+  "failure.publishing.JournalOff.what": [
+   "378794e6",
+   "ジャーナルがオフなので、記事はサイトに載っていません。この記事は下書きとして保存されたままです。"
+  ],
+  "failure.publishing.KeptFolderBuilt.next": [
+   "8aefb81c",
+   "GitHub のリポジトリで {folder} の名前を変えるか移動してから、設定ページをもう一度保存して公開してください。"
+  ],
+  "failure.publishing.KeptFolderBuilt.what": [
+   "306da5a1",
+   "サイトが {folder} を作るようになりましたが、設定では GitHub 上の {folder} をそのまま残すことになっているため、公開すると新しいファイルが反映されません。"
+  ],
+  "failure.publishing.NothingToPublish.next": [
+   "7e324b55",
+   "先に記事を公開するか、ジャーナル画面で「ジャーナルをオフにする」をクリックしてください。記事がなくなってしまった場合は、下の詳細をサポートしてくれる人に送ってください。"
+  ],
+  "failure.publishing.NothingToPublish.what": [
+   "6dd87fa3",
+   "今公開するとサイトに記事が一つもなくなるため、Pressless は中止しました。"
+  ],
+  "failure.publishing.TakeoverOwed.next": [
+   "b1442736",
+   "下のリンクから Pressless に切り替えてください。何が変わるかを先にお知らせします。"
+  ],
+  "failure.publishing.TakeoverOwed.what": [
+   "bb3a951a",
+   "サイトはまだ GitHub Actions で作成されているため、何も公開しませんでした。"
+  ],
+  "failure.publishing.WouldReplaceASite.next": [
+   "2c432687",
+   "置き換えてよい場合は、下の「GitHub のサイトを置き換える」を選んでから、もう一度公開してください。"
+  ],
+  "failure.publishing.WouldReplaceASite.what": [
+   "66b01a4b",
+   "GitHub のリポジトリにはすでにウェブサイトがあり、スターターサイトを公開するとそれが置き換わってしまうため、Pressless は中止しました。"
+  ],
+  "failure.secret.github_sign_in": [
+   "8feb3d43",
+   "GitHub のサインイン情報"
+  ],
+  "failure.secret.google_sign_in": [
+   "31e7ed82",
+   "Google のサインイン情報"
+  ],
+  "failure.secret.publishing_key": [
+   "fb417fb1",
+   "公開キー"
+  ],
+  "failure.secret.youtube_key": [
+   "b91874e7",
+   "YouTube のキー"
+  ],
+  "failure.sendlog.LogNotSent.next": [
+   "5bc3df77",
+   "このコンピューターがインターネットにつながっていることを確認して、数分後にもう一度お試しください。"
+  ],
+  "failure.sendlog.LogNotSent.what": [
+   "293f0c8a",
+   "ログは送信されませんでした。"
+  ],
+  "failure.settings.NotSetUp.next": [
+   "e625bb8c",
+   "先にセットアップを済ませてください。"
+  ],
+  "failure.settings.NotSetUp.what": [
+   "c9bc0ce4",
+   "Pressless はまだセットアップされていません。"
+  ],
+  "failure.settings.SettingsError.next": [
+   "e48c19c8",
+   "設定は何も変更していません。下の詳細をサポートしてくれる人に送ってください。"
+  ],
+  "failure.settings.SettingsError.what": [
+   "a8a38f0a",
+   "Pressless は設定を読み込むか保存することができませんでした。"
+  ],
+  "failure.shortcuts.ShortcutError.what": [
+   "a0f1bcf8",
+   "Pressless はメニューやデスクトップのショートカットを変更できませんでした。"
+  ],
+  "failure.show_details": [
+   "1af77ee2",
+   "詳細を表示"
+  ],
+  "failure.sitefile.Refused.next": [
+   "ce1f0a68",
+   "Pressless が保存したファイルを選んで、もう一度開いてください。"
+  ],
+  "failure.sitefile.Refused.what": [
+   "376d86f5",
+   "Pressless はそのファイルをサイトとして開けませんでした。"
+  ],
+  "failure.store.DanglingReply.next": [
+   "12d27946",
+   "下の詳細をサポートしてくれる人に送ってください。"
+  ],
+  "failure.store.DanglingReply.what": [
+   "37fd8092",
+   "返信の相手のコメントが見つからないため、何も保存しませんでした。"
+  ],
+  "failure.store.EntryNotFound.next": [
+   "ee32bee4",
+   "ジャーナルに戻って、もう一度記事を選んでください。"
+  ],
+  "failure.store.EntryNotFound.what": [
+   "439a6745",
+   "Pressless はその記事を見つけられませんでした。"
+  ],
+  "failure.store.SlugInUse.next": [
+   "75d7eb6e",
+   "別のアドレスを選んで、もう一度保存してください。"
+  ],
+  "failure.store.SlugInUse.what": [
+   "7bb388ea",
+   "そのアドレスはほかの記事が使っているため、何も移動しませんでした。"
+  ],
+  "failure.store.StoreError.what": [
+   "8715fc6e",
+   "Pressless はファイルの一つを使えませんでした。"
+  ],
+  "failure.takein.TakeInStopped.next": [
+   "bd568bcf",
+   "何も変更していません。サイト一覧からそのサイトを開くか、このサイトを新しいフォルダーでセットアップしてください。"
+  ],
+  "failure.takein.TakeInStopped.what": [
+   "0cd23c6d",
+   "Pressless はすでにこのコンピューターでサイトを扱っているため、このサイトはコピーしませんでした。"
+  ],
+  "failure.undo.FetchAreaInUse.next": [
+   "dd117890",
+   "ほかのプログラムが Pressless 自身のフォルダーにあるファイルを開いているかもしれません。それを閉じてから、もう一度お試しください。"
+  ],
+  "failure.undo.FetchAreaInUse.what": [
+   "04add40c",
+   "Pressless は自分の作業フォルダーを空にできなかったため、何も変更しませんでした。"
+  ],
+  "failure.undo.NothingToUndo.next": [
+   "3c441739",
+   "戻せる以前のバージョンのサイトがありません。"
+  ],
+  "failure.undo.NothingToUndo.what": [
+   "d42ccd28",
+   "Pressless は最初の公開を元に戻すことはできません。"
+  ],
+  "failure.unforeseen.next": [
+   "1cfd21ff",
+   "もう一度お試しください。また、下の詳細をサポートしてくれる人に送ってください。"
+  ],
+  "failure.unforeseen.what": [
+   "3a35733a",
+   "Pressless が想定していない問題が起きました。"
+  ],
+  "failure.unnamed_secret": [
+   "dca0d328",
+   "その秘密の情報"
+  ],
+  "failure.updater.DiskFull.next": [
+   "fef6cb29",
+   "このコンピューターの空き容量を増やしてから、もう一度「今すぐ更新」をクリックしてください。"
+  ],
+  "failure.updater.DiskFull.what": [
+   "66e6055a",
+   "このコンピューターには、新しいバージョンをダウンロードする空き容量が足りません。"
+  ],
+  "failure.updater.DownloadEndedEarly.next": [
+   "00746f37",
+   "もう一度「今すぐ更新」をクリックしてください。"
+  ],
+  "failure.updater.DownloadEndedEarly.what": [
+   "56b98f51",
+   "ダウンロードが完了する前に止まりました。"
+  ],
+  "failure.updater.DownloadFailed.next": [
+   "8704c9b4",
+   "インターネット接続を確認して、もう一度「今すぐ更新」をクリックしてください。"
+  ],
+  "failure.updater.DownloadFailed.what": [
+   "e0e68c42",
+   "Pressless は新しいバージョンをダウンロードできませんでした。"
+  ],
+  "failure.updater.NotWritable.next": [
+   "701c1207",
+   "このコンピューターを管理している人に、そのフォルダーを変更できるようにしてもらってから、もう一度「今すぐ更新」をクリックしてください。"
+  ],
+  "failure.updater.NotWritable.what": [
+   "1d081379",
+   "Pressless は自分が動いているフォルダーを変更できないため、新しいバージョンを保存できません。"
+  ],
+  "failure.updater.UpdateRejected.next": [
+   "4c1823b8",
+   "このバージョンをそのまま使い、下の詳細をサポートしてくれる人に送ってください。"
+  ],
+  "failure.updater.UpdateRejected.what": [
+   "785916d9",
+   "ダウンロードしたものが Pressless から届いたことを確認できなかったため、何もインストールしませんでした。"
+  ],
+  "failure.youtube.ChannelNotFound.next": [
+   "0e55d9a8",
+   "YouTube の設定でチャンネルのアドレスを確認してください。"
+  ],
+  "failure.youtube.ChannelNotFound.what": [
+   "553c3a2f",
+   "YouTube にその名前のチャンネルはありません。"
+  ],
+  "failure.youtube.RateLimited.next": [
+   "46b96bda",
+   "明日もう一度お試しください。"
+  ],
+  "failure.youtube.RateLimited.what": [
+   "94be8ad5",
+   "キーの今日の利用上限に達しました。"
+  ],
+  "failure.youtube.Refused.next": [
+   "bb0a0036",
+   "YouTube の設定でキーを確認してください。「詳細を表示」で YouTube からのメッセージを確認できます。"
+  ],
+  "failure.youtube.Refused.what": [
+   "848dc37c",
+   "YouTube がキーを受け付けませんでした。"
+  ],
+  "failure.youtube.Unreachable.next": [
+   "176afd02",
+   "インターネット接続を確認して、もう一度お試しください。"
+  ],
+  "failure.youtube.Unreachable.what": [
+   "08536e4d",
+   "Pressless は YouTube に接続できませんでした。"
+  ],
+  "failure.youtube.YouTubeError.next": [
+   "4e983278",
+   "しばらくしてからもう一度お試しください。「詳細を表示」で YouTube からのメッセージを確認できます。"
+  ],
+  "failure.youtube.YouTubeError.what": [
+   "af01c083",
+   "YouTube から Pressless が想定していない応答が返ってきました。"
+  ],
+  "files_screen.about": [
+   "c7dc8fdd",
+   "アップロードした曲、動画、PDF、ZIP ファイル、テキストファイルです。ファイルは、ページで使われるとウェブサイトに載ります。"
+  ],
+  "files_screen.bytes": [
+   "0d2a0d3c",
+   "{n} バイト"
+  ],
+  "files_screen.footer": [
+   "5bd1ea30",
+   "フッター"
+  ],
+  "files_screen.header": [
+   "ea0d8b25",
+   "ヘッダー"
+  ],
+  "files_screen.kb": [
+   "eb236725",
+   "{n} KB"
+  ],
+  "files_screen.look": [
+   "5e5076e7",
+   "外観"
+  ],
+  "files_screen.mb": [
+   "47bee220",
+   "{n} MB"
+  ],
+  "files_screen.name": [
+   "50009ce1",
+   "ファイル"
+  ],
+  "files_screen.navigation": [
+   "b24ccab7",
+   "メニュー"
+  ],
+  "files_screen.none": [
+   "9998d7de",
+   "まだファイルをアップロードしていません。ページの動画、音楽、ダウンロードのセクションからアップロードしてください。"
+  ],
+  "files_screen.remove": [
+   "c3812fc4",
+   "削除"
+  ],
+  "files_screen.removed": [
+   "6771fb4c",
+   "ファイルをごみ箱に移動しました。"
+  ],
+  "files_screen.size": [
+   "1af85190",
+   "サイズ"
+  ],
+  "files_screen.title": [
+   "a2b8baaa",
+   "ファイル一覧"
+  ],
+  "files_screen.unused": [
+   "bd1ead47",
+   "なし"
+  ],
+  "files_screen.used_by": [
+   "d5b46b2b",
+   "使用場所"
+  ],
+  "github_setup.cancelled": [
+   "69deb0d4",
+   "GitHub でサインインがキャンセルされました。「次へ」を押すと最初からやり直せます。"
+  ],
+  "github_setup.cannot_write": [
+   "cc7b5b24",
+   "GitHub に {signed_in} としてサインインしましたが、そのアカウントでは {repository} を変更できません。何も保存していないため、以前のサインインはそのまま使えます。別のアカウントを使うには、github.com でそのアカウントに切り替えてから、「次へ」を押してもう一度サインインしてください。"
+  ],
+  "github_setup.code": [
+   "eeba8207",
+   "コード：<strong>{code}</strong>"
+  ],
+  "github_setup.how": [
+   "7e8447e8",
+   "Pressless はパスワードではなく、短いコードを使って GitHub にサインインします。"
+  ],
+  "github_setup.how.1": [
+   "d25e27d7",
+   "<b>次へ</b>を押します。Pressless がコードと GitHub へのリンクを表示します。"
+  ],
+  "github_setup.how.2": [
+   "0510dd85",
+   "リンクを開き、求められたら GitHub にサインインして、コードを入力します。"
+  ],
+  "github_setup.how.3": [
+   "53fb70b5",
+   "GitHub のページで <b>Authorize</b> をクリックします。"
+  ],
+  "github_setup.how.4": [
+   "ab21827c",
+   "ここに戻って、もう一度<b>次へ</b>を押します。"
+  ],
+  "github_setup.not_heard": [
+   "4348ebc1",
+   "GitHub ではまだ操作が完了していません。GitHub のページでコードを入力し、Authorize をクリックしてから、ここで「次へ」を押してください。"
+  ],
+  "github_setup.title": [
+   "47e9895d",
+   "GitHub にサインイン"
+  ],
+  "github_setup.type_at": [
+   "85e49155",
+   "{link} で入力してください"
+  ],
+  "github_setup.type_it": [
+   "832b672d",
+   "このコードを GitHub のページで入力し、Authorize をクリックしてから、ここで「次へ」を押してください。"
+  ],
+  "github_setup.unavailable": [
+   "f1e70b95",
+   "この Pressless は GitHub にサインインできません。代わりに設定で公開キーを貼り付けてください。"
+  ],
+  "google_setup.choose_hint": [
+   "0aa2b0d0",
+   "一覧からサイトを一つ選んでください。"
+  ],
+  "google_setup.choose_other": [
+   "73a89b89",
+   "別のサイトを選ぶ"
+  ],
+  "google_setup.continue": [
+   "31fbef16",
+   "続ける"
+  ],
+  "google_setup.counting.also": [
+   "c0b6e864",
+   "Google にはこのサイトの {ids} も登録されています。"
+  ],
+  "google_setup.counting.failed": [
+   "95f74f14",
+   "Pressless は Google からこのサイトの計測コードを読み取れなかったため、計測はオフのままです。設定ページで測定 ID を入力できます。"
+  ],
+  "google_setup.counting.failed_kept": [
+   "9ccadac8",
+   "Pressless は Google からこのサイトの計測コードを読み取れなかったため、{id} で計測を続けます。設定ページで変更できます。"
+  ],
+  "google_setup.counting.found": [
+   "21e98d91",
+   "Pressless はこのサイトの計測コード（{id}）を見つけました。公開するすべてのページに入れます。"
+  ],
+  "google_setup.counting.kept": [
+   "88d1f426",
+   "{id} で計測を続けます。"
+  ],
+  "google_setup.counting.none": [
+   "536bd3ba",
+   "このサイトにはまだ Google アナリティクスのウェブストリームがないため、計測はオフです。Google アナリティクスで「管理」、「データストリーム」、「ストリームを追加」の順に開き、「ウェブ」を選んでサイトのアドレスを入力してください。それから、表示された測定 ID を設定ページで入力してください。"
+  ],
+  "google_setup.counting.removed": [
+   "da6716e9",
+   "Pressless は以前のサイトの計測コード {id} を削除しました。"
+  ],
+  "google_setup.counting.several": [
+   "348268f3",
+   "Google にはこのサイトのウェブストリームが複数登録されています：{ids}。計測を始めるには、設定ページで正しい測定 ID を入力してください。"
+  ],
+  "google_setup.list_expired": [
+   "a205914c",
+   "サイトの一覧の有効期限が切れたため、何も変更していません。下から新しい一覧を取得してください。"
+  ],
+  "google_setup.none_found": [
+   "8ec6329f",
+   "この Google アカウントでは Google アナリティクスのプロパティが一つも見つかりません。プロパティを見られるアカウントでサインインしてください。"
+  ],
+  "google_setup.none_found.title": [
+   "58ad4b86",
+   "アナリティクスのサイトが見つかりません"
+  ],
+  "google_setup.not_forgotten": [
+   "bdf3c5b3",
+   "Pressless は以前のプロパティの訪問者の数値をこのコンピューターから消去できませんでした。そのため次に Google に問い合わせるまで、ダッシュボードにそれがこのプロパティの数値として表示されることがあります。"
+  ],
+  "google_setup.not_removed": [
+   "e86972b4",
+   "Pressless は Google のキーや訪問者の数値を削除できなかったため、このコンピューターに残っている可能性があります。"
+  ],
+  "google_setup.not_told": [
+   "92e357ae",
+   "Pressless は Google に許可の取り消しを伝えられませんでした。{link} でご自分で削除できます。"
+  ],
+  "google_setup.off": [
+   "401edb07",
+   "訪問者数はオフです。"
+  ],
+  "google_setup.offer": [
+   "3e12a457",
+   "Pressless は Google アナリティクスから読み取って、サイトを読んだ人の数とその国を表示できます。これは任意です。使わない場合も、訪問者数が表示されないだけです。"
+  ],
+  "google_setup.privacy": [
+   "b5190c41",
+   "<a href=\"{url}\" target=\"_blank\" rel=\"noopener\">プライバシー：Pressless による Google データの取り扱い</a>"
+  ],
+  "google_setup.privacy_failed": [
+   "92435822",
+   "訪問者の計測はオンですが、プライバシーのページかそのリンクを追加できませんでした。設定を保存するともう一度試します。"
+  ],
+  "google_setup.reading": [
+   "a6e97bd0",
+   "Pressless はアナリティクスのプロパティ {property} の訪問者数を読み取ります。"
+  ],
+  "google_setup.ready": [
+   "f8b7cb95",
+   "訪問者数の準備ができました。"
+  ],
+  "google_setup.sign_in": [
+   "1dbcee68",
+   "Google でサインイン"
+  ],
+  "google_setup.sign_in_again": [
+   "51fbe1dc",
+   "もう一度サインイン"
+  ],
+  "google_setup.signed_in": [
+   "5cc04d1e",
+   "Google にサインインしています。"
+  ],
+  "google_setup.title": [
+   "a2768400",
+   "訪問者数"
+  ],
+  "google_setup.turn_off": [
+   "e7df10ea",
+   "訪問者数をオフにする"
+  ],
+  "google_setup.unavailable": [
+   "8330b6b8",
+   "この Pressless は Google に接続できないため、訪問者数を表示できません。"
+  ],
+  "google_setup.unverified": [
+   "64e8c90d",
+   "Google はまだ Pressless を審査中のため、このアプリは確認されていないと表示されます。Pressless が読み取るのは訪問者数だけです。続けるには、<strong>詳細</strong>をクリックしてから、<strong>Pressless（安全ではないページ）に移動</strong>をクリックしてください。"
+  ],
+  "google_setup.use": [
+   "f86b5282",
+   "このサイトを使う"
+  ],
+  "google_setup.which": [
+   "9e6e2b7f",
+   "Pressless でどのサイトの数値を表示しますか？"
+  ],
+  "import.bring": [
+   "8f23e6f7",
+   "「次へ」を押すとサイトを取り込みます。一度にすべて書き込まれ、公開するまではウェブに出ません。"
+  ],
+  "import.count.comments.many": [
+   "3af8a7b7",
+   "コメント{count}件"
+  ],
+  "import.count.comments.one": [
+   "e9791dd3",
+   "コメント{count}件"
+  ],
+  "import.count.drafts.many": [
+   "edbc8a6d",
+   "下書き{count}件"
+  ],
+  "import.count.drafts.one": [
+   "c18593b2",
+   "下書き{count}件"
+  ],
+  "import.count.files.many": [
+   "63352fdc",
+   "ファイル{count}個"
+  ],
+  "import.count.files.one": [
+   "0358ab76",
+   "ファイル{count}個"
+  ],
+  "import.count.held.many": [
+   "085f5ad3",
+   "写真とファイル{count}個"
+  ],
+  "import.count.held.one": [
+   "af2d7ecf",
+   "写真とファイル{count}個"
+  ],
+  "import.count.pages.many": [
+   "d46e57d6",
+   "{count}ページ"
+  ],
+  "import.count.pages.one": [
+   "49bd2f7a",
+   "{count}ページ"
+  ],
+  "import.count.photographs.many": [
+   "f2b1e954",
+   "写真{count}枚"
+  ],
+  "import.count.photographs.one": [
+   "ddd8b519",
+   "写真{count}枚"
+  ],
+  "import.count.posts.many": [
+   "c778d9da",
+   "投稿{count}件"
+  ],
+  "import.count.posts.one": [
+   "dccc847f",
+   "投稿{count}件"
+  ],
+  "import.count.published.many": [
+   "9afb20e3",
+   "公開済みの記事{count}件"
+  ],
+  "import.count.published.one": [
+   "4f879548",
+   "公開済みの記事{count}件"
+  ],
+  "import.export.1": [
+   "90374d51",
+   "<b>ツール</b>、<b>エクスポート</b>の順に選びます。"
+  ],
+  "import.export.2": [
+   "1ebc2690",
+   "<b>すべてのコンテンツ</b>を選びます。"
+  ],
+  "import.export.3": [
+   "59d8bd83",
+   "<b>エクスポートファイルをダウンロード</b>を押します。ブラウザーが .xml で終わるファイルを保存します。"
+  ],
+  "import.export.choose": [
+   "1e8f4771",
+   "エクスポートファイルを選ぶ"
+  ],
+  "import.export.held": [
+   "56822729",
+   "Pressless がエクスポートを受け取りました。「次へ」を押してください。"
+  ],
+  "import.export.how": [
+   "cfda5952",
+   "Pressless は、WordPress がサイト全体から作るファイルを読み取ります。作るには、WordPress のサイトにログインして次の操作をします："
+  ],
+  "import.export.none": [
+   "3ca6e74c",
+   "先に WordPress のエクスポートファイルを選んでください。"
+  ],
+  "import.export.refused": [
+   "d9b0aec7",
+   "そのファイルは Pressless が読み取れる WordPress のエクスポートではないため、保存していません。WordPress が作った .xml ファイルを選んでください。"
+  ],
+  "import.export.too_large": [
+   "da5e2ab9",
+   "そのファイルは Pressless が読み取れる WordPress のエクスポートの大きさを超えているため、保存していません。"
+  ],
+  "import.fetch.why.answered": [
+   "e87f1b57",
+   "以前のサイトが {status} と応答しました"
+  ],
+  "import.fetch.why.connection": [
+   "154bb526",
+   "接続に失敗しました（{what}）"
+  ],
+  "import.fetch.why.cut_short": [
+   "d4619ed2",
+   "以前のサイトが最後まで送る前に止まりました"
+  ],
+  "import.fetch.why.inside": [
+   "1dfb87e9",
+   "アドレスがこのコンピューターやそのネットワークの内部を指しています"
+  ],
+  "import.fetch.why.moved_nowhere": [
+   "4cd4c85c",
+   "以前のサイトが {status} と応答し、アドレスを示しませんでした"
+  ],
+  "import.fetch.why.no_room": [
+   "4de57391",
+   "このドライブに空き容量が残っていませんでした"
+  ],
+  "import.fetch.why.not_found": [
+   "842ad00e",
+   "以前のサイトの名前が見つかりませんでした"
+  ],
+  "import.fetch.why.not_web": [
+   "86aaf4e2",
+   "アドレスがウェブアドレスではありません"
+  ],
+  "import.fetch.why.out_of_the_site": [
+   "d7921a10",
+   "サイトの外に転送されました"
+  ],
+  "import.fetch.why.parent": [
+   "57b5e5e9",
+   "アドレスがサイトの外を指しています"
+  ],
+  "import.fetch.why.port": [
+   "86292a9f",
+   "アドレスに Pressless が使えるポートが指定されていません"
+  ],
+  "import.fetch.why.redirects": [
+   "c32123bd",
+   "以前のサイトが {most} 回を超えて転送しました"
+  ],
+  "import.fetch.why.silent": [
+   "df9cb956",
+   "以前のサイトから {seconds} 秒間何も届きませんでした"
+  ],
+  "import.fetch.why.too_many": [
+   "2a24a50b",
+   "サイトのファイルが多すぎて、すべては取り込めません"
+  ],
+  "import.fetch.why.too_slow": [
+   "c1037c24",
+   "{minutes}分たってもまだ届いている途中でした"
+  ],
+  "import.folder.base": [
+   "6cd52d56",
+   "リンクの意味を変える base 要素があるため、リンクは書かれたとおりのままにしました"
+  ],
+  "import.folder.built": [
+   "dd3eb83b",
+   "このフォルダーにあるのはツールがサイトを作るための材料で、サイトのウェブページではありません。そのツールでサイトを作成してから、できあがったページのフォルダーを選んでください。"
+  ],
+  "import.folder.carried_link": [
+   "4be8d77e",
+   "{path} へのリンクがありますが、それはリンクでたどれるファイルとしてではなく、使っているページの中にだけ引き継がれました"
+  ],
+  "import.folder.choose": [
+   "3edeb529",
+   "ZIP ファイルを選ぶ"
+  ],
+  "import.folder.choose_folder": [
+   "10471dd3",
+   "フォルダーを選ぶ"
+  ],
+  "import.folder.counts": [
+   "3d4857a9",
+   "Pressless が見つけたもの：{pages}、{photographs}、{files}。"
+  ],
+  "import.folder.current_marks": [
+   "573c5d29",
+   "Pressless は現在のリンクに aria-current を付けるようになったため、サイト独自の active、current、selected クラスのルールは適用されなくなります"
+  ],
+  "import.folder.front": [
+   "ae6d9a46",
+   "index ページがなかったため、{path} をトップページにしました"
+  ],
+  "import.folder.held": [
+   "930feb46",
+   "Pressless がフォルダーを受け取りました。「次へ」を押してください。"
+  ],
+  "import.folder.how": [
+   "3785612a",
+   "サイトのフォルダーを選んでください。すでに ZIP ファイルになっている場合は、代わりにそれを選んでください。"
+  ],
+  "import.folder.left": [
+   "d6714dd9",
+   "次のものは引き継がれません："
+  ],
+  "import.folder.linux": [
+   "33108959",
+   "Linux では、ファイルマネージャーでフォルダーを右クリックして<b>圧縮</b>を選び、形式に <b>.zip</b> を選びます。"
+  ],
+  "import.folder.look": [
+   "feb5fef5",
+   "サイトは独自の外観のままです。スタイルシートはサイトのスタイルコードになり、後から変更できます。"
+  ],
+  "import.folder.make_zip": [
+   "4337c9ec",
+   "ZIP ファイルの作り方"
+  ],
+  "import.folder.marks": [
+   "b7d46752",
+   "Pressless 自身が使う目印が含まれていたため、削除しました"
+  ],
+  "import.folder.menu_stays": [
+   "5eec02f2",
+   "メニューは各ページの中に残るため、メニュー画面で変更してもサイトの表示は何も変わりません"
+  ],
+  "import.folder.menu_unusual": [
+   "5d4d5d6c",
+   "このメニューは書かれたとおりに保存されるため、新しいページが自動で加わることはありません"
+  ],
+  "import.folder.no_footer": [
+   "40f1fa1a",
+   "ページに共通のフッターがないため、フッターは切り出していません"
+  ],
+  "import.folder.no_header": [
+   "cd9b8841",
+   "ページに共通のヘッダーがないため、ヘッダーは切り出していません"
+  ],
+  "import.folder.no_main": [
+   "8fe5dc2a",
+   "本文の範囲を特定できなかったため、ビジュアル編集では編集できません"
+  ],
+  "import.folder.no_menu": [
+   "91dd0aec",
+   "ページに共通のメニューがないため、メニュー画面で変更しても表示は何も変わりません"
+  ],
+  "import.folder.no_page": [
+   "914dc77d",
+   "その ZIP ファイルやフォルダーにはウェブページがないため、何も保存していません。"
+  ],
+  "import.folder.none": [
+   "fe39b0e2",
+   "先にサイトのフォルダーを選んでください。"
+  ],
+  "import.folder.not_carried": [
+   "cac9e024",
+   "{path} へのリンクがありますが、それは引き継がれませんでした"
+  ],
+  "import.folder.older": [
+   "34901c38",
+   "古い文字コードだったため、UTF-8 にしました"
+  ],
+  "import.folder.own_footer": [
+   "38f5be2c",
+   "独自のフッターをそのまま使います"
+  ],
+  "import.folder.own_header": [
+   "e1f065e3",
+   "独自のヘッダーをそのまま使います"
+  ],
+  "import.folder.own_menu": [
+   "90670c30",
+   "独自のメニューをそのまま使います。メニュー画面では変更されません"
+  ],
+  "import.folder.refused": [
+   "7fa4d4aa",
+   "Pressless はその ZIP ファイルやフォルダーを読み取れなかったか、このドライブに収められなかったか、フォルダーの外のファイルを指していました。何も保存していません。"
+  ],
+  "import.folder.unnamed": [
+   "b0c4c598",
+   "このファイルを指しているものがないため、保存はしますが公開はしません"
+  ],
+  "import.folder.up": [
+   "5db71ae7",
+   "{{{{UP}}}} という言葉が含まれています。Pressless はここをサイトのルートへの道筋で埋めます"
+  ],
+  "import.folder.why.cname": [
+   "01f497cc",
+   "GitHub がどのウェブアドレスで公開するかを示すファイルで、GitHub に残ります"
+  ],
+  "import.folder.why.deep": [
+   "71bd5cbb",
+   "スタイルシートが次々と読み込む連鎖が {most} 個を超えた先にしかありません"
+  ],
+  "import.folder.why.dot": [
+   "90b99ce2",
+   "名前がドットで始まっていて、サイト用ではないファイルであることを示しています"
+  ],
+  "import.folder.why.kind": [
+   "b07ad1ff",
+   "Pressless が保存する種類のファイルではありません"
+  ],
+  "import.folder.why.large": [
+   "3187c5a1",
+   "Pressless が保存できる {mib} MiB を超えています"
+  ],
+  "import.folder.why.long": [
+   "6155c9d9",
+   "パスの中に Linux で扱えないほど長い名前があります"
+  ],
+  "import.folder.why.lost": [
+   "49f54f84",
+   "GitHub は見つからないアドレスすべてでこれを表示するため、古いアドレスの転送が延々と再読み込みを繰り返してしまいます"
+  ],
+  "import.folder.why.script": [
+   "3f26aa83",
+   "このスクリプトは、Pressless がページの中に入れられる形で使われていません"
+  ],
+  "import.folder.why.segment": [
+   "403b1edc",
+   "パスの中に Windows で使えない名前があります"
+  ],
+  "import.folder.why.sheet": [
+   "39b94d10",
+   "このスタイルシートにリンクしているページがありません"
+  ],
+  "import.folder.why.svg": [
+   "25d2e9f8",
+   "Pressless が SVG を保存するのはページに表示される小さな画像の場合だけで、これはそうではありません"
+  ],
+  "import.folder.why.too_long": [
+   "b3faceea",
+   "パス全体がこのコンピューターで扱えないほど長くなっています"
+  ],
+  "import.folder.why.twin": [
+   "2414e117",
+   "大文字と小文字の違いを除いて、ほかのファイルと同じ名前です"
+  ],
+  "import.folder.why.twin_folder": [
+   "475aeb5d",
+   "パスの中のフォルダーが、大文字と小文字の違いを除いてほかのフォルダーと同じ名前です"
+  ],
+  "import.folder.why.unwritable": [
+   "174f1c23",
+   "このコンピューターがそこに書き込めませんでした（{why}）"
+  ],
+  "import.folder.why.verification": [
+   "fa79a2f4",
+   "サイトがご自分のものであることを検索エンジンに証明するファイルです"
+  ],
+  "import.folder.windows": [
+   "542703ba",
+   "Windows では、エクスプローラーでフォルダーを右クリックし、<b>送る</b>、<b>圧縮 (zip 形式) フォルダー</b>の順に選びます。Windows 11 では、先に<b>その他のオプションを確認</b>を選びます。"
+  ],
+  "import.gaps.choose": [
+   "d4d9d3c5",
+   "ZIP ファイルを選ぶ"
+  ],
+  "import.gaps.damaged": [
+   "393e8288",
+   "その ZIP ファイルは途中が壊れているため、Pressless はファイルの取り出しを中止しました。取り出したものは残してあります。"
+  ],
+  "import.gaps.filled.many": [
+   "4ca9a647",
+   "{count}個を ZIP ファイルから取り出しました。"
+  ],
+  "import.gaps.filled.one": [
+   "34ef5956",
+   "{count}個を ZIP ファイルから取り出しました。"
+  ],
+  "import.gaps.how": [
+   "dc8a1199",
+   "できれば、ウェブホスティングから <b>wp-content/uploads</b> フォルダーを一つの ZIP ファイルとしてダウンロードしてください。たいていのホスティングのファイルマネージャーで、フォルダーを圧縮してダウンロードできます。その ZIP をここで選ぶと、Pressless が足りないものをそこから取り出します。または「次へ」を押して、それらなしで進めます。それぞれ最後に一覧で表示されます。"
+  ],
+  "import.gaps.list.many": [
+   "a43304cc",
+   "次の{count}個を以前のサイトからコピーできませんでした："
+  ],
+  "import.gaps.list.one": [
+   "0c1288f4",
+   "次の{count}個を以前のサイトからコピーできませんでした："
+  ],
+  "import.gaps.none": [
+   "c0d48da8",
+   "足りないものはありません。「次へ」を押してください。"
+  ],
+  "import.gaps.refused": [
+   "319be7f2",
+   "そのファイルは使えませんでした。uploads フォルダーの ZIP ファイルを選んでください。"
+  ],
+  "import.gaps.unwritten": [
+   "64ef27d2",
+   "Pressless はその ZIP ファイルのすべてのファイルをこのコンピューターに保存できませんでした：{why}。保存できたものは残してあります。"
+  ],
+  "import.look": [
+   "67434d3f",
+   "WordPress のテーマは引き継がれないため、サイトの外観を選んでください。後から外観画面で変更できます。"
+  ],
+  "import.look.choose": [
+   "7411e643",
+   "外観を一つ選んでください。"
+  ],
+  "import.media.counts": [
+   "0b20c718",
+   "エクスポートには {posts}、{pages}、{files} が含まれています。"
+  ],
+  "import.media.done": [
+   "5f99519b",
+   "写真とファイルはすべて引き継がれました。「次へ」を押してください。"
+  ],
+  "import.media.fetching": [
+   "d06e32f7",
+   "Pressless が以前のサイトからコピーしています：これまでに {total} 個中 {done} 個。このページは開いたままにしてください。Pressless が閉じても、次回ここから続けます。"
+  ],
+  "import.media.missing": [
+   "5aef11ef",
+   "{count}個を以前のサイトからコピーできませんでした。どれかを確認するには「次へ」を押してください。"
+  ],
+  "import.media.retry": [
+   "fb63b71f",
+   "「次へ」を押すと、もう一度コピーを試します。"
+  ],
+  "import.media.wait": [
+   "dde03850",
+   "Pressless はまだコピーしています。完了したと表示されるまでお待ちください。"
+  ],
+  "import.offer": [
+   "94356e3e",
+   "WordPress のサイトをお持ちですか？投稿、ページ、メニュー、コメント、写真、ファイルを <a href=\"{link}\">Pressless に取り込めます</a>。"
+  ],
+  "import.offer.folder": [
+   "77aa4a88",
+   "サイトはウェブページのフォルダーですか？<a href=\"{link}\">代わりにそれを取り込めます</a>。外観もアドレスもそのままです。"
+  ],
+  "import.report.about": [
+   "7edf5467",
+   "引き継がれたものと、そのままの形では引き継がれなかったものすべてです。これは import フォルダーにも report.txt として保存されています。"
+  ],
+  "import.report.counts": [
+   "d60f6022",
+   "{published}、{drafts}、{comments}、{photographs}、{files}。"
+  ],
+  "import.report.counts.folder": [
+   "885f596d",
+   "{photographs}、{files}。"
+  ],
+  "import.report.dropped": [
+   "7b407092",
+   "{where}：{what}。"
+  ],
+  "import.report.inside": [
+   "a2d5be15",
+   "{path} は、それを使っていた各ページの一部になりました。スクリプトが動くか確認してください。古いアドレスでファイルを指すスクリプトは、そのファイルを見つけられません。"
+  ],
+  "import.report.menu": [
+   "2686a43e",
+   "メニューは {menu} から取り込みました。"
+  ],
+  "import.report.moved": [
+   "da71dcaf",
+   "{path} はページ {name} になりました。古いアドレスからはそこに転送されます。"
+  ],
+  "import.report.other_menus": [
+   "92a1b068",
+   "取り込まなかったほかのメニュー：{menus}。"
+  ],
+  "import.report.other_type.many": [
+   "3c06ea61",
+   "種類が {kind} の項目{count}個は取り込みませんでした。"
+  ],
+  "import.report.other_type.one": [
+   "0f26d13c",
+   "種類が {kind} の項目{count}個は取り込みませんでした。"
+  ],
+  "import.report.pages": [
+   "d36f7d8d",
+   "ページ：{pages}。"
+  ],
+  "import.report.renamed": [
+   "812d7e68",
+   "{wanted} はすでに使われていたため、{given} になりました。"
+  ],
+  "import.report.renamed_file": [
+   "b964c619",
+   "{place} はほかと名前が同じだったため、{name} になりました。"
+  ],
+  "import.report.review": [
+   "e83e7e06",
+   "{slug} はレビュー待ちだったため、下書きとして取り込みました。"
+  ],
+  "import.report.scheduled": [
+   "e81370f7",
+   "{slug} は {date} に予約されていたため、下書きとして取り込みました。"
+  ],
+  "import.report.sheet_for_some": [
+   "49622ea1",
+   "{path} は一部のページだけで使われていました。今はそのルールがすべてのページに適用されます。"
+  ],
+  "import.report.title": [
+   "1776f776",
+   "サイトが Pressless に入りました"
+  ],
+  "import.report.unfetched": [
+   "e35892ce",
+   "{place} は引き継がれませんでした：{why}。"
+  ],
+  "import.step.bring": [
+   "321f12cb",
+   "取り込む"
+  ],
+  "import.step.export": [
+   "6f0ef038",
+   "WordPress のエクスポート"
+  ],
+  "import.step.folder": [
+   "ecf42c87",
+   "ウェブページのフォルダー"
+  ],
+  "import.step.found": [
+   "89853bc6",
+   "引き継がれるもの"
+  ],
+  "import.step.gaps": [
+   "a8b1908a",
+   "足りないもの"
+  ],
+  "import.step.look": [
+   "d130118b",
+   "外観"
+  ],
+  "import.step.media": [
+   "09a4ac0b",
+   "写真とファイル"
+  ],
+  "jpegxl.add": [
+   "dd145d3e",
+   "JPEG XL のサポートを追加（{size} MB）"
+  ],
+  "jpegxl.disk_full": [
+   "fcb76801",
+   "このコンピューターには JPEG XL のサポートを入れる空き容量が足りません。空き容量を増やしてから、もう一度お試しください。"
+  ],
+  "jpegxl.line": [
+   "334e81e8",
+   "JPEG XL の写真：まだ追加されていません。"
+  ],
+  "jpegxl.no_connection": [
+   "ad13ac93",
+   "JPEG XL のサポートをダウンロードできませんでした。インターネット接続を確認して、もう一度お試しください。"
+  ],
+  "jpegxl.no_decoder": [
+   "5d310a82",
+   "このコンピューターでは JPEG XL の写真を読み込めません。Pressless のデコーダーが動くのは、Windows と、64 ビットの Intel または AMD の Linux です。"
+  ],
+  "jpegxl.not_writable": [
+   "7c1f60df",
+   "Pressless は自分が動いているフォルダーを変更できないため、JPEG XL のサポートを保存できませんでした。"
+  ],
+  "jpegxl.ready": [
+   "15422327",
+   "JPEG XL の写真：準備完了。"
+  ],
+  "jpegxl.rejected": [
+   "1481ac92",
+   "ダウンロードしたものが想定したファイルではなかったため、破棄しました。"
+  ],
+  "languages.follow": [
+   "e2332d2a",
+   "コンピューターの設定に合わせる"
+  ],
+  "languages.label": [
+   "a4fe6526",
+   "言語"
+  ],
+  "languages.offer": [
+   "dd7d8951",
+   "Pressless はコンピューターの言語を判断できませんでした。選んでください："
+  ],
+  "look.extra_note": [
+   "c283ab80",
+   "外観画面のいちばん下の欄に書いた自作の CSS。"
+  ],
+  "look.journal_note": [
+   "9d714014",
+   "ジャーナルをオンにしたときのジャーナルのページ。"
+  ],
+  "look.style_note": [
+   "c9e85910",
+   "Pressless の外観画面で作ったサイトの外観です。変更は外観画面で行ってください。ここで手作業で変更しても次の保存で置き換えられ、コピーがごみ箱に残ります。"
+  ],
+  "look_screen.about": [
+   "b4bb3417",
+   "選択を変えると、隣のプレビューにすぐ表示されます。「保存」でここに保存され、外観をサイトに反映するとウェブサイトに表示されます。"
+  ],
+  "look_screen.back": [
+   "a008eb46",
+   "これをサイトに反映すると、独自のスタイルシートが元に戻ります。Pressless は今のスタイルコードのコピーをごみ箱に残します。"
+  ],
+  "look_screen.bin": [
+   "b3893164",
+   "この外観を削除"
+  ],
+  "look_screen.body_font": [
+   "b39fa052",
+   "本文のフォント"
+  ],
+  "look_screen.colour.accent": [
+   "7c97e7df",
+   "メニューの目印"
+  ],
+  "look_screen.colour.band": [
+   "488d5d16",
+   "ヘッダーの背景"
+  ],
+  "look_screen.colour.band-soft": [
+   "3bb2865a",
+   "ヘッダーの説明"
+  ],
+  "look_screen.colour.foot": [
+   "a750600f",
+   "フッターの背景"
+  ],
+  "look_screen.colour.foot-link": [
+   "b8e78ad4",
+   "フッターのリンク"
+  ],
+  "look_screen.colour.heading": [
+   "a3e7821c",
+   "見出し"
+  ],
+  "look_screen.colour.ink": [
+   "71988c4d",
+   "文字"
+  ],
+  "look_screen.colour.line": [
+   "3b26a542",
+   "線"
+  ],
+  "look_screen.colour.link": [
+   "9024c197",
+   "リンク"
+  ],
+  "look_screen.colour.on-band": [
+   "a16987ba",
+   "ヘッダーの文字"
+  ],
+  "look_screen.colour.on-foot": [
+   "0b02725a",
+   "フッターの文字"
+  ],
+  "look_screen.colour.paper": [
+   "54962022",
+   "ページの背景"
+  ],
+  "look_screen.colour.soft": [
+   "4ef09d1d",
+   "控えめな文字"
+  ],
+  "look_screen.colours": [
+   "88f20221",
+   "色"
+  ],
+  "look_screen.colours.about": [
+   "b314f30c",
+   "訪問者のコンピューターがライトに設定されていればライトの色が、ダークに設定されていればダークの色が使われます。"
+  ],
+  "look_screen.colours_kept": [
+   "15250786",
+   "別のレイアウトを選んでも、色はそのままです。"
+  ],
+  "look_screen.effect.lift": [
+   "197eaec4",
+   "ポインターを重ねると画像が少し浮き上がる"
+  ],
+  "look_screen.effect.reveal": [
+   "540695d2",
+   "スクロールして表示されるときに、ページの各部分がふわっと現れる"
+  ],
+  "look_screen.effect.smooth": [
+   "3a0ef598",
+   "ページ内のリンクで、飛ばずになめらかに移動する"
+  ],
+  "look_screen.effects": [
+   "358511c8",
+   "効果"
+  ],
+  "look_screen.effects.about": [
+   "84859946",
+   "コンピューターで動きを減らす設定にしている訪問者には、これらの効果は表示されません。"
+  ],
+  "look_screen.extra": [
+   "7551db76",
+   "自作の CSS"
+  ],
+  "look_screen.extra.about": [
+   "7b9a3fe8",
+   "CSS がわかる人向け：上のすべての後、最後に追加されます。"
+  ],
+  "look_screen.extra.own_about": [
+   "4755b1e0",
+   "CSS がわかる人向け：サイト独自のスタイルシートの後に追加されます。"
+  ],
+  "look_screen.font.humanist": [
+   "679370d4",
+   "丸みのある親しみやすいフォント"
+  ],
+  "look_screen.font.mono": [
+   "b15b792b",
+   "タイプライター風"
+  ],
+  "look_screen.font.serif": [
+   "0aac3dba",
+   "クラシック（明朝・セリフ体）"
+  ],
+  "look_screen.font.system": [
+   "1bd1b9ff",
+   "訪問者のコンピューターのフォント"
+  ],
+  "look_screen.heading_font": [
+   "070d746c",
+   "見出しのフォント"
+  ],
+  "look_screen.layout": [
+   "a5119091",
+   "レイアウト"
+  ],
+  "look_screen.live": [
+   "18237b48",
+   "これがサイトの外観です。変更は外観をサイトに反映するまでこのコンピューターに保存されます。"
+  ],
+  "look_screen.own_colours": [
+   "eac98611",
+   "このレイアウト本来の色を使う"
+  ],
+  "look_screen.preview_title": [
+   "d00c21c9",
+   "この外観でのホームページ"
+  ],
+  "look_screen.replaces": [
+   "d05dc3a7",
+   "これをサイトに反映すると、今のスタイルコードがこの選択から作ったものに置き換わります。Pressless は今のもののコピーをごみ箱に残します。"
+  ],
+  "look_screen.restart": [
+   "b1cbeef3",
+   "ここでレイアウトを選ぶと、そのレイアウト自体の色とフォントからやり直します。"
+  ],
+  "look_screen.route": [
+   "df81de8b",
+   "サイトのスタイルの付け方"
+  ],
+  "look_screen.route.own": [
+   "813b0220",
+   "独自のスタイルシートを残し、その上に CSS を追加する"
+  ],
+  "look_screen.route.pressless": [
+   "b0545604",
+   "Pressless のデザインを使う"
+  ],
+  "look_screen.save": [
+   "1509f561",
+   "保存"
+  ],
+  "look_screen.saved": [
+   "39d4e96b",
+   "保存しました。この外観をサイトに反映するまで、ウェブサイトは今の外観のままです。"
+  ],
+  "look_screen.size.large": [
+   "ab80540d",
+   "大"
+  ],
+  "look_screen.size.larger": [
+   "b05e2520",
+   "特大"
+  ],
+  "look_screen.size.normal": [
+   "a7248eeb",
+   "標準"
+  ],
+  "look_screen.style.coral": [
+   "56ac628a",
+   "コーラル"
+  ],
+  "look_screen.style.coral.about": [
+   "ab93e345",
+   "家族や子どものグループに"
+  ],
+  "look_screen.style.harbour": [
+   "d712d28b",
+   "港"
+  ],
+  "look_screen.style.harbour.about": [
+   "b89a4307",
+   "ニュースやニュースレターに"
+  ],
+  "look_screen.style.ink": [
+   "f089d622",
+   "インク"
+  ],
+  "look_screen.style.ink.about": [
+   "94b4e64f",
+   "どんなサイトにも。いちばん読みやすい"
+  ],
+  "look_screen.style.meadow": [
+   "02957438",
+   "草原"
+  ],
+  "look_screen.style.meadow.about": [
+   "baaed471",
+   "詩や物語などの文章に"
+  ],
+  "look_screen.style.night": [
+   "4e9f8db8",
+   "夜"
+  ],
+  "look_screen.style.night.about": [
+   "f477b3c2",
+   "バンドや夜のイベントに"
+  ],
+  "look_screen.style.plum": [
+   "c8b2fae9",
+   "プラム"
+  ],
+  "look_screen.style.plum.about": [
+   "8ddf1b92",
+   "アーティストや作り手に"
+  ],
+  "look_screen.style.sand": [
+   "82855c11",
+   "砂"
+  ],
+  "look_screen.style.sand.about": [
+   "dacc7088",
+   "カフェ、お店、手仕事に"
+  ],
+  "look_screen.style.sky": [
+   "b72804af",
+   "空"
+  ],
+  "look_screen.style.sky.about": [
+   "a600c739",
+   "学校や地域のグループに"
+  ],
+  "look_screen.style.slate": [
+   "10ad4c38",
+   "スレート"
+  ],
+  "look_screen.style.slate.about": [
+   "96339945",
+   "会社やサービスに"
+  ],
+  "look_screen.style.sunrise": [
+   "9c7c53e8",
+   "日の出"
+  ],
+  "look_screen.style.sunrise.about": [
+   "6829eb08",
+   "個人サイトや日記に"
+  ],
+  "look_screen.style.teal": [
+   "fa15a5c1",
+   "ティール"
+  ],
+  "look_screen.style.teal.about": [
+   "f0b585ef",
+   "健康やウェルビーイングに"
+  ],
+  "look_screen.styles": [
+   "296ebb48",
+   "配色"
+  ],
+  "look_screen.styles.about": [
+   "7263bc04",
+   "選ぶと下の色の欄が埋まります。後からどの色でも変更できます。"
+  ],
+  "look_screen.text_size": [
+   "d68761cc",
+   "文字の大きさ"
+  ],
+  "look_screen.title": [
+   "517f6627",
+   "サイトの外観"
+  ],
+  "look_screen.type": [
+   "38ecfc9a",
+   "文字と幅"
+  ],
+  "look_screen.waiting": [
+   "22516bb0",
+   "この外観はまだサイトに反映されていません。"
+  ],
+  "look_screen.width": [
+   "217fbef1",
+   "ページの幅"
+  ],
+  "look_screen.width.medium": [
+   "07b6af29",
+   "レイアウトの標準"
+  ],
+  "look_screen.width.narrow": [
+   "ba227109",
+   "狭い"
+  ],
+  "look_screen.width.wide": [
+   "147170e7",
+   "広い"
+  ],
+  "main.already": [
+   "b4dff8ff",
+   "Pressless はすでに動いています。Pressless が開いたブラウザーのタブを使うか、ウィンドウを閉じてもう一度起動してください。"
+  ],
+  "main.could_not_start": [
+   "f2983d0b",
+   "Pressless を起動できませんでした（{kind}）。このウィンドウを閉じて、もう一度 Pressless を起動してください。何度も起きる場合は、その名前をサポートしてくれる人に送ってください。"
+  ],
+  "main.moving_in": [
+   "75b96938",
+   "Pressless は、{folder} フォルダーの sites フォルダーにサイトを移せませんでした：{reason}。何も失われていません。そのフォルダーを使っているものを閉じて、もう一度 Pressless を起動してください。"
+  ],
+  "main.open_link": [
+   "b07fafb2",
+   "このリンクをブラウザーで開いてください：{link}"
+  ],
+  "main.port_unusable": [
+   "343ea1db",
+   "{name} は 1 から 65535 までのポート番号でなければなりませんが、{value} になっています。直すか、{name} なしで Pressless を起動してください。"
+  ],
+  "main.running": [
+   "c37fe663",
+   "Pressless は動作中です。使っている間はこのウィンドウを開いたままにし、閉じると Pressless は終了します。"
+  ],
+  "manual.search": [
+   "34259ab4",
+   "マニュアルを検索"
+  ],
+  "manual.title": [
+   "754d8e78",
+   "Pressless マニュアル"
+  ],
+  "mark.accent": [
+   "65483a56",
+   "サイトの強調色。"
+  ],
+  "mark.accent.example": [
+   "b529bbbe",
+   "{{accent}}his own name{{/}}"
+  ],
+  "mark.bold": [
+   "6141b6af",
+   "太字。強調したい言葉に。"
+  ],
+  "mark.bold.example": [
+   "19877635",
+   "**said out loud**"
+  ],
+  "mark.colour": [
+   "19ccb079",
+   "好きな色。# と 16 進数のコードで書きます。"
+  ],
+  "mark.colour.example": [
+   "8e1e21d0",
+   "{{#c0453a}}the red line{{/}}"
+  ],
+  "mark.italic": [
+   "f27a25b6",
+   "斜体。ほかと少し違う調子の言葉に。"
+  ],
+  "mark.italic.example": [
+   "2007e7f6",
+   "*whispered*"
+  ],
+  "mark.link": [
+   "9bfb74bd",
+   "リンク：アドレスの後に、読む人がクリックする言葉を書きます。"
+  ],
+  "mark.link.example": [
+   "7a42826e",
+   "{{link: https://example.org}}the words{{/}}"
+  ],
+  "mark.muted": [
+   "0f5519f8",
+   "サイトの控えめな文字色。一歩引いた行に。"
+  ],
+  "mark.muted.example": [
+   "0fbc2df8",
+   "{{muted}}a quieter aside{{/}}"
+  ],
+  "mark.photo": [
+   "5023f781",
+   "1行に写真を1枚。キャプションも付けられます。"
+  ],
+  "mark.photo.example": [
+   "7e40d8ea",
+   "{{photo: seaside.jpg | Late light}}"
+  ],
+  "mark.quote": [
+   "3e49953a",
+   "引用：各行を > で始めます。空行で終わります。"
+  ],
+  "mark.quote.example": [
+   "04352220",
+   "> a line someone else wrote"
+  ],
+  "mark.rainbow": [
+   "087840aa",
+   "一文字ずつ違う色に。中の記号は入力したまま残ります。"
+  ],
+  "mark.rainbow.example": [
+   "c02e1315",
+   "{{rainbow}}every colour at once{{/}}"
+  ],
+  "mark.years_since": [
+   "c8c6cebe",
+   "ある日付から何年たったか。公開するたびに計算されます。"
+  ],
+  "mark.years_since.example": [
+   "0388bfb8",
+   "{{years_since: 2010-01-01}}"
+  ],
+  "notice.editor.left_out.categories": [
+   "316ba6c1",
+   "「{name}」はカテゴリーから外しました。Pressless はこれをウェブアドレスの一部にできません。別の名前を付けてください。"
+  ],
+  "notice.editor.left_out.tags": [
+   "ba2839a2",
+   "「{name}」はタグから外しました。Pressless はこれをウェブアドレスの一部にできません。別の名前を付けてください。"
+  ],
+  "notice.look_screen.kept": [
+   "b05c6afb",
+   "外観は公開されましたが、待機中のコピーが残っています。ごみ箱に入れてかまいません。"
+  ],
+  "notice.look_screen.kept_unknown": [
+   "b5f4fc6b",
+   "Pressless は外観が公開されたかどうかを判断できず、待機中のコピーが残っています。ごみ箱に入れてかまいません。"
+  ],
+  "notice.next": [
+   "913ee744",
+   "何も失われていません。思いがけないことだった場合は、これをサポートしてくれる人に送ってください。"
+  ],
+  "notice.page_editor.code_only": [
+   "883f03e3",
+   "Pressless はこのページの本文を見つけられずページ上で編集できないため、コードとして開きます。"
+  ],
+  "notice.page_editor.furniture_code_only": [
+   "f8d01dc5",
+   "Pressless はサイトのこの部分の始まりと終わりを見つけられないため、コードとして開きます。"
+  ],
+  "notice.page_editor.kept_copy": [
+   "11f4425e",
+   "変更は公開されましたが、待機中のコピーが残っています。削除してかまいません。"
+  ],
+  "notice.page_editor.kept_copy_unknown": [
+   "33d1142b",
+   "Pressless は変更が公開されたかどうかを判断できず、待機中のコピーが残っています。削除してかまいません。"
+  ],
+  "notice.page_editor.menu_code_only": [
+   "b52a0c7c",
+   "Pressless が編集できるのは、リンクが一つのリストになっているメニューです。このメニューは別の構成なので、コードとして開きます。"
+  ],
+  "notice.page_editor.stray": [
+   "59086b9c",
+   "ヘッダーやフッターの目印の間に入れた文章は、サイトの作成時に共通のヘッダーまたはフッターで置き換えられます。代わりにヘッダーまたはフッターを編集してください。"
+  ],
+  "notice.pages.menu_unusual": [
+   "6303364a",
+   "メニューが Pressless で編集できない構成のため、そのままにしました。このページへのリンクはナビゲーションのコードで変更してください。"
+  ],
+  "notice.pages.no_link": [
+   "6afda825",
+   "メニューにこのページへのリンクが見つかりませんでした。ナビゲーションのコードを確認してください。"
+  ],
+  "notice.pages.other_links": [
+   "65333654",
+   "ヘッダーかフッターにまだこのページへのリンクがあります。そのリンクはコードで削除してください。"
+  ],
+  "notice.publishing.import_kept": [
+   "c7aba2f0",
+   "Pressless はサイトが公開済みであることを記録できませんでした。そのため次回公開するまで、「セットアップを完了する」にウェブへの公開が残ります。"
+  ],
+  "notice.publishing.kept_copy": [
+   "5b858eb6",
+   "公開後も、この公開で使った待機中の下書きが残っています。削除してかまいません。"
+  ],
+  "notice.publishing.kept_copy_unknown": [
+   "8b5b0692",
+   "Pressless は変更が公開されたかどうかを判断できず、この公開で使った待機中の下書きが残っています。削除してかまいません。"
+  ],
+  "notice.publishing.starter_kept": [
+   "448962aa",
+   "Pressless はスターターサイトが公開済みであることを記録できませんでした。そのため次回の公開では、サイトを置き換える前にもう一度確認します。"
+  ],
+  "notice.publishing.takeover_kept": [
+   "ab9b83b0",
+   "Pressless は GitHub Actions からの切り替えが済んだことを記録できませんでした。そのため次回の公開では、切り替えの画面に戻ります。そこでもう一度押すと完了します。"
+  ],
+  "notice.settings.not_private": [
+   "9827a6cb",
+   "設定ファイルを非公開にできませんでした。このファイルシステムが所有者のみではなくモード {mode} を設定したため、このコンピューターにアカウントを持つほかの人も読めます"
+  ],
+  "notice.store.not_private": [
+   "da4be8e5",
+   "{file} を非公開にできませんでした。このファイルシステムが所有者のみではなくモード {mode} を設定したため、このコンピューターにアカウントを持つほかの人も読めます"
+  ],
+  "notice.store.passed_over": [
+   "7ba27a7c",
+   "{file} はスキップしました：{reason}"
+  ],
+  "notice.store.twin": [
+   "d1a4edf9",
+   "{twin} は {target} と同じ記事を指していますが、Pressless が読むファイルではありません。この移動の後はフォルダーに両方が残り、{twin} は名前を変えないと使えません"
+  ],
+  "notice.undo.look_kept": [
+   "9440d3d3",
+   "戻した時点の外観を読み込めなかったため、サイトは今の外観のままです。それ以外はすべて元に戻しました"
+  ],
+  "overview.drafts.many": [
+   "edbc8a6d",
+   "下書き{count}件"
+  ],
+  "overview.drafts.one": [
+   "c18593b2",
+   "下書き{count}件"
+  ],
+  "overview.files.many": [
+   "3a8e322e",
+   "{count}個のファイル。"
+  ],
+  "overview.files.one": [
+   "b8f4c600",
+   "{count}個のファイル。"
+  ],
+  "overview.journal.figures": [
+   "231f47fc",
+   "サイトに{published}、{drafts}。"
+  ],
+  "overview.journal.off": [
+   "c1fc792d",
+   "オフ。"
+  ],
+  "overview.open_files": [
+   "433fa20d",
+   "ファイルを開く"
+  ],
+  "overview.open_journal": [
+   "d2fb3b68",
+   "ジャーナルを開く"
+  ],
+  "overview.open_look": [
+   "5b28e28a",
+   "外観を変更"
+  ],
+  "overview.open_pages": [
+   "7320e4c5",
+   "ページを開く"
+  ],
+  "overview.open_visitors": [
+   "37a424fe",
+   "訪問者を見る"
+  ],
+  "overview.parts": [
+   "b5c74681",
+   "メニュー、ヘッダー、フッター"
+  ],
+  "overview.parts.none": [
+   "a833973d",
+   "まだ設定されていません。"
+  ],
+  "overview.publish": [
+   "859390eb",
+   "公開"
+  ],
+  "overview.publish.nothing.many": [
+   "de5c4903",
+   "サイトは何も変わりません。{count}件の変更がまだ反映されていません：{kinds}。これらは「公開」ではなく、それぞれの「サイトに反映」から公開されます。"
+  ],
+  "overview.publish.nothing.one": [
+   "4d4075d7",
+   "サイトは何も変わりません。{count}件の変更がまだ反映されていません：{kinds}。これは「公開」ではなく、それぞれの「サイトに反映」から公開されます。"
+  ],
+  "overview.visitors.none_yet": [
+   "8f22773e",
+   "まだ数値がありません。"
+  ],
+  "overview.visitors.not_set_up": [
+   "a833973d",
+   "まだ設定されていません。"
+  ],
+  "overview.visitors.read": [
+   "05085723",
+   "{window}に{people}がサイトを読みました。"
+  ],
+  "overview.waiting.entries.many": [
+   "e5e8e1c7",
+   "ジャーナルの記事{count}件"
+  ],
+  "overview.waiting.entries.one": [
+   "fdb3e667",
+   "ジャーナルの記事{count}件"
+  ],
+  "overview.waiting.look": [
+   "5e5076e7",
+   "外観"
+  ],
+  "overview.waiting.many": [
+   "20f7e292",
+   "{count}件の変更がまだサイトに反映されていません：{kinds}。それぞれの「サイトに反映」から公開されます。"
+  ],
+  "overview.waiting.one": [
+   "0c5488d8",
+   "{count}件の変更がまだサイトに反映されていません：{kinds}。それぞれの「サイトに反映」から公開されます。"
+  ],
+  "overview.waiting.pages.many": [
+   "d46e57d6",
+   "{count}ページ"
+  ],
+  "overview.waiting.pages.one": [
+   "49bd2f7a",
+   "{count}ページ"
+  ],
+  "overview.waiting.parts.many": [
+   "1e920871",
+   "全ページ共通の部分{count}か所"
+  ],
+  "overview.waiting.parts.one": [
+   "0af6f024",
+   "全ページ共通の部分{count}か所"
+  ],
+  "page_editor.drag": [
+   "442e96ec",
+   "ドラッグ"
+  ],
+  "page_editor.menu.add": [
+   "b1109578",
+   "リンクを追加"
+  ],
+  "page_editor.menu.address": [
+   "c485e60e",
+   "リンク先"
+  ],
+  "page_editor.menu.title": [
+   "5dcb3d37",
+   "メニューのリンク"
+  ],
+  "page_editor.menu.words": [
+   "0a8be89a",
+   "表示する言葉"
+  ],
+  "page_editor.newest": [
+   "7de8a7df",
+   "最新の記事"
+  ],
+  "page_editor.panel.add": [
+   "f552a1e7",
+   "追加："
+  ],
+  "page_editor.panel.add_button": [
+   "9fd728c6",
+   "追加"
+  ],
+  "page_editor.panel.add_file": [
+   "e44f3a85",
+   "ファイルをアップロード"
+  ],
+  "page_editor.panel.add_picture": [
+   "4058365d",
+   "画像を追加"
+  ],
+  "page_editor.panel.add_question": [
+   "8d62c67a",
+   "質問を追加"
+  ],
+  "page_editor.panel.add_to_column": [
+   "f6aec72a",
+   "{number}列目に追加"
+  ],
+  "page_editor.panel.address": [
+   "56ef8f20",
+   "アドレス"
+  ],
+  "page_editor.panel.alt": [
+   "2a65964d",
+   "内容を説明する言葉"
+  ],
+  "page_editor.panel.bold": [
+   "94fee62e",
+   "太字"
+  ],
+  "page_editor.panel.caption": [
+   "7e6568d1",
+   "キャプション（任意）"
+  ],
+  "page_editor.panel.code": [
+   "4395a602",
+   "この部分のコード"
+  ],
+  "page_editor.panel.columns": [
+   "7cf5c34b",
+   "列の数"
+  ],
+  "page_editor.panel.ends": [
+   "866e3f08",
+   "終了日時"
+  ],
+  "page_editor.panel.italic": [
+   "9bf37cb5",
+   "斜体"
+  ],
+  "page_editor.panel.label": [
+   "bf27dd42",
+   "表示する言葉"
+  ],
+  "page_editor.panel.level": [
+   "18720478",
+   "見出しの大きさ（1 が最大）"
+  ],
+  "page_editor.panel.link": [
+   "a6a32dbc",
+   "リンク"
+  ],
+  "page_editor.panel.move": [
+   "6ecc3df6",
+   "移動"
+  ],
+  "page_editor.panel.move_down": [
+   "40bb50da",
+   "下へ移動"
+  ],
+  "page_editor.panel.move_to": [
+   "beb8194b",
+   "移動先"
+  ],
+  "page_editor.panel.move_up": [
+   "c66feb5e",
+   "上へ移動"
+  ],
+  "page_editor.panel.photograph": [
+   "d377becb",
+   "手持ちの写真、またはアドレス"
+  ],
+  "page_editor.panel.remove": [
+   "c3812fc4",
+   "削除"
+  ],
+  "page_editor.panel.style_note": [
+   "f80c0b0f",
+   "これが置かれたページ全体、またはヘッダーやフッターに置いた場合はすべてのページの見た目を変えます。ほかのウェブサイトの画像やフォントは、ここではなく公開したサイトで表示されます。"
+  ],
+  "page_editor.panel.title": [
+   "b03b2a01",
+   "このセクション"
+  ],
+  "page_editor.remove": [
+   "1ec1e329",
+   "このページを削除"
+  ],
+  "page_editor.rename": [
+   "1d8a5510",
+   "このページの名前を変更"
+  ],
+  "page_editor.show_code": [
+   "76a1de59",
+   "コードを表示"
+  ],
+  "page_editor.show_on": [
+   "eae20d52",
+   "表示する場所："
+  ],
+  "page_editor.show_visual": [
+   "a49757bd",
+   "ビジュアル編集"
+  ],
+  "page_editor.standing": [
+   "541b7167",
+   "変更はこのページを公開するまでこのコンピューターに保存されます。"
+  ],
+  "page_editor.video_title": [
+   "4d78938a",
+   "YouTube 動画"
+  ],
+  "page_hint.changes": [
+   "0ee20088",
+   "変更をサイトに反映するか破棄してから、このページの名前を変更してください。"
+  ],
+  "page_hint.empty": [
+   "5a0e0f80",
+   "ページには、文字か数字を一つ以上含む名前を付けてください。"
+  ],
+  "page_hint.forwarded": [
+   "f24e9067",
+   "名前を変えたページの古いアドレスがそこから転送されています。別の名前を選んでください。"
+  ],
+  "page_hint.home": [
+   "e4233998",
+   "ホームページは削除も名前の変更もできません。"
+  ],
+  "page_hint.menu_empty": [
+   "2a98e168",
+   "メニューはサイトのページへのリンクです。ページを作ってサイトに反映してから、メニューを追加してください。"
+  ],
+  "page_hint.not_on_site": [
+   "0b77c7e9",
+   "このページはまだサイトに載っていません。削除するには変更を破棄してください。"
+  ],
+  "page_hint.privacy_remove": [
+   "03b0bd55",
+   "サイトが訪問者を数えている間や、「いいね」「よくないね」ボタンがある間は、プライバシーのページは残ります。"
+  ],
+  "page_hint.privacy_rename": [
+   "7b088b06",
+   "プライバシーのページは名前を変えられません。Pressless はその名前でページを探します。"
+  ],
+  "page_hint.taken": [
+   "0b818bf4",
+   "その名前のページはすでにあります。"
+  ],
+  "page_hint.unusable": [
+   "7be6636a",
+   "その名前はページのアドレスにできません。別の名前を選んでください。"
+  ],
+  "progress.bare": [
+   "b21944cb",
+   "{what}。"
+  ],
+  "progress.bringing": [
+   "34c2391a",
+   "サイトを取り込んでいます"
+  ],
+  "progress.building": [
+   "5062673c",
+   "ページを作成しています"
+  ],
+  "progress.checking": [
+   "979ee491",
+   "変更されたファイルを確認しています"
+  ],
+  "progress.downloading": [
+   "becedb76",
+   "サイトをダウンロードしています"
+  ],
+  "progress.line": [
+   "db0373f5",
+   "{what}：{parts}。"
+  ],
+  "progress.of": [
+   "305d3a3d",
+   "{total}個中{done}個のファイル"
+  ],
+  "progress.packing": [
+   "d706dcd8",
+   "サイトファイルをまとめています"
+  ],
+  "progress.photographs": [
+   "1b76bb3b",
+   "写真をウェブ用に準備しています"
+  ],
+  "progress.sending": [
+   "cacd2f5e",
+   "サイトを GitHub に送信しています"
+  ],
+  "progress.size_of": [
+   "a8168903",
+   "{whole}中{size}"
+  ],
+  "progress.so_far": [
+   "bf528546",
+   "これまでに{done}個のファイル"
+  ],
+  "progress.unpacking": [
+   "b017713c",
+   "サイトファイルを展開しています"
+  ],
+  "progress.updating": [
+   "8de06159",
+   "新しいバージョンをダウンロードしています"
+  ],
+  "progress.waiting": [
+   "090cb4fd",
+   "GitHub の1時間あたりの上限に達しました。{left}後に再開します。"
+  ],
+  "publishing.hint": [
+   "9567d670",
+   "リポジトリ名を上に表示されているとおり正確に入力してください。"
+  ],
+  "publishing.keep": [
+   "3efb0275",
+   "Pressless は以下には手を付けません。以前のサイトから削除するものはチェックを外してください："
+  ],
+  "publishing.keep_none": [
+   "5c37018b",
+   "そのまま残すよう指定されたものはありません。"
+  ],
+  "publishing.nothing": [
+   "f7494b96",
+   "サイトはすでに公開されています。"
+  ],
+  "publishing.nothing.heading": [
+   "c7a8ce9a",
+   "置き換えるものはありません"
+  ],
+  "publishing.ready": [
+   "a134c216",
+   "元の画面からもう一度公開してください。スターターサイトが {repository} のサイトを置き換えます。"
+  ],
+  "publishing.ready.heading": [
+   "5e14676a",
+   "サイトを置き換える準備ができました"
+  ],
+  "publishing.replace": [
+   "e1fbba80",
+   "GitHub のサイトを置き換える"
+  ],
+  "publishing.replace.button": [
+   "7485abff",
+   "置き換える"
+  ],
+  "publishing.replace.confirm": [
+   "3bdb95cf",
+   "確認のため <strong>{repository}</strong> と入力してください"
+  ],
+  "publishing.replace.intro": [
+   "baaf948a",
+   "リポジトリ {repository} にはすでにウェブサイトがあります。スターターサイトを公開すると、そのページが置き換わります。"
+  ],
+  "publishing.takeover": [
+   "3471ff25",
+   "サイトを Pressless に切り替える"
+  ],
+  "publishing.takeover.already.elsewhere": [
+   "5c77340c",
+   "GitHub Pages はすでに変更されていて、別のフォルダーかブランチを公開しています。元に戻すまで、Pressless が公開したものはウェブに出ません。"
+  ],
+  "publishing.takeover.already.off": [
+   "df092691",
+   "GitHub Pages はすでに変更されていて、今はオフになっています。オンにするまで、Pressless が公開したものはウェブに出ません。"
+  ],
+  "publishing.takeover.already.root": [
+   "adb40c6f",
+   "GitHub Pages はすでに変更されていて、このリポジトリのメインのフォルダーを公開しています。今後は Pressless がそこに公開します。"
+  ],
+  "publishing.takeover.button": [
+   "c771c27e",
+   "公開して Pressless に切り替える"
+  ],
+  "publishing.takeover.delete": [
+   "ea357dfe",
+   "GitHub で {file} を削除"
+  ],
+  "publishing.takeover.done.added": [
+   "79ded52e",
+   "Pressless は空のファイル .nojekyll を追加しました。"
+  ],
+  "publishing.takeover.done.added_domain": [
+   "702f68e4",
+   "Pressless は CNAME ファイルにそのドメインが書かれていることを確認しました。"
+  ],
+  "publishing.takeover.done.address": [
+   "0f9f32ba",
+   "サイトのアドレスは {address} のままです。"
+  ],
+  "publishing.takeover.done.branch": [
+   "bd1298dc",
+   "ブランチ {branch} はリポジトリに残っていますが、GitHub Pages はもう公開していません。"
+  ],
+  "publishing.takeover.done.counts": [
+   "4dd3d07c",
+   "{uploaded}、{removed}。すべてリポジトリの履歴に残ります。"
+  ],
+  "publishing.takeover.done.domain": [
+   "6d5f2f68",
+   "サイトは独自ドメイン {domain} のままです。"
+  ],
+  "publishing.takeover.done.earlier": [
+   "bbf100ac",
+   "以前の反映ですでにサイトは公開されています。"
+  ],
+  "publishing.takeover.done.file": [
+   "a0b4d87f",
+   "{file} は削除されました。リポジトリの履歴には残ります。"
+  ],
+  "publishing.takeover.done.heading": [
+   "ecce9eac",
+   "サイトは Pressless から公開されるようになりました"
+  ],
+  "publishing.takeover.done.pages": [
+   "d2781d2d",
+   "GitHub Pages は Pressless が公開したものに切り替わりました。"
+  ],
+  "publishing.takeover.done.removed.many": [
+   "7b37e3b6",
+   "{count}個を削除しました"
+  ],
+  "publishing.takeover.done.removed.one": [
+   "83be9a5a",
+   "{count}個を削除しました"
+  ],
+  "publishing.takeover.done.stale": [
+   "610ee8cf",
+   "Pressless は、このサイトが使っていないドメインが書かれた CNAME ファイルを削除しました。"
+  ],
+  "publishing.takeover.done.uploaded.many": [
+   "4912dda6",
+   "{count}個のファイルをアップロードまたは変更しました"
+  ],
+  "publishing.takeover.done.uploaded.one": [
+   "b3b2f3e4",
+   "{count}個のファイルをアップロードまたは変更しました"
+  ],
+  "publishing.takeover.done.wait": [
+   "d27310c9",
+   "初回は GitHub がサイトを作成するのに数分かかるため、それまでは以前のサイトが表示されることがあります。"
+  ],
+  "publishing.takeover.intro": [
+   "6c1f862c",
+   "ウェブ上のサイトは、今も GitHub Actions が {repository} で作成したものです。Pressless に切り替えると、次の点が変わります："
+  ],
+  "publishing.takeover.not_switched": [
+   "6a9a7a18",
+   "新しいサイトは GitHub にありますが、GitHub Pages が切り替わらなかったため、まだウェブには出ていません。以前のサイトは公開されたままです。もう一度ボタンを押してください。"
+  ],
+  "publishing.takeover.removed": [
+   "a5b82e3f",
+   "作成用のファイルはリポジトリから削除されました。準備完了です。"
+  ],
+  "publishing.takeover.steps": [
+   "022b8a72",
+   "まず、作成用のファイルをご自分で削除してください。Pressless にはそれを変更する権限がありません。下のリンクをそれぞれ押してください。新しいタブで GitHub が開きます。そこで Commit changes を押してから、ここに戻ってください。"
+  ],
+  "publishing.takeover.still_there": [
+   "385d298e",
+   "作成用のファイルがまだリポジトリにあります。先に GitHub で削除してください。何も変更していません。"
+  ],
+  "report.log": [
+   "3e2038c6",
+   "問題が起きましたか？開発者が何が起きたかを確認できるよう、ログも送ってください。"
+  ],
+  "report.open": [
+   "cdf87d16",
+   "<a href=\"{address}\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub で報告を開く</a>"
+  ],
+  "report.public": [
+   "cb233f0a",
+   "<strong>Issue は公開されます</strong>：誰でも読めます。サイトのアドレス、文章、公開キーは書かないでください。"
+  ],
+  "report.security": [
+   "6e122766",
+   "セキュリティの問題を見つけましたか？ここでは報告しないでください。代わりに GitHub の<a href=\"{address}\" target=\"_blank\" rel=\"noopener noreferrer\">非公開の報告</a>を使ってください。"
+  ],
+  "report.what": [
+   "b5ef92b1",
+   "GitHub 上の Pressless のページで新しい Issue を開きます。お使いの Pressless、動いているシステム、答えていただく三つの質問が入った短いフォームがあらかじめ記入されています。それ以外は何も送信されず、送信する前にすべて読んで変更できます。"
+  ],
+  "restarting.ask": [
+   "6d878e2f",
+   "Pressless を閉じてもう一度開きます。今開いている Pressless のタブは戻った後に続きますが、ほかのタブで入力して保存していない内容は失われるので、先に保存してください。"
+  ],
+  "restarting.ask.title": [
+   "bcdf11e1",
+   "Pressless を再起動しますか？"
+  ],
+  "restarting.back": [
+   "be7700e4",
+   "設定に戻る"
+  ],
+  "restarting.going": [
+   "cd0a86e9",
+   "Pressless が戻ると、このタブは自動的に続きます。新しいタブが開いた場合は、そちらを使ってください。"
+  ],
+  "restarting.going.title": [
+   "56281953",
+   "Pressless を再起動しています。"
+  ],
+  "restarting.link": [
+   "510b6dc6",
+   "Pressless を再起動"
+  ],
+  "restarting.restart": [
+   "6b983a81",
+   "再起動"
+  ],
+  "script.assistant.go": [
+   "8d7dd5ec",
+   "はい、変更する"
+  ],
+  "script.assistant.title": [
+   "76730b3b",
+   "AI アシスタントがサイトの変更を求めています"
+  ],
+  "script.assistant.wait": [
+   "a9549d7d",
+   "まだしない"
+  ],
+  "script.editor.adding_file": [
+   "cc95c83a",
+   "ファイルを追加しています…"
+  ],
+  "script.editor.adding_photograph": [
+   "5788f365",
+   "写真を追加しています…"
+  ],
+  "script.editor.confirm_address": [
+   "4f36dc2c",
+   "この記事のアドレスを変更しますか？Pressless-data フォルダーでは今すぐ、サイトでは次に「サイトに反映」したときに移動します。古いアドレスへのリンクからも引き続きたどり着けます。"
+  ],
+  "script.editor.confirm_throw_draft": [
+   "e8e53920",
+   "この下書きを破棄しますか？Pressless-data フォルダーのごみ箱に移動します。"
+  ],
+  "script.editor.confirm_throw_entry": [
+   "ad76485e",
+   "この記事を破棄しますか？今すぐ Pressless-data フォルダーのごみ箱に移動し、次に「サイトに反映」したときにサイトから外れます。その後でも「前回の反映を元に戻す」で戻せます。"
+  ],
+  "script.editor.missing_many": [
+   "fc2de995",
+   "写真が見つかりません：{names}。反映する前に、それぞれ「写真を追加」で追加するか、名前を直してください。"
+  ],
+  "script.editor.missing_one": [
+   "c81fdd69",
+   "写真が見つかりません：{names}。反映する前に「写真を追加」で追加するか、名前を直してください。"
+  ],
+  "script.editor.not_saved": [
+   "22b3467c",
+   "未保存"
+  ],
+  "script.editor.photograph_added": [
+   "a73d8b5a",
+   "{name} を追加しました。"
+  ],
+  "script.editor.saved": [
+   "b5c120b3",
+   "保存済み"
+  ],
+  "script.editor.saving": [
+   "096b7362",
+   "保存中"
+  ],
+  "script.editor.throw_entry": [
+   "9ef7fd7e",
+   "この記事を破棄"
+  ],
+  "script.entry.below": [
+   "5ca94fe2",
+   "選んだ部分の下に入ります。"
+  ],
+  "script.entry.end": [
+   "97ee0fe2",
+   "記事の最後に入ります。"
+  ],
+  "script.entry.kind.paragraph": [
+   "c3b03dd2",
+   "段落"
+  ],
+  "script.entry.kind.photo": [
+   "bb1de972",
+   "写真"
+  ],
+  "script.entry.kind.quote": [
+   "0d0c6df9",
+   "引用"
+  ],
+  "script.entry.link_refused": [
+   "233e03c6",
+   "記事のリンクには、https:// または http:// で始まるアドレスが必要です。"
+  ],
+  "script.entry.nothing": [
+   "162851ff",
+   "段落、写真、引用をクリックすると変更できます。"
+  ],
+  "script.entry.unpaired": [
+   "7936f3df",
+   "Pressless はページ上で記事の段落を見つけられなかったため、代わりに記号を表示しています。"
+  ],
+  "script.file_box.sending_folder": [
+   "e1c27aa7",
+   "フォルダーを送信しています…"
+  ],
+  "script.file_box.too_large": [
+   "db7ad1af",
+   "そのフォルダーは大きすぎて一度に送れないため、何も送信しませんでした。ZIP ファイルにしてから、それを選んでください。"
+  ],
+  "script.file_box.unreachable": [
+   "ca9944b0",
+   "Pressless 自身に接続できなかったため、ファイルは送信されませんでした。何も変わっていません。Pressless が動いていることを確認してから、もう一度お試しください。"
+  ],
+  "script.file_box.unreadable": [
+   "e72cc64e",
+   "Pressless はそのフォルダーの中のファイルを読み取れなかったため、何も送信しませんでした。フォルダーがまだあることを確認してから、もう一度お試しください。"
+  ],
+  "script.look.dark": [
+   "60acc53f",
+   "ダーク"
+  ],
+  "script.look.light": [
+   "dbcd5e7b",
+   "ライト"
+  ],
+  "script.look.no_preview": [
+   "d2f46949",
+   "プレビューに最後の変更を表示できませんでした。選んだ内容は残っています。「保存」で保存されます。"
+  ],
+  "script.look.warning": [
+   "4d9e62a6",
+   "{scheme}では読みにくくなっています：{background}の上の{text}は {ratio}:1 で、4.5:1 を下回っています。"
+  ],
+  "script.manual.found": [
+   "0f76bd3e",
+   "{count}件の項目が見つかりました。"
+  ],
+  "script.manual.found_one": [
+   "a29bee0f",
+   "{count}件の項目が見つかりました。"
+  ],
+  "script.manual.none": [
+   "1cbdd43e",
+   "見つかりませんでした。言葉を減らしてみてください。"
+  ],
+  "script.message.ok": [
+   "565339bc",
+   "OK"
+  ],
+  "script.opening": [
+   "c926c2c5",
+   "開いています…"
+  ],
+  "script.page.unreachable": [
+   "e852d035",
+   "Pressless が応答しないため、このページは保存を停止しました。Pressless が動いていることを確認してから、ページをもう一度開いてください。"
+  ],
+  "script.pages.ask_rename": [
+   "a36a0f29",
+   "このページの名前を何にしますか？サイトは今すぐ変わり、古いアドレスからも引き続きページにたどり着けます。"
+  ],
+  "script.pages.confirm_remove": [
+   "a9f578f4",
+   "このページを削除しますか？公開していない変更とともに、Pressless-data フォルダーのごみ箱に移動します。サイトとメニューからは今すぐ外れます。"
+  ],
+  "script.plan.added": [
+   "8fe2f752",
+   "ほかに{count}個のファイルが追加または変更されます。"
+  ],
+  "script.plan.added_one": [
+   "b0b4a9d0",
+   "ほかに{count}個のファイルが追加または変更されます。"
+  ],
+  "script.plan.go": [
+   "bf74ddc5",
+   "今すぐ公開"
+  ],
+  "script.plan.nothing": [
+   "ea6ac433",
+   "サイトは何も変わりません。"
+  ],
+  "script.plan.pages": [
+   "89ec71ff",
+   "次のページが変わります："
+  ],
+  "script.plan.removed": [
+   "0a1e9a88",
+   "{count}個のファイルが削除されます。"
+  ],
+  "script.plan.removed_one": [
+   "cda6069c",
+   "{count}個のファイルが削除されます。"
+  ],
+  "script.plan.title": [
+   "8c9c9b01",
+   "サイトが変わる前に"
+  ],
+  "script.plan.wait": [
+   "a9549d7d",
+   "まだしない"
+  ],
+  "script.press.checking": [
+   "d5331b91",
+   "サイトで何が変わるかを確認しています…"
+  ],
+  "script.press.not_published": [
+   "a2223bc0",
+   "公開されませんでした。理由は下のとおりです。"
+  ],
+  "script.press.not_undone": [
+   "e4fedb6b",
+   "サイトは元に戻りませんでした。理由は下のとおりです。"
+  ],
+  "script.press.published": [
+   "3b1e53b9",
+   "公開しました。数分以内にサイトに表示されます。"
+  ],
+  "script.press.publishing": [
+   "8689979a",
+   "公開しています… 初回は数分かかることがあります。"
+  ],
+  "script.press.undoing": [
+   "7c922372",
+   "サイトを元に戻しています… 数分かかることがあります。"
+  ],
+  "script.press.undone": [
+   "99bc4b8f",
+   "サイトを元に戻しました。"
+  ],
+  "script.press.unreachable": [
+   "79b80f2b",
+   "Pressless 自身に接続できなかったため、このページでは反映の結果がわかりません。Pressless が動いていることを確認してください。"
+  ],
+  "script.sendlog.unreachable": [
+   "25bb1978",
+   "Pressless 自身に接続できませんでした。ログは送信されていません。"
+  ],
+  "script.sites.opening": [
+   "c926c2c5",
+   "開いています…"
+  ],
+  "script.standing.changes": [
+   "007d0282",
+   "未公開の変更あり"
+  ],
+  "script.standing.off_site": [
+   "57163c8f",
+   "まだサイトに載っていません"
+  ],
+  "script.standing.on_site": [
+   "c9050e71",
+   "サイトに公開中"
+  ],
+  "script.undo.back": [
+   "78cc4f9e",
+   "マイサイトに戻る"
+  ],
+  "script.undo.unreachable": [
+   "478fff3b",
+   "Pressless 自身に接続できませんでした。サイトは変更されていません。"
+  ],
+  "script.visual.ask_link": [
+   "4127c879",
+   "リンク先のアドレス："
+  ],
+  "script.visual.below": [
+   "fb30d1a5",
+   "選んだセクションの下に入ります。"
+  ],
+  "script.visual.caption_linked": [
+   "d44678b2",
+   "このキャプションにはリンクが含まれています。リンクが消えないよう、コード表示で変更してください。"
+  ],
+  "script.visual.end": [
+   "941ec19a",
+   "ページの最後に入ります。"
+  ],
+  "script.visual.fewer_columns": [
+   "733b3608",
+   "先に最後の列の中身を移動するか削除してください。"
+  ],
+  "script.visual.file_too_large": [
+   "9094961b",
+   "そのファイルは {mib} MiB（約 {mb} MB）を超えているため、送信しませんでした。"
+  ],
+  "script.visual.kind.button": [
+   "707eab0c",
+   "ボタン"
+  ],
+  "script.visual.kind.code": [
+   "340f4630",
+   "コード"
+  ],
+  "script.visual.kind.columns": [
+   "53aade77",
+   "段組み"
+  ],
+  "script.visual.kind.countdown": [
+   "a9b7f3f1",
+   "カウントダウン"
+  ],
+  "script.visual.kind.download": [
+   "d6eafe82",
+   "ダウンロード"
+  ],
+  "script.visual.kind.enlarge": [
+   "236ca859",
+   "拡大できる画像"
+  ],
+  "script.visual.kind.heading": [
+   "b34f17f0",
+   "見出し"
+  ],
+  "script.visual.kind.music": [
+   "6eb00b4b",
+   "音楽"
+  ],
+  "script.visual.kind.picture": [
+   "9a1c54f5",
+   "画像"
+  ],
+  "script.visual.kind.pictures": [
+   "385434f2",
+   "画像の列"
+  ],
+  "script.visual.kind.questions": [
+   "402ad619",
+   "開閉できる質問"
+  ],
+  "script.visual.kind.script": [
+   "382b5dc6",
+   "自作のスクリプト"
+  ],
+  "script.visual.kind.slideshow": [
+   "dee52690",
+   "画像のスライドショー"
+  ],
+  "script.visual.kind.style": [
+   "7551db76",
+   "自作の CSS"
+  ],
+  "script.visual.kind.text": [
+   "c3b03dd2",
+   "段落"
+  ],
+  "script.visual.kind.top": [
+   "b05d95c6",
+   "トップに戻る"
+  ],
+  "script.visual.kind.video": [
+   "d534be82",
+   "動画"
+  ],
+  "script.visual.link_refused": [
+   "9a39afe8",
+   "そのアドレスにはリンクできません。https://、http://、mailto: のいずれかで始まるアドレスを使ってください。"
+  ],
+  "script.visual.move.below": [
+   "ad9341ca",
+   "列の下"
+  ],
+  "script.visual.move.column": [
+   "e9a03bca",
+   "{number}列目"
+  ],
+  "script.visual.move.nowhere": [
+   "67d34be5",
+   "ほかに移動先はありません"
+  ],
+  "script.visual.needs_address": [
+   "243ea7f3",
+   "先にアドレスを入力してください。"
+  ],
+  "script.visual.nothing": [
+   "7ef07750",
+   "見出し、段落、またはページ上のセクションをクリックすると変更できます。"
+  ],
+  "script.visual.picked": [
+   "fcb745d7",
+   "変更中：{kind}"
+  ],
+  "script.visual.top_label": [
+   "b05d95c6",
+   "トップに戻る"
+  ],
+  "script.working": [
+   "b3abb348",
+   "処理しています… 数分かかることがあります。このページは開いたままにしてください。"
+  ],
+  "sendlog.button": [
+   "1b42f5b6",
+   "ログを送る"
+  ],
+  "sendlog.holds": [
+   "ee8a8fe5",
+   "ログには、Pressless が何をしたか、何がうまくいかなかったかが書かれています。サイト、そのページ、ファイルの名前が含まれます。キー、パスワード、アカウント名、完全なパスは含まないように書かれています。Google が要求を拒否した場合は、Google 自身の短いエラーメッセージが残り、アナリティクスのプロパティや YouTube チャンネルの名前が含まれることがあります。"
+  ],
+  "sendlog.not_now": [
+   "a0e63d7c",
+   "今はしない"
+  ],
+  "sendlog.send": [
+   "f6f4688f",
+   "送信"
+  ],
+  "sendlog.sent": [
+   "dc0e7de1",
+   "送信しました。ありがとうございます。この件で開発者に連絡する場合は、参照番号 <strong>{reference}</strong> を伝えてください。"
+  ],
+  "sendlog.what": [
+   "36a0c73b",
+   "Pressless の二つのログファイルを、Pressless のバージョンとシステムの名前とともに開発者に送ります。"
+  ],
+  "sendlog.where": [
+   "0cf316ab",
+   "ログは Cloudflare と GitHub を経由して非公開で開発者に届き、開発者だけが読める場所に保管されます。"
+  ],
+  "setup.account.have": [
+   "535869e2",
+   "すでに GitHub アカウントがある場合は、下にその名前を入力してください。"
+  ],
+  "setup.account.make": [
+   "16ab0ad1",
+   "ない場合は、作成してください："
+  ],
+  "setup.account.need": [
+   "047d4fd4",
+   "GitHub アカウントが必要です。まだない場合は、今作成してください："
+  ],
+  "setup.back": [
+   "ea37ec29",
+   "設定に戻る"
+  ],
+  "setup.bringin": [
+   "917d90cb",
+   "このリポジトリには、Pressless で作っていないウェブページでできたサイトがあります。Pressless は外観やアドレスも含めて取り込めます。見つけたもの："
+  ],
+  "setup.bringin.gone": [
+   "4e4715ac",
+   "その中で次のものは引き継がれないため、その公開で置き換えられるか削除されます："
+  ],
+  "setup.bringin.kept": [
+   "813a6bbb",
+   "その中で次のものは Pressless に引き継がれません："
+  ],
+  "setup.bringin.link": [
+   "dd55503b",
+   "{page} は {path} にリンクしているため、そのリンクは使えなくなります。"
+  ],
+  "setup.bringin.not_kept": [
+   "7b69093f",
+   "次のものは Pressless に引き継がれません："
+  ],
+  "setup.bringin.publish": [
+   "46f25722",
+   "その後の公開で、GitHub 上の次のものが変わります。古いページは新しいアドレスへの転送になり、ここにあるその他のものは置き換えられるか削除されます。すべてリポジトリの履歴に残ります："
+  ],
+  "setup.bringin.stays": [
+   "ad43d80d",
+   "次のものは GitHub に残り、Pressless は手を付けません："
+  ],
+  "setup.cannot_finish": [
+   "52812e2c",
+   "このコンピューターではセットアップを完了できません。"
+  ],
+  "setup.done": [
+   "d5a378c4",
+   "セットアップが完了しました。"
+  ],
+  "setup.done.address": [
+   "c90b949f",
+   "サイトのアドレスは {link} です。"
+  ],
+  "setup.done.brought": [
+   "a514cc23",
+   "サイトを取り込みました。引き継がれたものは次のとおりです："
+  ],
+  "setup.done.in_a_file": [
+   "fce09c97",
+   "このコンピューターにキーリングが見つからなかったため、Pressless-data フォルダーにある、ご自分のアカウントだけが読めるファイルに保管しています。"
+  ],
+  "setup.done.kept_key": [
+   "291dca5b",
+   "公開キーは{store}に保管されています。"
+  ],
+  "setup.done.kept_sign_in": [
+   "657cea78",
+   "GitHub のサインイン情報は{store}に保管されています。"
+  ],
+  "setup.done.left_alone": [
+   "e1932b2a",
+   "Pressless はサイト上の次のものには手を付けません："
+  ],
+  "setup.done.nothing_left_alone": [
+   "6368d046",
+   "サイト上に、Pressless が手を付けずに残す必要のあるものは見つかりませんでした。"
+  ],
+  "setup.done.starter": [
+   "ec2b499e",
+   "スターターサイトの準備ができました。公開するまではウェブに出ません。"
+  ],
+  "setup.done.take_over": [
+   "7115c440",
+   "ウェブ上のサイトは変わっていません。まずここでページに目を通してください。初めて公開するときに作成用のファイルの削除を求められ、その後サイトが Pressless に切り替わります。"
+  ],
+  "setup.done.taken_in": [
+   "c638685b",
+   "GitHub からサイトを取り込みました。Pressless にあるもの："
+  ],
+  "setup.field.account": [
+   "2f6afca6",
+   "GitHub アカウント名"
+  ],
+  "setup.field.daily_prompt_filter": [
+   "f0faec9c",
+   "一致するタグの付いた記事を除外（任意、例：dailyprompt-*）"
+  ],
+  "setup.field.home_name": [
+   "80be9928",
+   "名前"
+  ],
+  "setup.field.key": [
+   "5eea8cc6",
+   "公開キー"
+  ],
+  "setup.field.measurement_id": [
+   "33131be3",
+   "訪問者を数えるための Google の測定 ID（任意、G- で始まります）"
+  ],
+  "setup.field.paste_key": [
+   "e2ef3c9c",
+   "ここにキーを貼り付け"
+  ],
+  "setup.field.repository": [
+   "197019fd",
+   "GitHub 上のサイトのリポジトリ（所有者/名前）"
+  ],
+  "setup.field.repository_name": [
+   "c201b15b",
+   "リポジトリ名"
+  ],
+  "setup.field.site_address": [
+   "a1143188",
+   "サイトのアドレス"
+  ],
+  "setup.field.site_description": [
+   "704e2ae9",
+   "サイトの短い説明（任意）"
+  ],
+  "setup.field.site_icon": [
+   "0f8bf84f",
+   "サイトのアイコン（任意）"
+  ],
+  "setup.field.site_language": [
+   "e35b28cd",
+   "サイトの言語"
+  ],
+  "setup.field.site_name": [
+   "9f3726d0",
+   "サイト名"
+  ],
+  "setup.field.site_picture": [
+   "b8efe721",
+   "サイトの共有用画像（任意）"
+  ],
+  "setup.first": [
+   "3c5ad849",
+   "先に<a href=\"/setup\">セットアップページ</a>で Pressless をセットアップしてください。"
+  ],
+  "setup.google.offer": [
+   "229c3d44",
+   "任意：Google アナリティクスで<a href=\"/setup/google\">サイトを読んだ人の数を確認</a>できます。"
+  ],
+  "setup.google.on": [
+   "07b16a0e",
+   "訪問者数はオンです：<a href=\"/setup/google\">サイトを変更またはオフにする</a>。"
+  ],
+  "setup.help.daily_prompt_filter": [
+   "6c89385c",
+   "Pressless は、これに一致するタグの付いた記事をすべてサイトに載せません。<b>*</b> は任意の文字を表すので、<b>dailyprompt-*</b> は dailyprompt-1 や dailyprompt-2024 に一致します。大文字と小文字も区別されます。"
+  ],
+  "setup.help.daily_prompt_filter.empty": [
+   "cbecb753",
+   "すべての記事を載せる場合は空のままにしてください。"
+  ],
+  "setup.help.key": [
+   "ae329dc4",
+   "このキーで Pressless はサイトのリポジトリとその設定を変更でき、ほかのリポジトリには触れません。Pressless がすでに持っているキーを使う場合は欄を空のままにしてください。新しいキーを作るには："
+  ],
+  "setup.help.measurement_id": [
+   "b5787eb4",
+   "Google アナリティクスで訪問者をどのカウンターで数えるかを指定します。空のままにすると、Pressless はサイトに計測コードを入れません。確認するには："
+  ],
+  "setup.help.measurement_id.1": [
+   "1b5db3bc",
+   "<a href=\"https://analytics.google.com\" target=\"_blank\" rel=\"noopener\">analytics.google.com</a> を開いてサインインします。"
+  ],
+  "setup.help.measurement_id.2": [
+   "79104a28",
+   "左下の歯車、<b>管理</b>をクリックします。"
+  ],
+  "setup.help.measurement_id.3": [
+   "34eb63d7",
+   "<b>データの収集と修正</b>で<b>データストリーム</b>をクリックし、サイトのストリームをクリックします。ない場合は、<b>ストリームを追加</b>、<b>ウェブ</b>の順にクリックし、サイトのアドレスを入力します。"
+  ],
+  "setup.help.measurement_id.4": [
+   "e70ce3b9",
+   "<b>測定 ID</b> をコピーします。G- で始まります。"
+  ],
+  "setup.help.repository": [
+   "79cec522",
+   "リポジトリのページの上部に GitHub が表示しているとおり、所有者と名前をスラッシュでつないで入力してください：<b>所有者/名前</b>。これはそのページのアドレスの github.com/ より後の部分でもあります。"
+  ],
+  "setup.help.repository.new": [
+   "0806c9e0",
+   "新しいリポジトリを作るには："
+  ],
+  "setup.help.site_address": [
+   "1a26d74f",
+   "サイトにたどり着くために入力するアドレスで、https:// で始まります。GitHub でサイトのリポジトリを開き、<b>Settings</b>、<b>Pages</b> の順にクリックしてください。サイトが公開されていれば、そこにアドレスが表示されます。"
+  ],
+  "setup.help.site_address.named": [
+   "0ff3494b",
+   "<b>your-name.github.io</b> という名前のリポジトリは https://your-name.github.io にあります。ほかの名前の場合は https://your-name.github.io/<i>名前</i>/ にあります。そのページの <b>Custom domain</b> で独自ドメインを設定した場合は、代わりにそれを入力してください。"
+  ],
+  "setup.help.site_description": [
+   "50d940f5",
+   "サイトについての、ご自分の言葉での一行です。Pressless は、サイトのヘッダーやフッターで説明を入れる場所に表示します。不要なら空のままにしてください。"
+  ],
+  "setup.help.site_icon": [
+   "e23d01dd",
+   "ブラウザーのタブでサイト名の横に表示される小さな画像です。Pressless は画像の中央を正方形に切り取るので、写したいものが中央にある画像が最適です。"
+  ],
+  "setup.help.site_language": [
+   "8be30159",
+   "日付や「古い記事 →」など、Pressless がサイトに書く言葉の言語です。この画面の言語は別で、「その他」で選びます。"
+  ],
+  "setup.help.site_name": [
+   "5194ca7e",
+   "自由に決めてください。Pressless は、サイトのヘッダーやフッターでサイト名を入れる場所に表示します。"
+  ],
+  "setup.help.site_picture": [
+   "4cddcb86",
+   "Facebook などでサイトへのリンクが共有されたときに、その横に表示される画像です。横長の画像が最適です。独自の共有用画像を指定しているページは、それをそのまま使います。"
+  ],
+  "setup.hint.add_to_app": [
+   "f73a10d7",
+   "Pressless はリポジトリを作成しましたが、Pressless App はまだアクセスできません。GitHub で自分の画像をクリックし、Settings、Applications の順に開きます。Pressless App の横の Configure をクリックし、Select repositories をクリックして {repository} を選択し、Save をクリックします。それから、もう一度「次へ」を押してください。"
+  ],
+  "setup.hint.app_cannot_reach": [
+   "ed150a81",
+   "Pressless App はこのリポジトリにアクセスできません。GitHub で自分の画像をクリックし、Settings、Applications の順に開いて、Pressless App のインストール先にこのリポジトリが含まれているか確認してください。それから、もう一度「次へ」を押してください。"
+  ],
+  "setup.hint.elsewhere": [
+   "6ce5b053",
+   "このリポジトリはすでに別の方法でサイトをウェブに公開しているため、Pressless はここに公開できません。「戻る」を押して、別の新しいリポジトリを選んでください。このリポジトリの GitHub Pages の設定はそのままにしてください。変更すると、今あるサイトが公開されなくなります。"
+  ],
+  "setup.hint.key_malformed": [
+   "48b5bf5b",
+   "公開キーにはスペースや改行は入りません。もう一度貼り付けてください。"
+  ],
+  "setup.hint.key_missing": [
+   "a6d5102c",
+   "公開キーを貼り付けてください。"
+  ],
+  "setup.hint.key_not_granted": [
+   "9be0608c",
+   "このキーではそのリポジトリにアクセスできません。GitHub でキーを編集し、Repository access でサイトのリポジトリを選んでください。"
+  ],
+  "setup.hint.made_elsewhere": [
+   "1bce5cca",
+   "このリポジトリにあるのはツールがサイトを作るための材料で、サイトのウェブページではありません。Pressless はまだこれを取り込めません。「戻る」を押して別のリポジトリを選んでください。"
+  ],
+  "setup.hint.measurement_id": [
+   "800be4bf",
+   "測定 ID は Google の表示どおり、G- の後に大文字の英字と数字が続く形で入力するか、空のままにしてください。"
+  ],
+  "setup.hint.name_alone": [
+   "dc6f333b",
+   "GitHub でアカウント名の後に表示されている、リポジトリ名だけを入力してください。"
+  ],
+  "setup.hint.no_account": [
+   "4d954191",
+   "その名前のアカウントは GitHub にありません。綴りを確認するか、先にアカウントの作成を済ませてください。"
+  ],
+  "setup.hint.no_pages_read": [
+   "8019e313",
+   "このキーでは GitHub Pages を確認できません。GitHub でキーを編集し、Repository permissions で Pages を Read and write にしてください。"
+  ],
+  "setup.hint.no_pages_write": [
+   "05f5ce77",
+   "このキーでは GitHub Pages をオンにできません。GitHub でキーを編集し、Repository permissions で Pages と Administration を Read and write にしてから、もう一度「次へ」を押してください。"
+  ],
+  "setup.hint.no_such_repository": [
+   "8fe6ccf9",
+   "このキーでアクセスできる、その名前のリポジトリは GitHub にありません。"
+  ],
+  "setup.hint.not_installed": [
+   "d861b927",
+   "GitHub では、まだアカウントに Pressless App がインストールされていません。上の手順を行ってから、もう一度「次へ」を押してください。"
+  ],
+  "setup.hint.not_public": [
+   "18a10e42",
+   "その名前の Public リポジトリは GitHub に見つかりません。綴りと、作成時に Public を選んだかを確認してください。"
+  ],
+  "setup.hint.other_account": [
+   "942815db",
+   "GitHub に {typed} ではなく {signed_in} としてサインインしました。{typed} を使うには、github.com でそのアカウントに切り替えるか、上の名前を直してください。それから「次へ」を押してもう一度サインインしてください。"
+  ],
+  "setup.hint.repository": [
+   "6b113953",
+   "GitHub の表示どおり、所有者/名前 の形で入力してください。"
+  ],
+  "setup.hint.sign_in_gone": [
+   "16636b4d",
+   "そのサインイン情報はもうこのコンピューターにありません。下の「別のアカウントでサインイン」を使ってください。"
+  ],
+  "setup.hint.site_address": [
+   "b257ed1d",
+   "https:// から始まるサイトの完全なアドレスを入力してください。"
+  ],
+  "setup.hint.site_description": [
+   "aee6cfa0",
+   "説明は一行で書くか、空のままにしてください。"
+  ],
+  "setup.hint.site_icon": [
+   "bfd99683",
+   "画像をもう一度選ぶか、削除してください。"
+  ],
+  "setup.hint.site_language": [
+   "08376646",
+   "表示されている言語から一つ選んでください。"
+  ],
+  "setup.hint.site_name": [
+   "7dd593dd",
+   "サイト名を一行で入力してください。"
+  ],
+  "setup.hint.site_picture": [
+   "bfd99683",
+   "画像をもう一度選ぶか、削除してください。"
+  ],
+  "setup.hint.site_unreadable": [
+   "d1b6e116",
+   "このリポジトリのサイトは GitHub Actions で作成されていますが、Pressless はそのアドレスにあるトップページを読み取れませんでした。ブラウザーでサイトが開くか確認してから、もう一度「次へ」を押してください。開かない場合は、「戻る」を押して別のリポジトリを選んでください。何も変更していません。"
+  ],
+  "setup.hint.taken": [
+   "e0d73217",
+   "その名前のリポジトリはすでにアカウントにあります。別の名前を選んでください。"
+  ],
+  "setup.hint.type_account": [
+   "a7a0a5f3",
+   "GitHub アカウント名を GitHub の表示どおりに入力してください。"
+  ],
+  "setup.install": [
+   "2bccb307",
+   "サイトは GitHub に置かれ、無料で公開されます。Pressless がそこにサイトを置けるよう許可してください："
+  ],
+  "setup.install.1": [
+   "6057c012",
+   "{link} を開きます。"
+  ],
+  "setup.install.2": [
+   "83eadfbb",
+   "GitHub でユーザーの選択を求められたら、<b>Continue</b>（<b>{account}</b> の横）をクリックします。"
+  ],
+  "setup.install.3": [
+   "ac4ea87e",
+   "<b>for these repositories</b> では、<b>All repositories</b> を選んだままにします。最後に Pressless が範囲を絞ります。"
+  ],
+  "setup.install.4": [
+   "4d18a292",
+   "<b>Install</b> をクリックしてから、ここに戻って<b>次へ</b>を押します。"
+  ],
+  "setup.install.already": [
+   "758303b8",
+   "<b>Install</b> ボタンがなく設定画面が表示された場合は、Pressless はすでに許可を得ています。ここに戻って<b>次へ</b>を押してください。"
+  ],
+  "setup.install.happening": [
+   "a77c1b3c",
+   "Pressless は GitHub 上の専用アプリ「Pressless App」を通じて動作し、許可したリポジトリにしかアクセスしません。リポジトリとは、サイトを置く GitHub 上のフォルダーのことです。次に Pressless がサイトのリポジトリを作り、最後にアプリのアクセスをそのリポジトリだけに絞る方法をお知らせします。"
+  ],
+  "setup.key": [
+   "5b5a0c9e",
+   "Pressless には、サイトのリポジトリだけにアクセスできるキーが必要です。作成してください："
+  ],
+  "setup.key.kept": [
+   "55a05d66",
+   "Pressless はすでに受け取ったキーを持っています。そのまま使う場合は欄を空のままにし、新しいキーを使う場合は貼り付けてください。"
+  ],
+  "setup.key.safe": [
+   "d1680310",
+   "Pressless はキーをコンピューター自体の安全な保管場所に保管し、人に見せるファイルには決して書きません。"
+  ],
+  "setup.key_kept": [
+   "a8bb39cc",
+   "Pressless がすでに持っているキーを使う場合は、キーの欄を空のままにしてください。"
+  ],
+  "setup.look.commons": [
+   "6aa9f1a4",
+   "広場"
+  ],
+  "setup.look.commons.about": [
+   "eb83496f",
+   "クラブやコミュニティに"
+  ],
+  "setup.look.harbour": [
+   "d712d28b",
+   "港"
+  ],
+  "setup.look.harbour.about": [
+   "b89a4307",
+   "ニュースやニュースレターに"
+  ],
+  "setup.look.letter": [
+   "1bf163f2",
+   "手紙"
+  ],
+  "setup.look.letter.about": [
+   "d0b465c6",
+   "シンプルな文書に"
+  ],
+  "setup.look.market": [
+   "5238d9bd",
+   "マーケット"
+  ],
+  "setup.look.market.about": [
+   "4ca6b44b",
+   "小さなお店や会社に"
+  ],
+  "setup.look.meadow": [
+   "02957438",
+   "草原"
+  ],
+  "setup.look.meadow.about": [
+   "baaed471",
+   "詩や物語などの文章に"
+  ],
+  "setup.look.stage": [
+   "de838855",
+   "ステージ"
+  ],
+  "setup.look.stage.about": [
+   "d27c3b28",
+   "ミュージシャンやバンドに"
+  ],
+  "setup.look.studio": [
+   "0aa91af2",
+   "スタジオ"
+  ],
+  "setup.look.studio.about": [
+   "a9b0755b",
+   "ポートフォリオに"
+  ],
+  "setup.look.sunrise": [
+   "9c7c53e8",
+   "日の出"
+  ],
+  "setup.look.sunrise.about": [
+   "6829eb08",
+   "個人サイトや日記に"
+  ],
+  "setup.name_not_moved": [
+   "4c459c5c",
+   "Pressless はサイト名をサイト自身のファイルに移せませんでした。次回起動時にもう一度試します：{reason}"
+  ],
+  "setup.narrow": [
+   "22dac239",
+   "Pressless App はアカウントのすべてのリポジトリにアクセスできます。サイトのリポジトリだけに絞るには、GitHub で自分の画像をクリックし、<b>Settings</b>、<b>Applications</b> の順に開きます。<b>Configure</b>（<b>Pressless App</b> の横）をクリックし、<b>Only select repositories</b> を選んで <b>{repository}</b> を選択し、<b>Save</b> をクリックします。"
+  ],
+  "setup.new_key.1": [
+   "e7612ac1",
+   "GitHub で右上の自分の画像をクリックし、<b>Settings</b> をクリックします。"
+  ],
+  "setup.new_key.2": [
+   "1ff5c047",
+   "左側の一覧のいちばん下にある <b>Developer settings</b>、<b>Personal access tokens</b>、<b>Fine-grained tokens</b> の順にクリックします。"
+  ],
+  "setup.new_key.3": [
+   "0e2c490e",
+   "<b>Generate new token</b> をクリックします。名前を <b>Pressless</b> にして、有効期限を選びます。期限が切れたら、同じ方法で新しいキーを作り、設定に貼り付けてください。"
+  ],
+  "setup.new_key.4": [
+   "0cc91817",
+   "<b>Repository access</b> で <b>Only select repositories</b> を選び、サイトのリポジトリを選びます。"
+  ],
+  "setup.new_key.5": [
+   "a2b102d9",
+   "<b>Repository permissions</b> で、<b>Contents</b>、<b>Pages</b>、<b>Administration</b> をそれぞれ <b>Read and write</b> にします。サイトをオンにするには Administration が必要です。"
+  ],
+  "setup.new_key.6": [
+   "a2d8db20",
+   "<b>Generate token</b> をクリックして、コピーします。GitHub が表示するのは一度だけです。"
+  ],
+  "setup.new_repository": [
+   "5a37d17f",
+   "Pressless が GitHub にサイトの置き場所を作ります。その名前がサイトのアドレスになります。"
+  ],
+  "setup.new_repository.1": [
+   "696c612a",
+   "<a href=\"https://github.com/new\" target=\"_blank\" rel=\"noopener\">github.com/new</a> を開きます。または GitHub で、右上の <b>+</b> をクリックしてから <b>New repository</b> をクリックします。"
+  ],
+  "setup.new_repository.2": [
+   "9c107e11",
+   "<b>Repository name</b> に <b>{account}.github.io</b> と入力します。するとサイトのアドレスは https://{account}.github.io になります。ほかの名前でもかまいません。その場合は https://{account}.github.io/<i>名前</i>/ になります。"
+  ],
+  "setup.new_repository.3": [
+   "fa131e81",
+   "<b>Public</b> を選びます。GitHub が無料でサイトを公開するのは Public リポジトリからだけです。"
+  ],
+  "setup.new_repository.4": [
+   "bad217a0",
+   "<b>Create repository</b> をクリックします。ほかはすべてそのままにします。"
+  ],
+  "setup.new_repository.happening": [
+   "cc93ef31",
+   "置き場所とはリポジトリのことで、サイトを置く GitHub 上のフォルダーです。GitHub が無料でサイトを公開するのは公開（Public）リポジトリからだけなので、Pressless は Public で作成します。"
+  ],
+  "setup.new_repository.named": [
+   "39156c52",
+   "<b>{account}.github.io</b> という名前にすると、サイトのアドレスは https://{account}.github.io になります。ほかの名前でもかまいません。その場合は https://{account}.github.io/<i>名前</i>/ になります。"
+  ],
+  "setup.onward": [
+   "8b7290b0",
+   "マイサイトへ"
+  ],
+  "setup.pages": [
+   "49266583",
+   "「次へ」を押すと、Pressless が GitHub でサイトを確認します。まだウェブに公開されていなければ Pressless がオンにし、サイトの置き場所にすでにあるものもウェブに公開されます。すでにウェブに公開されているサイトはそのままです。"
+  ],
+  "setup.pages.happening": [
+   "5719890f",
+   "GitHub Pages は、リポジトリをウェブに公開する仕組みです。Pressless はこれを確認し、オフならオンにします。"
+  ],
+  "setup.pages.nojekyll": [
+   "df70a052",
+   "また、.nojekyll という空のファイルをリポジトリに追加します。これにより GitHub は、Pressless が作ったとおりにサイトのファイルを表示します。"
+  ],
+  "setup.pick.new": [
+   "82f142a5",
+   "新しく作成"
+  ],
+  "setup.pick.unlisted": [
+   "fb0e4c75",
+   "Pressless は GitHub アカウントにあるサイトの一覧を取得できませんでした。使いたいサイトがある場合は、下にその名前を入力してください。"
+  ],
+  "setup.pick.which": [
+   "a1d08a70",
+   "GitHub アカウントにはすでに次のサイトがあります。Pressless に取り込むサイトを一つ選ぶか、新しく作成してください。"
+  ],
+  "setup.picture.choose": [
+   "2132f604",
+   "画像を選ぶ"
+  ],
+  "setup.picture.remove": [
+   "c3812fc4",
+   "削除"
+  ],
+  "setup.privacy.failed": [
+   "04c085ed",
+   "設定は保存しましたが、プライバシーのページかそのリンクを追加できませんでした。もう一度保存すると、もう一度試します。"
+  ],
+  "setup.privacy.link": [
+   "2a059c6a",
+   "フッターにプライバシーのページへのリンクが入りました。"
+  ],
+  "setup.privacy.page": [
+   "bed484e7",
+   "サイトに、訪問者について何を記録するかを説明するプライバシーのページができました。ページ一覧から開いて、連絡先を書き加えてください。"
+  ],
+  "setup.repository": [
+   "ac7eb37f",
+   "リポジトリとは、サイトを置く GitHub 上のフォルダーです。作成してください："
+  ],
+  "setup.save": [
+   "bd10af12",
+   "リポジトリをもう一度確認して保存"
+  ],
+  "setup.section.address": [
+   "a1143188",
+   "サイトのアドレス"
+  ],
+  "setup.section.address.holds": [
+   "ca8aed93",
+   "ウェブ上のサイトの場所と独自ドメイン。"
+  ],
+  "setup.section.assistant": [
+   "c22bf759",
+   "AI アシスタント"
+  ],
+  "setup.section.assistant.holds": [
+   "f9d558c0",
+   "このコンピューターの AI アプリにサイトの作業を任せる設定。"
+  ],
+  "setup.section.computer": [
+   "26f9f95a",
+   "このコンピューター"
+  ],
+  "setup.section.computer.holds": [
+   "d63a87a8",
+   "メニューとデスクトップの Pressless、再起動、アップデート、JPEG XL。"
+  ],
+  "setup.section.connection": [
+   "f911e414",
+   "GitHub"
+  ],
+  "setup.section.connection.holds": [
+   "23384fff",
+   "サイトの公開先のリポジトリとそのキー。"
+  ],
+  "setup.section.elsewhere": [
+   "f9ae5003",
+   "保存されていません。先に{section}でこれを変更してください：{hint}"
+  ],
+  "setup.section.journal": [
+   "43b7c75d",
+   "ジャーナル"
+  ],
+  "setup.section.journal.holds": [
+   "fb93902b",
+   "タグでジャーナルから除外する記事と、「いいね」。"
+  ],
+  "setup.section.saved": [
+   "fca046cc",
+   "保存しました。"
+  ],
+  "setup.section.site": [
+   "b4aa72b0",
+   "サイト名と画像"
+  ],
+  "setup.section.site.holds": [
+   "34c5f01c",
+   "サイト名、説明の一行、アイコン、共有用画像。"
+  ],
+  "setup.section.visitors": [
+   "60d3f52a",
+   "訪問者と Google"
+  ],
+  "setup.section.visitors.holds": [
+   "57d91151",
+   "Google による訪問者の計測と、YouTube の動画。"
+  ],
+  "setup.shortcuts.app_menu": [
+   "5c8d4186",
+   "アプリメニュー"
+  ],
+  "setup.shortcuts.desktop": [
+   "0b01fa67",
+   "デスクトップに Pressless のアイコンを置く"
+  ],
+  "setup.shortcuts.icon_added": [
+   "7a3baf14",
+   "デスクトップに Pressless のアイコンがあります。"
+  ],
+  "setup.shortcuts.icon_removed": [
+   "8af7b672",
+   "デスクトップから Pressless のアイコンを取り除きました。"
+  ],
+  "setup.shortcuts.menu": [
+   "b6510faf",
+   "Pressless を{menu}に入れる"
+  ],
+  "setup.shortcuts.pinning": [
+   "760ee349",
+   "Pressless はアプリメニューに入っています。パネルに追加するには、メニューで Pressless を見つけて右クリックし、ピン留めまたはパネルに追加する項目を選んでください。項目の名前はデスクトップ環境によって異なります。"
+  ],
+  "setup.shortcuts.pinning.windows": [
+   "e06d4168",
+   "Pressless はスタートメニューに入っています。タスクバーにピン留めするには、スタートメニューで Pressless を見つけて右クリックし、「タスクバーにピン留めする」を選んでください。"
+  ],
+  "setup.shortcuts.removed": [
+   "f98ec97d",
+   "Pressless は{menu}から外れました。"
+  ],
+  "setup.shortcuts.save": [
+   "f15a6c70",
+   "これを保存"
+  ],
+  "setup.shortcuts.start_menu": [
+   "c3e61eb1",
+   "スタートメニュー"
+  ],
+  "setup.shortcuts.title": [
+   "809c0f8f",
+   "アプリメニューとデスクトップ"
+  ],
+  "setup.shortcuts.title.windows": [
+   "63ae8b15",
+   "スタートメニューとデスクトップ"
+  ],
+  "setup.shortcuts.unavailable": [
+   "ee2f6fd2",
+   "Pressless がメニューやデスクトップに自分を追加できるのは、ダウンロードしたファイルから起動したときだけです。"
+  ],
+  "setup.shortcuts.unchanged": [
+   "3d4a49e6",
+   "変更の必要はありませんでした。"
+  ],
+  "setup.shortcuts.untick": [
+   "50cd5e85",
+   "取り除くには、チェックを外して保存してください。"
+  ],
+  "setup.sign_up.1": [
+   "8d45e9d1",
+   "<a href=\"https://github.com/signup\" target=\"_blank\" rel=\"noopener\">github.com/signup</a> を開きます。"
+  ],
+  "setup.sign_up.2": [
+   "d61a6c56",
+   "メールアドレス、パスワード、ユーザー名を入力し、GitHub の手順に従います。本人確認のため、メールにコードが届きます。"
+  ],
+  "setup.sign_up.3": [
+   "d34536d5",
+   "プランを聞かれたら、無料プランで Pressless には十分です。"
+  ],
+  "setup.signed_in": [
+   "23eb87a8",
+   "Pressless は GitHub にサインインしています。下にキーを入力すると、サインインの代わりにそのキーを使います。<a href=\"/setup/github\">GitHub にもう一度サインイン</a>。"
+  ],
+  "setup.signin.account": [
+   "104b73d1",
+   "サイトを置く GitHub アカウントの名前を入力してください。複数のアカウントをお持ちの場合、Pressless はこのアカウントでサインインしたかを確認します。"
+  ],
+  "setup.signin.continue_as": [
+   "07863def",
+   "{account} として続ける"
+  ],
+  "setup.signin.someone_else": [
+   "7fdf109b",
+   "別のアカウントでサインイン"
+  ],
+  "setup.signin.which": [
+   "06488a1f",
+   "ほかのサイトがすでに GitHub にサインインしています。"
+  ],
+  "setup.site": [
+   "b82de6bd",
+   "サイトのアドレスは {link} です。初めて公開してから表示されるまで、数分かかることがあります。"
+  ],
+  "setup.site.finish": [
+   "6ff88876",
+   "「次へ」を押すと、最後にもう一度 GitHub ですべてを確認して完了します。"
+  ],
+  "setup.starter.box": [
+   "9c91ac53",
+   "スターターサイトから始める：ホームページ、自己紹介のページ、メニュー、ヘッダー、フッターが用意され、自由に変更できます。"
+  ],
+  "setup.starter.box.empty": [
+   "f18aea9c",
+   "すでにあるサイトを取り込む場合は、チェックを外したままにしてください。取り込みには空の Pressless が必要です。"
+  ],
+  "setup.starter.look": [
+   "5f584679",
+   "外観（後からどこでも変更できます）"
+  ],
+  "setup.starter.publish": [
+   "758f0e48",
+   "ウェブに公開するには、<b>ページ</b>画面で<b>ホーム</b>を開き、<b>サイトに反映</b>を押してください。"
+  ],
+  "setup.starter.unpublished": [
+   "abd9fb52",
+   "スターターサイトはまだウェブに公開されていません。"
+  ],
+  "setup.step.account": [
+   "d9246f26",
+   "GitHub アカウント"
+  ],
+  "setup.step.install": [
+   "5878fcbd",
+   "Pressless がサイトにアクセスできるようにする"
+  ],
+  "setup.step.key": [
+   "ba46cbad",
+   "Pressless 用のキー"
+  ],
+  "setup.step.pages": [
+   "38162e61",
+   "サイトをオンにする"
+  ],
+  "setup.step.repository": [
+   "e934e6e2",
+   "サイトの置き場所"
+  ],
+  "setup.step.site": [
+   "5af93124",
+   "マイサイト"
+  ],
+  "setup.step.welcome": [
+   "68058b67",
+   "Pressless のセットアップ"
+  ],
+  "setup.takein": [
+   "8bd007c8",
+   "このリポジトリにはすでに Pressless で作ったサイトがあります。Pressless が見つけたもの："
+  ],
+  "setup.takein.comments": [
+   "cdedde3e",
+   "コメントのある記事：{count}"
+  ],
+  "setup.takein.entries": [
+   "6f35b08c",
+   "公開済みの記事：{count}"
+  ],
+  "setup.takein.files": [
+   "6cc1174c",
+   "その他のファイル：{count}"
+  ],
+  "setup.takein.finish": [
+   "eaed4741",
+   "「次へ」を押すと、このサイトをこのコンピューターの Pressless にコピーして完了します。GitHub では何も変わりません。"
+  ],
+  "setup.takein.left": [
+   "d6714dd9",
+   "次のものは引き継がれません："
+  ],
+  "setup.takein.left.path": [
+   "7cf3b401",
+   "{path}（Pressless では使いません）"
+  ],
+  "setup.takein.moved": [
+   "d17040b2",
+   "Pressless が表示した後に GitHub 上のサイトが変わりました。何もコピーしていません。「戻る」で GitHub Pages のステップに戻ると、今の状態を確認できます。"
+  ],
+  "setup.takein.name": [
+   "f692ce9a",
+   "サイト名：{name}"
+  ],
+  "setup.takein.never.drafts": [
+   "8c4bc8a8",
+   "下書き。一度も公開していないため、GitHub にはありません。"
+  ],
+  "setup.takein.never.originals": [
+   "638dbdb7",
+   "元のサイズの写真。GitHub にあるのはサイトに表示される小さいコピーで、それは引き継がれます。"
+  ],
+  "setup.takein.never.settings": [
+   "e392377b",
+   "別のコンピューターで保存していた設定：Google アナリティクスの測定 ID、アナリティクスのプロパティ、「いいね」「よくないね」ボタン、YouTube チャンネル、デイリープロンプトの除外設定。サイトに何かを反映する前に、設定でもう一度設定してください。それまでは、次回の公開ですべてのページから Google アナリティクスと「いいね」「よくないね」ボタンが外れます。"
+  ],
+  "setup.takein.pages": [
+   "45aba1a4",
+   "ページ：{count}"
+  ],
+  "setup.takein.photographs": [
+   "6fb564f7",
+   "写真：{count}"
+  ],
+  "setup.takeover": [
+   "4d5bf7a4",
+   "このサイトは、GitHub Actions がこのリポジトリの中身から作成しています。Pressless はサイトのアドレスからサイトをダウンロードしました。外観やアドレスも含めて、その作成を引き継げます。見つけたもの："
+  ],
+  "setup.takeover.limits": [
+   "5ff4f221",
+   "Pressless が見つけられるのはリンクでたどれるものだけなので、どこからもリンクされていないページはダウンロードされていません。ブラウザー内でスクリプトが作るページは、そのスクリプトの空の枠として引き継がれました。初めて公開する前に、ページに目を通してください。"
+  ],
+  "setup.takeover.owed": [
+   "ebb02d2c",
+   "ウェブ上のサイトは、今も GitHub で作成されたものです。"
+  ],
+  "setup.takeover.unread": [
+   "66194fc5",
+   "次のものはサイトから読み取れなかったため、引き継がれません："
+  ],
+  "setup.welcome": [
+   "9c5f9b94",
+   "Pressless は、無料でサイトを公開できる GitHub にサイトを公開します。これから一画面ずつ準備を進めます。メールアドレスと 15 分ほどの時間が必要です。"
+  ],
+  "setup.welcome.beside": [
+   "3bc24a27",
+   "いくつかのステップは GitHub 自身のページで行います。このページはその横に開いたままにしておいてください。途中で Pressless を閉じても、続きから再開します。"
+  ],
+  "setup.welcome.moving": [
+   "f14a1101",
+   "別のコンピューターから Pressless を移しますか？その場合はこの手順ではなく、そちらで保存したサイトごとに、サイト一覧画面の「サイトファイルを開く」を使ってください。"
+  ],
+  "setup.welcome.sites": [
+   "3c8d2fee",
+   "サイト一覧画面へ"
+  ],
+  "shortcuts.comment": [
+   "79219e42",
+   "自分のサイトを書いて公開"
+  ],
+  "site.all_entries": [
+   "7c4c8197",
+   "← ジャーナルの記事一覧"
+  ],
+  "site.anonymous": [
+   "e7a8aa2d",
+   "匿名"
+  ],
+  "site.archive": [
+   "66f4804e",
+   "アーカイブ"
+  ],
+  "site.archive.description": [
+   "043c926a",
+   "{entries}すべてを年ごとに。"
+  ],
+  "site.archive.lead": [
+   "0ec795a8",
+   "{entries}すべてを新しい順に。"
+  ],
+  "site.category": [
+   "58fb160f",
+   "{category}の{entries}。"
+  ],
+  "site.comments": [
+   "355f79f2",
+   "コメント"
+  ],
+  "site.comments.closed": [
+   "1972d498",
+   "現在、新しいコメントは受け付けていません。"
+  ],
+  "site.comments.kept": [
+   "b3749dde",
+   "元のジャーナルのコメントを、書かれたままの形で残しています。"
+  ],
+  "site.comments.many": [
+   "3af8a7b7",
+   "{count}件のコメント"
+  ],
+  "site.comments.one": [
+   "e9791dd3",
+   "{count}件のコメント"
+  ],
+  "site.entries.many": [
+   "d06542eb",
+   "{count}件の記事"
+  ],
+  "site.entries.one": [
+   "c2448afb",
+   "{count}件の記事"
+  ],
+  "site.eyebrow": [
+   "43b7c75d",
+   "ジャーナル"
+  ],
+  "site.journal": [
+   "0284923e",
+   "ジャーナル"
+  ],
+  "site.journal.none": [
+   "43cc5ef0",
+   "{entries}。"
+  ],
+  "site.journal.span": [
+   "6c21f3f9",
+   "{entries}（{first}～{last}）。"
+  ],
+  "site.moved.entry": [
+   "8694a882",
+   "この記事は<a href=\"{link}\">{title}</a>に移動しました。"
+  ],
+  "site.moved.page": [
+   "689f7a36",
+   "このページは<a href=\"{link}\">{title}</a>に移動しました。"
+  ],
+  "site.newer": [
+   "71d4194e",
+   "← 新しい記事"
+  ],
+  "site.older": [
+   "ea0de0a0",
+   "古い記事 →"
+  ],
+  "site.page_of": [
+   "e212d603",
+   "{pages}ページ中{number}ページ目"
+  ],
+  "site.pagination": [
+   "7b3f674b",
+   "ページ送り"
+  ],
+  "site.tag": [
+   "fe4eb0ac",
+   "タグ「{tag}」の{entries}。"
+  ],
+  "site.unchanged": [
+   "c5108391",
+   "サイトは変わっていません。"
+  ],
+  "site.unknown": [
+   "906c50a7",
+   "Pressless はサイトが変わったかどうかを判断できません。"
+  ],
+  "site.updated": [
+   "2a43a476",
+   "サイトを更新しました。"
+  ],
+  "sites_screen.about": [
+   "0ac06d57",
+   "Pressless は複数のウェブサイトを管理できます。別のサイトを開くと Pressless が新しいタブで再起動するので、書いている途中のものは先に保存してください。"
+  ],
+  "sites_screen.backups.about": [
+   "9eb6bbe3",
+   "Pressless は毎日自動ですべてのサイトをファイルに保存し、サイトごとに最新の 7 つを残します。別のドライブ、USB メモリー、クラウドのフォルダーにあるバックアップなら、このコンピューターをなくしても安全です。"
+  ],
+  "sites_screen.backups.chosen": [
+   "299e603d",
+   "バックアップは選んだフォルダーに保存されるようになりました。"
+  ],
+  "sites_screen.backups.chosen_folder": [
+   "90b0e09d",
+   "バックアップは選んだフォルダーに保存されます。"
+  ],
+  "sites_screen.backups.default_folder": [
+   "d4c31027",
+   "バックアップはプログラムの隣の Pressless-backups フォルダーに保存されます。"
+  ],
+  "sites_screen.backups.folder": [
+   "60049b2d",
+   "別のフォルダー：その完全なアドレスを貼り付けてください"
+  ],
+  "sites_screen.backups.not_a_folder": [
+   "e3b298bf",
+   "それはフォルダーのアドレスではありません。フォルダーを開き、その完全なアドレスをコピーして、ここに貼り付けてください。"
+  ],
+  "sites_screen.backups.title": [
+   "63289f00",
+   "毎日のバックアップ"
+  ],
+  "sites_screen.backups.use": [
+   "30cbaeca",
+   "このフォルダーを使う"
+  ],
+  "sites_screen.file_about": [
+   "f937fbbd",
+   "サイト全体（文章、写真、設定）を一つのファイルに保存できます。そのファイルをここで、または別のコンピューターの Pressless で開くと、サイトとして元に戻ります。公開キーはファイルに含まれないため、サイトを開くと設定で入力を求められます。"
+  ],
+  "sites_screen.file_newer": [
+   "ad569715",
+   "そのファイルは新しいバージョンの Pressless で保存されています。どのサイトも変わっていません。Pressless を更新してから、もう一度ファイルを開いてください。"
+  ],
+  "sites_screen.file_refused": [
+   "d11408a7",
+   "そのファイルはサイトとして開けませんでした。どのサイトも変わっていません。Pressless が保存したファイルを選んでください。"
+  ],
+  "sites_screen.file_title": [
+   "6b5eaf0e",
+   "サイト全体の保存と読み込み"
+  ],
+  "sites_screen.file_unnamed": [
+   "cc183fe4",
+   "Pressless のサイト"
+  ],
+  "sites_screen.going": [
+   "5ce91cbb",
+   "まもなく新しいタブでもう一度開きます。このタブは閉じてかまいません。"
+  ],
+  "sites_screen.move.button": [
+   "8fb33101",
+   "Pressless を新しいコンピューターに移す"
+  ],
+  "sites_screen.move.carry": [
+   "77c69ecd",
+   "ファイルを USB メモリーか、両方のコンピューターから使えるクラウドのフォルダーにコピーします。それから新しいコンピューターで Pressless をダウンロードして起動します。"
+  ],
+  "sites_screen.move.open": [
+   "aa1034d0",
+   "新しいコンピューターでサイト一覧画面を開き、ファイルごとに「サイトファイルを開く」を使います。公開キーはファイルには含まれないため、各サイトを開いたら設定で入力してください。"
+  ],
+  "sites_screen.move.save": [
+   "ceb734ba",
+   "移したいサイトをすべて保存してください。それぞれファイルとしてダウンロードされ、たいていはダウンロードフォルダーに入ります。"
+  ],
+  "sites_screen.move.save_one": [
+   "45983840",
+   "{site} を保存"
+  ],
+  "sites_screen.move.step_carry": [
+   "8922df10",
+   "2. ファイルを新しいコンピューターに持っていく"
+  ],
+  "sites_screen.move.step_open": [
+   "a837d971",
+   "3. そこでファイルをそれぞれ開く"
+  ],
+  "sites_screen.move.step_save": [
+   "95d1e75f",
+   "1. サイトをそれぞれファイルに保存する"
+  ],
+  "sites_screen.move.title": [
+   "8fb33101",
+   "Pressless を新しいコンピューターに移す"
+  ],
+  "sites_screen.new": [
+   "f9269a4c",
+   "新しいサイトを始める"
+  ],
+  "sites_screen.not_a_site": [
+   "d75ef7e8",
+   "そのサイトはもうありません。一覧から選んでください。"
+  ],
+  "sites_screen.open": [
+   "ed077f3d",
+   "開く"
+  ],
+  "sites_screen.open_file": [
+   "e946f62d",
+   "サイトファイルを開く"
+  ],
+  "sites_screen.open_now": [
+   "7ffdd653",
+   "（開いています）"
+  ],
+  "sites_screen.remove": [
+   "c3812fc4",
+   "削除"
+  ],
+  "sites_screen.remove.keep": [
+   "fdce5da2",
+   "残す"
+  ],
+  "sites_screen.remove.title": [
+   "ac34126b",
+   "{site} をこの一覧から削除しますか？"
+  ],
+  "sites_screen.remove.what": [
+   "4f9e84b3",
+   "Pressless はまず、バックアップの保存先である {folder} フォルダーに一つのファイルとして保存し、それからこのコンピューターから削除します。GitHub 上のサイトはウェブに公開されたままです。元に戻すには、ここでそのファイルを開いてください。"
+  ],
+  "sites_screen.removed": [
+   "83cb53fb",
+   "削除しました。{folder} フォルダーに {file} として保存されています。ここで開くと元に戻せます。"
+  ],
+  "sites_screen.save": [
+   "73b9c22a",
+   "このサイトをファイルに保存"
+  ],
+  "sites_screen.title": [
+   "775fb009",
+   "サイト一覧"
+  ],
+  "sites_screen.unnamed": [
+   "a379f8be",
+   "新しいサイト"
+  ],
+  "starter.about": [
+   "4efca0d1",
+   "自己紹介"
+  ],
+  "starter.about.title": [
+   "ad153adc",
+   "自己紹介 — {name}"
+  ],
+  "starter.about.words": [
+   "d057efb3",
+   "自分が誰で、このサイトが何のためのものかを書いてください。"
+  ],
+  "starter.footer_note": [
+   "b1cf29f0",
+   "サイトのフッター：すべてのページがこれを使って作られます。"
+  ],
+  "starter.header_note": [
+   "77817bca",
+   "サイトのヘッダー：すべてのページがこれを使って作られます。"
+  ],
+  "starter.home": [
+   "3a786953",
+   "ホーム"
+  ],
+  "starter.home.words": [
+   "b8f9a62c",
+   "ここはホームページです。この文章を、サイトの内容を伝える言葉に書き換えてください。"
+  ],
+  "starter.menu": [
+   "efe10c80",
+   "メイン"
+  ],
+  "starter.new_page.words": [
+   "3f4f4266",
+   "このページの文章をここに書いてください。"
+  ],
+  "starter.privacy": [
+   "54a57c31",
+   "プライバシー"
+  ],
+  "starter.privacy.counted": [
+   "a9e8897a",
+   "数えられるもの：読まれたページ、訪問元の国と地域、使われた端末とブラウザーの種類。数値はサイトがどのように読まれているかを知るためだけに使われます。"
+  ],
+  "starter.privacy.counting": [
+   "79964aa6",
+   "このサイトは、Google が運営するサービスである Google アナリティクスで訪問を数えています。Google アナリティクスは、訪問を一つずつ区別するために、ブラウザーが保存する小さなファイルである Cookie を使います。"
+  ],
+  "starter.privacy.policy": [
+   "fcdfae96",
+   "Google がこの情報をどう扱うかは、Google 自身のプライバシーポリシーに書かれています：<a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>。どのサイトでも Google アナリティクスに訪問を数えられないようにするには、Google の<a href=\"https://tools.google.com/dlpage/gaoptout\">オプトアウト アドオン</a>をインストールできます。"
+  ],
+  "starter.privacy.questions": [
+   "20d25518",
+   "情報についてのお問い合わせ：この文を、このサイトの運営者への連絡方法に書き換えてください。"
+  ],
+  "starter.privacy.recaptcha": [
+   "a2a9b27c",
+   "自動投票を防ぐため、どの記事のページも、訪問のたびに、ボタンが押される前から Google の reCAPTCHA と Firebase の App Check を読み込みます。"
+  ],
+  "starter.privacy.title": [
+   "9cc8e601",
+   "プライバシー — {name}"
+  ],
+  "starter.privacy.votes": [
+   "d4ef51df",
+   "このサイトの記事には「いいね」「よくないね」ボタンがあります。ボタンを押すと、ブラウザーにランダムな ID が保存され、投票が Google Firebase のデータベースに保存されます。投票とランダムな ID は誰でも読めます。"
+  ],
+  "starter.privacy.votes.who": [
+   "02450a8d",
+   "名前、メールアドレス、アカウントは使いません。ボタンを押したり数を読み込んだりするとき、Google にはインターネット上のアドレスが伝わります。Google がこの情報をどう扱うかは、Google 自身のプライバシーポリシーに書かれています：<a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>。"
+  ],
+  "starter.this_site": [
+   "fb625242",
+   "このサイト"
+  ],
+  "starter.welcome": [
+   "bfd3c224",
+   "{name} へようこそ"
+  ],
+  "takeover.added": [
+   "6a015ed7",
+   "GitHub がページをそのまま表示するよう、Pressless は空のファイル .nojekyll を追加します。"
+  ],
+  "takeover.added_domain": [
+   "a2b63a32",
+   "Pressless は CNAME ファイルに {domain} が書かれていることを確認し、サイトでそのドメインを使い続けます。"
+  ],
+  "takeover.address": [
+   "bbd7659d",
+   "サイトのアドレスは {address} のままです。"
+  ],
+  "takeover.branch": [
+   "6fbe604a",
+   "ブランチ {branch} はそのままリポジトリに残りますが、GitHub Pages はそれを公開しなくなります。"
+  ],
+  "takeover.changes": [
+   "fbabfeac",
+   "初めて公開するまで、GitHub では何も変わらず、以前のサイトも公開されたままです。そのときに Pressless がもう一度確認します。その公開で次のものが変わります："
+  ],
+  "takeover.domain": [
+   "88be4932",
+   "サイトは独自ドメイン {domain} のままです。"
+  ],
+  "takeover.file": [
+   "b53d2a4b",
+   "GitHub で作成用のファイル {file} をご自分で削除します。これはリポジトリの履歴に残ります。"
+  ],
+  "takeover.other_files": [
+   "90eec23e",
+   ".github/workflows にあるその他のファイルは残ります。"
+  ],
+  "takeover.pages": [
+   "62753140",
+   "GitHub Pages が、GitHub での作成から Pressless が公開したものに切り替わります。"
+  ],
+  "takeover.stale": [
+   "659f2614",
+   "Pressless は、このサイトが使っていないドメインが書かれた CNAME ファイルを削除します。"
+  ],
+  "templates.about": [
+   "ea0a0d5b",
+   "テンプレート<strong>{name}</strong>。これがページとして\nサイトに載ることはありません。新しいものを始めるときのひな形になります。"
+  ],
+  "templates.bin": [
+   "d753b8bf",
+   "このテンプレートを削除"
+  ],
+  "templates.journal": [
+   "b3434c06",
+   "シンプルな日記"
+  ],
+  "templates.journal.body": [
+   "e9d366dc",
+   "何があったかを、自分の言葉で。"
+  ],
+  "templates.lyric": [
+   "b405b979",
+   "歌詞（番あり）"
+  ],
+  "templates.lyric.body": [
+   "47f51aa3",
+   "{{muted}}1番{{/}}\n1番の一行目\n次の行\n\n{{muted}}サビ{{/}}\nサビは一度だけ書きます\n\n{{muted}}2番{{/}}\n2番の歌詞"
+  ],
+  "templates.name": [
+   "dcd1d522",
+   "名前"
+  ],
+  "templates.new": [
+   "30d87ec4",
+   "新しいテンプレート"
+  ],
+  "templates.photograph": [
+   "6a640ac4",
+   "写真1枚を中心にした記事"
+  ],
+  "templates.photograph.body": [
+   "569e395d",
+   "{{photo: your-photograph.jpg | 写真のキャプション}}\n\n写真について数行。"
+  ],
+  "templates.poem": [
+   "3af49622",
+   "詩"
+  ],
+  "templates.poem.body": [
+   "66c928ba",
+   "詩の一行目\n二行目\n\n空行で次の連が始まります。"
+  ],
+  "templates.save": [
+   "1509f561",
+   "保存"
+  ],
+  "templates.unreadable": [
+   "0a54f0e2",
+   "Pressless はテンプレートのフォルダーを開けません。"
+  ],
+  "templates.yours": [
+   "bc183962",
+   "テンプレート一覧"
+  ],
+  "themes.blocky_overworld": [
+   "b3b39675",
+   "ブロックの地上"
+  ],
+  "themes.bonfire": [
+   "f5d1dce6",
+   "かがり火"
+  ],
+  "themes.bounty_hunter": [
+   "498f1172",
+   "賞金稼ぎ"
+  ],
+  "themes.contrast_dark": [
+   "aee3457a",
+   "ハイコントラスト（ダーク）"
+  ],
+  "themes.contrast_light": [
+   "85ca5680",
+   "ハイコントラスト（ライト）"
+  ],
+  "themes.dark": [
+   "60acc53f",
+   "ダーク"
+  ],
+  "themes.desert_lab": [
+   "0b8e6c0e",
+   "砂漠の研究所"
+  ],
+  "themes.digital_rain": [
+   "d6ccc2e6",
+   "デジタルの雨"
+  ],
+  "themes.dream_house": [
+   "ae1b6a6b",
+   "夢の家"
+  ],
+  "themes.follow": [
+   "bdc54772",
+   "コンピューターの設定に合わせる"
+  ],
+  "themes.forest_hero": [
+   "60a9e311",
+   "森の勇者"
+  ],
+  "themes.group.basic": [
+   "0e35f6e9",
+   "基本"
+  ],
+  "themes.group.films": [
+   "ffac2ae2",
+   "映画風"
+  ],
+  "themes.group.games": [
+   "f43590e7",
+   "ゲーム風"
+  ],
+  "themes.group.tv": [
+   "ca7d7734",
+   "テレビ風"
+  ],
+  "themes.hyperspace": [
+   "919df005",
+   "ハイパースペース"
+  ],
+  "themes.label": [
+   "efb52e71",
+   "テーマ"
+  ],
+  "themes.light": [
+   "dbcd5e7b",
+   "ライト"
+  ],
+  "themes.middle_realm": [
+   "cd6ed488",
+   "真ん中の王国"
+  ],
+  "themes.neon_city": [
+   "c92c1c20",
+   "ネオンの街"
+  ],
+  "themes.pipe_land": [
+   "40ee5503",
+   "土管の国"
+  ],
+  "themes.replicant_night": [
+   "1912dbeb",
+   "レプリカントの夜"
+  ],
+  "themes.ringworld": [
+   "9eba3257",
+   "リングワールド"
+  ],
+  "themes.silver_sword": [
+   "2b22b355",
+   "銀の剣"
+  ],
+  "themes.size.label": [
+   "d68761cc",
+   "文字の大きさ"
+  ],
+  "themes.size.large": [
+   "ab80540d",
+   "大"
+  ],
+  "themes.size.larger": [
+   "b05e2520",
+   "特大"
+  ],
+  "themes.size.largest": [
+   "5511a4b7",
+   "最大"
+  ],
+  "themes.size.normal": [
+   "a7248eeb",
+   "標準"
+  ],
+  "themes.speed_zone": [
+   "4846b5ee",
+   "スピードゾーン"
+  ],
+  "themes.spice_desert": [
+   "fd4388f7",
+   "スパイスの砂漠"
+  ],
+  "themes.test_chamber": [
+   "cbea25ce",
+   "テストチェンバー"
+  ],
+  "themes.time_box": [
+   "933be42a",
+   "タイムボックス"
+  ],
+  "themes.upside_down": [
+   "f07f0eef",
+   "裏側の世界"
+  ],
+  "themes.valley_farm": [
+   "c0856021",
+   "谷の農場"
+  ],
+  "themes.wasteland": [
+   "5a2b4539",
+   "荒野の端末"
+  ],
+  "themes.winter_is_near": [
+   "068894ae",
+   "冬が近い"
+  ],
+  "themes.yellow_town": [
+   "3861ac50",
+   "黄色い町"
+  ],
+  "tray.open": [
+   "07d55f2a",
+   "Pressless を開く"
+  ],
+  "tray.restart": [
+   "6b983a81",
+   "再起動"
+  ],
+  "tray.stop": [
+   "dc86111c",
+   "Pressless を終了"
+  ],
+  "tray.tooltip": [
+   "8afecbf2",
+   "Pressless は動作中です"
+  ],
+  "undo.demoted_many": [
+   "a23760ac",
+   "{count}を下書きに戻しました"
+  ],
+  "undo.demoted_one": [
+   "6eef5137",
+   "{count}を下書きに戻しました"
+  ],
+  "undo.entries": [
+   "d06542eb",
+   "記事{count}件"
+  ],
+  "undo.kept_many": [
+   "e44c9638",
+   "{count}についてはご自分の版を下書きとして保持"
+  ],
+  "undo.kept_one": [
+   "fa733e32",
+   "{count}についてはご自分の版を下書きとして保持"
+  ],
+  "undo.one_entry": [
+   "c2448afb",
+   "記事{count}件"
+  ],
+  "undo.one_page": [
+   "49bd2f7a",
+   "{count}ページ"
+  ],
+  "undo.pages": [
+   "d46e57d6",
+   "{count}ページ"
+  ],
+  "undo.restored": [
+   "e4cb041d",
+   "{count}を復元"
+  ],
+  "undo.summary": [
+   "4d7a1137",
+   "サイトを元の状態に戻しました：{clauses}。"
+  ],
+  "undo.unchanged": [
+   "7714ec9e",
+   "サイトはすでに前回の公開前の状態です。"
+  ],
+  "undo.waiting": [
+   "ba5b2b2b",
+   "{count}をサイトから外して待機中に"
+  ],
+  "updating.changes": [
+   "9f0f4eb7",
+   "バージョン {version} からの新機能"
+  ],
+  "updating.changes.version": [
+   "a1874512",
+   "バージョン {version}"
+  ],
+  "updating.checking": [
+   "8ab7260e",
+   "Pressless は起動するたびに新しいバージョンを確認します。"
+  ],
+  "updating.console": [
+   "7cfc5018",
+   "Pressless を更新しています。このウィンドウは閉じてかまいません。"
+  ],
+  "updating.installing": [
+   "72b6a77e",
+   "Pressless はバージョン {version} をインストールしています。まもなく自動的にもう一度開きます。戻ると、このタブは自動的に続きます。新しいタブが開いた場合は、そちらを使ってください。"
+  ],
+  "updating.later": [
+   "73b6e48a",
+   "後で"
+  ],
+  "updating.look": [
+   "8c18e33f",
+   "起動時に確認する"
+  ],
+  "updating.not_checking": [
+   "79f81c0f",
+   "Pressless は新しいバージョンを確認しません。"
+  ],
+  "updating.not_reopened": [
+   "180977cd",
+   "Pressless はバージョン {version} に更新されましたが、自動的にもう一度開けませんでした。ウィンドウを閉じて、もう一度起動してください。"
+  ],
+  "updating.offer": [
+   "4fd99886",
+   "Pressless {version} をインストールできます。サイトはそのままです。"
+  ],
+  "updating.skip": [
+   "6f4676c4",
+   "このバージョンをスキップ"
+  ],
+  "updating.stop_looking": [
+   "86f92968",
+   "確認をやめる"
+  ],
+  "updating.update_now": [
+   "63bf0452",
+   "今すぐ更新"
+  ],
+  "usage.agree": [
+   "ec54804e",
+   "匿名の利用状況レポートを送信する"
+  ],
+  "usage.explain": [
+   "a3875d82",
+   "Pressless は、どの画面を使うか、セットアップがどこで止まるか、何がうまくいかないかについての匿名のレポートを、バージョンとシステムの情報とともに送信できます。皆さんが困っていることを直すのに役立ちます。文章、ページ名、サイトのアドレス、ファイルは決して含まれません。送信したレポートはすべて利用状況レポートで確認でき、いつでもオフにできます。"
+  ],
+  "usage.no": [
+   "49780701",
+   "送信しない"
+  ],
+  "usage.none_sent": [
+   "25e7e466",
+   "レポートはまだ送信されていません。"
+  ],
+  "usage.off": [
+   "cb89d62a",
+   "利用状況レポートはオフです。何も送信されません。"
+  ],
+  "usage.on": [
+   "a3936d8e",
+   "利用状況レポートはオンです。"
+  ],
+  "usage.sent": [
+   "209449f5",
+   "送信したレポート（新しい順）"
+  ],
+  "usage.title": [
+   "accbe5ad",
+   "利用状況レポート"
+  ],
+  "usage.turn_off": [
+   "bc9bff47",
+   "利用状況レポートをオフにする"
+  ],
+  "usage.turn_on": [
+   "cc591c78",
+   "利用状況レポートをオンにする"
+  ],
+  "usage.unavailable": [
+   "244bbe61",
+   "この Pressless では利用状況レポートを使えないため、何も送信されません。"
+  ],
+  "usage.yes": [
+   "c7f45be5",
+   "はい、送信する"
+  ],
+  "votes.dislike": [
+   "119cec41",
+   "よくないね"
+  ],
+  "votes.like": [
+   "64f915cb",
+   "いいね"
+  ],
+  "votes_setup.about": [
+   "618e5f62",
+   "数は、Google の無料の Firebase データベース（ご自分のもの）に保存されます。次の手順で作成します。請求先アカウントは必要なく、それがなければ料金がかかることはありません。"
+  ],
+  "votes_setup.app_check": [
+   "ba5b1b80",
+   "App Check を使うとスクリプトによる投票がしにくくなりますが、すべての記事のページに Google の reCAPTCHA が入り、訪問のたびに月 10,000 回の無料枠を使います。請求先アカウントがないと、翌月までボタンが動かなくなります。"
+  ],
+  "votes_setup.app_check.box": [
+   "64730ad2",
+   "reCAPTCHA Enterprise のサイトキー"
+  ],
+  "votes_setup.app_check.steps": [
+   "58f904e7",
+   "それでも使う場合は、Firebase の App Check で reCAPTCHA Enterprise を使ってウェブアプリを登録し、下にサイトキーを貼り付けてください。Pressless はこれをコンピューターから確認できません。"
+  ],
+  "votes_setup.app_check.title": [
+   "070c78d8",
+   "任意、オフのままがおすすめ：App Check"
+  ],
+  "votes_setup.back": [
+   "3f8e94e3",
+   "ボタンのページに戻る"
+  ],
+  "votes_setup.box": [
+   "c86d1c3d",
+   "firebaseConfig のテキスト"
+  ],
+  "votes_setup.check": [
+   "6ba7dc7c",
+   "準備ができたか確認"
+  ],
+  "votes_setup.check.anonymous": [
+   "faad4ebd",
+   "Google が匿名のサインインを拒否しました。匿名のログインをオンにしてください（ステップ 4）。"
+  ],
+  "votes_setup.check.busy": [
+   "d33997f8",
+   "Google から待つよう求められました。まだ問題があるとは限りません。数分後にもう一度お試しください。"
+  ],
+  "votes_setup.check.database": [
+   "2056fe1c",
+   "まだデータベースがありません。作成してください（ステップ 2）。"
+  ],
+  "votes_setup.check.key": [
+   "0b1873a7",
+   "Google がプロジェクトのキーを拒否しました。firebaseConfig のテキストをもう一度貼り付けてください（ステップ 5）。Google Cloud でキーを制限している場合は、コンピューターからは確認できません。公開したサイトでボタンを試してください。"
+  ],
+  "votes_setup.check.ready": [
+   "71067583",
+   "準備完了：Google はすべての確認に正しく応答しました。"
+  ],
+  "votes_setup.check.recaptcha": [
+   "c2f7daa2",
+   "App Check がオンの場合、コンピューターからは確認できません。公開したサイトでボタンを試してください。"
+  ],
+  "votes_setup.check.rules": [
+   "b14c18b6",
+   "Google が投票を拒否しました。ルールを貼り付けて公開してください（ステップ 3）。"
+  ],
+  "votes_setup.check.rules_wrong": [
+   "c979c388",
+   "データベースのルールが表示したものと違います。置き換えて公開してください（ステップ 3）。"
+  ],
+  "votes_setup.check.unreachable": [
+   "0141f235",
+   "Pressless は Google に接続できませんでした。まだ問題があるとは限りません。しばらくしてからもう一度お試しください。"
+  ],
+  "votes_setup.copied": [
+   "d249818e",
+   "コピーしました。"
+  ],
+  "votes_setup.copy": [
+   "07234cc9",
+   "ルールをコピー"
+  ],
+  "votes_setup.hint": [
+   "40ac60d2",
+   "firebaseConfig のテキストがすべてそろっていません。Firebase の表示どおりの apiKey、projectId、appId が必要です。何も保存していません。"
+  ],
+  "votes_setup.hint.recaptcha": [
+   "6bba5fc1",
+   "それは reCAPTCHA のサイトキーではありません。App Check を選んだ場合以外は、欄を空のままにしてください。何も保存していません。"
+  ],
+  "votes_setup.not_on": [
+   "248d7c45",
+   "ボタンはオフです。設定が済むまで、サイトにボタンは表示されません。"
+  ],
+  "votes_setup.off": [
+   "404e7c33",
+   "ボタンをオフにする"
+  ],
+  "votes_setup.off.done": [
+   "fccb1f9e",
+   "ボタンは次に「サイトに反映」したときに消えます。投票はデータベースに残り、プライバシーのページの文章もそのままです。"
+  ],
+  "votes_setup.on": [
+   "2e2d4600",
+   "ボタンはオンで、Firebase プロジェクト {project} で数えています。"
+  ],
+  "votes_setup.save": [
+   "0a9315c0",
+   "保存して確認"
+  ],
+  "votes_setup.saved": [
+   "814d3cca",
+   "ボタンは次に「サイトに反映」したときに表示され、プライバシーのページにボタンが何を記録するかが書かれます。"
+  ],
+  "votes_setup.saved.title": [
+   "fca046cc",
+   "保存しました。"
+  ],
+  "votes_setup.settings_link": [
+   "91ccf932",
+   "記事の下の「いいね」「よくないね」ボタン（使う場合）"
+  ],
+  "votes_setup.step.1": [
+   "28088834",
+   "<a href=\"https://console.firebase.google.com\" target=\"_blank\" rel=\"noopener\">console.firebase.google.com</a> を開いて、プロジェクトを追加します。有料プランを勧められても断ってください。Google アナリティクスは不要です。"
+  ],
+  "votes_setup.step.2": [
+   "d2a1cf28",
+   "<b>Firestore</b> データベースを本番環境モードで、いちばん近いロケーションに作成します。"
+  ],
+  "votes_setup.step.3": [
+   "2f4220a7",
+   "データベースの<b>ルール</b>で、テキストを下のテキストに置き換えて公開します。"
+  ],
+  "votes_setup.step.4": [
+   "5bb19f18",
+   "<b>Authentication</b> で<b>始める</b>を押し、ログイン方法の<b>匿名</b>をオンにします。"
+  ],
+  "votes_setup.step.5": [
+   "df6ca418",
+   "プロジェクトにウェブアプリを追加し、表示された <code>firebaseConfig</code> のテキストをコピーして、下の欄に貼り付けます。"
+  ],
+  "votes_setup.title": [
+   "8fa25537",
+   "「いいね」「よくないね」ボタン"
+  ],
+  "votes_setup.warning": [
+   "6ce429dc",
+   "サイトを公開すると、GitHub がそのテキストのキーを警告し、Google からメールが届くことがあります。これは想定どおりです。Firebase のウェブ用キーは、もともと公開される前提のものです。"
+  ],
+  "wizard.back": [
+   "76900f1b",
+   "戻る"
+  ],
+  "wizard.close": [
+   "7d9eb7ac",
+   "閉じる"
+  ],
+  "wizard.happening": [
+   "336d92e9",
+   "ここで行うこと"
+  ],
+  "wizard.help": [
+   "7a753a07",
+   "ヘルプ：{label}"
+  ],
+  "wizard.next": [
+   "1ff57a29",
+   "次へ"
+  ],
+  "wizard.step": [
+   "3dd79311",
+   "ステップ {number}/{total}"
+  ],
+  "youtube.about": [
+   "7ec6038b",
+   "約 {count}"
+  ],
+  "youtube.about_key": [
+   "3711154d",
+   "YouTube は、キーを持っている人なら誰にでも公開されている数値を提供します。キーは Google アカウントからご自分で作成し、このコンピューターに保管されます。次の手順で作成します。"
+  ],
+  "youtube.box.channel": [
+   "59277551",
+   "チャンネルのアドレス（例：youtube.com/@yourname）"
+  ],
+  "youtube.box.key": [
+   "9d9c9fa2",
+   "API キー"
+  ],
+  "youtube.card.ask": [
+   "91563a0d",
+   "<a href=\"{page}\">チャンネルの数値を見る</a>。"
+  ],
+  "youtube.card.read": [
+   "4bb3fe2c",
+   "{title}：{when}時点で {views} 回視聴。<a href=\"{page}\">詳しく見る</a>。"
+  ],
+  "youtube.comments": [
+   "355f79f2",
+   "コメント"
+  ],
+  "youtube.hidden": [
+   "e564b408",
+   "非公開"
+  ],
+  "youtube.hint.channel": [
+   "ea2afa8a",
+   "それはチャンネルのアドレスではありません。@ を含むアドレスか、/channel/ を含むアドレスを使ってください。"
+  ],
+  "youtube.hint.key": [
+   "07c97c64",
+   "API キーも貼り付けてください。何も保存していません。"
+  ],
+  "youtube.hint.not_found": [
+   "efa185e1",
+   "YouTube にその名前のチャンネルはありません。何も保存していません。"
+  ],
+  "youtube.hint.refused": [
+   "3c2f21e2",
+   "YouTube がそのキーを受け付けませんでした。ステップ 2 と 3 を確認してください。何も保存していません。"
+  ],
+  "youtube.hint.unreachable": [
+   "2fbeee57",
+   "Pressless は YouTube に問い合わせできなかったため、何も保存していません。しばらくしてからもう一度お試しください。"
+  ],
+  "youtube.key_kept": [
+   "fe59f988",
+   "今のキーを使う場合は、キーを空のままにしてください。"
+  ],
+  "youtube.likes": [
+   "cca0662f",
+   "高評価"
+  ],
+  "youtube.not_on": [
+   "9721be43",
+   "チャンネルが設定されていません。"
+  ],
+  "youtube.not_removed": [
+   "490f0982",
+   "Pressless は保管していたものをすべては削除できませんでした。キーは Google のコンソールでも削除できます。"
+  ],
+  "youtube.off": [
+   "7563080d",
+   "チャンネルが設定されていません。数値を見るには<a href=\"{page}\">チャンネルを設定</a>してください。"
+  ],
+  "youtube.off.done": [
+   "e7e8e820",
+   "オフにしました。Pressless は保管していたキーと数値を削除しました。"
+  ],
+  "youtube.on": [
+   "6e6accef",
+   "チャンネル {channel} を表示しています。"
+  ],
+  "youtube.published": [
+   "2ef42ec2",
+   "公開日"
+  ],
+  "youtube.save": [
+   "0a9315c0",
+   "保存して確認"
+  ],
+  "youtube.saved": [
+   "b52095e4",
+   "保存しました。YouTube でチャンネル {title} が見つかりました。<a href=\"{page}\">数値を見る</a>。"
+  ],
+  "youtube.settings_link": [
+   "3c7d0b22",
+   "YouTube チャンネルの公開されている数値（使う場合）"
+  ],
+  "youtube.some": [
+   "0752ea06",
+   "チャンネルの {total} 本のうち、読み込んだ {read} 本中 {shown} 本を表示しています。"
+  ],
+  "youtube.source": [
+   "eba3bcc2",
+   "YouTube から：YouTube が公開している数値で、Pressless が算出したものではありません。"
+  ],
+  "youtube.stale": [
+   "6f57aa9a",
+   "YouTube に問い合わせできなかったため、{when}時点の数値です。"
+  ],
+  "youtube.step.1": [
+   "323eb62c",
+   "<b>console.cloud.google.com</b> を開き、Google アカウントでログインします。左上の「Google Cloud」の横にあるプロジェクトのボタンをクリックし、<b>新しいプロジェクト</b>をクリックします。好きな名前を付けて<b>作成</b>を押します。準備ができたら、同じボタンでそのプロジェクトを選びます。既存のプロジェクトでもかまいません。その場合はそれを選んでください。"
+  ],
+  "youtube.step.2": [
+   "6186ff5d",
+   "上部の検索欄に <b>YouTube Data API v3</b> と入力して開き、<b>有効にする</b>を押します。"
+  ],
+  "youtube.step.3": [
+   "ee7bd5a4",
+   "そのページで<b>認証情報</b>タブを開き、<b>認証情報を作成</b>、<b>API キー</b>の順に押します。ほかのキーがあっても新しく作成してください。「API の制限」では <b>YouTube Data API v3</b> だけにチェックを入れます。「アプリケーションの制限」は<b>なし</b>のままにします。Pressless はウェブサイトではなくコンピューターで動くためです。<b>作成</b>を押してから、キーをコピーします。"
+  ],
+  "youtube.step.4": [
+   "14df0c94",
+   "下にチャンネルのアドレスとともにキーを貼り付け、<b>保存して確認</b>を押します。"
+  ],
+  "youtube.subscribers": [
+   "a344c89d",
+   "チャンネル登録者"
+  ],
+  "youtube.table": [
+   "3872f607",
+   "よく見られている動画"
+  ],
+  "youtube.terms": [
+   "1901aa79",
+   "これは YouTube 自身のサービスを使っています。<a href=\"{terms}\">YouTube 利用規約</a>と<a href=\"{privacy}\">Google プライバシー ポリシー</a>をご覧ください。"
+  ],
+  "youtube.title": [
+   "fb7accff",
+   "YouTube"
+  ],
+  "youtube.to_setup": [
+   "65b266d1",
+   "チャンネルやキーを変更"
+  ],
+  "youtube.turn_off": [
+   "1780e028",
+   "オフにしてキーを削除"
+  ],
+  "youtube.updated": [
+   "1563a89d",
+   "取得日時：{when}。"
+  ],
+  "youtube.video": [
+   "d534be82",
+   "動画"
+  ],
+  "youtube.videos": [
+   "c9a96394",
+   "動画"
+  ],
+  "youtube.views": [
+   "69c40459",
+   "視聴回数"
+  ]
+ }
+}
