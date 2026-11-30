@@ -339,11 +339,17 @@ def _stop_on_close() -> dict[int, object]:
     """A closed terminal (SIGHUP) or a stop from the system (SIGTERM) takes
     Ctrl+C's way out, so the Face's stop steps run and the AI helper's door
     file goes with it (PRESS-0337 § 4.2). A handler another program set
-    stays. Returns the handlers to put back."""
+    stays. Ctrl+C's way out itself is made sure of: a program started with
+    SIGINT ignored (a script's `&`) has none, and the tray's Stop and a
+    closed Windows console, which take it by _thread.interrupt_main, would
+    do nothing. Returns the handlers to put back."""
     if threading.current_thread() is not threading.main_thread():
         return {}
-    return {number: signal.signal(number, _interrupt) for number in _CLOSE_SIGNALS
+    kept = {number: signal.signal(number, _interrupt) for number in _CLOSE_SIGNALS
             if signal.getsignal(number) == signal.SIG_DFL}
+    if signal.getsignal(signal.SIGINT) in (signal.SIG_IGN, signal.SIG_DFL):
+        kept[signal.SIGINT] = signal.signal(signal.SIGINT, signal.default_int_handler)
+    return kept
 
 
 def _interrupt(number: int, frame: object) -> None:

@@ -1,6 +1,6 @@
 <!-- ants-roadmap-format: 1 -->
 <!-- Generated from the Ants Terminal roadmap store. Edit it with roadmap_log; hand edits are discarded by the next write. -->
-<!-- ants-roadmap-id-high-water: PRESS=500 -->
+<!-- ants-roadmap-id-high-water: PRESS=501 -->
 # Pressless — Roadmap
 
 > What is planned, in progress and shipped. [CHANGELOG.md](CHANGELOG.md)
@@ -10306,6 +10306,22 @@ A site can be published to a free host other than GitHub Pages.
   Kind: feature.
   Source: user-request-2026-11-30.
   Lanes: Face, Editor, Setup.
+
+- ✅ [PRESS-0501] **Stop works when Pressless starts with Ctrl+C ignored.**
+  Found 2026-11-30: the gate, run in the background, hung in
+  test_a_closed_windows_console_waits_for_the_stop. A process started
+  with SIGINT ignored (a script's `&`) or at SIG_DFL has no Python
+  SIGINT handler, so _thread.interrupt_main does nothing: the tray's
+  Stop and a closed Windows console's handler left Pressless running.
+  _stop_on_close now installs signal.default_int_handler for the run and
+  puts the old handler back. Test:
+  test_stop_works_when_started_with_ctrl_c_unhandled (red without it).
+  2026-11-30: gate green run in the background with SIGINT ignored
+  (3025 passed), where it hung before.
+  **Layman:** The tray icon's Stop now stops Pressless even when it was started by a script in the background.
+  Kind: fix.
+  Source: gate-hang-2026-11-30.
+  Lanes: Main.
 
 ## 1.4.0 — music figures
 

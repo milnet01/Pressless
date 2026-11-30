@@ -774,6 +774,28 @@ def test_a_closed_windows_console_waits_for_the_stop(monkeypatch, tmp_path, caps
     assert removed == handlers
 
 
+@pytest.mark.parametrize("started_with", [signal.SIG_IGN, signal.SIG_DFL])
+def test_stop_works_when_started_with_ctrl_c_unhandled(started_with):
+    """A program started with SIGINT ignored (a script's `&`) or left to the
+    system has no Ctrl+C's way out, so _thread.interrupt_main, the tray's
+    Stop and a closed Windows console's, did nothing and Pressless ran on.
+    _stop_on_close gives it Python's own, and puts the old one back."""
+    import _thread
+    before = signal.signal(signal.SIGINT, started_with)
+    try:
+        kept = main_module._stop_on_close()
+        try:
+            with pytest.raises(KeyboardInterrupt):
+                _thread.interrupt_main()
+                time.sleep(2)
+        finally:
+            for number, handler in kept.items():
+                signal.signal(number, handler)
+        assert signal.getsignal(signal.SIGINT) == started_with
+    finally:
+        signal.signal(signal.SIGINT, before)
+
+
 
 class _Replaced(BaseException):
     """What a real os.execve does to the caller: nothing after it runs."""

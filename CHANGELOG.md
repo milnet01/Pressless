@@ -42,6 +42,11 @@ The `[Unreleased]` block stays at the top, always, even when empty.
 
 ### Fixed
 
+- **Stop works however Pressless was started** (PRESS-0501)
+  Started in the background by a script, Pressless ignored the tray
+  icon's Stop and, on Windows, its console window being closed. Both
+  now stop it, with its tidy-up steps as usual.
+
 - **The local web-server manager's Open button opens Pressless** (PRESS-0496)
   When the manager starts Pressless, no page pops up; its Open button
   gets in instead. Pressless leaves the manager a one-use link in a
