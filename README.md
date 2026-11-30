@@ -50,8 +50,8 @@ does:
 - open a manual from inside Pressless, under Help (from 0.15.0);
 - show its screens and manual in Spanish, Afrikaans, French, German
   (from 1.1.0), Portuguese, Italian, Dutch, Russian, Polish, Ukrainian,
-  Chinese (Simplified or Traditional), Japanese or Korean (from 1.3.0),
-  following your computer's language;
+  Chinese (Simplified or Traditional), Japanese, Korean, Arabic or
+  Hebrew (from 1.3.0), following your computer's language;
 - keep an icon by the clock to open, restart or stop it once the
   browser is closed (from 1.1.0);
 - update itself when a new version is out.

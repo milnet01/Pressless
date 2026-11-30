@@ -14,6 +14,13 @@ The `[Unreleased]` block stays at the top, always, even when empty.
 
 ### Added
 
+- **Pressless in Arabic and Hebrew, laid out right to left** (PRESS-0500)
+  The screens, the manual and its video captions, in Arabic and Hebrew.
+  Every screen mirrors, reading from the right, and a site written in
+  either language is published right to left too. Pressless uses them
+  on a computer set to one of these languages, and each can be chosen
+  under More.
+
 - **Web addresses in your own alphabet** (PRESS-0175)
   A new entry titled "Привет мир" gets the address `привет-мир`, where
   it used to get "untitled". Bringing in a blog written in Cyrillic,

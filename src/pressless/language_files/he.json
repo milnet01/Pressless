@@ -1,0 +1,7390 @@
+{
+ "name": "עברית",
+ "one": [
+  1
+ ],
+ "thousands": ",",
+ "words": {
+  "about.independent": [
+   "db462f93",
+   "Pressless הוא פרויקט עצמאי. הוא לא נוצר על ידי GitHub,‏ Google או WordPress, לא קשור אליהן ולא מקבל את חסותן. האחריות על מה שמתפרסם, ועל עמידה בתנאי השימוש של GitHub Pages, שמארח את האתר שלך, היא שלך."
+  ],
+  "about.licence": [
+   "1a5d3feb",
+   "מותר להשתמש בו, לשנות אותו ולשתף אותו בחינם, לפי רישיון MIT. קוד המקור שלו נמצא ב<a href=\"{address}\" target=\"_blank\" rel=\"noopener noreferrer\">דף של Pressless ב-GitHub</a>."
+  ],
+  "about.version": [
+   "1505db47",
+   "זהו Pressless {version}."
+  ],
+  "assistant.about": [
+   "832ce931",
+   "אפליקציית בינה מלאכותית במחשב הזה, כמו Claude, יכולה לכתוב ולערוך את האתר שלך דרך Pressless. שום דבר לא מתפרסם, מתבטל או עובר לפח עד שלוחצים על \"כן\" ב-Pressless. היא לא יכולה להגיע למפתחות שלך, להגדרות שלך או לקוד של שום דף."
+  ],
+  "assistant.app.claude_code": [
+   "246ef8c1",
+   "Claude Code"
+  ],
+  "assistant.app.claude_desktop": [
+   "6a7fb117",
+   "Claude Desktop"
+  ],
+  "assistant.app.other": [
+   "3ff585c5",
+   "אפליקציית בינה מלאכותית אחרת"
+  ],
+  "assistant.bad_call": [
+   "12d8e751",
+   "הקריאה הזו לא יכולה לרוץ: {why}."
+  ],
+  "assistant.bad_data": [
+   "e221e284",
+   "הנתונים של הקובץ אינם base64."
+  ],
+  "assistant.block": [
+   "773d603f",
+   "או, כשהאפליקציה מבקשת את ההגדרות שלה כטקסט:"
+  ],
+  "assistant.box.bin": [
+   "ba43bdf3",
+   "להעביר את \"{name}\" לפח."
+  ],
+  "assistant.box.discard": [
+   "aa257907",
+   "למחוק את השינויים שממתינים ב-\"{name}\"."
+  ],
+  "assistant.box.remove": [
+   "0843c732",
+   "להסיר עכשיו את הדף \"{name}\" מהאתר שלך."
+  ],
+  "assistant.box.rename": [
+   "bfda25ea",
+   "לשנות עכשיו את השם של הדף \"{name}\" ל-\"{to}\"."
+  ],
+  "assistant.box.undo": [
+   "7d062601",
+   "להחזיר את האתר שלך למצב שלפני הפרסום האחרון."
+  ],
+  "assistant.connect": [
+   "87973d1d",
+   "חיבור אפליקציית בינה מלאכותית"
+  ],
+  "assistant.connect.about": [
+   "e6023283",
+   "Pressless יכול לחבר בשבילך את Claude Desktop. הכפתור מוסיף את Pressless לקובץ ההגדרות של Claude Desktop ושומר את כל השאר בו. עותק של הקובץ כפי שהיה נשמר לידו."
+  ],
+  "assistant.connect.button": [
+   "e91e2794",
+   "חיבור Claude Desktop"
+  ],
+  "assistant.connect.done": [
+   "f6e3aaf4",
+   "Claude Desktop מחובר. יש לצאת לגמרי מ-Claude Desktop ולהפעיל אותו שוב. סגירת החלון שלו עלולה להשאיר אותו פועל."
+  ],
+  "assistant.connect.not_found": [
+   "76f5992b",
+   "Pressless לא מצא את Claude Desktop במחשב הזה, ולכן לא שינה דבר. יש להתקין את Claude Desktop ולפתוח אותו פעם אחת, ואז ללחוץ שוב על הכפתור."
+  ],
+  "assistant.connect.unreadable": [
+   "5b0e5bde",
+   "Pressless לא הצליח לקרוא או לשנות את קובץ ההגדרות של Claude Desktop, ולכן הוא נשאר כפי שהיה. במקום זאת יש לבצע את השלבים שלמטה."
+  ],
+  "assistant.copy": [
+   "e21f935f",
+   "העתקה"
+  ],
+  "assistant.entry_or_page": [
+   "5c0632b3",
+   "יש לציין רשומה או דף, לא את שניהם."
+  ],
+  "assistant.links_owed": [
+   "6d59398a",
+   "הניווט מקבל קישורים, לא מקטעים."
+  ],
+  "assistant.locked_section": [
+   "38507359",
+   "השינוי הזה מוסיף, משנה, מעביר או מסיר מקטע של סקריפט, סגנון או קוד, ועוזר הבינה המלאכותית לא רשאי לעשות זאת. יש להשאיר כל מקטע נעול כמו שהוא, במקומו."
+  ],
+  "assistant.log": [
+   "b0fae8b7",
+   "קובץ הרישום של Pressless ({file}, בתיקייה Pressless-data ליד התוכנה)"
+  ],
+  "assistant.next.again": [
+   "e8a50681",
+   "כדאי לנסות שוב. אם זה חוזר על עצמו, בעלי האתר יכולים לשלוח את {log} למי שעוזר להם."
+  ],
+  "assistant.next.again_later": [
+   "ee3f6ee1",
+   "כדאי לנסות שוב מאוחר יותר. אם זה חוזר על עצמו, בעלי האתר יכולים לשלוח את {log} למי שעוזר להם."
+  ],
+  "assistant.next.build_stopped": [
+   "ec717dc2",
+   "{log} מציין את הקובץ. בעלי האתר יכולים לבדוק אותו, ואז לבקש שוב. אם זה חוזר על עצמו, הם יכולים לשלוח את קובץ הרישום למי שעוזר להם."
+  ],
+  "assistant.next.credential": [
+   "f4d3d78f",
+   "אם מחזיק המפתחות של בעלי האתר נעול, הם פותחים אותו, ואז מבקשים שוב; אחרת הם מזינים אותו שוב בהגדרות של Pressless. אם זה חוזר על עצמו, הם יכולים לשלוח את {log} למי שעוזר להם."
+  ],
+  "assistant.next.nothing_to_publish": [
+   "69522758",
+   "קודם יש לפרסם רשומה, או שבעלי האתר יכבו את היומן במסך \"יומן\" של Pressless. אם רשומות נעלמו, הם יכולים לשלוח את {log} למי שעוזר להם."
+  ],
+  "assistant.next.send_log": [
+   "cd499ccb",
+   "בעלי האתר יכולים לשלוח את {log} למי שעוזר להם."
+  ],
+  "assistant.next.settings": [
+   "f5f673f5",
+   "Pressless לא שינה בהן דבר. בעלי האתר יכולים לשלוח את {log} למי שעוזר להם."
+  ],
+  "assistant.next.takeover": [
+   "46936a2b",
+   "בעלי האתר לוחצים על \"פרסום\" ב-Pressless ועוברים את \"העברת האתר שלך ל-Pressless\", שמסביר קודם מה משתנה; ואז יש לבקש לפרסם שוב."
+  ],
+  "assistant.next.too_large": [
+   "c4293322",
+   "אם נוסף קובץ גדול, יש להסיר או להקטין אותו, ואז לנסות שוב. אם זה חוזר על עצמו, בעלי האתר יכולים לשלוח את {log} למי שעוזר להם."
+  ],
+  "assistant.next.unfetchable": [
+   "befb1dc5",
+   "{log} מציין את הקובץ. בעלי האתר משנים את שמו באתר ומפרסמים; ואז יש לבקש שוב."
+  ],
+  "assistant.next.unforeseen": [
+   "09842849",
+   "כדאי לנסות שוב, ובעלי האתר יכולים לשלוח את {log} למי שעוזר להם."
+  ],
+  "assistant.next.would_replace": [
+   "992dcafe",
+   "אם בעלי האתר מתכוונים להחליף אותו, הם לוחצים על \"פרסום\" ב-Pressless ובוחרים \"החלפת האתר ב-GitHub\"; ואז יש לבקש לפרסם שוב."
+  ],
+  "assistant.no_program": [
+   "663b312e",
+   "Pressless לא יודע איפה התוכנה שלו נמצאת, ולכן אין לאפליקציית בינה מלאכותית מה להפעיל. אם Pressless הועבר או הוסר בזמן שהיה פתוח, יש להפעיל אותו שוב מהמקום שבו הוא נמצא עכשיו."
+  ],
+  "assistant.not_json": [
+   "46e57d27",
+   "הקריאה הזו לא יכולה לרוץ: היא אינה אובייקט JSON."
+  ],
+  "assistant.off": [
+   "0d2ca6ca",
+   "כבוי: אף אפליקציית בינה מלאכותית לא יכולה להתחבר."
+  ],
+  "assistant.on": [
+   "f6d08087",
+   "פועל: אפליקציית בינה מלאכותית יכולה להתחבר כל עוד Pressless פתוח."
+  ],
+  "assistant.one_waiting": [
+   "3feee57b",
+   "בקשה כבר ממתינה לתשובה של בעלי האתר. יש לבדוק עם request_status עד שתתקבל תשובה."
+  ],
+  "assistant.open_pressless": [
+   "997d09a2",
+   "Pressless לא פתוח, או שעוזר הבינה המלאכותית שלו כבוי. יש לבקש מבעלי האתר לפתוח את Pressless ולהפעיל את \"עוזר בינה מלאכותית\", ואז לנסות שוב."
+  ],
+  "assistant.own_stylesheets": [
+   "65e7dc90",
+   "האתר הזה משתמש בגיליונות סגנון משלו, ולכן המראה שלו משתנה במסך \"מראה\" של Pressless, לא על ידי עוזר הבינה המלאכותית."
+  ],
+  "assistant.program": [
+   "586765bd",
+   "אפליקציית הבינה המלאכותית מפעילה את התוכנה הזו, עם הארגומנט הזה:"
+  ],
+  "assistant.restart_app": [
+   "e39dbe99",
+   "Pressless עודכן אחרי שאפליקציית הבינה המלאכותית הזו הפעילה את העוזר שלה. יש להפעיל מחדש את האפליקציה."
+  ],
+  "assistant.sections_owed": [
+   "33c841df",
+   "יש לתת את המקטעים של הדף."
+  ],
+  "assistant.status.done": [
+   "ed251864",
+   "הושלם."
+  ],
+  "assistant.status.expired": [
+   "078ba92d",
+   "אף אחד לא ענה תוך 30 דקות. שום דבר לא השתנה."
+  ],
+  "assistant.status.failed": [
+   "e478d55d",
+   "זה לא הסתיים."
+  ],
+  "assistant.status.refused": [
+   "b6688763",
+   "בעלי האתר אמרו \"לא עכשיו\". שום דבר לא השתנה."
+  ],
+  "assistant.status.running": [
+   "a6f05661",
+   "פועל עכשיו."
+  ],
+  "assistant.status.unknown": [
+   "4d86c1cb",
+   "Pressless לא מכיר את הבקשה הזו. ייתכן שהוא הופעל מחדש מאז."
+  ],
+  "assistant.status.waiting": [
+   "c3801da7",
+   "ממתין לתשובה של בעלי האתר בחלון של Pressless. יש לספר להם, ולבדוק שוב אחרי שהם אומרים שענו. ההמתנה נמשכת עד 30 דקות."
+  ],
+  "assistant.steps.claude_code": [
+   "30ef7965",
+   "יש להעתיק את השורה הזו, להדביק אותה בטרמינל וללחוץ על Enter. אז Claude Code ימצא את Pressless בכל תיקייה שבה הוא מופעל."
+  ],
+  "assistant.steps.claude_desktop": [
+   "162c7571",
+   "כדי לעשות את זה ידנית: יש לפתוח את Settings, ואז Desktop app. בתחתית הדף הזה, ללחוץ על Manage ליד Extensions, ואז על Edit config. נפתחת תיקייה עם קובץ מסומן: יש לפתוח את הקובץ הזה בעורך טקסט. להדביק בו את הטקסט שלמעלה, לשמור על מה שכבר נמצא בו, לשמור אותו, ולהפעיל שוב את Claude Desktop."
+  ],
+  "assistant.steps.other": [
+   "91903512",
+   "גם אפליקציה שיכולה להפעיל שרת MCP מקומי עשויה לעבוד: יש לתת לה את התוכנה והארגומנט שלמעלה. Pressless נבדק רק עם שתי האפליקציות שמוזכרות כאן."
+  ],
+  "assistant.still_working": [
+   "38bd395c",
+   "Pressless לקח יותר מדי זמן לענות, וייתכן שהוא עדיין עושה את זה. לפני ניסיון נוסף, יש לבדוק עם site_overview, או עם request_status לבקשה."
+  ],
+  "assistant.switch_off": [
+   "73b18d52",
+   "כיבוי"
+  ],
+  "assistant.switch_on": [
+   "6d30f572",
+   "הפעלה"
+  ],
+  "assistant.title": [
+   "c22bf759",
+   "עוזר בינה מלאכותית"
+  ],
+  "assistant.unopened": [
+   "ad8af321",
+   "Pressless לא הצליח לכתוב את הקובץ שלפיו אפליקציית בינה מלאכותית מוצאת אותו, בתיקייה של Pressless, ולכן אף אפליקציה לא יכולה להתחבר. יש לבדוק שאפשר לכתוב בתיקייה, ואז להפעיל שוב את העוזר."
+  ],
+  "assistant.why.items": [
+   "e72f0c6e",
+   "כל פריט ב-{argument} חייב להיות {type}"
+  ],
+  "assistant.why.needs": [
+   "5748723a",
+   "{tool} צריך את {argument}"
+  ],
+  "assistant.why.no_tool": [
+   "994fa304",
+   "אין כלי בשם {tool}"
+  ],
+  "assistant.why.not_object": [
+   "3d81c78c",
+   "הארגומנטים אינם אובייקט"
+  ],
+  "assistant.why.one_of": [
+   "b66196ca",
+   "{argument} חייב להיות אחד מתוך {choices}"
+  ],
+  "assistant.why.takes_no": [
+   "45e29d26",
+   "{tool} לא מקבל {argument}"
+  ],
+  "assistant.why.type": [
+   "6b88340d",
+   "{argument} חייב להיות {type}"
+  ],
+  "assistant.why.whole_number": [
+   "c5a752f6",
+   "{argument} חייב להיות מספר שלם"
+  ],
+  "backups.trouble": [
+   "0bf0fd99",
+   "לא ניתן היה ליצור את הגיבוי האחרון בתיקייה {folder}: {reason}."
+  ],
+  "cheatsheet.does": [
+   "c74ea9dc",
+   "מה זה עושה"
+  ],
+  "cheatsheet.panel": [
+   "92850bf5",
+   "דף עזר: איך מעצבים את המילים"
+  ],
+  "cheatsheet.print": [
+   "8d32967d",
+   "דף להדפסה"
+  ],
+  "cheatsheet.title": [
+   "0a5c8a6c",
+   "דף העזר של Pressless"
+  ],
+  "cheatsheet.where": [
+   "ee932aa4",
+   "מקלידים את אלה בתיבה שבה כותבים רשומה."
+  ],
+  "cheatsheet.you_type": [
+   "327280db",
+   "מה מקלידים"
+  ],
+  "checklist.count": [
+   "79e658a3",
+   "{done} מתוך {total} הושלמו."
+  ],
+  "checklist.describe": [
+   "7413d26e",
+   "תיאור האתר שלך בשורה אחת"
+  ],
+  "checklist.done": [
+   "11a6767d",
+   "הושלם"
+  ],
+  "checklist.home": [
+   "b437ac50",
+   "התאמה אישית של דף הבית"
+  ],
+  "checklist.icon": [
+   "b70602ac",
+   "בחירת הסמל של האתר שלך"
+  ],
+  "checklist.menu": [
+   "ffa34423",
+   "הגדרת התפריט"
+  ],
+  "checklist.publish": [
+   "72c582e7",
+   "העלאת האתר שלך לרשת"
+  ],
+  "checklist.title": [
+   "51eb40d7",
+   "השלמת ההגדרה"
+  ],
+  "checklist.to_do": [
+   "be2d4e04",
+   "עוד לא הושלם"
+  ],
+  "country.AD": [
+   "3e340be4",
+   "אנדורה"
+  ],
+  "country.AE": [
+   "dd64913c",
+   "איחוד האמירויות הערביות"
+  ],
+  "country.AF": [
+   "5dbddf91",
+   "אפגניסטן"
+  ],
+  "country.AG": [
+   "100c4768",
+   "אנטיגואה וברבודה"
+  ],
+  "country.AI": [
+   "a4a0c7e7",
+   "אנגווילה"
+  ],
+  "country.AL": [
+   "1af00b87",
+   "אלבניה"
+  ],
+  "country.AM": [
+   "2ddc5634",
+   "ארמניה"
+  ],
+  "country.AO": [
+   "22b96532",
+   "אנגולה"
+  ],
+  "country.AQ": [
+   "c43f33f0",
+   "אנטארקטיקה"
+  ],
+  "country.AR": [
+   "ea0b937e",
+   "ארגנטינה"
+  ],
+  "country.AS": [
+   "1eb48c03",
+   "סמואה האמריקנית"
+  ],
+  "country.AT": [
+   "c9cab023",
+   "אוסטריה"
+  ],
+  "country.AU": [
+   "c1ef40ce",
+   "אוסטרליה"
+  ],
+  "country.AW": [
+   "b566255e",
+   "ארובה"
+  ],
+  "country.AX": [
+   "6fc656b1",
+   "איי אולנד"
+  ],
+  "country.AZ": [
+   "efa9150a",
+   "אזרבייג׳ן"
+  ],
+  "country.BA": [
+   "b0772b9c",
+   "בוסניה והרצגובינה"
+  ],
+  "country.BB": [
+   "8e8dfae9",
+   "ברבדוס"
+  ],
+  "country.BD": [
+   "2f1d47eb",
+   "בנגלדש"
+  ],
+  "country.BE": [
+   "348841ef",
+   "בלגיה"
+  ],
+  "country.BF": [
+   "a564371a",
+   "בורקינה פאסו"
+  ],
+  "country.BG": [
+   "66b86bf0",
+   "בולגריה"
+  ],
+  "country.BH": [
+   "94b2859b",
+   "בחריין"
+  ],
+  "country.BI": [
+   "c835bd1c",
+   "בורונדי"
+  ],
+  "country.BJ": [
+   "69d0a7b8",
+   "בנין"
+  ],
+  "country.BL": [
+   "d47eb13f",
+   "סן ברתלמי"
+  ],
+  "country.BM": [
+   "79c89fd4",
+   "ברמודה"
+  ],
+  "country.BN": [
+   "f196e55e",
+   "ברוניי"
+  ],
+  "country.BO": [
+   "9621c073",
+   "בוליביה"
+  ],
+  "country.BQ": [
+   "c90faa11",
+   "האיים הקריביים ההולנדיים"
+  ],
+  "country.BR": [
+   "07f62b02",
+   "ברזיל"
+  ],
+  "country.BS": [
+   "58f91a2a",
+   "איי בהאמה"
+  ],
+  "country.BT": [
+   "d889e217",
+   "בהוטן"
+  ],
+  "country.BV": [
+   "f6b5c9fb",
+   "האי בובה"
+  ],
+  "country.BW": [
+   "1672f60c",
+   "בוטסואנה"
+  ],
+  "country.BY": [
+   "4bef16df",
+   "בלארוס"
+  ],
+  "country.BZ": [
+   "71dc81f1",
+   "בליז"
+  ],
+  "country.CA": [
+   "be55ef3f",
+   "קנדה"
+  ],
+  "country.CC": [
+   "b8e56e41",
+   "איי קוקוס (קילינג)"
+  ],
+  "country.CD": [
+   "098c6424",
+   "הרפובליקה הדמוקרטית של קונגו"
+  ],
+  "country.CF": [
+   "e509cda4",
+   "הרפובליקה של מרכז אפריקה"
+  ],
+  "country.CG": [
+   "7491ff18",
+   "הרפובליקה של קונגו"
+  ],
+  "country.CH": [
+   "22755831",
+   "שווייץ"
+  ],
+  "country.CI": [
+   "95ffc51d",
+   "חוף השנהב"
+  ],
+  "country.CK": [
+   "56850f3e",
+   "איי קוק"
+  ],
+  "country.CL": [
+   "f5273e23",
+   "צ׳ילה"
+  ],
+  "country.CM": [
+   "085807f2",
+   "קמרון"
+  ],
+  "country.CN": [
+   "10436829",
+   "סין"
+  ],
+  "country.CO": [
+   "6b615adb",
+   "קולומביה"
+  ],
+  "country.CP": [
+   "51814bd9",
+   "האי קליפרטון"
+  ],
+  "country.CR": [
+   "e26742d7",
+   "קוסטה ריקה"
+  ],
+  "country.CU": [
+   "0d0b4e41",
+   "קובה"
+  ],
+  "country.CV": [
+   "881f7fcc",
+   "כף ורדה"
+  ],
+  "country.CW": [
+   "9b1d93b3",
+   "קוראסאו"
+  ],
+  "country.CX": [
+   "10d025c2",
+   "האי כריסטמס"
+  ],
+  "country.CY": [
+   "5f1162c5",
+   "קפריסין"
+  ],
+  "country.CZ": [
+   "1c769ecb",
+   "צ׳כיה"
+  ],
+  "country.DE": [
+   "80db4ccd",
+   "גרמניה"
+  ],
+  "country.DG": [
+   "409d610c",
+   "דייגו גרסיה"
+  ],
+  "country.DJ": [
+   "4678a57b",
+   "ג׳יבוטי"
+  ],
+  "country.DK": [
+   "c5270975",
+   "דנמרק"
+  ],
+  "country.DM": [
+   "be2a7f56",
+   "דומיניקה"
+  ],
+  "country.DO": [
+   "81e884cb",
+   "הרפובליקה הדומיניקנית"
+  ],
+  "country.DZ": [
+   "30e23022",
+   "אלג׳יריה"
+  ],
+  "country.EC": [
+   "2ca26c60",
+   "אקוודור"
+  ],
+  "country.EE": [
+   "10aeba69",
+   "אסטוניה"
+  ],
+  "country.EG": [
+   "557c1599",
+   "מצרים"
+  ],
+  "country.EH": [
+   "89b94e52",
+   "סהרה המערבית"
+  ],
+  "country.ER": [
+   "01bc4009",
+   "אריתריאה"
+  ],
+  "country.ES": [
+   "8ef41e6f",
+   "ספרד"
+  ],
+  "country.ET": [
+   "7d94977e",
+   "אתיופיה"
+  ],
+  "country.EU": [
+   "e595f45d",
+   "אירופה"
+  ],
+  "country.FI": [
+   "aed8f531",
+   "פינלנד"
+  ],
+  "country.FJ": [
+   "679c02dc",
+   "פיג׳י"
+  ],
+  "country.FK": [
+   "c387e2d5",
+   "איי פוקלנד"
+  ],
+  "country.FM": [
+   "14d55e84",
+   "מיקרונזיה"
+  ],
+  "country.FO": [
+   "773ca4d6",
+   "איי פארו"
+  ],
+  "country.FR": [
+   "7a1ca4ef",
+   "צרפת"
+  ],
+  "country.GA": [
+   "7e222a78",
+   "גבון"
+  ],
+  "country.GB": [
+   "8d23a6e3",
+   "הממלכה המאוחדת"
+  ],
+  "country.GD": [
+   "0593aa0c",
+   "גרנדה"
+  ],
+  "country.GE": [
+   "46914921",
+   "גאורגיה"
+  ],
+  "country.GF": [
+   "2b457cd8",
+   "גיאנה הצרפתית"
+  ],
+  "country.GG": [
+   "b9c48cb1",
+   "גרנזי"
+  ],
+  "country.GH": [
+   "583201c1",
+   "גאנה"
+  ],
+  "country.GI": [
+   "097ced58",
+   "גיברלטר"
+  ],
+  "country.GL": [
+   "48e10296",
+   "גרינלנד"
+  ],
+  "country.GM": [
+   "c6e681b1",
+   "גמביה"
+  ],
+  "country.GN": [
+   "dd591d77",
+   "גינאה"
+  ],
+  "country.GP": [
+   "35c9de3c",
+   "גוואדלופ"
+  ],
+  "country.GQ": [
+   "89946878",
+   "גינאה המשוונית"
+  ],
+  "country.GR": [
+   "9c93ad43",
+   "יוון"
+  ],
+  "country.GS": [
+   "baf802b2",
+   "ג׳ורג׳יה הדרומית ואיי סנדוויץ׳ הדרומיים"
+  ],
+  "country.GT": [
+   "45a15a24",
+   "גואטמלה"
+  ],
+  "country.GU": [
+   "5c4b321e",
+   "גואם"
+  ],
+  "country.GW": [
+   "75e8f462",
+   "גינאה-ביסאו"
+  ],
+  "country.GY": [
+   "ea3bfc26",
+   "גיאנה"
+  ],
+  "country.HK": [
+   "1ed8c7e5",
+   "הונג קונג"
+  ],
+  "country.HM": [
+   "e3a00ae6",
+   "איי הרד ומקדונלד"
+  ],
+  "country.HN": [
+   "b79b5f97",
+   "הונדורס"
+  ],
+  "country.HR": [
+   "7328d3f8",
+   "קרואטיה"
+  ],
+  "country.HT": [
+   "d090b87e",
+   "האיטי"
+  ],
+  "country.HU": [
+   "504be308",
+   "הונגריה"
+  ],
+  "country.IC": [
+   "a03ef3b6",
+   "האיים הקנריים"
+  ],
+  "country.ID": [
+   "dbc74a36",
+   "אינדונזיה"
+  ],
+  "country.IE": [
+   "02bf1dfa",
+   "אירלנד"
+  ],
+  "country.IL": [
+   "3552ac0c",
+   "ישראל"
+  ],
+  "country.IM": [
+   "34096f96",
+   "האי מאן"
+  ],
+  "country.IN": [
+   "abd14921",
+   "הודו"
+  ],
+  "country.IO": [
+   "397d494b",
+   "הטריטוריה הבריטית באוקיינוס ההודי"
+  ],
+  "country.IQ": [
+   "de5008d1",
+   "עיראק"
+  ],
+  "country.IR": [
+   "18d4e170",
+   "איראן"
+  ],
+  "country.IS": [
+   "595d6d91",
+   "איסלנד"
+  ],
+  "country.IT": [
+   "5a9cf672",
+   "איטליה"
+  ],
+  "country.JE": [
+   "764a8c04",
+   "ג׳רזי"
+  ],
+  "country.JM": [
+   "42c298ba",
+   "ג׳מייקה"
+  ],
+  "country.JO": [
+   "e8bfe1ed",
+   "ירדן"
+  ],
+  "country.JP": [
+   "64729438",
+   "יפן"
+  ],
+  "country.KE": [
+   "74e1891d",
+   "קניה"
+  ],
+  "country.KG": [
+   "6f189bf0",
+   "קירגיזסטן"
+  ],
+  "country.KH": [
+   "0c2cb01a",
+   "קמבודיה"
+  ],
+  "country.KI": [
+   "81912314",
+   "קיריבטי"
+  ],
+  "country.KM": [
+   "e814fdb4",
+   "קומורו"
+  ],
+  "country.KN": [
+   "0e89123f",
+   "סנט קיטס ונוויס"
+  ],
+  "country.KP": [
+   "ae6175f1",
+   "קוריאה הצפונית"
+  ],
+  "country.KR": [
+   "c85329e3",
+   "קוריאה הדרומית"
+  ],
+  "country.KW": [
+   "10c3c2e2",
+   "כווית"
+  ],
+  "country.KY": [
+   "83f2b333",
+   "איי קיימן"
+  ],
+  "country.KZ": [
+   "75c02b8d",
+   "קזחסטן"
+  ],
+  "country.LA": [
+   "98e18f46",
+   "לאוס"
+  ],
+  "country.LB": [
+   "e34dd616",
+   "לבנון"
+  ],
+  "country.LC": [
+   "abe06aae",
+   "סנט לוסיה"
+  ],
+  "country.LI": [
+   "6ff080c0",
+   "ליכטנשטיין"
+  ],
+  "country.LK": [
+   "07f8d114",
+   "סרי לנקה"
+  ],
+  "country.LR": [
+   "c9d2604d",
+   "ליבריה"
+  ],
+  "country.LS": [
+   "5c2e4745",
+   "לסוטו"
+  ],
+  "country.LT": [
+   "5c83a631",
+   "ליטא"
+  ],
+  "country.LU": [
+   "ed76f191",
+   "לוקסמבורג"
+  ],
+  "country.LV": [
+   "988c8160",
+   "לטביה"
+  ],
+  "country.LY": [
+   "2aa2fcef",
+   "לוב"
+  ],
+  "country.MA": [
+   "b675f5df",
+   "מרוקו"
+  ],
+  "country.MC": [
+   "935018cc",
+   "מונקו"
+  ],
+  "country.MD": [
+   "14ad63a1",
+   "מולדובה"
+  ],
+  "country.ME": [
+   "7ab597e1",
+   "מונטנגרו"
+  ],
+  "country.MF": [
+   "00d7cbfb",
+   "סן מרטן"
+  ],
+  "country.MG": [
+   "d6804464",
+   "מדגסקר"
+  ],
+  "country.MH": [
+   "fe33c925",
+   "איי מרשל"
+  ],
+  "country.MK": [
+   "cd847226",
+   "מקדוניה הצפונית"
+  ],
+  "country.ML": [
+   "ee5721a5",
+   "מאלי"
+  ],
+  "country.MM": [
+   "ba2039a4",
+   "מיאנמר"
+  ],
+  "country.MN": [
+   "99a7c065",
+   "מונגוליה"
+  ],
+  "country.MO": [
+   "a5e28dc5",
+   "מקאו"
+  ],
+  "country.MP": [
+   "66545d35",
+   "איי מריאנה הצפוניים"
+  ],
+  "country.MQ": [
+   "c65906dc",
+   "מרטיניק"
+  ],
+  "country.MR": [
+   "bfb0c8d3",
+   "מאוריטניה"
+  ],
+  "country.MS": [
+   "127bcfe9",
+   "מונסראט"
+  ],
+  "country.MT": [
+   "71e9eb10",
+   "מלטה"
+  ],
+  "country.MU": [
+   "aa8057ec",
+   "מאוריציוס"
+  ],
+  "country.MV": [
+   "8fb54471",
+   "האיים המלדיביים"
+  ],
+  "country.MW": [
+   "611025cd",
+   "מלאווי"
+  ],
+  "country.MX": [
+   "a7d355b2",
+   "מקסיקו"
+  ],
+  "country.MY": [
+   "08450416",
+   "מלזיה"
+  ],
+  "country.MZ": [
+   "c9054826",
+   "מוזמביק"
+  ],
+  "country.NA": [
+   "ea5bd398",
+   "נמיביה"
+  ],
+  "country.NC": [
+   "be60011f",
+   "קלדוניה החדשה"
+  ],
+  "country.NE": [
+   "2cbebc54",
+   "ניז׳ר"
+  ],
+  "country.NF": [
+   "4d0dfb87",
+   "האי נורפוק"
+  ],
+  "country.NG": [
+   "04952a0f",
+   "ניגריה"
+  ],
+  "country.NI": [
+   "94e6bd57",
+   "ניקרגואה"
+  ],
+  "country.NL": [
+   "3a386c13",
+   "הולנד"
+  ],
+  "country.NO": [
+   "bea54a34",
+   "נורווגיה"
+  ],
+  "country.NP": [
+   "e15a18aa",
+   "נפאל"
+  ],
+  "country.NR": [
+   "57e90088",
+   "נאורו"
+  ],
+  "country.NU": [
+   "4956c209",
+   "ניווה"
+  ],
+  "country.NZ": [
+   "2898e16d",
+   "ניו זילנד"
+  ],
+  "country.OM": [
+   "c3ce4bf8",
+   "עומאן"
+  ],
+  "country.PA": [
+   "c3668f58",
+   "פנמה"
+  ],
+  "country.PC": [
+   "27b6b867",
+   "קהילת האוקיינוס השקט"
+  ],
+  "country.PE": [
+   "508731a3",
+   "פרו"
+  ],
+  "country.PF": [
+   "0b6e276f",
+   "פולינזיה הצרפתית"
+  ],
+  "country.PG": [
+   "c65742ce",
+   "פפואה גינאה החדשה"
+  ],
+  "country.PH": [
+   "c3782c86",
+   "הפיליפינים"
+  ],
+  "country.PK": [
+   "e2567312",
+   "פקיסטן"
+  ],
+  "country.PL": [
+   "7f69649a",
+   "פולין"
+  ],
+  "country.PM": [
+   "0d7ea61e",
+   "סן פייר ומיקלון"
+  ],
+  "country.PN": [
+   "0f8a1e6a",
+   "איי פיטקרן"
+  ],
+  "country.PR": [
+   "d9aa43ea",
+   "פוארטו ריקו"
+  ],
+  "country.PS": [
+   "1d13389b",
+   "השטחים הפלסטיניים"
+  ],
+  "country.PT": [
+   "4c7de2c3",
+   "פורטוגל"
+  ],
+  "country.PW": [
+   "7fa64773",
+   "פלאו"
+  ],
+  "country.PY": [
+   "7fb4d179",
+   "פרגוואי"
+  ],
+  "country.QA": [
+   "55ccc501",
+   "קטאר"
+  ],
+  "country.RE": [
+   "7cdf573b",
+   "ראוניון"
+  ],
+  "country.RO": [
+   "ea23726d",
+   "רומניה"
+  ],
+  "country.RS": [
+   "e8739c83",
+   "סרביה"
+  ],
+  "country.RU": [
+   "33a3d8ed",
+   "רוסיה"
+  ],
+  "country.RW": [
+   "12c8f8f4",
+   "רואנדה"
+  ],
+  "country.SA": [
+   "ed9ad136",
+   "ערב הסעודית"
+  ],
+  "country.SB": [
+   "cff4c58d",
+   "איי שלמה"
+  ],
+  "country.SC": [
+   "d1d63320",
+   "איי סיישל"
+  ],
+  "country.SD": [
+   "ed68d4de",
+   "סודן"
+  ],
+  "country.SE": [
+   "85363713",
+   "שוודיה"
+  ],
+  "country.SG": [
+   "c96dd81d",
+   "סינגפור"
+  ],
+  "country.SH": [
+   "7a80d902",
+   "סנט הלנה, אסנשן וטריסטן דה קונה"
+  ],
+  "country.SI": [
+   "56059e7f",
+   "סלובניה"
+  ],
+  "country.SJ": [
+   "4bfb49f1",
+   "סבאלברד ויאן מאיין"
+  ],
+  "country.SK": [
+   "a2ea3384",
+   "סלובקיה"
+  ],
+  "country.SL": [
+   "f405b98d",
+   "סיירה לאונה"
+  ],
+  "country.SM": [
+   "230450a2",
+   "סן מרינו"
+  ],
+  "country.SN": [
+   "364e5f65",
+   "סנגל"
+  ],
+  "country.SO": [
+   "bd05d324",
+   "סומליה"
+  ],
+  "country.SR": [
+   "b1cb8eac",
+   "סורינאם"
+  ],
+  "country.SS": [
+   "8fe5a931",
+   "דרום סודן"
+  ],
+  "country.ST": [
+   "82204175",
+   "סאו טומה ופרינסיפה"
+  ],
+  "country.SV": [
+   "c408d26c",
+   "אל סלבדור"
+  ],
+  "country.SX": [
+   "bba28b08",
+   "סינט מארטן"
+  ],
+  "country.SY": [
+   "cf6ac29b",
+   "סוריה"
+  ],
+  "country.SZ": [
+   "e0568e4c",
+   "אסוואטיני"
+  ],
+  "country.TC": [
+   "8cef06ec",
+   "איי טרקס וקייקוס"
+  ],
+  "country.TD": [
+   "4256e512",
+   "צ׳אד"
+  ],
+  "country.TF": [
+   "e0591152",
+   "הטריטוריות הדרומיות של צרפת"
+  ],
+  "country.TG": [
+   "4080343e",
+   "טוגו"
+  ],
+  "country.TH": [
+   "6e49e650",
+   "תאילנד"
+  ],
+  "country.TJ": [
+   "066b0213",
+   "טג׳יקיסטן"
+  ],
+  "country.TK": [
+   "39fc1503",
+   "טוקלאו"
+  ],
+  "country.TL": [
+   "6303e847",
+   "טימור-לסטה"
+  ],
+  "country.TM": [
+   "b3dfc850",
+   "טורקמניסטן"
+  ],
+  "country.TN": [
+   "4609682a",
+   "תוניסיה"
+  ],
+  "country.TO": [
+   "310bc325",
+   "טונגה"
+  ],
+  "country.TR": [
+   "d15b2145",
+   "טורקיה"
+  ],
+  "country.TT": [
+   "0c0177b5",
+   "טרינידד וטובגו"
+  ],
+  "country.TV": [
+   "30b1ff9a",
+   "טובאלו"
+  ],
+  "country.TW": [
+   "dd76af19",
+   "טייוואן"
+  ],
+  "country.TZ": [
+   "9555664f",
+   "טנזניה"
+  ],
+  "country.UA": [
+   "580eedc6",
+   "אוקראינה"
+  ],
+  "country.UG": [
+   "893d5385",
+   "אוגנדה"
+  ],
+  "country.UM": [
+   "6691c798",
+   "האיים המרוחקים הקטנים של ארה״ב"
+  ],
+  "country.UN": [
+   "c3c27cfe",
+   "האומות המאוחדות"
+  ],
+  "country.US": [
+   "dbab4112",
+   "ארצות הברית"
+  ],
+  "country.UY": [
+   "fe2403f2",
+   "אורוגוואי"
+  ],
+  "country.UZ": [
+   "4bc2f1c2",
+   "אוזבקיסטן"
+  ],
+  "country.VA": [
+   "5683fdbf",
+   "הכס הקדוש"
+  ],
+  "country.VC": [
+   "b225fd33",
+   "סנט וינסנט והגרנדינים"
+  ],
+  "country.VE": [
+   "020e438b",
+   "ונצואלה"
+  ],
+  "country.VG": [
+   "9695b367",
+   "איי הבתולה הבריטיים"
+  ],
+  "country.VI": [
+   "d407b5fa",
+   "איי הבתולה של ארצות הברית"
+  ],
+  "country.VN": [
+   "2e5e8106",
+   "וייטנאם"
+  ],
+  "country.VU": [
+   "c5b2a6de",
+   "ונואטו"
+  ],
+  "country.WF": [
+   "a9f21d07",
+   "ואליס ופוטונה"
+  ],
+  "country.WS": [
+   "0ea781cd",
+   "סמואה"
+  ],
+  "country.XK": [
+   "4a867424",
+   "קוסובו"
+  ],
+  "country.XX": [
+   "b764cdc0",
+   "לא ידוע"
+  ],
+  "country.YE": [
+   "21c1903a",
+   "תימן"
+  ],
+  "country.YT": [
+   "d08b4a0f",
+   "מאיוט"
+  ],
+  "country.ZA": [
+   "3e049d78",
+   "דרום אפריקה"
+  ],
+  "country.ZM": [
+   "b5f9221a",
+   "זמביה"
+  ],
+  "country.ZW": [
+   "c72199a8",
+   "זימבבואה"
+  ],
+  "dashboard.came_from": [
+   "9cf1e825",
+   "הגיעו מ"
+  ],
+  "dashboard.channel.direct": [
+   "55728b07",
+   "הקלידו את הכתובת או השתמשו בסימנייה"
+  ],
+  "dashboard.channel.email": [
+   "427a953c",
+   "אימייל"
+  ],
+  "dashboard.channel.organic_search": [
+   "fbc631bc",
+   "מנוע חיפוש"
+  ],
+  "dashboard.channel.organic_social": [
+   "b904a771",
+   "רשתות חברתיות"
+  ],
+  "dashboard.channel.organic_video": [
+   "4d718f6a",
+   "אתר וידאו"
+  ],
+  "dashboard.channel.paid_search": [
+   "32af1487",
+   "מודעת חיפוש"
+  ],
+  "dashboard.channel.paid_social": [
+   "24dc027d",
+   "מודעה ברשתות חברתיות"
+  ],
+  "dashboard.channel.referral": [
+   "a49859b9",
+   "קישור באתר אחר"
+  ],
+  "dashboard.channel.unassigned": [
+   "bb76b66a",
+   "Google לא זיהתה"
+  ],
+  "dashboard.count.many": [
+   "b7692abe",
+   {
+    "two": "<b>{count}</b> <span>אנשים קראו את האתר שלך {window}.</span>",
+    "other": "<b>{count}</b> <span>אנשים קראו את האתר שלך {window}.</span>"
+   }
+  ],
+  "dashboard.count.none": [
+   "4bfdbbf9",
+   "אף אחד לא קרא את האתר שלך {window}, עד כמה ש-Google יודעת."
+  ],
+  "dashboard.count.one": [
+   "473234ed",
+   "<b>{count}</b> <span>אדם קרא את האתר שלך {window}.</span>"
+  ],
+  "dashboard.country": [
+   "701d021d",
+   "מדינה"
+  ],
+  "dashboard.day": [
+   "89d27939",
+   "{day}: {people}"
+  ],
+  "dashboard.each_day": [
+   "3ec85e36",
+   "אנשים בכל יום"
+  ],
+  "dashboard.each_month": [
+   "4db23579",
+   "אנשים בכל חודש"
+  ],
+  "dashboard.how": [
+   "e7e003e8",
+   "איך הם מצאו אותך"
+  ],
+  "dashboard.minutes": [
+   "c4521614",
+   "{minutes} דק׳ {seconds} שנ׳"
+  ],
+  "dashboard.nobody": [
+   "6382b3cc",
+   "אף אחד"
+  ],
+  "dashboard.off": [
+   "49409ef6",
+   "נתוני המבקרים כבויים. Pressless יכול לקרוא אותם מ-Google Analytics אחרי כניסה עם Google: <a href=\"{page}\">הפעלת נתוני המבקרים</a>."
+  ],
+  "dashboard.page": [
+   "0a30a815",
+   "דף"
+  ],
+  "dashboard.people": [
+   "7db20897",
+   "אנשים"
+  ],
+  "dashboard.people.many": [
+   "7dbd74fb",
+   {
+    "two": "{count} אנשים",
+    "other": "{count} אנשים"
+   }
+  ],
+  "dashboard.people.one": [
+   "7af98524",
+   "אדם {count}"
+  ],
+  "dashboard.region": [
+   "7db4aedb",
+   "מחוז או מדינה"
+  ],
+  "dashboard.seconds": [
+   "5307d20d",
+   "{seconds} שנ׳"
+  ],
+  "dashboard.sign_in_again": [
+   "621c7620",
+   "אם Google כבר לא מקבלת את הכניסה, <a href=\"{page}\">אפשר להיכנס שוב</a>."
+  ],
+  "dashboard.stale": [
+   "83994e7d",
+   "Google לא נתנה נתונים חדשים עכשיו, ולכן אלה הנתונים מ-{when}."
+  ],
+  "dashboard.time_on_page": [
+   "b0a87c6b",
+   "זמן בדף"
+  ],
+  "dashboard.title": [
+   "ea6d49cb",
+   "מי קורא"
+  ],
+  "dashboard.unknown_country": [
+   "6460bed6",
+   "מקום ש-Google לא זיהתה"
+  ],
+  "dashboard.updated": [
+   "ac49c7bf",
+   "עודכן לאחרונה {when}."
+  ],
+  "dashboard.views": [
+   "69c40459",
+   "צפיות"
+  ],
+  "dashboard.visits": [
+   "f514c310",
+   "ביקורים"
+  ],
+  "dashboard.what": [
+   "9eec6ba2",
+   "מה הם קוראים"
+  ],
+  "dashboard.when": [
+   "71b4bbae",
+   "{date} בשעה {clock}"
+  ],
+  "dashboard.where": [
+   "a8609d48",
+   "איפה הם נמצאים"
+  ],
+  "dashboard.where_within": [
+   "83dcd42c",
+   "באיזה מחוז או מדינה"
+  ],
+  "dashboard.window.28": [
+   "91914158",
+   "4 השבועות האחרונים"
+  ],
+  "dashboard.window.28.phrase": [
+   "ae673a5d",
+   "ב-4 השבועות האחרונים"
+  ],
+  "dashboard.window.365": [
+   "b77eef69",
+   "12 החודשים האחרונים"
+  ],
+  "dashboard.window.365.phrase": [
+   "2ac8091b",
+   "ב-12 החודשים האחרונים"
+  ],
+  "dashboard.window.7": [
+   "0603deca",
+   "7 הימים האחרונים"
+  ],
+  "dashboard.window.7.phrase": [
+   "0485c747",
+   "ב-7 הימים האחרונים"
+  ],
+  "date.day.0": [
+   "f40d7f51",
+   "ב׳"
+  ],
+  "date.day.1": [
+   "d1eb39b0",
+   "ג׳"
+  ],
+  "date.day.2": [
+   "58339f45",
+   "ד׳"
+  ],
+  "date.day.3": [
+   "7da11212",
+   "ה׳"
+  ],
+  "date.day.4": [
+   "66dab40c",
+   "ו׳"
+  ],
+  "date.day.5": [
+   "fdeb71b5",
+   "ש׳"
+  ],
+  "date.day.6": [
+   "db18f17f",
+   "א׳"
+  ],
+  "date.long": [
+   "ade39ee8",
+   "{day} {month} {year}"
+  ],
+  "date.medium": [
+   "70fba1e6",
+   "{day} {mon} {year}"
+  ],
+  "date.mon.1": [
+   "5c5db120",
+   "ינו׳"
+  ],
+  "date.mon.10": [
+   "6877e849",
+   "אוק׳"
+  ],
+  "date.mon.11": [
+   "3e630d29",
+   "נוב׳"
+  ],
+  "date.mon.12": [
+   "f2a0cfbc",
+   "דצמ׳"
+  ],
+  "date.mon.2": [
+   "caf71b3f",
+   "פבר׳"
+  ],
+  "date.mon.3": [
+   "b4b7d381",
+   "מרץ"
+  ],
+  "date.mon.4": [
+   "617531b4",
+   "אפר׳"
+  ],
+  "date.mon.5": [
+   "8c78fe5b",
+   "מאי"
+  ],
+  "date.mon.6": [
+   "b27fd46e",
+   "יוני"
+  ],
+  "date.mon.7": [
+   "c43f56b9",
+   "יולי"
+  ],
+  "date.mon.8": [
+   "41e1d82a",
+   "אוג׳"
+  ],
+  "date.mon.9": [
+   "451e2b71",
+   "ספט׳"
+  ],
+  "date.mon_year": [
+   "d5ea3a95",
+   "{mon} {year}"
+  ],
+  "date.month.1": [
+   "37082e68",
+   "ינואר"
+  ],
+  "date.month.10": [
+   "fdd79178",
+   "אוקטובר"
+  ],
+  "date.month.11": [
+   "9de6fe1d",
+   "נובמבר"
+  ],
+  "date.month.12": [
+   "8fb204ca",
+   "דצמבר"
+  ],
+  "date.month.2": [
+   "c877c6ff",
+   "פברואר"
+  ],
+  "date.month.3": [
+   "9d95a2cf",
+   "מרץ"
+  ],
+  "date.month.4": [
+   "4afe6ea1",
+   "אפריל"
+  ],
+  "date.month.5": [
+   "8c78fe5b",
+   "מאי"
+  ],
+  "date.month.6": [
+   "d5808c0e",
+   "יוני"
+  ],
+  "date.month.7": [
+   "e9cf7a1c",
+   "יולי"
+  ],
+  "date.month.8": [
+   "a66d8970",
+   "אוגוסט"
+  ],
+  "date.month.9": [
+   "cd559ea0",
+   "ספטמבר"
+  ],
+  "date.month_year": [
+   "d2d73eec",
+   "{month} {year}"
+  ],
+  "date.of.1": [
+   "37082e68",
+   "בינואר"
+  ],
+  "date.of.10": [
+   "fdd79178",
+   "באוקטובר"
+  ],
+  "date.of.11": [
+   "9de6fe1d",
+   "בנובמבר"
+  ],
+  "date.of.12": [
+   "8fb204ca",
+   "בדצמבר"
+  ],
+  "date.of.2": [
+   "c877c6ff",
+   "בפברואר"
+  ],
+  "date.of.3": [
+   "9d95a2cf",
+   "במרץ"
+  ],
+  "date.of.4": [
+   "4afe6ea1",
+   "באפריל"
+  ],
+  "date.of.5": [
+   "8c78fe5b",
+   "במאי"
+  ],
+  "date.of.6": [
+   "d5808c0e",
+   "ביוני"
+  ],
+  "date.of.7": [
+   "e9cf7a1c",
+   "ביולי"
+  ],
+  "date.of.8": [
+   "a66d8970",
+   "באוגוסט"
+  ],
+  "date.of.9": [
+   "cd559ea0",
+   "בספטמבר"
+  ],
+  "date.short": [
+   "13346039",
+   "{day} {mon}"
+  ],
+  "date.weekday": [
+   "4cb90d35",
+   "{weekday}, {day} {mon}"
+  ],
+  "domain.change": [
+   "38804fcf",
+   "לחיצה על \"הבא\" משנה את אלה ב-GitHub:"
+  ],
+  "domain.change.address": [
+   "c3689a57",
+   "הכתובת של האתר שלך תהיה {domain}."
+  ],
+  "domain.change.file": [
+   "3b037137",
+   "Pressless מוסיף קובץ בשם CNAME, שמכיל את {domain}. הוא נשאר בהיסטוריה של המאגר."
+  ],
+  "domain.change.gap": [
+   "4ff78d25",
+   "הכתובת הישנה שלך תפנה אל {domain}. עד שהרשומות שלמטה יהיו אצל מוכר הדומיין, לא יהיה אפשר להגיע לאתר שלך, ולכן כדאי שיהיו מוכנות להזנה מיד."
+  ],
+  "domain.change.next": [
+   "9cedfcec",
+   "כשהכול מוכן, יש ללחוץ על \"הבא\"."
+  ],
+  "domain.change.ready": [
+   "7c32b914",
+   "אלה הנתונים שיש להזין אצל מוכר הדומיין:"
+  ],
+  "domain.change.verify": [
+   "5cbbe037",
+   "GitHub ממליץ לאמת קודם את השם מול GitHub, כדי שאף חשבון אחר לא יוכל לתבוע אותו. זה לא חובה, ונעשה בהגדרות Pages של חשבון GitHub שלך."
+  ],
+  "domain.done": [
+   "f788fa26",
+   "הכתובת של האתר שלך היא עכשיו {link}, והוא נפתח בצורה מאובטחת."
+  ],
+  "domain.done.heading": [
+   "e849d39d",
+   "לאתר שלך יש דומיין משלו"
+  ],
+  "domain.done.publish": [
+   "5228064b",
+   "כדאי לפרסם פעם נוספת, כדי שמפת האתר למנועי חיפוש וההפניות שלו יכילו את הכתובת החדשה."
+  ],
+  "domain.done.remove": [
+   "feae9791",
+   "כדי להפסיק להשתמש בשם הזה, יש להסיר אותו בהגדרות Pages של המאגר שלך ב-GitHub, ואז לשנות את הכתובת של האתר בהגדרות."
+  ],
+  "domain.field": [
+   "4cbcc019",
+   "הדומיין שלך"
+  ],
+  "domain.hint.alphabet": [
+   "50e36ff0",
+   "Pressless עדיין לא יכול לבדוק שם באלפבית הזה. יש להקליד אותו כפי שמוכר הדומיין מציג אותו באותיות a עד z, בצורה שמתחילה ב-xn--."
+  ],
+  "domain.hint.certificate_failed": [
+   "bcb86cb8",
+   "GitHub לא הצליח ליצור את התעודה. יש לבדוק שאצל מוכר הדומיין יש רק את הרשומות שהוצגו בשלב הקודם, ואז להמתין וללחוץ שוב על \"הבא\"."
+  ],
+  "domain.hint.certificate_wait": [
+   "10f9fd83",
+   "התעודה עדיין לא מוכנה. שום דבר לא השתבש, ואפשר לצאת ולחזור. לפי GitHub זה יכול לקחת עד 24 שעות."
+  ],
+  "domain.hint.name": [
+   "6689b686",
+   "יש להקליד את השם שקנית, כמו example.com."
+  ],
+  "domain.hint.not_serving": [
+   "8bdd65e1",
+   "GitHub Pages לא מגיש את התיקייה הראשית של המאגר הזה, ולכן דומיין לא יגיע לאתר שלך. קודם יש לפרסם את האתר, ואז לחזור."
+  ],
+  "domain.hint.takeover": [
+   "b4dce39b",
+   "האתר שלך עדיין נבנה על ידי GitHub Actions. קודם יש להעביר אותו ל-Pressless, על ידי פרסום, ואז לחזור."
+  ],
+  "domain.intro": [
+   "6b2d1229",
+   "אם קנית כתובת אינטרנט, כמו example.com, האתר שלך יכול להופיע בה. יש להקליד אותה למטה. עדיין שום דבר לא משתנה."
+  ],
+  "domain.leave": [
+   "b1c80427",
+   "אפשר לסגור את זה ולחזור. \"הגדרות\", ואז \"שימוש בדומיין משלך\", פותחים שוב את השלב הזה. כשהשם מוביל ל-GitHub, יש ללחוץ על \"הבא\"."
+  ],
+  "domain.records.name": [
+   "c7e114e7",
+   "שם או מארח"
+  ],
+  "domain.records.part": [
+   "bdabd056",
+   "{domain} הוא חלק מ-{bought}. יש להיכנס לאתר שבו קנית את {bought}, לפתוח את הגדרות ה-DNS שלו, ולהוסיף את הרשומה הזו. יש להסיר כל רשומה אחרת עם השם {part}, כי היא יכולה למנוע מהכתובת המאובטחת לעבוד:"
+  ],
+  "domain.records.type": [
+   "baaddf70",
+   "סוג"
+  ],
+  "domain.records.value": [
+   "99fad8cf",
+   "ערך או מצביע אל"
+  ],
+  "domain.records.whole": [
+   "a0fcce1a",
+   "יש להיכנס לאתר שבו קנית את {domain}, לפתוח את הגדרות ה-DNS שלו, ולהוסיף כל אחת מאלה. יש להסיר כל רשומת A או AAAA אחרת עם השם @, כי היא יכולה למנוע מהכתובת המאובטחת לעבוד:"
+  ],
+  "domain.records.www": [
+   "4ecab56c",
+   "קנית את {bought}, ורוצה את {domain}. יש להיכנס לאתר שבו קנית אותו, לפתוח את הגדרות ה-DNS שלו, ולהוסיף כל אחת מאלה. יש להסיר כל רשומה אחרת עם אותו שם, כי היא יכולה למנוע מהכתובת המאובטחת לעבוד:"
+  ],
+  "domain.secure": [
+   "d79b33df",
+   "עכשיו GitHub יוצר תעודת אבטחה עבור {domain}, שמאפשרת לפתוח אותו עם https. זה יכול לקחת זמן אחרי שהשם מוביל ל-GitHub. יש ללחוץ על \"הבא\" כדי לבדוק. אם היא מוכנה, Pressless מפעיל את הכתובת המאובטחת."
+  ],
+  "domain.set": [
+   "a2ed1d0a",
+   "עכשיו GitHub יודע שהאתר שלך שייך לכתובת {domain}. יש להזין את אלה אצל מוכר הדומיין עכשיו:"
+  ],
+  "domain.settings_link": [
+   "9d3805b8",
+   "שימוש בדומיין משלך"
+  ],
+  "domain.state.elsewhere": [
+   "229832ad",
+   "השם מוביל למקום שאינו GitHub. כדאי לחפש רשומה נוספת, אלא אם יש שירות כמו Cloudflare לפני האתר שלך."
+  ],
+  "domain.state.not_yet": [
+   "ca5b2e5d",
+   "המחשב הזה עדיין לא מוצא את השם. אחרי הזנת הרשומות, זה יכול לקחת עד 24 שעות עד שזה יגיע לכל מקום."
+  ],
+  "domain.state.ready": [
+   "ecd13fe9",
+   "עד כמה שהמחשב הזה רואה, השם מוביל עכשיו ל-GitHub."
+  ],
+  "domain.step.change": [
+   "6eb4bc42",
+   "מה ישתנה"
+  ],
+  "domain.step.name": [
+   "ce3be6a7",
+   "הדומיין שלך"
+  ],
+  "domain.step.records": [
+   "2dc2a535",
+   "עדכון מוכר הדומיין"
+  ],
+  "domain.step.secure": [
+   "5ad14205",
+   "הכתובת המאובטחת"
+  ],
+  "editor.add_photograph": [
+   "c1bab482",
+   "הוספת תמונה"
+  ],
+  "editor.address": [
+   "56ef8f20",
+   "כתובת"
+  ],
+  "editor.bin_proof": [
+   "21858b04",
+   "העברת ההגהה הזו לפח"
+  ],
+  "editor.categories": [
+   "b8b1d894",
+   "קטגוריות"
+  ],
+  "editor.change_address": [
+   "924eb001",
+   "שינוי הכתובת"
+  ],
+  "editor.hint.bad_address": [
+   "f5d480f3",
+   "כתובת משתמשת רק באותיות a עד z, בספרות 0 עד 9 ובסימן -."
+  ],
+  "editor.hint.forwarded": [
+   "5d0c22a4",
+   "הכתובת הישנה של רשומה אחרת מפנה משם."
+  ],
+  "editor.hint.gone": [
+   "879ba4ad",
+   "הרשומה הזו כבר לא קיימת."
+  ],
+  "editor.hint.proof": [
+   "d3e0e4ad",
+   "אי אפשר לשנות את הכתובת של הגהה."
+  ],
+  "editor.hint.proof_waiting": [
+   "afef866f",
+   "יש לשלוח את השינויים לאתר, או להעביר את ההגהה הזו לפח, ואז לשנות את הכתובת."
+  ],
+  "editor.hint.taken": [
+   "17e5d79d",
+   "רשומה אחרת כבר משתמשת בכתובת הזו."
+  ],
+  "editor.journal.kept_off": [
+   "8afafd72",
+   "הרשומות האלה שמורות כאן, ולא מופיעות באתר שלך כל עוד היומן כבוי."
+  ],
+  "editor.journal.off": [
+   "8b8f6a27",
+   "היומן שלך כבוי. יומן הוא החלק המתוארך של אתר, כמו בלוג: כל רשומה מקבלת דף משלה, והיומן מציג אותן, מהחדשה לישנה. כל עוד הוא כבוי, הרשומות שלך נשארות כאן ולא מופיעות באתר. אם התפריט שלך מקשר ליומן, הקישור הזה נשאר עד שמסירים אותו מהכותרת העליונה או מהניווט במסך \"דפים\"."
+  ],
+  "editor.journal.on": [
+   "d5265f93",
+   "היומן שלך פועל: לכל רשומה שפורסמה יש דף משלה באתר שלך, והיומן מציג אותן, מהחדשה לישנה."
+  ],
+  "editor.journal.on_published": [
+   "7c42bf2e",
+   "כיבוי היומן יסיר את הרשומות שפורסמו מהאתר בפרסום הבא; הפעלה מחדש תחזיר אותן."
+  ],
+  "editor.journal.turn_off": [
+   "96578d8e",
+   "כיבוי היומן"
+  ],
+  "editor.journal.turn_on": [
+   "a0e2064c",
+   "הפעלת היומן"
+  ],
+  "editor.list.add_home": [
+   "5deea97c",
+   "הוספת דף בית"
+  ],
+  "editor.list.add_menu": [
+   "e949e9be",
+   "הוספת תפריט"
+  ],
+  "editor.list.blank": [
+   "ccb49471",
+   "רשומה ריקה"
+  ],
+  "editor.list.carry_on": [
+   "134be546",
+   "להמשיך עם:"
+  ],
+  "editor.list.changed": [
+   "766017a2",
+   "שינויים שעדיין לא באתר שלך"
+  ],
+  "editor.list.drafts": [
+   "f592e6a4",
+   "טיוטות"
+  ],
+  "editor.list.later_changes": [
+   "dc04a91e",
+   "השינויים המאוחרים שלך"
+  ],
+  "editor.list.new": [
+   "a62a7c03",
+   "רשומה חדשה"
+  ],
+  "editor.list.new_page": [
+   "40126b0e",
+   "דף חדש"
+  ],
+  "editor.list.none": [
+   "bd3ce633",
+   "עדיין אין."
+  ],
+  "editor.list.on_site": [
+   "c9050e71",
+   "באתר שלך"
+  ],
+  "editor.list.page_name": [
+   "25f322d1",
+   "שם הדף"
+  ],
+  "editor.list.pages": [
+   "a14fbf2a",
+   "הדפים שלך"
+  ],
+  "editor.list.pages_unreadable": [
+   "f4cecabb",
+   "Pressless לא יכול לפתוח את תיקיית הדפים שלך."
+  ],
+  "editor.list.parts": [
+   "fd83f20a",
+   "חלקים שמופיעים בכל דף"
+  ],
+  "editor.list.parts_note": [
+   "dc883e5f",
+   "שינוי באחד מהם מופיע בכל דף באתר שלך."
+  ],
+  "editor.list.start_from": [
+   "eb3f51dc",
+   "להתחיל מ"
+  ],
+  "editor.list.undone": [
+   "b15b95cc",
+   "הוסר מהאתר שלך בביטול"
+  ],
+  "editor.list.unreadable": [
+   "bdfcabe9",
+   "Pressless לא יכול לפתוח את הקובץ הזה"
+  ],
+  "editor.list.untitled": [
+   "630c74b2",
+   "ללא כותרת"
+  ],
+  "editor.pages.footer": [
+   "26c87bb5",
+   "כותרת תחתונה"
+  ],
+  "editor.pages.header": [
+   "ba5caa42",
+   "כותרת עליונה"
+  ],
+  "editor.pages.home": [
+   "3a786953",
+   "דף הבית"
+  ],
+  "editor.pages.navigation": [
+   "3db65f8c",
+   "ניווט"
+  ],
+  "editor.panel.add": [
+   "f552a1e7",
+   "הוספה:"
+  ],
+  "editor.panel.add_button": [
+   "9fd728c6",
+   "הוספה"
+  ],
+  "editor.panel.bold": [
+   "94fee62e",
+   "מודגש"
+  ],
+  "editor.panel.caption": [
+   "7e6568d1",
+   "כיתוב, אם יש"
+  ],
+  "editor.panel.choose": [
+   "29afaa1f",
+   "בחירת תמונה"
+  ],
+  "editor.panel.colour.accent": [
+   "4caf506b",
+   "צבע ההדגשה של האתר שלך"
+  ],
+  "editor.panel.colour.muted": [
+   "00bc622b",
+   "הצבע השקט של האתר שלך"
+  ],
+  "editor.panel.colour.picked": [
+   "b0043728",
+   "כל צבע:"
+  ],
+  "editor.panel.colour.use": [
+   "a2b26ff7",
+   "שימוש בצבע הזה"
+  ],
+  "editor.panel.italic": [
+   "9bf37cb5",
+   "נטוי"
+  ],
+  "editor.panel.link": [
+   "a6a32dbc",
+   "קישור"
+  ],
+  "editor.panel.marks": [
+   "f9b91c22",
+   "הסימונים שלו"
+  ],
+  "editor.panel.marks_note": [
+   "098cc6aa",
+   "החלק הזה משתמש בסימונים שהדף לא יכול להציג בזמן ההקלדה, כמו אותיות בצבעי הקשת או מספר שנים שמחושב בשבילך. כאן משנים את הסימונים שלו."
+  ],
+  "editor.panel.move_down": [
+   "40bb50da",
+   "העברה למטה"
+  ],
+  "editor.panel.move_up": [
+   "c66feb5e",
+   "העברה למעלה"
+  ],
+  "editor.panel.photograph": [
+   "bb1de972",
+   "תמונה"
+  ],
+  "editor.panel.remove": [
+   "c3812fc4",
+   "הסרה"
+  ],
+  "editor.panel.title": [
+   "b03b2a01",
+   "המקטע הזה"
+  ],
+  "editor.press": [
+   "b277e095",
+   "שליחה לאתר"
+  ],
+  "editor.proof_title": [
+   "70b2a0d1",
+   "הגהה (תצוגה מקדימה)"
+  ],
+  "editor.show_marks": [
+   "7371b65a",
+   "הצגת הסימונים"
+  ],
+  "editor.show_visual": [
+   "a49757bd",
+   "עורך חזותי"
+  ],
+  "editor.site_line": [
+   "36c6c8e2",
+   "עריכת <b>{name}</b> בכתובת {address}"
+  ],
+  "editor.site_line.unnamed": [
+   "5af93124",
+   "האתר שלך"
+  ],
+  "editor.standing.draft": [
+   "47021a76",
+   "טיוטה. היא לא נמצאת באתר שלך."
+  ],
+  "editor.standing.published": [
+   "b0a3405c",
+   "הרשומה הזו נמצאת באתר שלך. השינויים שלך נשארים במחשב הזה עד שמפרסמים אותה."
+  ],
+  "editor.standing.waiting": [
+   "05e9b3fa",
+   "השינויים האלה עדיין לא באתר שלך."
+  ],
+  "editor.tags": [
+   "1331275b",
+   "תגיות"
+  ],
+  "editor.throw_draft": [
+   "02c6fc6a",
+   "מחיקת הטיוטה הזו"
+  ],
+  "editor.title": [
+   "7e8cd205",
+   "כותרת"
+  ],
+  "editor.undo": [
+   "99607c29",
+   "ביטול השליחה האחרונה"
+  ],
+  "face.about": [
+   "4efca0d1",
+   "אודות"
+  ],
+  "face.after_setup": [
+   "4ca59375",
+   "יהיה זמין בסיום ההגדרה"
+  ],
+  "face.files": [
+   "abc7e989",
+   "קבצים"
+  ],
+  "face.forbidden": [
+   "78342a09",
+   "אסור"
+  ],
+  "face.help": [
+   "b79cac92",
+   "עזרה"
+  ],
+  "face.journal": [
+   "43b7c75d",
+   "יומן"
+  ],
+  "face.link_spent": [
+   "ea6f3577",
+   "כבר השתמשו בקישור הזה. יש לסגור את הכרטיסייה הזו ולהפעיל את Pressless שוב."
+  ],
+  "face.look": [
+   "a0de5719",
+   "מראה"
+  ],
+  "face.message.ok": [
+   "565339bc",
+   "אישור"
+  ],
+  "face.more": [
+   "d47d7cb0",
+   "עוד"
+  ],
+  "face.not_found": [
+   "e3ebaa16",
+   "לא נמצא"
+  ],
+  "face.pages": [
+   "9046da16",
+   "דפים"
+  ],
+  "face.report": [
+   "f9154cd7",
+   "הצעה או דיווח על בעיה"
+  ],
+  "face.running": [
+   "3011c9a3",
+   "Pressless פועל."
+  ],
+  "face.settings": [
+   "74a883a0",
+   "הגדרות"
+  ],
+  "face.sites": [
+   "9d769093",
+   "אתרים"
+  ],
+  "face.true_colours": [
+   "971d676a",
+   "הצגת התצוגה המקדימה בצבעים האמיתיים שלה"
+  ],
+  "face.usage": [
+   "accbe5ad",
+   "דוחות שימוש"
+  ],
+  "face.view_site": [
+   "155a64f0",
+   "צפייה באתר שלך"
+  ],
+  "face.visitors": [
+   "68f7d7fb",
+   "מבקרים"
+  ],
+  "face.your_site": [
+   "5af93124",
+   "האתר שלך"
+  ],
+  "failure.again": [
+   "aa3090fa",
+   "כדאי לנסות שוב. אם זה חוזר על עצמו, יש לשלוח את הפרטים שלמטה למי שעוזר לך."
+  ],
+  "failure.assistant.Refused.next": [
+   "874ab5c8",
+   "שום דבר לא השתנה."
+  ],
+  "failure.assistant.Refused.what": [
+   "98146f33",
+   "{said}"
+  ],
+  "failure.blocks.SectionRefused.what": [
+   "8f76a556",
+   "Pressless לא הצליח לכתוב את החלק הזה של הדף שלך."
+  ],
+  "failure.builder.BuildStopped.next": [
+   "24708dc0",
+   "יש לבדוק את הקובץ שמופיע בפרטים שלמטה ולנסות שוב. אם זה חוזר על עצמו, יש לשלוח את הפרטים למי שעוזר לך."
+  ],
+  "failure.builder.BuildStopped.what": [
+   "8b31515d",
+   "Pressless לא הצליח לבנות את האתר שלך מאחד הקבצים שלך."
+  ],
+  "failure.builder.SiteFolderUnusable.what": [
+   "950cabe7",
+   "Pressless לא הצליח לכתוב בתיקייה שבה נבנה האתר שלך."
+  ],
+  "failure.copy_location": [
+   "83bb108f",
+   "העתקת המיקום"
+  ],
+  "failure.credentials.CredentialError.next": [
+   "b9d9e5ef",
+   "אם מחזיק המפתחות נעול, יש לפתוח אותו ולנסות שוב; אחרת יש להזין אותו שוב בהגדרות. אם זה חוזר על עצמו, יש לשלוח את הפרטים שלמטה למי שעוזר לך."
+  ],
+  "failure.credentials.CredentialError.what": [
+   "60275a96",
+   "Pressless לא הצליח לגשת בבטחה אל {secret} במחזיק המפתחות של המחשב הזה."
+  ],
+  "failure.credentials.NoStore.next": [
+   "12d27946",
+   "יש לשלוח את הפרטים שלמטה למי שעוזר לך."
+  ],
+  "failure.credentials.NoStore.what": [
+   "83315ee8",
+   "Pressless לא מצא במחשב הזה מקום בטוח לשמור בו את {secret}."
+  ],
+  "failure.credentials.NotStored.next": [
+   "8dcf995c",
+   "יש להזין אותו שוב בהגדרות."
+  ],
+  "failure.credentials.NotStored.what": [
+   "c16ff192",
+   "עדיין אין ל-Pressless את {secret}."
+  ],
+  "failure.editor.AddressRefused.next": [
+   "c47a6c9f",
+   "יש לבחור כתובת אחרת, או להשאיר את הכתובת הנוכחית."
+  ],
+  "failure.editor.AddressRefused.what": [
+   "e8231168",
+   "{hint}"
+  ],
+  "failure.editor.BlocksUnreadable.next": [
+   "17fb3548",
+   "אפשר לפתוח שוב את הרשומה כדי להמשיך, או להשתמש ב\"הצגת הסימונים\"."
+  ],
+  "failure.editor.BlocksUnreadable.what": [
+   "8761ef49",
+   "לא נשמר: Pressless לא הצליח לשמור את הפסקאות של הרשומה כפי שהשארת אותן."
+  ],
+  "failure.editor.ChangedElsewhere.next": [
+   "0fc7bebf",
+   "יש להעתיק את מה שהוקלד מאז, ואז לפתוח שוב את הרשומה מתוך היומן."
+  ],
+  "failure.editor.ChangedElsewhere.what": [
+   "c16d3e94",
+   "הרשומה הזו שונתה בחלון אחר או מחוץ ל-Pressless, ולכן Pressless לא שמר מעליה."
+  ],
+  "failure.editor.TooManyCopies.next": [
+   "67292a1b",
+   "יש לפתוח את התיקייה Pressless-data, להשאיר אחת מהטיוטות האלה, ולהעביר את האחרות אל מחוץ לתיקיית הטיוטות."
+  ],
+  "failure.editor.TooManyCopies.what": [
+   "624d68b1",
+   "יותר מטיוטה אחת מחזיקה שינויים שלא פורסמו ברשומה הזו, ולכן Pressless לא פתח אותה."
+  ],
+  "failure.face.FolderNotOpened.next": [
+   "984dbe3d",
+   "במקום זאת אפשר ללחוץ על \"העתקת המיקום\" ולהדביק אותו במנהל הקבצים."
+  ],
+  "failure.face.FolderNotOpened.what": [
+   "ac17c864",
+   "Pressless לא הצליח לפתוח את התיקייה."
+  ],
+  "failure.face.NoRoom.next": [
+   "09cd5804",
+   "יש לפנות מקום בכונן של המחשב הזה, ואז לשלוח שוב את הקובץ."
+  ],
+  "failure.face.NoRoom.what": [
+   "b7bce042",
+   "בכונן של המחשב הזה אין מספיק מקום פנוי לקובץ הזה."
+  ],
+  "failure.files.NotAllowed.next": [
+   "b8c81905",
+   "יש לבחור קובץ MP3,‏ Ogg,‏ WAV,‏ M4A,‏ MP4,‏ WebM,‏ PDF,‏ ZIP או קובץ טקסט פשוט, עם הסיומת שמתאימה לסוג שלו."
+  ],
+  "failure.files.NotAllowed.what": [
+   "8bb26fa2",
+   "הקובץ הזה אינו מסוג ש-Pressless יכול לשים באתר שלך, או שהשם שלו לא מתאים לתוכן שלו, ולכן הוא לא נוסף."
+  ],
+  "failure.files.TooLarge.next": [
+   "549bb90a",
+   "יש להקטין את הקובץ, או לשים אותו במקום אחר ולהקליד את הכתובת שלו במקום."
+  ],
+  "failure.files.TooLarge.what": [
+   "e1d6166f",
+   "הקובץ הזה גדול מ-{mib} MiB (בערך {mb} MB), ולכן הוא לא נוסף."
+  ],
+  "failure.files_screen.FileInUse.next": [
+   "328ea32a",
+   "קודם יש להוציא אותו מהדפים האלה, ולפרסם או לבטל כל דף שעדיין נערך, ואז להסיר אותו."
+  ],
+  "failure.files_screen.FileInUse.what": [
+   "3b0a0c8f",
+   "הקובץ הזה משמש ב-{pages}, ולכן הוא לא הוסר."
+  ],
+  "failure.github_signin.Declined.next": [
+   "21bc03fd",
+   "אפשר להיכנס שוב ל-GitHub דרך ההגדרות בכל זמן."
+  ],
+  "failure.github_signin.Declined.what": [
+   "27af435a",
+   "הכניסה בוטלה ב-GitHub."
+  ],
+  "failure.github_signin.Expired.next": [
+   "8ef472f6",
+   "יש להיכנס שוב ל-GitHub דרך ההגדרות."
+  ],
+  "failure.github_signin.Expired.what": [
+   "e815cc08",
+   "תוקף הקוד לכניסה ל-GitHub פג."
+  ],
+  "failure.github_signin.Pending.next": [
+   "9e9fd091",
+   "יש להקליד את הקוד בדף של GitHub, ללחוץ על Authorize, ואז לנסות שוב."
+  ],
+  "failure.github_signin.Pending.what": [
+   "56f5cf02",
+   "GitHub עדיין לא קיבל ממך תשובה."
+  ],
+  "failure.github_signin.SignedOut.link": [
+   "2e5f7935",
+   "כניסה מחדש ל-GitHub"
+  ],
+  "failure.github_signin.SignedOut.next": [
+   "af9a7566",
+   "יש להיכנס שוב ל-GitHub בהגדרות ולנסות שוב."
+  ],
+  "failure.github_signin.SignedOut.what": [
+   "5d4e3573",
+   "GitHub ניתק את Pressless מהחשבון."
+  ],
+  "failure.google_signin.Declined.next": [
+   "4eda45a3",
+   "אפשר להיכנס עם Google דרך ההגדרות בכל זמן."
+  ],
+  "failure.google_signin.Declined.what": [
+   "4bdf3691",
+   "בחרת לא לאפשר ל-Pressless לקרוא את נתוני המבקרים שלך."
+  ],
+  "failure.google_signin.Expired.next": [
+   "3a295ead",
+   "יש להיכנס שוב עם Google דרך ההגדרות."
+  ],
+  "failure.google_signin.Expired.what": [
+   "0330fd79",
+   "הכניסה עם Google נמשכה זמן רב מדי."
+  ],
+  "failure.insights.InsightsError.next": [
+   "43f14899",
+   "כדאי לנסות שוב מאוחר יותר. אם זה חוזר על עצמו, יש לשלוח את הפרטים שלמטה למי שעוזר לך."
+  ],
+  "failure.insights.InsightsError.what": [
+   "6cd49fb1",
+   "Google החזירה תשובה ש-Pressless לא יכול להשתמש בה."
+  ],
+  "failure.insights.NotConfigured.next": [
+   "bf1da4d7",
+   "כדי לראות אותם, אפשר להגדיר את לוח הנתונים בהגדרות."
+  ],
+  "failure.insights.NotConfigured.what": [
+   "78e4e2f2",
+   "נתוני המבקרים לא הוגדרו."
+  ],
+  "failure.insights.RateLimited.next": [
+   "ef7fbdb0",
+   "כדאי לנסות שוב מאוחר יותר."
+  ],
+  "failure.insights.RateLimited.what": [
+   "b511ced8",
+   "Google ביקשה מ-Pressless להמתין לפני שישאל שוב."
+  ],
+  "failure.insights.Refused.next": [
+   "1d81187f",
+   "יש להיכנס שוב לחשבון Google דרך ההגדרות."
+  ],
+  "failure.insights.Refused.what": [
+   "7b8142da",
+   "Google לא אפשרה ל-Pressless לקרוא את נתוני המבקרים שלך."
+  ],
+  "failure.insights.Unreachable.next": [
+   "176afd02",
+   "יש לבדוק את החיבור לאינטרנט ולנסות שוב."
+  ],
+  "failure.insights.Unreachable.what": [
+   "c9bce398",
+   "Pressless לא הצליח להתחבר ל-Google."
+  ],
+  "failure.installer.InstallFailed.next": [
+   "43f14899",
+   "כדאי לנסות שוב מאוחר יותר. אם זה חוזר על עצמו, יש לשלוח את הפרטים שלמטה למי שעוזר לך."
+  ],
+  "failure.installer.InstallFailed.what": [
+   "53de59ca",
+   "Pressless לא הצליח להתקין את הגרסה החדשה. הגרסה הזו עדיין מותקנת."
+  ],
+  "failure.installer.UpdateError.next": [
+   "0081b8ae",
+   "אפשר להמשיך להשתמש בגרסה הזו ולנסות שוב מאוחר יותר."
+  ],
+  "failure.installer.UpdateError.what": [
+   "6ddd6d70",
+   "Pressless לא הצליח לעדכן את עצמו."
+  ],
+  "failure.jpegxl.NotInstalled.next": [
+   "10d8e131",
+   "קודם יש להוסיף תמיכה ב-JPEG XL דרך ההגדרות."
+  ],
+  "failure.jpegxl.NotInstalled.what": [
+   "a88c9a6e",
+   "זו תמונה מסוג JPEG XL."
+  ],
+  "failure.log": [
+   "f9dbf2f5",
+   "קובץ הרישום הוא {log}, והחלק הישן שלו {old}, בתיקייה Pressless-data, ליד התוכנה."
+  ],
+  "failure.look.LookUnreadable.next": [
+   "3cebd3fa",
+   "האתר שלך שומר על המראה הנוכחי. אם הקובץ look/choices.json בתיקייה של Pressless נערך ידנית, יש להחזיר את העותק הקודם מהפח."
+  ],
+  "failure.look.LookUnreadable.what": [
+   "dfdee5ac",
+   "Pressless לא הצליח לקרוא את ההגדרות שמהן בנוי המראה של האתר שלך, ולכן לא שינה דבר."
+  ],
+  "failure.look_screen.LookRefused.next": [
+   "61ccabad",
+   "יש לפתוח שוב את מסך \"מראה\" ולבחור מחדש."
+  ],
+  "failure.look_screen.LookRefused.what": [
+   "17d11667",
+   "אחת הבחירות של המראה אינה אפשרות ש-Pressless מציע, ולכן שום דבר לא נשמר."
+  ],
+  "failure.main.PortHeld.next": [
+   "de9b2831",
+   "יש לסגור את התוכנה ההיא, או להפעיל את Pressless בלי {name}."
+  ],
+  "failure.main.PortHeld.what": [
+   "6c330b98",
+   "Pressless לא הצליח לפעול ביציאה {port}, ש-{name} מבקש: תוכנה אחרת משתמשת בה."
+  ],
+  "failure.manual.ManualMissing.next": [
+   "7757150f",
+   "כל השאר עדיין עובד. כדי לקבל את המדריך בחזרה, יש להוריד את Pressless מחדש."
+  ],
+  "failure.manual.ManualMissing.what": [
+   "7cd26e5c",
+   "Pressless לא מצא את המדריך שלו, ולכן ייתכן שהעותק הזה של Pressless פגום."
+  ],
+  "failure.marks.Unwritable.next": [
+   "952eae21",
+   "אפשר להסיר את העיצוב מהמילים האלה, או להשתמש ב\"הצגת הסימונים\" כדי לראות אותם."
+  ],
+  "failure.marks.Unwritable.what": [
+   "4261755a",
+   "לא נשמר: Pressless לא יכול לשמור את העיצוב הזה בסימונים של הרשומה שלך."
+  ],
+  "failure.menu.Refused.next": [
+   "af80b8df",
+   "אפשר לפתוח שוב את התפריט כדי להמשיך, או להשתמש ב\"הצגת הקוד\"."
+  ],
+  "failure.menu.Refused.what": [
+   "138dff01",
+   "לא נשמר: Pressless לא הצליח לשמור את הקישורים של התפריט כפי שהשארת אותם."
+  ],
+  "failure.menu.Unusual.next": [
+   "31818ced",
+   "יש לשנות את הקישור בקוד של הניווט."
+  ],
+  "failure.menu.Unusual.what": [
+   "af84b27c",
+   "Pressless לא עורך תפריט שבנוי כמו שלך."
+  ],
+  "failure.open_folder": [
+   "6a908402",
+   "פתיחת התיקייה"
+  ],
+  "failure.page_editor.NameRefused.next": [
+   "9e1a5957",
+   "יש לבחור שם אחר, או להשאיר את הדף כמו שהוא."
+  ],
+  "failure.page_editor.NameRefused.what": [
+   "e8231168",
+   "{hint}"
+  ],
+  "failure.page_editor.SectionsUnreadable.next": [
+   "73a1edd3",
+   "אפשר לפתוח שוב את הדף כדי להמשיך, או להשתמש ב\"הצגת הקוד\"."
+  ],
+  "failure.page_editor.SectionsUnreadable.what": [
+   "1793b273",
+   "לא נשמר: Pressless לא הצליח לשמור את המקטעים של הדף כפי שהשארת אותם."
+  ],
+  "failure.paths.FolderUnusable.next": [
+   "5953cce2",
+   "יש להעביר את Pressless לתיקייה שאפשר לשמור בה קבצים, ואז להפעיל אותו שוב."
+  ],
+  "failure.paths.FolderUnusable.what": [
+   "315082f2",
+   "Pressless לא הצליח ליצור את התיקייה Pressless-data או לכתוב בה."
+  ],
+  "failure.paths.NotPackaged.next": [
+   "7ce1618e",
+   "יש להפעיל את Pressless בלחיצה כפולה על הקובץ שהורדת."
+  ],
+  "failure.paths.NotPackaged.what": [
+   "c9e38700",
+   "Pressless לא הצליח לזהות מאיפה הוא פועל."
+  ],
+  "failure.photographs.NotAPhotograph.next": [
+   "8f81cdce",
+   "יש לבחור תמונה מסוג JPEG, PNG, WebP, GIF, AVIF או JPEG XL."
+  ],
+  "failure.photographs.NotAPhotograph.what": [
+   "51719a92",
+   "הקובץ הזה אינו תמונה ש-Pressless יכול לשים באתר שלך, ולכן הוא לא נוסף."
+  ],
+  "failure.pressless_import.ImportStopped.next": [
+   "ff3c92cb",
+   "הפרטים שלמטה מסבירים למה. אם זה חוזר על עצמו, יש לשלוח אותם למי שעוזר לך."
+  ],
+  "failure.pressless_import.ImportStopped.what": [
+   "2a198a6a",
+   "Pressless לא הצליח להכניס את האתר שלך."
+  ],
+  "failure.publisher.Conflict.next": [
+   "a0c2cc13",
+   "כדאי לנסות שוב."
+  ],
+  "failure.publisher.Conflict.what": [
+   "4c8f2731",
+   "האתר שלך ב-GitHub השתנה בזמן ש-Pressless פרסם."
+  ],
+  "failure.publisher.FetchNotWritten.next": [
+   "1cb6acfa",
+   "יש לפנות מקום בכונן של המחשב הזה ולנסות שוב."
+  ],
+  "failure.publisher.FetchNotWritten.what": [
+   "85fde611",
+   "Pressless לא הצליח לשמור במחשב הזה את הגרסה הקודמת של האתר שלך."
+  ],
+  "failure.publisher.NoPreviousState.next": [
+   "6755356e",
+   "אין מה לבטל."
+  ],
+  "failure.publisher.NoPreviousState.what": [
+   "3c441739",
+   "אין גרסה קודמת של האתר שלך לחזור אליה."
+  ],
+  "failure.publisher.OutcomeUnknown.next": [
+   "c2711176",
+   "יש לבדוק את החיבור לאינטרנט וללחוץ שוב על \"שליחה לאתר\". פרסום חוזר הוא בטוח ומבהיר את המצב."
+  ],
+  "failure.publisher.OutcomeUnknown.what": [
+   "68259b15",
+   "מהתשובה של GitHub לא ברור אם האתר שלך עודכן."
+  ],
+  "failure.publisher.PublishError.what": [
+   "20bf4b5a",
+   "GitHub ענה בצורה ש-Pressless לא ציפה לה."
+  ],
+  "failure.publisher.RateLimited.next": [
+   "2c75cedd",
+   "כדאי להמתין קצת ולנסות שוב."
+  ],
+  "failure.publisher.RateLimited.what": [
+   "0b19c178",
+   "GitHub ביקש מ-Pressless להאט."
+  ],
+  "failure.publisher.Refused.next": [
+   "f0962cd9",
+   "יש להזין שוב את מפתח הפרסום בהגדרות ולנסות שוב."
+  ],
+  "failure.publisher.Refused.what": [
+   "4783f1a5",
+   "GitHub לא קיבל את מפתח הפרסום שלך."
+  ],
+  "failure.publisher.RemoteStateMissing.next": [
+   "a0c2cc13",
+   "כדאי לנסות שוב."
+  ],
+  "failure.publisher.RemoteStateMissing.what": [
+   "a49acd0b",
+   "משהו ש-Pressless היה צריך מ-GitHub לא היה שם."
+  ],
+  "failure.publisher.RepositoryMissing.next": [
+   "fd060be7",
+   "יש לבדוק את שם המאגר בהגדרות, ואז ללחוץ שוב על \"שליחה לאתר\"."
+  ],
+  "failure.publisher.RepositoryMissing.what": [
+   "6fcb0f62",
+   "GitHub לא מצא את המאגר של האתר שלך."
+  ],
+  "failure.publisher.RepositoryMoved.next": [
+   "dc4e8915",
+   "יש להזין את השם החדש שלו בהגדרות, ואז ללחוץ שוב על \"שליחה לאתר\"."
+  ],
+  "failure.publisher.RepositoryMoved.what": [
+   "10c7bf8a",
+   "לפי GitHub, המאגר של האתר שלך קיבל שם חדש או הועבר."
+  ],
+  "failure.publisher.SignInRefused.link": [
+   "2e5f7935",
+   "כניסה מחדש ל-GitHub"
+  ],
+  "failure.publisher.SignInRefused.next": [
+   "af9a7566",
+   "יש להיכנס שוב ל-GitHub בהגדרות ולנסות שוב."
+  ],
+  "failure.publisher.SignInRefused.what": [
+   "ceb97be0",
+   "GitHub לא קיבל את הכניסה של Pressless."
+  ],
+  "failure.publisher.SiteFolderMissing.next": [
+   "167dbc4d",
+   "יש לבנות שוב את האתר ואז ללחוץ שוב על \"שליחה לאתר\". אם זה חוזר על עצמו, יש לשלוח את הפרטים שלמטה למי שעוזר לך."
+  ],
+  "failure.publisher.SiteFolderMissing.what": [
+   "67f565b5",
+   "Pressless לא מצא את התיקייה שבה נבנה האתר שלך."
+  ],
+  "failure.publisher.SiteWouldBeEmptied.next": [
+   "026bd2f4",
+   "יש לבנות שוב את האתר ואז ללחוץ שוב על \"שליחה לאתר\"."
+  ],
+  "failure.publisher.SiteWouldBeEmptied.what": [
+   "6eb52f00",
+   "פרסום עכשיו היה מרוקן את האתר שלך, ולכן Pressless עצר."
+  ],
+  "failure.publisher.StrayFile.next": [
+   "927f5f8e",
+   "יש להסיר את הקובץ הזה מתיקיית האתר, ואז ללחוץ שוב על \"שליחה לאתר\"."
+  ],
+  "failure.publisher.StrayFile.what": [
+   "75614c06",
+   "בתיקיית האתר שלך יש קובץ ש-Pressless לא יצר."
+  ],
+  "failure.publisher.TooLarge.next": [
+   "6cbc925f",
+   "אם הוספת קובץ גדול, יש להסיר או להקטין אותו. ואז לנסות שוב, ואם זה חוזר על עצמו, לשלוח את הפרטים שלמטה למי שעוזר לך."
+  ],
+  "failure.publisher.TooLarge.what": [
+   "bcfe21c5",
+   "משהו שמתפרסם עכשיו גדול ממה ש-GitHub מקבל."
+  ],
+  "failure.publisher.UnfetchablePath.next": [
+   "fab9c9ab",
+   "יש לשנות באתר את שם הקובץ שמופיע למטה, לפרסם, ואז לנסות שוב."
+  ],
+  "failure.publisher.UnfetchablePath.what": [
+   "bd4cd389",
+   "בגרסה הקודמת של האתר שלך יש שם קובץ שהמחשב הזה לא יכול לשמור."
+  ],
+  "failure.publisher.Unreachable.next": [
+   "176afd02",
+   "יש לבדוק את החיבור לאינטרנט ולנסות שוב."
+  ],
+  "failure.publisher.Unreachable.what": [
+   "611332c7",
+   "Pressless לא הצליח להתחבר ל-GitHub."
+  ],
+  "failure.publishing.JournalOff.next": [
+   "29c2c049",
+   "יש להפעיל את היומן במסך \"יומן\", ואז לפרסם שוב את הרשומה הזו."
+  ],
+  "failure.publishing.JournalOff.what": [
+   "378794e6",
+   "היומן שלך כבוי, ולכן הרשומות לא מופיעות באתר. הרשומה הזו עדיין שמורה כטיוטה."
+  ],
+  "failure.publishing.KeptFolderBuilt.next": [
+   "8aefb81c",
+   "יש לשנות את השם של {folder} או להעביר אותו במאגר שלך ב-GitHub, ואז לשמור שוב את דף ההגדרות ולפרסם."
+  ],
+  "failure.publishing.KeptFolderBuilt.what": [
+   "306da5a1",
+   "האתר שלך יוצר עכשיו את {folder}, וההגדרות שומרות את {folder} ב-GitHub כמו שהוא, כך שפרסום היה משאיר את הקבצים החדשים שלך בחוץ."
+  ],
+  "failure.publishing.NothingToPublish.next": [
+   "7e324b55",
+   "קודם יש לפרסם רשומה, או ללחוץ על \"כיבוי היומן\" במסך \"יומן\". אם רשומות שלך נעלמו, יש לשלוח את הפרטים שלמטה למי שעוזר לך."
+  ],
+  "failure.publishing.NothingToPublish.what": [
+   "6dd87fa3",
+   "פרסום עכשיו היה משאיר את האתר שלך בלי רשומות, ולכן Pressless עצר."
+  ],
+  "failure.publishing.TakeoverOwed.next": [
+   "b1442736",
+   "הקישור שלמטה מעביר אותו ל-Pressless. קודם יוסבר מה ישתנה."
+  ],
+  "failure.publishing.TakeoverOwed.what": [
+   "bb3a951a",
+   "האתר שלך עדיין נבנה על ידי GitHub Actions, ולכן שום דבר לא פורסם."
+  ],
+  "failure.publishing.WouldReplaceASite.next": [
+   "2c432687",
+   "אם הכוונה היא להחליף אותו, יש לבחור למטה \"החלפת האתר ב-GitHub\", ואז לפרסם שוב."
+  ],
+  "failure.publishing.WouldReplaceASite.what": [
+   "66b01a4b",
+   "במאגר שלך ב-GitHub כבר יש אתר, ופרסום אתר ההתחלה שלך היה מחליף אותו, ולכן Pressless עצר."
+  ],
+  "failure.secret.github_sign_in": [
+   "8feb3d43",
+   "הכניסה שלך ל-GitHub"
+  ],
+  "failure.secret.google_sign_in": [
+   "31e7ed82",
+   "הכניסה שלך ל-Google"
+  ],
+  "failure.secret.publishing_key": [
+   "fb417fb1",
+   "מפתח הפרסום שלך"
+  ],
+  "failure.secret.youtube_key": [
+   "b91874e7",
+   "מפתח ה-YouTube שלך"
+  ],
+  "failure.sendlog.LogNotSent.next": [
+   "5bc3df77",
+   "יש לבדוק שהמחשב הזה מחובר לאינטרנט, ולנסות שוב בעוד כמה דקות."
+  ],
+  "failure.sendlog.LogNotSent.what": [
+   "293f0c8a",
+   "קובץ הרישום שלך לא נשלח."
+  ],
+  "failure.settings.NotSetUp.next": [
+   "e625bb8c",
+   "קודם יש לעבור את שלבי ההגדרה."
+  ],
+  "failure.settings.NotSetUp.what": [
+   "c9bc0ce4",
+   "Pressless עדיין לא הוגדר."
+  ],
+  "failure.settings.SettingsError.next": [
+   "e48c19c8",
+   "Pressless לא שינה בהן דבר. יש לשלוח את הפרטים שלמטה למי שעוזר לך."
+  ],
+  "failure.settings.SettingsError.what": [
+   "a8a38f0a",
+   "Pressless לא הצליח לקרוא או לשמור את ההגדרות שלו."
+  ],
+  "failure.shortcuts.ShortcutError.what": [
+   "a0f1bcf8",
+   "Pressless לא הצליח לשנות את קיצור הדרך שלו בתפריט או בשולחן העבודה."
+  ],
+  "failure.show_details": [
+   "1af77ee2",
+   "הצגת פרטים"
+  ],
+  "failure.sitefile.Refused.next": [
+   "ce1f0a68",
+   "יש לבחור קובץ ש-Pressless שמר, ולפתוח אותו שוב."
+  ],
+  "failure.sitefile.Refused.what": [
+   "376d86f5",
+   "Pressless לא הצליח לפתוח את הקובץ הזה כאתר."
+  ],
+  "failure.store.DanglingReply.next": [
+   "12d27946",
+   "יש לשלוח את הפרטים שלמטה למי שעוזר לך."
+  ],
+  "failure.store.DanglingReply.what": [
+   "37fd8092",
+   "תשובה מפנה לתגובה שלא קיימת, ולכן שום דבר לא נשמר."
+  ],
+  "failure.store.EntryNotFound.next": [
+   "ee32bee4",
+   "יש לחזור ליומן ולבחור שוב ברשומה."
+  ],
+  "failure.store.EntryNotFound.what": [
+   "439a6745",
+   "Pressless לא מצא את הרשומה הזו."
+  ],
+  "failure.store.SlugInUse.next": [
+   "75d7eb6e",
+   "יש לבחור כתובת אחרת ולשמור שוב."
+  ],
+  "failure.store.SlugInUse.what": [
+   "7bb388ea",
+   "רשומה אחרת כבר משתמשת בכתובת הזו, ולכן שום דבר לא הועבר."
+  ],
+  "failure.store.StoreError.what": [
+   "8715fc6e",
+   "Pressless לא הצליח להשתמש באחד הקבצים שלך."
+  ],
+  "failure.takein.TakeInStopped.next": [
+   "bd568bcf",
+   "שום דבר לא השתנה. אפשר לפתוח את האתר ההוא מתוך \"אתרים\", או להגדיר את האתר הזה בתיקייה חדשה."
+  ],
+  "failure.takein.TakeInStopped.what": [
+   "0cd23c6d",
+   "ל-Pressless כבר יש אתר במחשב הזה, ולכן הוא לא העתיק פנימה את האתר הזה."
+  ],
+  "failure.undo.FetchAreaInUse.next": [
+   "dd117890",
+   "ייתכן שתוכנה אחרת מחזיקה קובץ פתוח בתיקייה של Pressless. יש לסגור אותה ולנסות שוב."
+  ],
+  "failure.undo.FetchAreaInUse.what": [
+   "04add40c",
+   "Pressless לא הצליח לרוקן את תיקיית העבודה שלו, ולכן לא שינה דבר."
+  ],
+  "failure.undo.NothingToUndo.next": [
+   "3c441739",
+   "אין גרסה קודמת של האתר שלך לחזור אליה."
+  ],
+  "failure.undo.NothingToUndo.what": [
+   "d42ccd28",
+   "Pressless לא יכול לבטל את הפרסום הראשון שלך."
+  ],
+  "failure.unforeseen.next": [
+   "1cfd21ff",
+   "כדאי לנסות שוב, ולשלוח את הפרטים שלמטה למי שעוזר לך."
+  ],
+  "failure.unforeseen.what": [
+   "3a35733a",
+   "משהו השתבש באופן ש-Pressless לא צפה."
+  ],
+  "failure.unnamed_secret": [
+   "dca0d328",
+   "הפרט הסודי הזה"
+  ],
+  "failure.updater.DiskFull.next": [
+   "fef6cb29",
+   "יש לפנות מקום במחשב הזה, ואז ללחוץ שוב על \"עדכון עכשיו\"."
+  ],
+  "failure.updater.DiskFull.what": [
+   "66e6055a",
+   "אין מספיק מקום במחשב הזה כדי להוריד את הגרסה החדשה."
+  ],
+  "failure.updater.DownloadEndedEarly.next": [
+   "00746f37",
+   "יש ללחוץ שוב על \"עדכון עכשיו\"."
+  ],
+  "failure.updater.DownloadEndedEarly.what": [
+   "56b98f51",
+   "ההורדה נעצרה לפני שהסתיימה."
+  ],
+  "failure.updater.DownloadFailed.next": [
+   "8704c9b4",
+   "יש לבדוק את החיבור לאינטרנט וללחוץ שוב על \"עדכון עכשיו\"."
+  ],
+  "failure.updater.DownloadFailed.what": [
+   "e0e68c42",
+   "Pressless לא הצליח להוריד את הגרסה החדשה."
+  ],
+  "failure.updater.NotWritable.next": [
+   "701c1207",
+   "יש לבקש ממי שמטפל במחשב הזה לאפשר שינוי של התיקייה הזו, ואז ללחוץ שוב על \"עדכון עכשיו\"."
+  ],
+  "failure.updater.NotWritable.what": [
+   "1d081379",
+   "Pressless לא יכול לשמור את הגרסה החדשה, כי אין לו הרשאה לשנות את התיקייה שממנה הוא פועל."
+  ],
+  "failure.updater.UpdateRejected.next": [
+   "4c1823b8",
+   "אפשר להמשיך להשתמש בגרסה הזו, ויש לשלוח את הפרטים שלמטה למי שעוזר לך."
+  ],
+  "failure.updater.UpdateRejected.what": [
+   "785916d9",
+   "ההורדה לא הוכיחה שהיא באה מ-Pressless, ולכן שום דבר לא הותקן."
+  ],
+  "failure.youtube.ChannelNotFound.next": [
+   "0e55d9a8",
+   "יש לבדוק את הכתובת של הערוץ בהגדרת YouTube."
+  ],
+  "failure.youtube.ChannelNotFound.what": [
+   "553c3a2f",
+   "ל-YouTube אין ערוץ בשם הזה."
+  ],
+  "failure.youtube.RateLimited.next": [
+   "46b96bda",
+   "כדאי לנסות שוב מחר."
+  ],
+  "failure.youtube.RateLimited.what": [
+   "94be8ad5",
+   "המפתח שלך ניצל את כל המכסה שלו להיום."
+  ],
+  "failure.youtube.Refused.next": [
+   "bb0a0036",
+   "יש לבדוק את המפתח בהגדרת YouTube. ב\"הצגת פרטים\" מופיעה התשובה של YouTube."
+  ],
+  "failure.youtube.Refused.what": [
+   "848dc37c",
+   "YouTube לא קיבל את המפתח שלך."
+  ],
+  "failure.youtube.Unreachable.next": [
+   "176afd02",
+   "יש לבדוק את החיבור לאינטרנט ולנסות שוב."
+  ],
+  "failure.youtube.Unreachable.what": [
+   "08536e4d",
+   "Pressless לא הצליח להתחבר ל-YouTube."
+  ],
+  "failure.youtube.YouTubeError.next": [
+   "4e983278",
+   "כדאי לנסות שוב מאוחר יותר. ב\"הצגת פרטים\" מופיעה התשובה של YouTube."
+  ],
+  "failure.youtube.YouTubeError.what": [
+   "af01c083",
+   "YouTube ענה בצורה ש-Pressless לא ציפה לה."
+  ],
+  "files_screen.about": [
+   "c7dc8fdd",
+   "השירים, הסרטונים, קובצי ה-PDF, קובצי ה-ZIP וקובצי הטקסט שהעלית. קובץ עולה לאתר שלך כשדף משתמש בו."
+  ],
+  "files_screen.bytes": [
+   "0d2a0d3c",
+   "{n} בתים"
+  ],
+  "files_screen.footer": [
+   "5bd1ea30",
+   "הכותרת התחתונה"
+  ],
+  "files_screen.header": [
+   "ea0d8b25",
+   "הכותרת העליונה"
+  ],
+  "files_screen.kb": [
+   "eb236725",
+   "{n} KB"
+  ],
+  "files_screen.look": [
+   "5e5076e7",
+   "המראה"
+  ],
+  "files_screen.mb": [
+   "47bee220",
+   "{n} MB"
+  ],
+  "files_screen.name": [
+   "50009ce1",
+   "קובץ"
+  ],
+  "files_screen.navigation": [
+   "b24ccab7",
+   "התפריט"
+  ],
+  "files_screen.none": [
+   "9998d7de",
+   "עדיין לא העלית קבצים. אפשר להעלות קובץ ממקטע של סרטון, מוזיקה או הורדה בדף."
+  ],
+  "files_screen.remove": [
+   "c3812fc4",
+   "הסרה"
+  ],
+  "files_screen.removed": [
+   "6771fb4c",
+   "הקובץ הועבר לפח."
+  ],
+  "files_screen.size": [
+   "1af85190",
+   "גודל"
+  ],
+  "files_screen.title": [
+   "a2b8baaa",
+   "הקבצים שלך"
+  ],
+  "files_screen.unused": [
+   "bd1ead47",
+   "אף דף"
+  ],
+  "files_screen.used_by": [
+   "d5b46b2b",
+   "משמש ב"
+  ],
+  "github_setup.cancelled": [
+   "69deb0d4",
+   "הכניסה בוטלה ב-GitHub. כדי להתחיל מחדש, יש ללחוץ על \"הבא\"."
+  ],
+  "github_setup.cannot_write": [
+   "cc7b5b24",
+   "נכנסת ל-GitHub בתור {signed_in}, והחשבון הזה לא יכול לשנות את {repository}. שום דבר לא נשמר, ולכן הכניסה הקודמת שלך עדיין עובדת. כדי להשתמש בחשבון אחר, יש לעבור אליו ב-github.com, ואז ללחוץ על \"הבא\" כדי להיכנס שוב."
+  ],
+  "github_setup.code": [
+   "eeba8207",
+   "הקוד שלך: <strong>{code}</strong>"
+  ],
+  "github_setup.how": [
+   "7e8447e8",
+   "Pressless נכנס ל-GitHub עם קוד קצר ולא עם הסיסמה שלך."
+  ],
+  "github_setup.how.1": [
+   "d25e27d7",
+   "יש ללחוץ על <b>הבא</b>. Pressless יציג קוד וקישור ל-GitHub."
+  ],
+  "github_setup.how.2": [
+   "0510dd85",
+   "יש לפתוח את הקישור, להיכנס ל-GitHub אם הוא מבקש, ולהקליד את הקוד."
+  ],
+  "github_setup.how.3": [
+   "53fb70b5",
+   "יש ללחוץ על <b>Authorize</b> בדף של GitHub."
+  ],
+  "github_setup.how.4": [
+   "ab21827c",
+   "יש לחזור לכאן וללחוץ שוב על <b>הבא</b>."
+  ],
+  "github_setup.not_heard": [
+   "4348ebc1",
+   "GitHub עדיין לא קיבל ממך תשובה. יש להקליד את הקוד בדף של GitHub, ללחוץ על Authorize, ואז ללחוץ כאן על \"הבא\"."
+  ],
+  "github_setup.title": [
+   "47e9895d",
+   "כניסה ל-GitHub"
+  ],
+  "github_setup.type_at": [
+   "85e49155",
+   "יש להקליד אותו בכתובת {link}"
+  ],
+  "github_setup.type_it": [
+   "832b672d",
+   "יש להקליד את הקוד הזה בדף של GitHub, ללחוץ על Authorize, ואז ללחוץ כאן על \"הבא\"."
+  ],
+  "github_setup.unavailable": [
+   "f1e70b95",
+   "העותק הזה של Pressless לא יכול להיכנס ל-GitHub. במקום זאת אפשר להדביק מפתח פרסום בהגדרות."
+  ],
+  "google_setup.choose_hint": [
+   "0aa2b0d0",
+   "יש לבחור אחד מהאתרים ברשימה."
+  ],
+  "google_setup.choose_other": [
+   "73a89b89",
+   "בחירת אתר אחר"
+  ],
+  "google_setup.continue": [
+   "31fbef16",
+   "המשך"
+  ],
+  "google_setup.counting.also": [
+   "c0b6e864",
+   "Google מציגה גם את {ids} עבור האתר הזה."
+  ],
+  "google_setup.counting.failed": [
+   "95f74f14",
+   "Pressless לא הצליח לקרוא מ-Google את קוד הספירה של האתר הזה, ולכן הספירה עדיין כבויה. אפשר להקליד את מזהה המדידה שלו בדף ההגדרות."
+  ],
+  "google_setup.counting.failed_kept": [
+   "9ccadac8",
+   "Pressless לא הצליח לקרוא מ-Google את קוד הספירה של האתר הזה, ולכן הספירה נשארת פעילה עם {id}. אפשר לשנות אותו בדף ההגדרות."
+  ],
+  "google_setup.counting.found": [
+   "21e98d91",
+   "Pressless מצא את קוד הספירה של האתר הזה ({id}) וישים אותו בכל דף שתפרסם."
+  ],
+  "google_setup.counting.kept": [
+   "88d1f426",
+   "הספירה נשארת פעילה עם {id}."
+  ],
+  "google_setup.counting.none": [
+   "536bd3ba",
+   "לאתר הזה עדיין אין זרם נתונים לאינטרנט ב-Google Analytics, ולכן הספירה כבויה. ב-Google Analytics יש לפתוח את Admin, ואז Data streams, ואז Add stream, לבחור Web ולהזין את כתובת האתר שלך. אחר כך יש להקליד בדף ההגדרות את מזהה המדידה שמוצג שם."
+  ],
+  "google_setup.counting.removed": [
+   "da6716e9",
+   "Pressless הסיר את {id}, קוד הספירה של האתר הקודם."
+  ],
+  "google_setup.counting.several": [
+   "348268f3",
+   "Google מציגה כמה זרמי נתונים לאינטרנט עבור האתר הזה: {ids}. כדי להתחיל לספור, יש להקליד את מזהה המדידה הנכון בדף ההגדרות."
+  ],
+  "google_setup.list_expired": [
+   "a205914c",
+   "רשימת האתרים הזו פגה, ולכן שום דבר לא השתנה. אפשר לבקש רשימה חדשה למטה."
+  ],
+  "google_setup.none_found": [
+   "8ec6329f",
+   "חשבון Google הזה לא רואה אף נכס של Google Analytics. יש להיכנס עם החשבון שרואה."
+  ],
+  "google_setup.none_found.title": [
+   "58ad4b86",
+   "לא נמצא אתר ב-Analytics"
+  ],
+  "google_setup.not_forgotten": [
+   "bdf3c5b3",
+   "Pressless לא הצליח למחוק מהמחשב הזה את נתוני המבקרים של הנכס הקודם, ולכן ייתכן שלוח הנתונים יציג אותם כנתונים של הנכס הזה עד הפנייה הבאה ל-Google."
+  ],
+  "google_setup.not_removed": [
+   "e86972b4",
+   "Pressless לא הצליח להסיר את המפתח של Google או את נתוני המבקרים, ולכן ייתכן שהם עדיין במחשב הזה."
+  ],
+  "google_setup.not_told": [
+   "92e357ae",
+   "Pressless לא הצליח לבקש מ-Google לשכוח את ההרשאה שלו. אפשר להסיר אותה בעצמך בכתובת {link}."
+  ],
+  "google_setup.off": [
+   "401edb07",
+   "נתוני המבקרים כבויים."
+  ],
+  "google_setup.offer": [
+   "3e12a457",
+   "Pressless יכול להציג כמה אנשים קוראים את האתר שלך, ומאילו מדינות, על ידי קריאת הנתונים מ-Google Analytics. זה לא חובה: בלי זה חסרים רק נתוני המבקרים."
+  ],
+  "google_setup.privacy": [
+   "b5190c41",
+   "<a href=\"{url}\" target=\"_blank\" rel=\"noopener\">פרטיות: איך Pressless מטפל בנתוני Google שלך</a>"
+  ],
+  "google_setup.privacy_failed": [
+   "92435822",
+   "ספירת המבקרים פועלת, אבל לא ניתן היה להוסיף את דף הפרטיות או את הקישור אליו. שמירת ההגדרות תנסה שוב."
+  ],
+  "google_setup.reading": [
+   "a6e97bd0",
+   "Pressless קורא נתוני מבקרים עבור נכס Analytics‏ {property}."
+  ],
+  "google_setup.ready": [
+   "f8b7cb95",
+   "נתוני המבקרים מוכנים."
+  ],
+  "google_setup.sign_in": [
+   "1dbcee68",
+   "כניסה עם Google"
+  ],
+  "google_setup.sign_in_again": [
+   "51fbe1dc",
+   "כניסה מחדש"
+  ],
+  "google_setup.signed_in": [
+   "5cc04d1e",
+   "נכנסת לחשבון Google."
+  ],
+  "google_setup.title": [
+   "a2768400",
+   "נתוני מבקרים"
+  ],
+  "google_setup.turn_off": [
+   "e7df10ea",
+   "כיבוי נתוני המבקרים"
+  ],
+  "google_setup.unavailable": [
+   "8330b6b8",
+   "העותק הזה של Pressless לא יכול להתחבר ל-Google, ולכן הוא לא יכול להציג את נתוני המבקרים שלך."
+  ],
+  "google_setup.unverified": [
+   "64e8c90d",
+   "Google עדיין בודקת את Pressless, ולכן היא תכתוב שהיא לא אימתה את האפליקציה הזו. Pressless רק קורא את נתוני המבקרים שלך. כדי להמשיך, יש ללחוץ על <strong>Advanced</strong>, ואז על <strong>Go to Pressless</strong>."
+  ],
+  "google_setup.use": [
+   "f86b5282",
+   "שימוש באתר הזה"
+  ],
+  "google_setup.which": [
+   "9e6e2b7f",
+   "עבור איזה אתר Pressless יציג נתונים?"
+  ],
+  "import.bring": [
+   "8f23e6f7",
+   "כדי להכניס את האתר שלך, יש ללחוץ על \"הבא\". הוא נכתב בבת אחת, ושום דבר לא עולה לרשת עד שמפרסמים אותו."
+  ],
+  "import.count.comments.many": [
+   "3af8a7b7",
+   {
+    "two": "{count} תגובות",
+    "other": "{count} תגובות"
+   }
+  ],
+  "import.count.comments.one": [
+   "e9791dd3",
+   "{count} תגובה"
+  ],
+  "import.count.drafts.many": [
+   "edbc8a6d",
+   {
+    "two": "{count} טיוטות",
+    "other": "{count} טיוטות"
+   }
+  ],
+  "import.count.drafts.one": [
+   "c18593b2",
+   "{count} טיוטה"
+  ],
+  "import.count.files.many": [
+   "63352fdc",
+   {
+    "two": "{count} קבצים",
+    "other": "{count} קבצים"
+   }
+  ],
+  "import.count.files.one": [
+   "0358ab76",
+   "{count} קובץ"
+  ],
+  "import.count.held.many": [
+   "085f5ad3",
+   {
+    "two": "{count} תמונות וקבצים",
+    "other": "{count} תמונות וקבצים"
+   }
+  ],
+  "import.count.held.one": [
+   "af2d7ecf",
+   "{count} תמונה או קובץ"
+  ],
+  "import.count.pages.many": [
+   "d46e57d6",
+   {
+    "two": "{count} דפים",
+    "other": "{count} דפים"
+   }
+  ],
+  "import.count.pages.one": [
+   "49bd2f7a",
+   "{count} דף"
+  ],
+  "import.count.photographs.many": [
+   "f2b1e954",
+   {
+    "two": "{count} תמונות",
+    "other": "{count} תמונות"
+   }
+  ],
+  "import.count.photographs.one": [
+   "ddd8b519",
+   "{count} תמונה"
+  ],
+  "import.count.posts.many": [
+   "c778d9da",
+   {
+    "two": "{count} פוסטים",
+    "other": "{count} פוסטים"
+   }
+  ],
+  "import.count.posts.one": [
+   "dccc847f",
+   "{count} פוסט"
+  ],
+  "import.count.published.many": [
+   "9afb20e3",
+   {
+    "two": "{count} רשומות שפורסמו",
+    "other": "{count} רשומות שפורסמו"
+   }
+  ],
+  "import.count.published.one": [
+   "4f879548",
+   "{count} רשומה שפורסמה"
+  ],
+  "import.export.1": [
+   "90374d51",
+   "לבחור <b>Tools</b>, ואז <b>Export</b>."
+  ],
+  "import.export.2": [
+   "1ebc2690",
+   "לבחור <b>All content</b>."
+  ],
+  "import.export.3": [
+   "59d8bd83",
+   "ללחוץ על <b>Download Export File</b>. הדפדפן שומר קובץ שמסתיים ב-‎.xml."
+  ],
+  "import.export.choose": [
+   "1e8f4771",
+   "בחירת קובץ הייצוא"
+  ],
+  "import.export.held": [
+   "56822729",
+   "קובץ הייצוא שלך אצל Pressless. יש ללחוץ על \"הבא\"."
+  ],
+  "import.export.how": [
+   "cfda5952",
+   "Pressless קורא את הקובץ ש-WordPress יוצר מכל האתר שלך. כדי ליצור אותו, יש להיכנס לאתר WordPress שלך ו:"
+  ],
+  "import.export.none": [
+   "3ca6e74c",
+   "קודם יש לבחור את קובץ הייצוא שלך מ-WordPress."
+  ],
+  "import.export.refused": [
+   "d9b0aec7",
+   "הקובץ הזה אינו קובץ ייצוא של WordPress ש-Pressless יכול לקרוא, ולכן הוא לא נשמר. יש לבחור את קובץ ה-‎.xml ש-WordPress יצר."
+  ],
+  "import.export.too_large": [
+   "da5e2ab9",
+   "הקובץ הזה גדול מכל קובץ ייצוא של WordPress ש-Pressless קורא, ולכן הוא לא נשמר."
+  ],
+  "import.fetch.why.answered": [
+   "e87f1b57",
+   "האתר הישן ענה {status}"
+  ],
+  "import.fetch.why.connection": [
+   "154bb526",
+   "החיבור נכשל ({what})"
+  ],
+  "import.fetch.why.cut_short": [
+   "d4619ed2",
+   "האתר הישן הפסיק לשלוח לפני הסוף"
+  ],
+  "import.fetch.why.inside": [
+   "1dfb87e9",
+   "הכתובת שלו מובילה אל תוך המחשב הזה או הרשת שלו"
+  ],
+  "import.fetch.why.moved_nowhere": [
+   "4cd4c85c",
+   "האתר הישן ענה {status} ולא ציין כתובת"
+  ],
+  "import.fetch.why.no_room": [
+   "4de57391",
+   "לא נשאר מקום בכונן הזה"
+  ],
+  "import.fetch.why.not_found": [
+   "842ad00e",
+   "לא ניתן היה למצוא את השם של האתר הישן"
+  ],
+  "import.fetch.why.not_web": [
+   "86aaf4e2",
+   "הכתובת שלו אינה כתובת אינטרנט"
+  ],
+  "import.fetch.why.out_of_the_site": [
+   "d7921a10",
+   "הוא הפנה אל מחוץ לאתר"
+  ],
+  "import.fetch.why.parent": [
+   "57b5e5e9",
+   "הכתובת שלו יוצאת אל מחוץ לאתר"
+  ],
+  "import.fetch.why.port": [
+   "86292a9f",
+   "הכתובת שלו מציינת יציאה ש-Pressless לא יכול להשתמש בה"
+  ],
+  "import.fetch.why.redirects": [
+   "c32123bd",
+   "האתר הישן הפנה אותו יותר מ-{most} פעמים"
+  ],
+  "import.fetch.why.silent": [
+   "df9cb956",
+   "האתר הישן לא שלח כלום במשך {seconds} שניות"
+  ],
+  "import.fetch.why.too_many": [
+   "2a24a50b",
+   "יש באתר יותר מדי קבצים כדי להכניס אותו בשלמותו"
+  ],
+  "import.fetch.why.too_slow": [
+   "c1037c24",
+   "הוא עדיין הגיע אחרי {minutes} דקות"
+  ],
+  "import.folder.base": [
+   "6cd52d56",
+   "יש בו רכיב base, שמשנה את המשמעות של הקישורים שלו, ולכן הם נשארו כפי שנכתבו"
+  ],
+  "import.folder.built": [
+   "dd3eb83b",
+   "בתיקייה הזו יש את מה שכלי בונה ממנו אתר, ולא את דפי האינטרנט של האתר. יש לבנות את האתר עם הכלי הזה, ואז לבחור את תיקיית הדפים שהוא יוצר."
+  ],
+  "import.folder.carried_link": [
+   "4be8d77e",
+   "קישור אל {path}, שהועבר רק בתוך הדפים שמשתמשים בו, ולא כקובץ שקישור יכול להגיע אליו"
+  ],
+  "import.folder.choose": [
+   "3edeb529",
+   "בחירת קובץ ZIP"
+  ],
+  "import.folder.choose_folder": [
+   "10471dd3",
+   "בחירת התיקייה"
+  ],
+  "import.folder.counts": [
+   "3d4857a9",
+   "Pressless מצא {pages}, {photographs} ו{files}."
+  ],
+  "import.folder.current_marks": [
+   "573c5d29",
+   "עכשיו Pressless מסמן את הקישור הנוכחי עם aria-current, ולכן הכלל של האתר עצמו עבור המחלקה active,‏ current או selected כבר לא חל"
+  ],
+  "import.folder.front": [
+   "ae6d9a46",
+   "כי אין דף index, {path} הפך לדף הראשי"
+  ],
+  "import.folder.held": [
+   "930feb46",
+   "התיקייה שלך אצל Pressless. יש ללחוץ על \"הבא\"."
+  ],
+  "import.folder.how": [
+   "3785612a",
+   "יש לבחור את התיקייה של האתר שלך. אם היא כבר בקובץ ZIP, אפשר לבחור אותו במקום."
+  ],
+  "import.folder.left": [
+   "d6714dd9",
+   "אלה לא יועברו:"
+  ],
+  "import.folder.linux": [
+   "33108959",
+   "ב-Linux, יש ללחוץ לחיצה ימנית על התיקייה במנהל הקבצים ולבחור <b>Compress</b>, עם הסוג <b>.zip</b>."
+  ],
+  "import.folder.look": [
+   "feb5fef5",
+   "האתר שלך שומר על המראה שלו. גיליונות הסגנון שלו הופכים לקוד הסגנון של האתר, שאפשר לשנות אחר כך."
+  ],
+  "import.folder.make_zip": [
+   "4337c9ec",
+   "איך יוצרים קובץ ZIP"
+  ],
+  "import.folder.marks": [
+   "b7d46752",
+   "היו בו סימונים ש-Pressless עצמו משתמש בהם, והם הוסרו"
+  ],
+  "import.folder.menu_stays": [
+   "5eec02f2",
+   "התפריט נשאר בכל דף, ולכן מסך התפריט לא משנה שום דבר שהאתר מציג"
+  ],
+  "import.folder.menu_unusual": [
+   "5d4d5d6c",
+   "התפריט הזה נשמר כפי שנכתב, ולכן דף חדש לא יצטרף אליו מעצמו"
+  ],
+  "import.folder.no_footer": [
+   "40f1fa1a",
+   "לדפים אין כותרת תחתונה משותפת, ולכן לא הופרדה אחת"
+  ],
+  "import.folder.no_header": [
+   "cd9b8841",
+   "לדפים אין כותרת עליונה משותפת, ולכן לא הופרדה אחת"
+  ],
+  "import.folder.no_main": [
+   "8fe5dc2a",
+   "לא ניתן היה לסמן את התוכן הראשי שלו, ולכן העורך החזותי לא יכול להגיע אליו"
+  ],
+  "import.folder.no_menu": [
+   "91dd0aec",
+   "לדפים אין תפריט משותף, ולכן מסך התפריט לא משנה שום דבר שמוצג"
+  ],
+  "import.folder.no_page": [
+   "914dc77d",
+   "בקובץ ה-ZIP או בתיקייה הזו אין אף דף אינטרנט, ולכן שום דבר לא נשמר."
+  ],
+  "import.folder.none": [
+   "fe39b0e2",
+   "קודם יש לבחור את התיקייה של האתר שלך."
+  ],
+  "import.folder.not_carried": [
+   "cac9e024",
+   "קישור אל {path}, שלא הועבר"
+  ],
+  "import.folder.older": [
+   "34901c38",
+   "הוא היה בקידוד ישן יותר, ועכשיו הוא UTF-8"
+  ],
+  "import.folder.own_footer": [
+   "38f5be2c",
+   "הוא שומר על כותרת תחתונה משלו"
+  ],
+  "import.folder.own_header": [
+   "e1f065e3",
+   "הוא שומר על כותרת עליונה משלו"
+  ],
+  "import.folder.own_menu": [
+   "90670c30",
+   "הוא שומר על תפריט משלו, שמסך התפריט לא משנה"
+  ],
+  "import.folder.refused": [
+   "7fa4d4aa",
+   "Pressless לא הצליח לקרוא את קובץ ה-ZIP או את התיקייה, או שהם לא נכנסו בכונן הזה, או שהם מציינים קובץ מחוץ לתיקייה שלהם. שום דבר לא נשמר."
+  ],
+  "import.folder.unnamed": [
+   "b0c4c598",
+   "שום דבר לא מציין את הקובץ הזה, ולכן הוא נשמר אבל לא מתפרסם"
+  ],
+  "import.folder.up": [
+   "5db71ae7",
+   "יש בו את המילים {{{{UP}}}}, ש-Pressless ממלא בדרך למעלה אל השורש של האתר"
+  ],
+  "import.folder.why.cname": [
+   "01f497cc",
+   "הוא קובע איזו כתובת אינטרנט GitHub מגיש, ונשאר ב-GitHub"
+  ],
+  "import.folder.why.deep": [
+   "71bd5cbb",
+   "מגיעים אליו רק דרך יותר מ-{most} גיליונות סגנון, שכל אחד מייבא את הבא"
+  ],
+  "import.folder.why.dot": [
+   "90b99ce2",
+   "השם שלו מתחיל בנקודה, שמסמנת קובץ שאינו מיועד לאתר"
+  ],
+  "import.folder.why.kind": [
+   "b07ad1ff",
+   "הוא לא מסוג קובץ ש-Pressless שומר"
+  ],
+  "import.folder.why.large": [
+   "3187c5a1",
+   "הוא גדול מ-{mib} MiB ש-Pressless שומר"
+  ],
+  "import.folder.why.long": [
+   "6155c9d9",
+   "שם בנתיב שלו ארוך ממה ש-Linux יכול להחזיק"
+  ],
+  "import.folder.why.lost": [
+   "49f54f84",
+   "GitHub היה מגיש אותו בכל כתובת חסרה, ושם ההפניה של כתובת ישנה הייתה נטענת מחדש בלי סוף"
+  ],
+  "import.folder.why.script": [
+   "3f26aa83",
+   "אף דף לא משתמש בסקריפט הזה בצורה ש-Pressless יכול להכניס לתוך הדף"
+  ],
+  "import.folder.why.segment": [
+   "403b1edc",
+   "Windows לא יכול להחזיק שם שבנתיב שלו"
+  ],
+  "import.folder.why.sheet": [
+   "39b94d10",
+   "אף דף לא מקשר לגיליון הסגנון הזה"
+  ],
+  "import.folder.why.svg": [
+   "25d2e9f8",
+   "Pressless שומר SVG רק כתמונה קטנה שדף מציג, וזה לא כזה"
+  ],
+  "import.folder.why.too_long": [
+   "b3faceea",
+   "הנתיב המלא שלו ארוך ממה שהמחשב הזה יכול להחזיק"
+  ],
+  "import.folder.why.twin": [
+   "2414e117",
+   "לקובץ אחר יש אותו שם, מלבד אותיות גדולות"
+  ],
+  "import.folder.why.twin_folder": [
+   "475aeb5d",
+   "לתיקייה בנתיב שלו יש אותו שם כמו לתיקייה אחרת, מלבד אותיות גדולות"
+  ],
+  "import.folder.why.unwritable": [
+   "174f1c23",
+   "המחשב הזה לא הצליח לכתוב אותו שם ({why})"
+  ],
+  "import.folder.why.verification": [
+   "fa79a2f4",
+   "הוא מוכיח למנוע חיפוש שהאתר שלך"
+  ],
+  "import.folder.windows": [
+   "542703ba",
+   "ב-Windows, יש ללחוץ לחיצה ימנית על התיקייה בסייר הקבצים, לבחור <b>Send to</b>, ואז <b>Compressed (zipped) folder</b>. ב-Windows 11, קודם יש לבחור <b>Show more options</b>."
+  ],
+  "import.gaps.choose": [
+   "d4d9d3c5",
+   "בחירת קובץ ה-ZIP"
+  ],
+  "import.gaps.damaged": [
+   "393e8288",
+   "קובץ ה-ZIP הזה פגום באמצע, ולכן Pressless הפסיק לקחת ממנו קבצים. אלה שנלקחו נשארים."
+  ],
+  "import.gaps.filled.many": [
+   "4ca9a647",
+   {
+    "two": "{count} נלקחו מקובץ ה-ZIP.",
+    "other": "{count} נלקחו מקובץ ה-ZIP."
+   }
+  ],
+  "import.gaps.filled.one": [
+   "34ef5956",
+   "{count} נלקח מקובץ ה-ZIP."
+  ],
+  "import.gaps.how": [
+   "dc8a1199",
+   "אם אפשר, כדאי להוריד את התיקייה <b>wp-content/uploads</b> משירות האחסון שלך כקובץ ZIP אחד: ברוב שירותי האחסון, מנהל הקבצים יכול לדחוס תיקייה ולהוריד אותה. אחר כך בוחרים כאן את קובץ ה-ZIP הזה, ו-Pressless לוקח ממנו את מה שחסר. או ללחוץ על \"הבא\" כדי להמשיך בלעדיהם; כל אחד מהם יופיע ברשימה בסוף."
+  ],
+  "import.gaps.list.many": [
+   "a43304cc",
+   {
+    "two": "לא ניתן היה להעתיק את {count} אלה מהאתר הישן שלך:",
+    "other": "לא ניתן היה להעתיק את {count} אלה מהאתר הישן שלך:"
+   }
+  ],
+  "import.gaps.list.one": [
+   "0c1288f4",
+   "לא ניתן היה להעתיק {count} מהאתר הישן שלך:"
+  ],
+  "import.gaps.none": [
+   "c0d48da8",
+   "שום דבר לא חסר. יש ללחוץ על \"הבא\"."
+  ],
+  "import.gaps.refused": [
+   "319be7f2",
+   "לא ניתן היה להשתמש בקובץ הזה. יש לבחור קובץ ZIP של תיקיית ה-uploads."
+  ],
+  "import.gaps.unwritten": [
+   "64ef27d2",
+   "Pressless לא הצליח לשמור במחשב הזה את כל הקבצים מקובץ ה-ZIP הזה: {why}. אלה שנשמרו נשארים."
+  ],
+  "import.look": [
+   "67434d3f",
+   "ערכת העיצוב של WordPress שלך לא מועברת, ולכן יש לבחור איך האתר שלך ייראה. אפשר לשנות את זה אחר כך במסך \"מראה\"."
+  ],
+  "import.look.choose": [
+   "7411e643",
+   "יש לבחור אחד מהמראות."
+  ],
+  "import.media.counts": [
+   "0b20c718",
+   "בקובץ הייצוא שלך יש {posts}, {pages} ו{files}."
+  ],
+  "import.media.done": [
+   "5f99519b",
+   "כל התמונות והקבצים הועברו. יש ללחוץ על \"הבא\"."
+  ],
+  "import.media.fetching": [
+   "d06e32f7",
+   "Pressless מעתיק אותם מהאתר הישן שלך: {done} מתוך {total} עד עכשיו. כדאי להשאיר את הדף הזה פתוח; אם Pressless נסגר, הוא ימשיך מכאן בפעם הבאה."
+  ],
+  "import.media.missing": [
+   "5aef11ef",
+   "לא ניתן היה להעתיק {count} מהאתר הישן שלך. כדי לראות אילו, יש ללחוץ על \"הבא\"."
+  ],
+  "import.media.retry": [
+   "fb63b71f",
+   "כדי לנסות להעתיק אותם שוב, יש ללחוץ על \"הבא\"."
+  ],
+  "import.media.wait": [
+   "dde03850",
+   "Pressless עדיין מעתיק. יש להמתין עד שיופיע שהוא סיים."
+  ],
+  "import.offer": [
+   "94356e3e",
+   "יש לך אתר WordPress? <a href=\"{link}\">אפשר להכניס אותו ל-Pressless</a>: הפוסטים, הדפים, התפריט, התגובות, התמונות והקבצים שלו."
+  ],
+  "import.offer.folder": [
+   "77aa4a88",
+   "האתר שלך הוא תיקייה של דפי אינטרנט? <a href=\"{link}\">אפשר להכניס אותה במקום</a>: היא שומרת על המראה שלה והכתובות שלה."
+  ],
+  "import.report.about": [
+   "7edf5467",
+   "זה מה שהועבר, וכל מה שלא הועבר כפי שנכתב. זה נשמר גם בתיקיית הייבוא, בשם report.txt."
+  ],
+  "import.report.counts": [
+   "d60f6022",
+   "{published}, {drafts}, {comments}, {photographs} ו{files}."
+  ],
+  "import.report.counts.folder": [
+   "885f596d",
+   "{photographs} ו{files}."
+  ],
+  "import.report.dropped": [
+   "7b407092",
+   "{where}: {what}."
+  ],
+  "import.report.inside": [
+   "a2d5be15",
+   "{path} הוא עכשיו חלק מכל דף שהשתמש בו. כדאי לבדוק שכל סקריפט עדיין עובד: סקריפט שמציין קובץ לפי הכתובת הישנה שלו לא ימצא אותו."
+  ],
+  "import.report.menu": [
+   "2686a43e",
+   "התפריט הגיע מ-{menu}."
+  ],
+  "import.report.moved": [
+   "da71dcaf",
+   "{path} הוא עכשיו הדף {name}. הכתובת הישנה שלו מפנה אליו."
+  ],
+  "import.report.other_menus": [
+   "92a1b068",
+   "תפריטים אחרים, שלא הוכנסו: {menus}."
+  ],
+  "import.report.other_type.many": [
+   "3c06ea61",
+   {
+    "two": "{count} פריטים מסוג {kind} לא הוכנסו.",
+    "other": "{count} פריטים מסוג {kind} לא הוכנסו."
+   }
+  ],
+  "import.report.other_type.one": [
+   "0f26d13c",
+   "{count} פריט מסוג {kind} לא הוכנס."
+  ],
+  "import.report.pages": [
+   "d36f7d8d",
+   "דפים: {pages}."
+  ],
+  "import.report.renamed": [
+   "812d7e68",
+   "{wanted} כבר היה תפוס, ולכן עכשיו הוא {given}."
+  ],
+  "import.report.renamed_file": [
+   "b964c619",
+   "השם של {place} היה משותף לקובץ אחר, ולכן עכשיו הוא {name}."
+  ],
+  "import.report.review": [
+   "e83e7e06",
+   "{slug} הגיע כטיוטה: הוא חיכה לבדיקה."
+  ],
+  "import.report.scheduled": [
+   "e81370f7",
+   "{slug} הגיע כטיוטה: הוא היה מתוזמן ל-{date}."
+  ],
+  "import.report.sheet_for_some": [
+   "49622ea1",
+   "רק חלק מהדפים השתמשו ב-{path}. עכשיו הכללים שלו חלים על כל דף."
+  ],
+  "import.report.title": [
+   "1776f776",
+   "האתר שלך נמצא ב-Pressless"
+  ],
+  "import.report.unfetched": [
+   "e35892ce",
+   "{place} לא הועבר: {why}."
+  ],
+  "import.step.bring": [
+   "321f12cb",
+   "הכנסת האתר"
+  ],
+  "import.step.export": [
+   "6f0ef038",
+   "קובץ הייצוא שלך מ-WordPress"
+  ],
+  "import.step.folder": [
+   "ecf42c87",
+   "תיקיית דפי האינטרנט שלך"
+  ],
+  "import.step.found": [
+   "89853bc6",
+   "מה יועבר"
+  ],
+  "import.step.gaps": [
+   "a8b1908a",
+   "מה שחסר"
+  ],
+  "import.step.look": [
+   "d130118b",
+   "מראה"
+  ],
+  "import.step.media": [
+   "09a4ac0b",
+   "התמונות והקבצים שלך"
+  ],
+  "jpegxl.add": [
+   "dd145d3e",
+   "הוספת תמיכה ב-JPEG XL‏ ({size} MB)"
+  ],
+  "jpegxl.disk_full": [
+   "fcb76801",
+   "אין מספיק מקום במחשב הזה לתמיכה ב-JPEG XL. יש לפנות מקום ולנסות שוב."
+  ],
+  "jpegxl.line": [
+   "334e81e8",
+   "תמונות JPEG XL: עדיין לא נוספה תמיכה."
+  ],
+  "jpegxl.no_connection": [
+   "ad13ac93",
+   "לא ניתן היה להוריד את התמיכה ב-JPEG XL. יש לבדוק את החיבור לאינטרנט ולנסות שוב."
+  ],
+  "jpegxl.no_decoder": [
+   "5d310a82",
+   "אי אפשר לקרוא תמונות JPEG XL במחשב הזה. המפענח של Pressless פועל ב-Windows, וב-Linux על מעבדי Intel או AMD של 64 סיביות."
+  ],
+  "jpegxl.not_writable": [
+   "7c1f60df",
+   "לא ניתן היה לשמור את התמיכה ב-JPEG XL, כי ל-Pressless אין הרשאה לשנות את התיקייה שממנה הוא פועל."
+  ],
+  "jpegxl.ready": [
+   "15422327",
+   "תמונות JPEG XL: מוכן."
+  ],
+  "jpegxl.rejected": [
+   "1481ac92",
+   "ההורדה לא הייתה הקובץ הצפוי, ולכן היא נמחקה."
+  ],
+  "languages.follow": [
+   "e2332d2a",
+   "לפי המחשב"
+  ],
+  "languages.label": [
+   "a4fe6526",
+   "שפה"
+  ],
+  "languages.offer": [
+   "dd7d8951",
+   "Pressless לא הצליח לזהות את השפה של המחשב שלך. יש לבחור אחת:"
+  ],
+  "look.extra_note": [
+   "c283ab80",
+   "ה-CSS שלך, מהתיבה שבתחתית מסך \"מראה\"."
+  ],
+  "look.journal_note": [
+   "9d714014",
+   "הדפים של היומן, אם מפעילים אותו."
+  ],
+  "look.style_note": [
+   "c9e85910",
+   "המראה של האתר שלך, שנוצר במסך \"מראה\" של Pressless. משנים אותו שם: שינוי ידני כאן יוחלף בשמירה הבאה, ועותק שלו יישמר בפח."
+  ],
+  "look_screen.about": [
+   "b4bb3417",
+   "כששמשנים בחירה, התצוגה המקדימה שלידה מראה אותה מיד. \"שמירה\" שומרת אותה כאן, והאתר שלך מציג אותה אחרי ששולחים את המראה לאתר."
+  ],
+  "look_screen.back": [
+   "a008eb46",
+   "שליחה של זה לאתר מחזירה את גיליונות הסגנון שלו. Pressless שומר בפח עותק של קוד הסגנון הנוכחי."
+  ],
+  "look_screen.bin": [
+   "b3893164",
+   "העברת המראה הזה לפח"
+  ],
+  "look_screen.body_font": [
+   "b39fa052",
+   "גופן הטקסט"
+  ],
+  "look_screen.colour.accent": [
+   "7c97e7df",
+   "סימון בתפריט"
+  ],
+  "look_screen.colour.band": [
+   "488d5d16",
+   "רקע הכותרת העליונה"
+  ],
+  "look_screen.colour.band-soft": [
+   "3bb2865a",
+   "תיאור בכותרת העליונה"
+  ],
+  "look_screen.colour.foot": [
+   "a750600f",
+   "רקע הכותרת התחתונה"
+  ],
+  "look_screen.colour.foot-link": [
+   "b8e78ad4",
+   "קישורים בכותרת התחתונה"
+  ],
+  "look_screen.colour.heading": [
+   "a3e7821c",
+   "כותרות"
+  ],
+  "look_screen.colour.ink": [
+   "71988c4d",
+   "טקסט"
+  ],
+  "look_screen.colour.line": [
+   "3b26a542",
+   "קווים"
+  ],
+  "look_screen.colour.link": [
+   "9024c197",
+   "קישורים"
+  ],
+  "look_screen.colour.on-band": [
+   "a16987ba",
+   "טקסט הכותרת העליונה"
+  ],
+  "look_screen.colour.on-foot": [
+   "0b02725a",
+   "טקסט הכותרת התחתונה"
+  ],
+  "look_screen.colour.paper": [
+   "54962022",
+   "רקע הדף"
+  ],
+  "look_screen.colour.soft": [
+   "4ef09d1d",
+   "טקסט שקט יותר"
+  ],
+  "look_screen.colours": [
+   "88f20221",
+   "צבעים"
+  ],
+  "look_screen.colours.about": [
+   "b314f30c",
+   "\"בהיר\" משמש כשהמחשב של המבקר מוגדר למצב בהיר, ו\"כהה\" כשהוא מוגדר למצב כהה."
+  ],
+  "look_screen.colours_kept": [
+   "15250786",
+   "בחירת פריסה אחרת שומרת על הצבעים שלך."
+  ],
+  "look_screen.effect.lift": [
+   "197eaec4",
+   "תמונות מתרוממות מעט מתחת לסמן"
+  ],
+  "look_screen.effect.reveal": [
+   "540695d2",
+   "כל חלק בדף מופיע בהדרגה כשהוא נגלל לתצוגה"
+  ],
+  "look_screen.effect.smooth": [
+   "3a0ef598",
+   "קישורים בתוך הדף גולשים במקום לקפוץ"
+  ],
+  "look_screen.effects": [
+   "358511c8",
+   "אפקטים"
+  ],
+  "look_screen.effects.about": [
+   "84859946",
+   "מבקר שביקש מהמחשב שלו פחות תנועה לא יראה אף אחד מאלה."
+  ],
+  "look_screen.extra": [
+   "7551db76",
+   "CSS משלך"
+  ],
+  "look_screen.extra.about": [
+   "7b9a3fe8",
+   "למי שמכיר CSS: הוא מתווסף אחרון, אחרי כל מה שלמעלה."
+  ],
+  "look_screen.extra.own_about": [
+   "4755b1e0",
+   "למי שמכיר CSS: הוא מתווסף אחרי גיליונות הסגנון של האתר עצמו."
+  ],
+  "look_screen.font.humanist": [
+   "679370d4",
+   "מעוגל וידידותי"
+  ],
+  "look_screen.font.mono": [
+   "b15b792b",
+   "מכונת כתיבה"
+  ],
+  "look_screen.font.serif": [
+   "0aac3dba",
+   "קלאסי, עם תגים"
+  ],
+  "look_screen.font.system": [
+   "1bd1b9ff",
+   "הגופן של המחשב של המבקר"
+  ],
+  "look_screen.heading_font": [
+   "070d746c",
+   "גופן הכותרות"
+  ],
+  "look_screen.layout": [
+   "a5119091",
+   "פריסה"
+  ],
+  "look_screen.live": [
+   "18237b48",
+   "זה המראה של האתר שלך. השינויים שלך נשארים במחשב הזה עד ששולחים את המראה לאתר."
+  ],
+  "look_screen.own_colours": [
+   "eac98611",
+   "שימוש בצבעים של הפריסה הזו"
+  ],
+  "look_screen.preview_title": [
+   "d00c21c9",
+   "דף הבית שלך עם המראה הזה"
+  ],
+  "look_screen.replaces": [
+   "d05dc3a7",
+   "שליחה של זה לאתר מחליפה את קוד הסגנון הנוכחי שלו בקוד שנוצר מהבחירות האלה. Pressless שומר בפח עותק של הקוד הנוכחי."
+  ],
+  "look_screen.restart": [
+   "b1cbeef3",
+   "בחירת פריסה כאן מתחילה מחדש מהצבעים והגופנים שלה."
+  ],
+  "look_screen.route": [
+   "df81de8b",
+   "איך האתר שלך מעוצב"
+  ],
+  "look_screen.route.own": [
+   "813b0220",
+   "שמירה על גיליונות הסגנון שלו, והוספת CSS מעליהם"
+  ],
+  "look_screen.route.pressless": [
+   "b0545604",
+   "שימוש בעיצוב של Pressless"
+  ],
+  "look_screen.save": [
+   "1509f561",
+   "שמירה"
+  ],
+  "look_screen.saved": [
+   "39d4e96b",
+   "נשמר. האתר שלך שומר על המראה הנוכחי עד ששולחים את המראה הזה לאתר."
+  ],
+  "look_screen.size.large": [
+   "ab80540d",
+   "גדול"
+  ],
+  "look_screen.size.larger": [
+   "b05e2520",
+   "גדול יותר"
+  ],
+  "look_screen.size.normal": [
+   "a7248eeb",
+   "רגיל"
+  ],
+  "look_screen.style.coral": [
+   "56ac628a",
+   "אלמוג"
+  ],
+  "look_screen.style.coral.about": [
+   "ab93e345",
+   "משפחה או קבוצת ילדים"
+  ],
+  "look_screen.style.harbour": [
+   "d712d28b",
+   "נמל"
+  ],
+  "look_screen.style.harbour.about": [
+   "b89a4307",
+   "חדשות או ניוזלטר"
+  ],
+  "look_screen.style.ink": [
+   "f089d622",
+   "דיו"
+  ],
+  "look_screen.style.ink.about": [
+   "94b4e64f",
+   "כל אתר, הכי קל לקריאה"
+  ],
+  "look_screen.style.meadow": [
+   "02957438",
+   "אחו"
+  ],
+  "look_screen.style.meadow.about": [
+   "baaed471",
+   "כתיבה, כמו שירים או סיפורים"
+  ],
+  "look_screen.style.night": [
+   "4e9f8db8",
+   "לילה"
+  ],
+  "look_screen.style.night.about": [
+   "f477b3c2",
+   "להקה או אירוע ערב"
+  ],
+  "look_screen.style.plum": [
+   "c8b2fae9",
+   "שזיף"
+  ],
+  "look_screen.style.plum.about": [
+   "8ddf1b92",
+   "אמן או יוצר"
+  ],
+  "look_screen.style.sand": [
+   "82855c11",
+   "חול"
+  ],
+  "look_screen.style.sand.about": [
+   "dacc7088",
+   "בית קפה, חנות או מלאכת יד"
+  ],
+  "look_screen.style.sky": [
+   "b72804af",
+   "שמיים"
+  ],
+  "look_screen.style.sky.about": [
+   "a600c739",
+   "בית ספר או קבוצה קהילתית"
+  ],
+  "look_screen.style.slate": [
+   "10ad4c38",
+   "צפחה"
+  ],
+  "look_screen.style.slate.about": [
+   "96339945",
+   "עסק או שירות"
+  ],
+  "look_screen.style.sunrise": [
+   "9c7c53e8",
+   "זריחה"
+  ],
+  "look_screen.style.sunrise.about": [
+   "6829eb08",
+   "אתר אישי או יומן"
+  ],
+  "look_screen.style.teal": [
+   "fa15a5c1",
+   "טורקיז"
+  ],
+  "look_screen.style.teal.about": [
+   "f0b585ef",
+   "בריאות ורווחה"
+  ],
+  "look_screen.styles": [
+   "296ebb48",
+   "סגנונות צבע"
+  ],
+  "look_screen.styles.about": [
+   "7263bc04",
+   "בחירה באחד ממלאת את תיבות הצבע שלמטה. אפשר לשנות כל צבע אחר כך."
+  ],
+  "look_screen.text_size": [
+   "d68761cc",
+   "גודל הטקסט"
+  ],
+  "look_screen.title": [
+   "517f6627",
+   "המראה של האתר שלך"
+  ],
+  "look_screen.type": [
+   "38ecfc9a",
+   "טקסט ורוחב"
+  ],
+  "look_screen.waiting": [
+   "22516bb0",
+   "המראה הזה עדיין לא באתר שלך."
+  ],
+  "look_screen.width": [
+   "217fbef1",
+   "רוחב הדף"
+  ],
+  "look_screen.width.medium": [
+   "07b6af29",
+   "כמו בפריסה"
+  ],
+  "look_screen.width.narrow": [
+   "ba227109",
+   "צר"
+  ],
+  "look_screen.width.wide": [
+   "147170e7",
+   "רחב"
+  ],
+  "main.already": [
+   "b4dff8ff",
+   "Pressless כבר פועל. אפשר להשתמש בכרטיסיית הדפדפן שהוא פתח, או לסגור את החלון שלו ולהפעיל אותו שוב."
+  ],
+  "main.could_not_start": [
+   "f2983d0b",
+   "Pressless לא הצליח לפעול ({kind}). יש לסגור את החלון הזה ולהפעיל את Pressless שוב. אם זה חוזר על עצמו, יש לשלוח את השם הזה למי שעוזר לך."
+  ],
+  "main.moving_in": [
+   "75b96938",
+   "Pressless לא הצליח להעביר את האתר שלך לתיקיית האתרים בתיקייה {folder} שלו: {reason}. שום דבר לא אבד. יש לסגור כל מה שמשתמש בתיקייה הזו ולהפעיל את Pressless שוב."
+  ],
+  "main.open_link": [
+   "b07fafb2",
+   "יש לפתוח את הקישור הזה בדפדפן: {link}"
+  ],
+  "main.port_unusable": [
+   "343ea1db",
+   "{name} חייב להיות מספר יציאה בין 1 ל-65535, אבל הוא {value}. יש לתקן אותו, או להפעיל את Pressless בלי {name}."
+  ],
+  "main.running": [
+   "c37fe663",
+   "Pressless פועל. יש להשאיר את החלון הזה פתוח בזמן השימוש, ולסגור אותו כדי לעצור את Pressless."
+  ],
+  "manual.search": [
+   "34259ab4",
+   "חיפוש במדריך"
+  ],
+  "manual.title": [
+   "754d8e78",
+   "המדריך של Pressless"
+  ],
+  "mark.accent": [
+   "65483a56",
+   "צבע ההדגשה של האתר עצמו."
+  ],
+  "mark.accent.example": [
+   "b529bbbe",
+   "{{accent}}his own name{{/}}"
+  ],
+  "mark.bold": [
+   "6141b6af",
+   "מודגש, למילה שרוצים שתישמע חזק יותר."
+  ],
+  "mark.bold.example": [
+   "19877635",
+   "**said out loud**"
+  ],
+  "mark.colour": [
+   "19ccb079",
+   "כל צבע שבוחרים, שנכתב כסולמית והקוד ההקסדצימלי שלו."
+  ],
+  "mark.colour.example": [
+   "8e1e21d0",
+   "{{#c0453a}}the red line{{/}}"
+  ],
+  "mark.italic": [
+   "f27a25b6",
+   "נטוי, למילה שנוטה הצידה משאר הטקסט."
+  ],
+  "mark.italic.example": [
+   "2007e7f6",
+   "*whispered*"
+  ],
+  "mark.link": [
+   "9bfb74bd",
+   "קישור: הכתובת, ואחריה המילים שהקורא לוחץ עליהן."
+  ],
+  "mark.link.example": [
+   "7a42826e",
+   "{{link: https://example.org}}the words{{/}}"
+  ],
+  "mark.muted": [
+   "0f5519f8",
+   "הצבע השקט של האתר עצמו, לשורה שנשארת ברקע."
+  ],
+  "mark.muted.example": [
+   "0fbc2df8",
+   "{{muted}}a quieter aside{{/}}"
+  ],
+  "mark.photo": [
+   "5023f781",
+   "תמונה בשורה משלה, עם כיתוב אם רוצים."
+  ],
+  "mark.photo.example": [
+   "7e40d8ea",
+   "{{photo: seaside.jpg | Late light}}"
+  ],
+  "mark.quote": [
+   "3e49953a",
+   "ציטוט: כל שורה שלו מתחילה ב->. שורה ריקה מסיימת אותו."
+  ],
+  "mark.quote.example": [
+   "04352220",
+   "> a line someone else wrote"
+  ],
+  "mark.rainbow": [
+   "087840aa",
+   "כל אות בצבע אחר. סימונים בתוכו נשארים כפי שהוקלדו."
+  ],
+  "mark.rainbow.example": [
+   "c02e1315",
+   "{{rainbow}}every colour at once{{/}}"
+  ],
+  "mark.years_since": [
+   "c8c6cebe",
+   "כמה שנים שלמות עברו מאז תאריך, מחושב מחדש בכל פרסום."
+  ],
+  "mark.years_since.example": [
+   "0388bfb8",
+   "{{years_since: 2010-01-01}}"
+  ],
+  "notice.editor.left_out.categories": [
+   "316ba6c1",
+   "\"{name}\" לא נכלל בקטגוריות: Pressless לא יכול להפוך אותו לחלק מכתובת אינטרנט. כדאי לתת לו שם אחר."
+  ],
+  "notice.editor.left_out.tags": [
+   "ba2839a2",
+   "\"{name}\" לא נכלל בתגיות: Pressless לא יכול להפוך אותו לחלק מכתובת אינטרנט. כדאי לתת לו שם אחר."
+  ],
+  "notice.look_screen.kept": [
+   "b05c6afb",
+   "המראה שלך פורסם, אבל העותק הממתין שלו נשאר במקומו. אפשר להעביר אותו לפח."
+  ],
+  "notice.look_screen.kept_unknown": [
+   "b5f4fc6b",
+   "Pressless לא יודע אם המראה שלך פורסם, והעותק הממתין שלו נשאר במקומו. אפשר להעביר אותו לפח."
+  ],
+  "notice.next": [
+   "913ee744",
+   "שום דבר לא אבד. אם זה לא היה צפוי, אפשר לשלוח את זה למי שעוזר לך."
+  ],
+  "notice.page_editor.code_only": [
+   "883f03e3",
+   "Pressless לא מוצא את החלק הראשי של הדף הזה כדי לערוך אותו בדף, ולכן הוא נפתח כקוד."
+  ],
+  "notice.page_editor.furniture_code_only": [
+   "f8d01dc5",
+   "Pressless לא מוצא איפה החלק הזה של האתר שלך מתחיל ונגמר, ולכן הוא נפתח כקוד."
+  ],
+  "notice.page_editor.kept_copy": [
+   "11f4425e",
+   "השינויים שלך פורסמו, אבל העותק הממתין שלהם נשאר במקומו. אפשר למחוק אותו."
+  ],
+  "notice.page_editor.kept_copy_unknown": [
+   "33d1142b",
+   "Pressless לא יודע אם השינויים שלך פורסמו, והעותק הממתין שלהם נשאר במקומו. אפשר למחוק אותו."
+  ],
+  "notice.page_editor.menu_code_only": [
+   "b52a0c7c",
+   "Pressless עורך תפריט שהוא רשימה אחת של קישורים. התפריט שלך בנוי אחרת, ולכן הוא נפתח כקוד."
+  ],
+  "notice.page_editor.stray": [
+   "59086b9c",
+   "הטקסט ששמת בין הסימונים של הכותרת העליונה או התחתונה יוחלף בתוכן של \"כותרת עליונה\" או \"כותרת תחתונה\" כשהאתר שלך נבנה. במקום זאת יש לערוך את \"כותרת עליונה\" או \"כותרת תחתונה\"."
+  ],
+  "notice.pages.menu_unusual": [
+   "6303364a",
+   "התפריט שלך בנוי בצורה ש-Pressless לא עורך, ולכן הוא נשאר כמו שהוא. יש לשנות את הקישור לדף הזה בקוד של הניווט."
+  ],
+  "notice.pages.no_link": [
+   "6afda825",
+   "Pressless לא מצא בתפריט שלך קישור לדף הזה. כדאי לבדוק את הקוד של הניווט."
+  ],
+  "notice.pages.other_links": [
+   "65333654",
+   "הכותרת העליונה או התחתונה שלך עדיין מקשרת לדף הזה. יש להסיר את הקישור הזה בקוד שלה."
+  ],
+  "notice.publishing.import_kept": [
+   "c7aba2f0",
+   "Pressless לא הצליח לרשום שהאתר שלך פורסם, ולכן \"השלמת ההגדרה\" עדיין מציגה את העלאתו לרשת עד הפרסום הבא."
+  ],
+  "notice.publishing.kept_copy": [
+   "5b858eb6",
+   "טיוטה ממתינה מהפרסום הזה נשארה במקומה אחרי הפרסום. אפשר למחוק אותה."
+  ],
+  "notice.publishing.kept_copy_unknown": [
+   "8b5b0692",
+   "Pressless לא יודע אם השינויים שלך פורסמו, וטיוטה ממתינה מהפרסום הזה נשארה במקומה. אפשר למחוק אותה."
+  ],
+  "notice.publishing.starter_kept": [
+   "448962aa",
+   "Pressless לא הצליח לרשום שאתר ההתחלה שלך פורסם, ולכן הפרסום הבא ישאל שוב לפני שיחליף אתר."
+  ],
+  "notice.publishing.takeover_kept": [
+   "ab9b83b0",
+   "Pressless לא הצליח לרשום שהמעבר מ-GitHub Actions הושלם, ולכן הפרסום הבא יחזיר אותך לשם. יש ללחוץ שם פעם נוספת כדי לסיים."
+  ],
+  "notice.settings.not_private": [
+   "9827a6cb",
+   "לא ניתן היה להפוך את קובץ ההגדרות לפרטי: מערכת הקבצים הזו נתנה הרשאות {mode} ולא לבעלים בלבד, ולכן אחרים עם חשבון במחשב הזה יכולים לקרוא אותו"
+  ],
+  "notice.store.not_private": [
+   "da4be8e5",
+   "לא ניתן היה להפוך את {file} לפרטי: מערכת הקבצים הזו נתנה הרשאות {mode} ולא לבעלים בלבד, ולכן אחרים עם חשבון במחשב הזה יכולים לקרוא אותו"
+  ],
+  "notice.store.passed_over": [
+   "7ba27a7c",
+   "{file} דולג: {reason}"
+  ],
+  "notice.store.twin": [
+   "d1a4edf9",
+   "{twin} מציין את אותה רשומה כמו {target} ואינו הקובץ ש-Pressless קורא; אחרי ההעברה הזו שניהם יהיו בתיקייה, ואפשר יהיה להגיע אל {twin} רק אם ישנו את שמו"
+  ],
+  "notice.undo.look_kept": [
+   "9440d3d3",
+   "לא ניתן היה לקרוא את המראה במצב שאליו חזרת, ולכן האתר שלך שומר על המראה הנוכחי; כל השאר הוחזר"
+  ],
+  "overview.drafts.many": [
+   "edbc8a6d",
+   {
+    "two": "{count} טיוטות",
+    "other": "{count} טיוטות"
+   }
+  ],
+  "overview.drafts.one": [
+   "c18593b2",
+   "{count} טיוטה"
+  ],
+  "overview.files.many": [
+   "3a8e322e",
+   {
+    "two": "{count} קבצים.",
+    "other": "{count} קבצים."
+   }
+  ],
+  "overview.files.one": [
+   "b8f4c600",
+   "{count} קובץ."
+  ],
+  "overview.journal.figures": [
+   "231f47fc",
+   "{published} באתר שלך, {drafts}."
+  ],
+  "overview.journal.off": [
+   "c1fc792d",
+   "כבוי."
+  ],
+  "overview.open_files": [
+   "433fa20d",
+   "פתיחת הקבצים שלך"
+  ],
+  "overview.open_journal": [
+   "d2fb3b68",
+   "פתיחת היומן שלך"
+  ],
+  "overview.open_look": [
+   "5b28e28a",
+   "שינוי המראה"
+  ],
+  "overview.open_pages": [
+   "7320e4c5",
+   "פתיחת הדפים שלך"
+  ],
+  "overview.open_visitors": [
+   "37a424fe",
+   "מי קורא"
+  ],
+  "overview.parts": [
+   "b5c74681",
+   "תפריט, כותרת עליונה וכותרת תחתונה"
+  ],
+  "overview.parts.none": [
+   "a833973d",
+   "עדיין לא הוגדר."
+  ],
+  "overview.publish": [
+   "859390eb",
+   "פרסום"
+  ],
+  "overview.publish.nothing.many": [
+   "de5c4903",
+   {
+    "two": "שום דבר באתר שלך לא היה משתנה. {count} שינויים עדיין לא באתר: {kinds}. כל אחד יוצא דרך כפתור \"שליחה לאתר\" משלו, לא דרך \"פרסום\".",
+    "other": "שום דבר באתר שלך לא היה משתנה. {count} שינויים עדיין לא באתר: {kinds}. כל אחד יוצא דרך כפתור \"שליחה לאתר\" משלו, לא דרך \"פרסום\"."
+   }
+  ],
+  "overview.publish.nothing.one": [
+   "4d4075d7",
+   "שום דבר באתר שלך לא היה משתנה. {count} שינוי עדיין לא באתר: {kinds}. הוא יוצא דרך כפתור \"שליחה לאתר\" משלו, לא דרך \"פרסום\"."
+  ],
+  "overview.visitors.none_yet": [
+   "8f22773e",
+   "עדיין אין נתונים."
+  ],
+  "overview.visitors.not_set_up": [
+   "a833973d",
+   "עדיין לא הוגדר."
+  ],
+  "overview.visitors.read": [
+   "05085723",
+   "{people} קראו את האתר שלך {window}."
+  ],
+  "overview.waiting.entries.many": [
+   "e5e8e1c7",
+   {
+    "two": "{count} רשומות יומן",
+    "other": "{count} רשומות יומן"
+   }
+  ],
+  "overview.waiting.entries.one": [
+   "fdb3e667",
+   "{count} רשומת יומן"
+  ],
+  "overview.waiting.look": [
+   "5e5076e7",
+   "המראה"
+  ],
+  "overview.waiting.many": [
+   "20f7e292",
+   {
+    "two": "{count} שינויים עדיין לא באתר שלך: {kinds}. כל אחד יוצא דרך כפתור \"שליחה לאתר\" משלו.",
+    "other": "{count} שינויים עדיין לא באתר שלך: {kinds}. כל אחד יוצא דרך כפתור \"שליחה לאתר\" משלו."
+   }
+  ],
+  "overview.waiting.one": [
+   "0c5488d8",
+   "{count} שינוי עדיין לא באתר שלך: {kinds}. הוא יוצא דרך כפתור \"שליחה לאתר\" משלו."
+  ],
+  "overview.waiting.pages.many": [
+   "d46e57d6",
+   {
+    "two": "{count} דפים",
+    "other": "{count} דפים"
+   }
+  ],
+  "overview.waiting.pages.one": [
+   "49bd2f7a",
+   "{count} דף"
+  ],
+  "overview.waiting.parts.many": [
+   "1e920871",
+   {
+    "two": "{count} חלקים שמופיעים בכל דף",
+    "other": "{count} חלקים שמופיעים בכל דף"
+   }
+  ],
+  "overview.waiting.parts.one": [
+   "0af6f024",
+   "{count} חלק שמופיע בכל דף"
+  ],
+  "page_editor.drag": [
+   "442e96ec",
+   "גרירה"
+  ],
+  "page_editor.menu.add": [
+   "b1109578",
+   "הוספת קישור"
+  ],
+  "page_editor.menu.address": [
+   "c485e60e",
+   "מוביל אל"
+  ],
+  "page_editor.menu.title": [
+   "5dcb3d37",
+   "הקישורים של התפריט"
+  ],
+  "page_editor.menu.words": [
+   "0a8be89a",
+   "מילים"
+  ],
+  "page_editor.newest": [
+   "7de8a7df",
+   "הרשומה החדשה ביותר שלך"
+  ],
+  "page_editor.panel.add": [
+   "f552a1e7",
+   "הוספה:"
+  ],
+  "page_editor.panel.add_button": [
+   "9fd728c6",
+   "הוספה"
+  ],
+  "page_editor.panel.add_file": [
+   "e44f3a85",
+   "העלאת קובץ"
+  ],
+  "page_editor.panel.add_picture": [
+   "4058365d",
+   "הוספת תמונה"
+  ],
+  "page_editor.panel.add_question": [
+   "8d62c67a",
+   "הוספת שאלה"
+  ],
+  "page_editor.panel.add_to_column": [
+   "f6aec72a",
+   "הוספה לעמודה {number}"
+  ],
+  "page_editor.panel.address": [
+   "56ef8f20",
+   "כתובת"
+  ],
+  "page_editor.panel.alt": [
+   "2a65964d",
+   "מילים שמתארות אותה"
+  ],
+  "page_editor.panel.bold": [
+   "94fee62e",
+   "מודגש"
+  ],
+  "page_editor.panel.caption": [
+   "7e6568d1",
+   "כיתוב, אם יש"
+  ],
+  "page_editor.panel.code": [
+   "4395a602",
+   "הקוד שלו"
+  ],
+  "page_editor.panel.columns": [
+   "7cf5c34b",
+   "כמה עמודות"
+  ],
+  "page_editor.panel.ends": [
+   "866e3f08",
+   "מתי זה נגמר"
+  ],
+  "page_editor.panel.italic": [
+   "9bf37cb5",
+   "נטוי"
+  ],
+  "page_editor.panel.label": [
+   "bf27dd42",
+   "המילים שעליו"
+  ],
+  "page_editor.panel.level": [
+   "18720478",
+   "גודל הכותרת, 1 הגדול ביותר"
+  ],
+  "page_editor.panel.link": [
+   "a6a32dbc",
+   "קישור"
+  ],
+  "page_editor.panel.move": [
+   "6ecc3df6",
+   "העברה"
+  ],
+  "page_editor.panel.move_down": [
+   "40bb50da",
+   "העברה למטה"
+  ],
+  "page_editor.panel.move_to": [
+   "beb8194b",
+   "העברה אל"
+  ],
+  "page_editor.panel.move_up": [
+   "c66feb5e",
+   "העברה למעלה"
+  ],
+  "page_editor.panel.photograph": [
+   "d377becb",
+   "תמונה שיש לך, או כתובת"
+  ],
+  "page_editor.panel.remove": [
+   "c3812fc4",
+   "הסרה"
+  ],
+  "page_editor.panel.style_note": [
+   "f80c0b0f",
+   "הוא מעצב את כל הדף שבו הוא נמצא, או כל דף אם הוא בכותרת העליונה או התחתונה. תמונות וגופנים מאתרים אחרים מופיעים באתר שפורסם, לא כאן."
+  ],
+  "page_editor.panel.title": [
+   "b03b2a01",
+   "המקטע הזה"
+  ],
+  "page_editor.remove": [
+   "1ec1e329",
+   "הסרת הדף הזה"
+  ],
+  "page_editor.rename": [
+   "1d8a5510",
+   "שינוי השם של הדף הזה"
+  ],
+  "page_editor.show_code": [
+   "76a1de59",
+   "הצגת הקוד"
+  ],
+  "page_editor.show_on": [
+   "eae20d52",
+   "להציג אותה ב:"
+  ],
+  "page_editor.show_visual": [
+   "a49757bd",
+   "עורך חזותי"
+  ],
+  "page_editor.standing": [
+   "541b7167",
+   "השינויים שלך נשארים במחשב הזה עד שמפרסמים את הדף הזה."
+  ],
+  "page_editor.video_title": [
+   "4d78938a",
+   "סרטון YouTube"
+  ],
+  "page_hint.changes": [
+   "0ee20088",
+   "יש לשלוח את השינויים לאתר, או למחוק אותם, ואז לשנות את השם של הדף הזה."
+  ],
+  "page_hint.empty": [
+   "5a0e0f80",
+   "יש לתת לדף שם עם לפחות אות אחת או ספרה אחת."
+  ],
+  "page_hint.forwarded": [
+   "f24e9067",
+   "הכתובת הישנה של דף ששמו שונה מפנה משם. יש לבחור שם אחר."
+  ],
+  "page_hint.home": [
+   "e4233998",
+   "אי אפשר להסיר את דף הבית או לשנות את השם שלו."
+  ],
+  "page_hint.menu_empty": [
+   "2a98e168",
+   "התפריט מקשר לדפים באתר שלך. קודם יש ליצור דף ולשלוח אותו לאתר, ואז להוסיף את התפריט."
+  ],
+  "page_hint.not_on_site": [
+   "0b77c7e9",
+   "הדף הזה עדיין לא באתר שלך. כדי להסיר אותו, יש למחוק את השינויים שלו."
+  ],
+  "page_hint.privacy_remove": [
+   "03b0bd55",
+   "דף הפרטיות נשאר כל עוד האתר שלך סופר מבקרים או שיש בו כפתורי \"אהבתי\" ו\"לא אהבתי\"."
+  ],
+  "page_hint.privacy_rename": [
+   "7b088b06",
+   "דף הפרטיות שומר על השם שלו: Pressless מחפש אותו לפי השם הזה."
+  ],
+  "page_hint.taken": [
+   "0b818bf4",
+   "כבר יש לך דף בשם הזה."
+  ],
+  "page_hint.unusable": [
+   "7be6636a",
+   "השם הזה לא יכול לשמש כתובת של דף. יש לבחור שם אחר."
+  ],
+  "progress.bare": [
+   "b21944cb",
+   "{what}."
+  ],
+  "progress.bringing": [
+   "34c2391a",
+   "מכניס את האתר שלך"
+  ],
+  "progress.building": [
+   "5062673c",
+   "בונה את הדפים שלך"
+  ],
+  "progress.checking": [
+   "979ee491",
+   "בודק אילו קבצים השתנו"
+  ],
+  "progress.downloading": [
+   "becedb76",
+   "מוריד את האתר שלך"
+  ],
+  "progress.line": [
+   "db0373f5",
+   "{what}: {parts}."
+  ],
+  "progress.of": [
+   "305d3a3d",
+   "{done} מתוך {total} קבצים"
+  ],
+  "progress.packing": [
+   "d706dcd8",
+   "אורז את קובץ האתר"
+  ],
+  "progress.photographs": [
+   "1b76bb3b",
+   "מכין את התמונות שלך לרשת"
+  ],
+  "progress.sending": [
+   "cacd2f5e",
+   "שולח את האתר שלך ל-GitHub"
+  ],
+  "progress.size_of": [
+   "a8168903",
+   "{size} מתוך {whole}"
+  ],
+  "progress.so_far": [
+   "bf528546",
+   "{done} קבצים עד עכשיו"
+  ],
+  "progress.unpacking": [
+   "b017713c",
+   "פורס את קובץ האתר"
+  ],
+  "progress.updating": [
+   "8de06159",
+   "מוריד את הגרסה החדשה"
+  ],
+  "progress.waiting": [
+   "090cb4fd",
+   "המכסה השעתית של GitHub נוצלה; ממשיך בעוד {left}."
+  ],
+  "publishing.hint": [
+   "9567d670",
+   "יש להקליד את שם המאגר בדיוק כפי שהוא מופיע למעלה."
+  ],
+  "publishing.keep": [
+   "3efb0275",
+   "Pressless לא נוגע באלה. יש לבטל את הסימון של כל מה שצריך להסיר מהאתר הישן:"
+  ],
+  "publishing.keep_none": [
+   "5c37018b",
+   "שום דבר בו לא מסומן להשארה."
+  ],
+  "publishing.nothing": [
+   "f7494b96",
+   "האתר שלך כבר פורסם."
+  ],
+  "publishing.nothing.heading": [
+   "c7a8ce9a",
+   "אין מה להחליף"
+  ],
+  "publishing.ready": [
+   "a134c216",
+   "עכשיו אפשר לפרסם שוב מהמקום שבו היית. אתר ההתחלה שלך יחליף את האתר ב-{repository}."
+  ],
+  "publishing.ready.heading": [
+   "5e14676a",
+   "מוכן להחליף את האתר שלך"
+  ],
+  "publishing.replace": [
+   "e1fbba80",
+   "החלפת האתר ב-GitHub"
+  ],
+  "publishing.replace.button": [
+   "7485abff",
+   "החלפה"
+  ],
+  "publishing.replace.confirm": [
+   "3bdb95cf",
+   "יש להקליד <strong>{repository}</strong> כדי לאשר"
+  ],
+  "publishing.replace.intro": [
+   "baaf948a",
+   "במאגר שלך, {repository}, כבר יש אתר. פרסום אתר ההתחלה שלך מחליף את הדפים שלו בדפים שלך."
+  ],
+  "publishing.takeover": [
+   "3471ff25",
+   "העברת האתר שלך ל-Pressless"
+  ],
+  "publishing.takeover.already.elsewhere": [
+   "5c77340c",
+   "GitHub Pages כבר שונה, ועכשיו מגיש תיקייה או ענף אחרים, ולכן מה ש-Pressless מפרסם לא יגיע לרשת עד שמחזירים אותו."
+  ],
+  "publishing.takeover.already.off": [
+   "df092691",
+   "GitHub Pages כבר שונה, ועכשיו הוא כבוי, ולכן מה ש-Pressless מפרסם לא יגיע לרשת עד שמפעילים אותו."
+  ],
+  "publishing.takeover.already.root": [
+   "adb40c6f",
+   "GitHub Pages כבר שונה, ועכשיו מגיש את התיקייה הראשית של המאגר הזה. מעכשיו Pressless יפרסם לשם."
+  ],
+  "publishing.takeover.button": [
+   "c771c27e",
+   "פרסום ומעבר ל-Pressless"
+  ],
+  "publishing.takeover.delete": [
+   "ea357dfe",
+   "הסרת {file} ב-GitHub"
+  ],
+  "publishing.takeover.done.added": [
+   "79ded52e",
+   "Pressless הוסיף קובץ ריק, ‎.nojekyll."
+  ],
+  "publishing.takeover.done.added_domain": [
+   "702f68e4",
+   "Pressless וידא שקובץ בשם CNAME מכיל את הדומיין הזה."
+  ],
+  "publishing.takeover.done.address": [
+   "0f9f32ba",
+   "האתר שלך שמר על הכתובת שלו, {address}."
+  ],
+  "publishing.takeover.done.branch": [
+   "bd1298dc",
+   "הענף {branch} עדיין במאגר, ו-GitHub Pages כבר לא מגיש אותו."
+  ],
+  "publishing.takeover.done.counts": [
+   "4dd3d07c",
+   "{uploaded}, ו{removed}. הכול נשאר בהיסטוריה של המאגר."
+  ],
+  "publishing.takeover.done.domain": [
+   "6d5f2f68",
+   "האתר שלך שמר על הדומיין שלו, {domain}."
+  ],
+  "publishing.takeover.done.earlier": [
+   "bbf100ac",
+   "שליחה קודמת כבר פרסמה את האתר."
+  ],
+  "publishing.takeover.done.file": [
+   "a0b4d87f",
+   "{file} הוסר, והוא נשאר בהיסטוריה של המאגר."
+  ],
+  "publishing.takeover.done.heading": [
+   "ecce9eac",
+   "האתר שלך מתפרסם עכשיו מ-Pressless"
+  ],
+  "publishing.takeover.done.pages": [
+   "d2781d2d",
+   "GitHub Pages עבר למה ש-Pressless מפרסם."
+  ],
+  "publishing.takeover.done.removed.many": [
+   "7b37e3b6",
+   {
+    "two": "{count} הוסרו",
+    "other": "{count} הוסרו"
+   }
+  ],
+  "publishing.takeover.done.removed.one": [
+   "83be9a5a",
+   "{count} הוסר"
+  ],
+  "publishing.takeover.done.stale": [
+   "610ee8cf",
+   "Pressless הסיר קובץ בשם CNAME, שציין דומיין שהאתר הזה לא משתמש בו."
+  ],
+  "publishing.takeover.done.uploaded.many": [
+   "4912dda6",
+   {
+    "two": "{count} קבצים הועלו או שונו",
+    "other": "{count} קבצים הועלו או שונו"
+   }
+  ],
+  "publishing.takeover.done.uploaded.one": [
+   "b3b2f3e4",
+   "{count} קובץ הועלה או שונה"
+  ],
+  "publishing.takeover.done.wait": [
+   "d27310c9",
+   "בפעם הראשונה לוקח ל-GitHub כמה דקות לבנות את האתר, ולכן עד אז ייתכן שהאתר הישן עוד יופיע."
+  ],
+  "publishing.takeover.intro": [
+   "6c1f862c",
+   "האתר שלך ברשת עדיין מגיע ממה ש-GitHub Actions בונה ב-{repository}. העברה ל-Pressless משנה את הדברים האלה:"
+  ],
+  "publishing.takeover.not_switched": [
+   "6a9a7a18",
+   "האתר החדש שלך נמצא ב-GitHub, אבל עדיין לא ברשת, כי GitHub Pages לא עבר. האתר הישן שלך עדיין פועל. יש ללחוץ שוב על הכפתור."
+  ],
+  "publishing.takeover.removed": [
+   "a5b82e3f",
+   "קובץ הבנייה הוסר מהמאגר, ולכן הכול מוכן."
+  ],
+  "publishing.takeover.steps": [
+   "022b8a72",
+   "קודם יש להסיר בעצמך את קובץ הבנייה, כי ל-Pressless אסור לשנות אותו. יש ללחוץ על כל קישור למטה. הוא פותח את GitHub בכרטיסייה חדשה. שם יש ללחוץ על Commit changes, ואז לחזור לכאן."
+  ],
+  "publishing.takeover.still_there": [
+   "385d298e",
+   "קובץ הבנייה עדיין במאגר. קודם יש להסיר אותו ב-GitHub. שום דבר לא השתנה."
+  ],
+  "report.log": [
+   "3e2038c6",
+   "משהו השתבש? כדאי לשלוח גם את קובץ הרישום, כדי שהמפתח יוכל לראות מה קרה."
+  ],
+  "report.open": [
+   "cdf87d16",
+   "<a href=\"{address}\" target=\"_blank\" rel=\"noopener noreferrer\">פתיחת הדיווח ב-GitHub</a>"
+  ],
+  "report.public": [
+   "cb233f0a",
+   "<strong>דיווח הוא ציבורי</strong>: כל אחד יכול לקרוא אותו. אין לכלול את הכתובת של האתר שלך, את הכתיבה שלך או את מפתח הפרסום שלך."
+  ],
+  "report.security": [
+   "6e122766",
+   "מצאת בעיית אבטחה? נא לא לדווח עליה כאן. במקום זאת יש להשתמש ב<a href=\"{address}\" target=\"_blank\" rel=\"noopener noreferrer\">דיווח הפרטי</a> של GitHub."
+  ],
+  "report.what": [
+   "b5ef92b1",
+   "זה פותח דיווח (issue) חדש בדף של Pressless ב-GitHub, עם טופס קצר שכבר מולא: איזו גרסת Pressless יש לך, המערכת שבה היא פועלת, ושלוש שאלות לענות עליהן. שום דבר אחר לא נשלח, ואפשר לקרוא ולשנות הכול לפני השליחה."
+  ],
+  "restarting.ask": [
+   "6d878e2f",
+   "Pressless ייסגר וייפתח שוב. כרטיסיות של Pressless שפתוחות עכשיו ימשיכו כשהוא יחזור, אבל כל מה שהוקלד בכרטיסייה אחרת ולא נשמר יאבד, ולכן כדאי לשמור קודם."
+  ],
+  "restarting.ask.title": [
+   "bcdf11e1",
+   "להפעיל מחדש את Pressless?"
+  ],
+  "restarting.back": [
+   "be7700e4",
+   "חזרה להגדרות"
+  ],
+  "restarting.going": [
+   "cd0a86e9",
+   "הכרטיסייה הזו תמשיך מעצמה כש-Pressless יחזור. אם במקום זאת נפתחת כרטיסייה חדשה, אפשר להשתמש בה."
+  ],
+  "restarting.going.title": [
+   "56281953",
+   "Pressless מופעל מחדש."
+  ],
+  "restarting.link": [
+   "510b6dc6",
+   "הפעלה מחדש של Pressless"
+  ],
+  "restarting.restart": [
+   "6b983a81",
+   "הפעלה מחדש"
+  ],
+  "script.assistant.go": [
+   "8d7dd5ec",
+   "כן, לבצע"
+  ],
+  "script.assistant.title": [
+   "76730b3b",
+   "עוזר הבינה המלאכותית שלך מבקש לשנות את האתר שלך"
+  ],
+  "script.assistant.wait": [
+   "a9549d7d",
+   "לא עכשיו"
+  ],
+  "script.editor.adding_file": [
+   "cc95c83a",
+   "מוסיף את הקובץ…"
+  ],
+  "script.editor.adding_photograph": [
+   "5788f365",
+   "מוסיף את התמונה…"
+  ],
+  "script.editor.confirm_address": [
+   "4f36dc2c",
+   "לשנות את הכתובת של הרשומה הזו? היא עוברת עכשיו בתיקייה Pressless-data, ובאתר שלך בשליחה הבאה לאתר. קישורים לכתובת הישנה עדיין יגיעו אליה."
+  ],
+  "script.editor.confirm_throw_draft": [
+   "e8e53920",
+   "למחוק את הטיוטה הזו? היא עוברת לפח בתיקייה Pressless-data."
+  ],
+  "script.editor.confirm_throw_entry": [
+   "ad76485e",
+   "למחוק את הרשומה הזו? היא עוברת עכשיו לפח בתיקייה Pressless-data, ויוצאת מהאתר שלך בשליחה הבאה לאתר. אחרי זה, \"ביטול השליחה האחרונה\" יכול להחזיר אותה."
+  ],
+  "script.editor.missing_many": [
+   "fc2de995",
+   "חסרות תמונות: {names}. אפשר להוסיף כל אחת עם \"הוספת תמונה\", או לתקן את השמות, לפני השליחה."
+  ],
+  "script.editor.missing_one": [
+   "c81fdd69",
+   "חסרה תמונה: {names}. אפשר להוסיף אותה עם \"הוספת תמונה\", או לתקן את השם שלה, לפני השליחה."
+  ],
+  "script.editor.not_saved": [
+   "22b3467c",
+   "לא נשמר"
+  ],
+  "script.editor.photograph_added": [
+   "a73d8b5a",
+   "{name} נוסף."
+  ],
+  "script.editor.saved": [
+   "b5c120b3",
+   "נשמר"
+  ],
+  "script.editor.saving": [
+   "096b7362",
+   "שומר"
+  ],
+  "script.editor.throw_entry": [
+   "9ef7fd7e",
+   "מחיקת הרשומה הזו"
+  ],
+  "script.entry.below": [
+   "5ca94fe2",
+   "הוא יתווסף מתחת לחלק שבחרת."
+  ],
+  "script.entry.end": [
+   "97ee0fe2",
+   "הוא יתווסף בסוף הרשומה שלך."
+  ],
+  "script.entry.kind.paragraph": [
+   "c3b03dd2",
+   "פסקה"
+  ],
+  "script.entry.kind.photo": [
+   "bb1de972",
+   "תמונה"
+  ],
+  "script.entry.kind.quote": [
+   "0d0c6df9",
+   "ציטוט"
+  ],
+  "script.entry.link_refused": [
+   "233e03c6",
+   "קישור ברשומה צריך כתובת שמתחילה ב-https://‎ או ב-http://‎."
+  ],
+  "script.entry.nothing": [
+   "162851ff",
+   "אפשר ללחוץ על פסקה, תמונה או ציטוט כדי לשנות אותם."
+  ],
+  "script.entry.unpaired": [
+   "7936f3df",
+   "Pressless לא מצא בדף את הפסקאות של הרשומה שלך, ולכן הוא מציג את הסימונים במקום."
+  ],
+  "script.file_box.sending_folder": [
+   "e1c27aa7",
+   "שולח את התיקייה…"
+  ],
+  "script.file_box.too_large": [
+   "db7ad1af",
+   "התיקייה הזו גדולה מכדי לשלוח אותה בבת אחת, ולכן שום דבר לא נשלח. יש לשים אותה בקובץ ZIP, ואז לבחור אותו."
+  ],
+  "script.file_box.unreachable": [
+   "ca9944b0",
+   "Pressless לא הצליח להתחבר לעצמו, ולכן הקובץ לא נשלח. שום דבר לא השתנה. יש לבדוק ש-Pressless עדיין פועל, ולנסות שוב."
+  ],
+  "script.file_box.unreadable": [
+   "e72cc64e",
+   "Pressless לא הצליח לקרוא קובץ בתיקייה הזו, ולכן שום דבר לא נשלח. יש לבדוק שהתיקייה עדיין קיימת, ולנסות שוב."
+  ],
+  "script.look.dark": [
+   "60acc53f",
+   "כהה"
+  ],
+  "script.look.light": [
+   "dbcd5e7b",
+   "בהיר"
+  ],
+  "script.look.no_preview": [
+   "d2f46949",
+   "התצוגה המקדימה לא הצליחה להציג את השינוי האחרון שלך. הבחירות שלך עדיין כאן; \"שמירה\" שומרת אותן."
+  ],
+  "script.look.warning": [
+   "4d9e62a6",
+   "קשה לקריאה במצב {scheme}: {text} על {background} הוא {ratio}:1, פחות מ-4.5:1."
+  ],
+  "script.manual.found": [
+   "0f76bd3e",
+   {
+    "two": "נמצאו {count} משימות.",
+    "other": "נמצאו {count} משימות."
+   }
+  ],
+  "script.manual.found_one": [
+   "a29bee0f",
+   "נמצאה משימה {count}."
+  ],
+  "script.manual.none": [
+   "1cbdd43e",
+   "אף משימה לא נמצאה. כדאי לנסות פחות מילים."
+  ],
+  "script.message.ok": [
+   "565339bc",
+   "אישור"
+  ],
+  "script.opening": [
+   "c926c2c5",
+   "פותח…"
+  ],
+  "script.page.unreachable": [
+   "e852d035",
+   "Pressless לא ענה, ולכן הדף הזה הפסיק לשמור. יש לבדוק ש-Pressless עדיין פועל, ואז לפתוח שוב את הדף."
+  ],
+  "script.pages.ask_rename": [
+   "a36a0f29",
+   "איך לקרוא לדף הזה? האתר שלך משתנה עכשיו, והכתובת הישנה עדיין תוביל לדף."
+  ],
+  "script.pages.confirm_remove": [
+   "a9f578f4",
+   "להסיר את הדף הזה? הוא עובר לפח בתיקייה Pressless-data, עם כל השינויים שעוד לא פרסמת. הוא יוצא מהאתר ומהתפריט שלך עכשיו."
+  ],
+  "script.plan.added": [
+   "8fe2f752",
+   {
+    "two": "{count} קבצים נוספים יתווספו או ישתנו.",
+    "other": "{count} קבצים נוספים יתווספו או ישתנו."
+   }
+  ],
+  "script.plan.added_one": [
+   "b0b4a9d0",
+   "{count} קובץ נוסף יתווסף או ישתנה."
+  ],
+  "script.plan.go": [
+   "bf74ddc5",
+   "פרסום עכשיו"
+  ],
+  "script.plan.nothing": [
+   "ea6ac433",
+   "שום דבר באתר שלך לא היה משתנה."
+  ],
+  "script.plan.pages": [
+   "89ec71ff",
+   "הדפים האלה ישתנו:"
+  ],
+  "script.plan.removed": [
+   "0a1e9a88",
+   {
+    "two": "{count} קבצים יוסרו.",
+    "other": "{count} קבצים יוסרו."
+   }
+  ],
+  "script.plan.removed_one": [
+   "cda6069c",
+   "{count} קובץ יוסר."
+  ],
+  "script.plan.title": [
+   "8c9c9b01",
+   "לפני שהאתר שלך משתנה"
+  ],
+  "script.plan.wait": [
+   "a9549d7d",
+   "לא עכשיו"
+  ],
+  "script.press.checking": [
+   "d5331b91",
+   "בודק מה ישתנה באתר שלך…"
+  ],
+  "script.press.not_published": [
+   "a2223bc0",
+   "לא פורסם. הסיבה מופיעה למטה."
+  ],
+  "script.press.not_undone": [
+   "e4fedb6b",
+   "האתר שלך לא הוחזר. הסיבה מופיעה למטה."
+  ],
+  "script.press.published": [
+   "3b1e53b9",
+   "פורסם. האתר שלך יציג את זה תוך כמה דקות."
+  ],
+  "script.press.publishing": [
+   "8689979a",
+   "מפרסם… בפעם הראשונה זה יכול לקחת כמה דקות."
+  ],
+  "script.press.undoing": [
+   "7c922372",
+   "מחזיר את האתר שלך… זה יכול לקחת כמה דקות."
+  ],
+  "script.press.undone": [
+   "99bc4b8f",
+   "האתר שלך הוחזר."
+  ],
+  "script.press.unreachable": [
+   "79b80f2b",
+   "Pressless לא הצליח להתחבר לעצמו, ולכן הדף הזה לא יודע איך השליחה הסתיימה. יש לבדוק ש-Pressless עדיין פועל."
+  ],
+  "script.sendlog.unreachable": [
+   "25bb1978",
+   "Pressless לא הצליח להתחבר לעצמו. קובץ הרישום שלך לא נשלח."
+  ],
+  "script.sites.opening": [
+   "c926c2c5",
+   "פותח…"
+  ],
+  "script.standing.changes": [
+   "007d0282",
+   "שינויים שעדיין לא פורסמו"
+  ],
+  "script.standing.off_site": [
+   "57163c8f",
+   "עדיין לא באתר שלך"
+  ],
+  "script.standing.on_site": [
+   "c9050e71",
+   "באתר שלך"
+  ],
+  "script.undo.back": [
+   "78cc4f9e",
+   "חזרה אל \"האתר שלך\""
+  ],
+  "script.undo.unreachable": [
+   "478fff3b",
+   "Pressless לא הצליח להתחבר לעצמו. האתר שלך לא השתנה."
+  ],
+  "script.visual.ask_link": [
+   "4127c879",
+   "הכתובת לקישור:"
+  ],
+  "script.visual.below": [
+   "fb30d1a5",
+   "הוא יתווסף מתחת למקטע שבחרת."
+  ],
+  "script.visual.caption_linked": [
+   "d44678b2",
+   "בכיתוב הזה יש קישור. כדי שהקישור יישמר, יש לשנות אותו בתצוגת הקוד."
+  ],
+  "script.visual.end": [
+   "941ec19a",
+   "הוא יתווסף בסוף הדף."
+  ],
+  "script.visual.fewer_columns": [
+   "733b3608",
+   "קודם יש להעביר או להסיר את מה שנמצא בעמודה האחרונה."
+  ],
+  "script.visual.file_too_large": [
+   "9094961b",
+   "הקובץ הזה גדול מ-{mib} MiB (בערך {mb} MB), ולכן הוא לא נשלח."
+  ],
+  "script.visual.kind.button": [
+   "707eab0c",
+   "כפתור"
+  ],
+  "script.visual.kind.code": [
+   "340f4630",
+   "קוד"
+  ],
+  "script.visual.kind.columns": [
+   "53aade77",
+   "עמודות"
+  ],
+  "script.visual.kind.countdown": [
+   "a9b7f3f1",
+   "ספירה לאחור"
+  ],
+  "script.visual.kind.download": [
+   "d6eafe82",
+   "הורדה"
+  ],
+  "script.visual.kind.enlarge": [
+   "236ca859",
+   "תמונה שמתרחבת"
+  ],
+  "script.visual.kind.heading": [
+   "b34f17f0",
+   "כותרת"
+  ],
+  "script.visual.kind.music": [
+   "6eb00b4b",
+   "מוזיקה"
+  ],
+  "script.visual.kind.picture": [
+   "9a1c54f5",
+   "תמונה"
+  ],
+  "script.visual.kind.pictures": [
+   "385434f2",
+   "שורת תמונות"
+  ],
+  "script.visual.kind.questions": [
+   "402ad619",
+   "שאלות שנפתחות"
+  ],
+  "script.visual.kind.script": [
+   "382b5dc6",
+   "סקריפט משלך"
+  ],
+  "script.visual.kind.slideshow": [
+   "dee52690",
+   "מצגת תמונות"
+  ],
+  "script.visual.kind.style": [
+   "7551db76",
+   "CSS משלך"
+  ],
+  "script.visual.kind.text": [
+   "c3b03dd2",
+   "פסקה"
+  ],
+  "script.visual.kind.top": [
+   "b05d95c6",
+   "חזרה למעלה"
+  ],
+  "script.visual.kind.video": [
+   "d534be82",
+   "סרטון"
+  ],
+  "script.visual.link_refused": [
+   "9a39afe8",
+   "קישור לא יכול להוביל לכתובת הזו. יש להשתמש בכתובת שמתחילה ב-https://‎, ב-http://‎ או ב-mailto:‎."
+  ],
+  "script.visual.move.below": [
+   "ad9341ca",
+   "מתחת לעמודות"
+  ],
+  "script.visual.move.column": [
+   "e9a03bca",
+   "עמודה {number}"
+  ],
+  "script.visual.move.nowhere": [
+   "67d34be5",
+   "אין מקום אחר"
+  ],
+  "script.visual.needs_address": [
+   "243ea7f3",
+   "קודם יש להקליד את הכתובת שלו."
+  ],
+  "script.visual.nothing": [
+   "7ef07750",
+   "אפשר ללחוץ על כותרת, פסקה או כל מקטע בדף כדי לשנות אותם."
+  ],
+  "script.visual.picked": [
+   "fcb745d7",
+   "משנים: {kind}"
+  ],
+  "script.visual.top_label": [
+   "b05d95c6",
+   "חזרה למעלה"
+  ],
+  "script.working": [
+   "b3abb348",
+   "עובד על זה… זה יכול לקחת כמה דקות. כדאי להשאיר את הדף הזה פתוח."
+  ],
+  "sendlog.button": [
+   "1b42f5b6",
+   "שליחת קובץ הרישום שלי"
+  ],
+  "sendlog.holds": [
+   "ee8a8fe5",
+   "קובץ הרישום מתאר מה Pressless עשה ומה השתבש. הוא מציין את האתר שלך, את הדפים שלו ואת הקבצים שלו. הוא נכתב כך שלא יכלול את המפתחות, הסיסמאות, שמות החשבונות והנתיבים המלאים שלך. אם Google דחתה בקשה, הוא שומר את הודעת השגיאה הקצרה של Google, שיכולה לציין את נכס Analytics או את ערוץ YouTube שלך."
+  ],
+  "sendlog.not_now": [
+   "a0e63d7c",
+   "לא עכשיו"
+  ],
+  "sendlog.send": [
+   "f6f4688f",
+   "שליחה"
+  ],
+  "sendlog.sent": [
+   "dc0e7de1",
+   "נשלח. תודה. אם כותבים למפתח על זה, כדאי לציין את מספר ההפניה <strong>{reference}</strong>."
+  ],
+  "sendlog.what": [
+   "36a0c73b",
+   "זה שולח את שני קובצי הרישום של Pressless למפתח שלו, עם גרסת Pressless שלך והשם של המערכת שלך."
+  ],
+  "sendlog.where": [
+   "0cf316ab",
+   "הוא נשלח באופן פרטי למפתח, דרך Cloudflare ו-GitHub, ונשמר במקום שרק המפתח יכול לקרוא."
+  ],
+  "setup.account.have": [
+   "535869e2",
+   "אם כבר יש לך חשבון GitHub, יש להקליד את השם שלו למטה."
+  ],
+  "setup.account.make": [
+   "16ab0ad1",
+   "אם אין, אפשר ליצור חשבון:"
+  ],
+  "setup.account.need": [
+   "047d4fd4",
+   "צריך חשבון GitHub. אם עדיין אין לך, אפשר ליצור אחד עכשיו:"
+  ],
+  "setup.back": [
+   "ea37ec29",
+   "חזרה להגדרות"
+  ],
+  "setup.bringin": [
+   "917d90cb",
+   "במאגר הזה יש אתר שבנוי מדפי אינטרנט, ש-Pressless לא יצר. Pressless יכול להכניס אותו, עם המראה שלו והכתובות שלו. הוא מצא:"
+  ],
+  "setup.bringin.gone": [
+   "4e4715ac",
+   "מתוכם, אלה לא יועברו, ולכן הפרסום הזה יחליף או יסיר אותם:"
+  ],
+  "setup.bringin.kept": [
+   "813a6bbb",
+   "מתוכם, אלה לא יועברו אל Pressless:"
+  ],
+  "setup.bringin.link": [
+   "dd55503b",
+   "{page} מקשר אל {path}, ולכן הקישור הזה יפסיק לעבוד."
+  ],
+  "setup.bringin.not_kept": [
+   "7b69093f",
+   "אלה לא יועברו אל Pressless:"
+  ],
+  "setup.bringin.publish": [
+   "46f25722",
+   "אחר כך הפרסום הבא שלך ישנה את אלה ב-GitHub. הדפים הישנים יפנו לכתובות החדשות שלהם, וכל השאר כאן יוחלף או יוסר. הכול נשאר בהיסטוריה של המאגר:"
+  ],
+  "setup.bringin.stays": [
+   "ad43d80d",
+   "אלה נשארים ב-GitHub, ו-Pressless לא ייגע בהם:"
+  ],
+  "setup.cannot_finish": [
+   "52812e2c",
+   "אי אפשר לסיים את ההגדרה במחשב הזה."
+  ],
+  "setup.done": [
+   "d5a378c4",
+   "ההגדרה הושלמה."
+  ],
+  "setup.done.address": [
+   "c90b949f",
+   "הכתובת של האתר שלך היא {link}."
+  ],
+  "setup.done.brought": [
+   "a514cc23",
+   "האתר שלך נכנס. זה מה שהועבר:"
+  ],
+  "setup.done.in_a_file": [
+   "fce09c97",
+   "לא נמצא מחזיק מפתחות במחשב הזה, ולכן הוא שמור בקובץ שרק החשבון שלך יכול לקרוא, בתיקייה Pressless-data."
+  ],
+  "setup.done.kept_key": [
+   "291dca5b",
+   "מפתח הפרסום שלך שמור ב-{store}."
+  ],
+  "setup.done.kept_sign_in": [
+   "657cea78",
+   "הכניסה שלך ל-GitHub שמורה ב-{store}."
+  ],
+  "setup.done.left_alone": [
+   "e1932b2a",
+   "Pressless לא ייגע באלה באתר שלך:"
+  ],
+  "setup.done.nothing_left_alone": [
+   "6368d046",
+   "Pressless לא מצא באתר שלך שום דבר שאסור לו לגעת בו."
+  ],
+  "setup.done.starter": [
+   "ec2b499e",
+   "אתר ההתחלה שלך מוכן. הוא לא יהיה ברשת עד שיפורסם."
+  ],
+  "setup.done.take_over": [
+   "7115c440",
+   "האתר שלך ברשת לא השתנה. קודם כדאי לעבור כאן על הדפים שלך. הפרסום הראשון שלך יבקש להסיר את קובץ הבנייה, ואז יעביר את האתר ל-Pressless."
+  ],
+  "setup.done.taken_in": [
+   "c638685b",
+   "האתר שלך נכנס מ-GitHub. עכשיו יש ב-Pressless:"
+  ],
+  "setup.field.account": [
+   "2f6afca6",
+   "השם של חשבון GitHub שלך"
+  ],
+  "setup.field.daily_prompt_filter": [
+   "f0faec9c",
+   "השמטת רשומות עם תגית שמתאימה ל- (לא חובה, למשל dailyprompt-*)"
+  ],
+  "setup.field.home_name": [
+   "80be9928",
+   "השם שלו"
+  ],
+  "setup.field.key": [
+   "5eea8cc6",
+   "מפתח הפרסום שלך"
+  ],
+  "setup.field.measurement_id": [
+   "33131be3",
+   "מזהה המדידה של Google, לספירת המבקרים שלך (לא חובה, מתחיל ב-G-)"
+  ],
+  "setup.field.paste_key": [
+   "e2ef3c9c",
+   "כאן מדביקים את המפתח"
+  ],
+  "setup.field.repository": [
+   "197019fd",
+   "המאגר של האתר שלך ב-GitHub (owner/name)"
+  ],
+  "setup.field.repository_name": [
+   "c201b15b",
+   "שם המאגר"
+  ],
+  "setup.field.site_address": [
+   "a1143188",
+   "הכתובת של האתר שלך"
+  ],
+  "setup.field.site_description": [
+   "704e2ae9",
+   "תיאור קצר של האתר שלך (לא חובה)"
+  ],
+  "setup.field.site_icon": [
+   "0f8bf84f",
+   "הסמל של האתר שלך (לא חובה)"
+  ],
+  "setup.field.site_language": [
+   "e35b28cd",
+   "שפת האתר"
+  ],
+  "setup.field.site_name": [
+   "9f3726d0",
+   "שם האתר שלך"
+  ],
+  "setup.field.site_picture": [
+   "b8efe721",
+   "תמונת השיתוף של האתר שלך (לא חובה)"
+  ],
+  "setup.first": [
+   "3c5ad849",
+   "קודם יש להגדיר את Pressless, <a href=\"/setup\">בדף ההגדרה</a>."
+  ],
+  "setup.google.offer": [
+   "229c3d44",
+   "לא חובה: <a href=\"/setup/google\">לראות כמה אנשים קוראים את האתר שלך</a>, מתוך Google Analytics."
+  ],
+  "setup.google.on": [
+   "07b16a0e",
+   "נתוני המבקרים פועלים: <a href=\"/setup/google\">שינוי האתר או כיבוי</a>."
+  ],
+  "setup.help.daily_prompt_filter": [
+   "6c89385c",
+   "Pressless משמיט מהאתר שלך כל רשומה עם תגית שמתאימה לזה. <b>*</b> מייצג כל אותיות, כך ש-<b>dailyprompt-*</b> מתאים ל-dailyprompt-1 ול-dailyprompt-2024. גם אותיות גדולות חייבות להתאים."
+  ],
+  "setup.help.daily_prompt_filter.empty": [
+   "cbecb753",
+   "כדי לשמור כל רשומה, משאירים ריק."
+  ],
+  "setup.help.key": [
+   "ae329dc4",
+   "המפתח מאפשר ל-Pressless לשנות את המאגר של האתר שלך ואת ההגדרות שלו, ולא שום מאגר אחר. כדי לשמור את המפתח שכבר יש ל-Pressless, משאירים את התיבה ריקה. כדי ליצור מפתח חדש:"
+  ],
+  "setup.help.measurement_id": [
+   "b5787eb4",
+   "הוא אומר ל-Google Analytics באיזה מונה סופרים את המבקרים שלך. אם משאירים ריק, Pressless לא מוסיף קוד ספירה לאתר שלך. כדי למצוא אותו:"
+  ],
+  "setup.help.measurement_id.1": [
+   "1b5db3bc",
+   "יש לפתוח את <a href=\"https://analytics.google.com\" target=\"_blank\" rel=\"noopener\">analytics.google.com</a> ולהיכנס."
+  ],
+  "setup.help.measurement_id.2": [
+   "79104a28",
+   "יש ללחוץ על <b>Admin</b>, גלגל השיניים בפינה התחתונה."
+  ],
+  "setup.help.measurement_id.3": [
+   "34eb63d7",
+   "תחת <b>Data collection and modification</b>, יש ללחוץ על <b>Data streams</b>, ואז על הזרם של האתר שלך. אם אין, יש ללחוץ על <b>Add stream</b>, ואז על <b>Web</b>, ולהקליד את הכתובת של האתר שלך."
+  ],
+  "setup.help.measurement_id.4": [
+   "e70ce3b9",
+   "יש להעתיק את <b>Measurement ID</b>. הוא מתחיל ב-G-."
+  ],
+  "setup.help.repository": [
+   "79cec522",
+   "יש להקליד את הבעלים ואת השם של המאגר עם לוכסן ביניהם, כמו ש-GitHub מציג אותם בראש הדף של המאגר: <b>owner/name</b>. הם גם הסוף של הכתובת של אותו דף, אחרי github.com/."
+  ],
+  "setup.help.repository.new": [
+   "0806c9e0",
+   "כדי ליצור מאגר חדש:"
+  ],
+  "setup.help.site_address": [
+   "1a26d74f",
+   "הכתובת שאנשים מקלידים כדי להגיע לאתר שלך, שמתחילה ב-https://‎. ב-GitHub, יש לפתוח את המאגר של האתר וללחוץ על <b>Settings</b>, ואז על <b>Pages</b>: כשהאתר פעיל, הכתובת שלו מוצגת שם."
+  ],
+  "setup.help.site_address.named": [
+   "0ff3494b",
+   "מאגר בשם <b>your-name.github.io</b> נמצא בכתובת https://your-name.github.io. כל שם אחר נמצא בכתובת https://your-name.github.io/<i>the-name</i>/. אם נתת לאתר דומיין משלך תחת <b>Custom domain</b> בדף הזה, יש להקליד אותו במקום."
+  ],
+  "setup.help.site_description": [
+   "50d940f5",
+   "שורה אחת על האתר שלך, במילים שלך. Pressless שם אותה בכל מקום שבו בכותרת העליונה והתחתונה של האתר יש לה מקום. אם לא רוצים תיאור, משאירים ריק."
+  ],
+  "setup.help.site_icon": [
+   "e23d01dd",
+   "התמונה הקטנה בכרטיסייה של הדפדפן ליד שם האתר שלך. Pressless חותך את מרכז התמונה לריבוע, ולכן תמונה שהנושא שלה באמצע עובדת הכי טוב."
+  ],
+  "setup.help.site_language": [
+   "8be30159",
+   "השפה של המילים ש-Pressless כותב באתר שלך, כמו התאריכים ו\"ישנים יותר ←\". המסכים האלה שומרים על השפה שלהם, שנבחרת תחת \"עוד\"."
+  ],
+  "setup.help.site_name": [
+   "5194ca7e",
+   "הבחירה שלך. Pressless שם אותו בכל מקום שבו בכותרת העליונה והתחתונה של האתר יש מקום לשם האתר."
+  ],
+  "setup.help.site_picture": [
+   "4cddcb86",
+   "התמונה שאנשים רואים ליד קישור לאתר שלך כשמשתפים אותו, למשל ב-Facebook. תמונה רחבה עובדת הכי טוב. דף שכבר מציין תמונת שיתוף משלו שומר עליה."
+  ],
+  "setup.hint.add_to_app": [
+   "f73a10d7",
+   "Pressless יצר את המאגר, אבל האפליקציה של Pressless עדיין לא יכולה להגיע אליו. ב-GitHub, יש ללחוץ על התמונה שלך, ואז על Settings, ואז על Applications. ללחוץ על Configure ליד Pressless App, ללחוץ על Select repositories, לבחור את {repository}, וללחוץ על Save. ואז ללחוץ שוב על \"הבא\"."
+  ],
+  "setup.hint.app_cannot_reach": [
+   "ed150a81",
+   "האפליקציה של Pressless לא יכולה להגיע למאגר הזה. ב-GitHub, יש ללחוץ על התמונה שלך, ואז על Settings, ואז על Applications, ולבדוק שההתקנה של Pressless App כוללת אותו. ואז ללחוץ שוב על \"הבא\"."
+  ],
+  "setup.hint.elsewhere": [
+   "6ce5b053",
+   "המאגר הזה כבר מעלה אתר לרשת בדרך אחרת, ולכן Pressless לא יכול לפרסם אליו. יש ללחוץ על \"חזרה\" ולבחור מאגר אחר וחדש. את הגדרות GitHub Pages של המאגר הזה יש להשאיר כמו שהן: שינוי שלהן יוריד מהרשת את האתר שכבר נמצא שם."
+  ],
+  "setup.hint.key_malformed": [
+   "48b5bf5b",
+   "במפתח פרסום אין רווחים או מעברי שורה. יש להדביק אותו שוב."
+  ],
+  "setup.hint.key_missing": [
+   "a6d5102c",
+   "יש להדביק את מפתח הפרסום שלך."
+  ],
+  "setup.hint.key_not_granted": [
+   "9be0608c",
+   "המפתח הזה לא יכול להגיע למאגר הזה. ב-GitHub, יש לערוך את המפתח ולבחור את המאגר של האתר שלך תחת Repository access."
+  ],
+  "setup.hint.made_elsewhere": [
+   "1bce5cca",
+   "במאגר הזה יש את מה שכלי בונה ממנו אתר, ולא את דפי האינטרנט של האתר, ו-Pressless עדיין לא יכול להכניס את זה. יש ללחוץ על \"חזרה\" ולבחור מאגר אחר."
+  ],
+  "setup.hint.measurement_id": [
+   "800be4bf",
+   "יש להקליד את מזהה המדידה כמו ש-Google מציגה אותו: G- ואחריו אותיות גדולות ומספרים, או להשאיר ריק."
+  ],
+  "setup.hint.name_alone": [
+   "dc6f333b",
+   "יש להקליד רק את שם המאגר, כמו ש-GitHub מציג אותו אחרי שם החשבון שלך."
+  ],
+  "setup.hint.no_account": [
+   "4d954191",
+   "ב-GitHub אין חשבון בשם הזה. כדאי לבדוק את האיות, או קודם לסיים ליצור אותו."
+  ],
+  "setup.hint.no_pages_read": [
+   "8019e313",
+   "המפתח הזה לא יכול לראות את GitHub Pages. ב-GitHub, יש לערוך את המפתח ולהגדיר את Pages ל-Read and write תחת Repository permissions."
+  ],
+  "setup.hint.no_pages_write": [
+   "05f5ce77",
+   "המפתח הזה לא יכול להפעיל את GitHub Pages. ב-GitHub, יש לערוך את המפתח ולהגדיר את Pages ואת Administration ל-Read and write תחת Repository permissions, ואז ללחוץ שוב על \"הבא\"."
+  ],
+  "setup.hint.no_such_repository": [
+   "8fe6ccf9",
+   "ב-GitHub אין מאגר בשם הזה שהמפתח הזה יכול להגיע אליו."
+  ],
+  "setup.hint.not_installed": [
+   "d861b927",
+   "GitHub עדיין לא מציג אפליקציית Pressless שמותקנת בחשבון שלך. יש לבצע את השלבים שלמעלה, ואז ללחוץ שוב על \"הבא\"."
+  ],
+  "setup.hint.not_public": [
+   "18a10e42",
+   "GitHub לא מציג מאגר ציבורי בשם הזה. כדאי לבדוק את האיות, ושבחרת Public כשיצרת אותו."
+  ],
+  "setup.hint.other_account": [
+   "942815db",
+   "נכנסת ל-GitHub בתור {signed_in}, ולא {typed}. כדי להשתמש ב-{typed}, יש לעבור אליו ב-github.com, או לתקן את השם שלמעלה. ואז ללחוץ על \"הבא\" כדי להיכנס שוב."
+  ],
+  "setup.hint.repository": [
+   "6b113953",
+   "יש להקליד אותו בצורה owner/name, כמו ש-GitHub מציג אותו."
+  ],
+  "setup.hint.sign_in_gone": [
+   "16636b4d",
+   "הכניסה הזו כבר לא נמצאת במחשב הזה. אפשר להיכנס כמשתמש אחר, למטה."
+  ],
+  "setup.hint.site_address": [
+   "b257ed1d",
+   "יש להקליד את הכתובת המלאה של האתר, שמתחילה ב-https://‎."
+  ],
+  "setup.hint.site_description": [
+   "aee6cfa0",
+   "יש לכתוב את התיאור בשורה אחת, או להשאיר ריק."
+  ],
+  "setup.hint.site_icon": [
+   "bfd99683",
+   "יש לבחור שוב את התמונה, או להסיר אותה."
+  ],
+  "setup.hint.site_language": [
+   "08376646",
+   "יש לבחור אחת מהשפות המוצעות."
+  ],
+  "setup.hint.site_name": [
+   "7dd593dd",
+   "יש להקליד את שם האתר בשורה אחת."
+  ],
+  "setup.hint.site_picture": [
+   "bfd99683",
+   "יש לבחור שוב את התמונה, או להסיר אותה."
+  ],
+  "setup.hint.site_unreadable": [
+   "d1b6e116",
+   "GitHub Actions בונה את האתר של המאגר הזה, אבל Pressless לא הצליח לקרוא את הדף הראשי שלו בכתובת שלו. יש לבדוק שהאתר נפתח בדפדפן, ואז ללחוץ שוב על \"הבא\". אם הוא לא נפתח, יש ללחוץ על \"חזרה\" ולבחור מאגר אחר. שום דבר לא השתנה."
+  ],
+  "setup.hint.taken": [
+   "e0d73217",
+   "בחשבון שלך כבר יש מאגר בשם הזה. יש לבחור שם אחר."
+  ],
+  "setup.hint.type_account": [
+   "a7a0a5f3",
+   "יש להקליד את השם של חשבון GitHub שלך, כמו ש-GitHub מציג אותו."
+  ],
+  "setup.install": [
+   "2bccb307",
+   "האתר שלך יהיה ב-GitHub, שמארח אותו בחינם. יש לתת ל-Pressless הרשאה לשים אותו שם:"
+  ],
+  "setup.install.1": [
+   "6057c012",
+   "יש לפתוח את {link}."
+  ],
+  "setup.install.2": [
+   "83eadfbb",
+   "אם GitHub מבקש לבחור משתמש, יש ללחוץ על <b>Continue</b> ליד <b>{account}</b>."
+  ],
+  "setup.install.3": [
+   "ac4ea87e",
+   "תחת <b>for these repositories</b>, יש להשאיר את <b>All repositories</b> בחור. Pressless יצמצם את זה בסוף."
+  ],
+  "setup.install.4": [
+   "4d18a292",
+   "יש ללחוץ על <b>Install</b>, ואז לחזור לכאן וללחוץ על <b>הבא</b>."
+  ],
+  "setup.install.already": [
+   "758303b8",
+   "אם GitHub מציג הגדרות במקום, בלי כפתור <b>Install</b>, ל-Pressless כבר יש הרשאה. יש לחזור לכאן וללחוץ על <b>הבא</b>."
+  ],
+  "setup.install.happening": [
+   "a77c1b3c",
+   "Pressless עובד דרך אפליקציה משלו ב-GitHub, ‏Pressless App, שמגיעה רק למאגרים שמאפשרים לה. מאגר הוא התיקייה ב-GitHub שבה האתר נמצא. בשלב הבא Pressless יוצר את המאגר של האתר שלך, ובסוף מסביר איך להגביל את האפליקציה רק אליו."
+  ],
+  "setup.key": [
+   "5b5a0c9e",
+   "Pressless צריך מפתח שמגיע למאגר של האתר שלך ולא לשום מאגר אחר. אפשר ליצור אחד:"
+  ],
+  "setup.key.kept": [
+   "55a05d66",
+   "ל-Pressless כבר יש את המפתח שנתת לו. כדי לשמור אותו, משאירים את התיבה ריקה, או מדביקים מפתח חדש."
+  ],
+  "setup.key.safe": [
+   "d1680310",
+   "Pressless שומר את המפתח באחסון המאובטח של המחשב שלך, אף פעם לא בקובץ שהוא מראה למישהו."
+  ],
+  "setup.key_kept": [
+   "a8bb39cc",
+   "כדי לשמור את המפתח שכבר יש ל-Pressless, משאירים את תיבת המפתח ריקה."
+  ],
+  "setup.look.commons": [
+   "6aa9f1a4",
+   "כיכר"
+  ],
+  "setup.look.commons.about": [
+   "eb83496f",
+   "מועדון או קהילה"
+  ],
+  "setup.look.harbour": [
+   "d712d28b",
+   "נמל"
+  ],
+  "setup.look.harbour.about": [
+   "b89a4307",
+   "חדשות או ניוזלטר"
+  ],
+  "setup.look.letter": [
+   "1bf163f2",
+   "מכתב"
+  ],
+  "setup.look.letter.about": [
+   "d0b465c6",
+   "מסמך פשוט"
+  ],
+  "setup.look.market": [
+   "5238d9bd",
+   "שוק"
+  ],
+  "setup.look.market.about": [
+   "4ca6b44b",
+   "עסק קטן"
+  ],
+  "setup.look.meadow": [
+   "02957438",
+   "אחו"
+  ],
+  "setup.look.meadow.about": [
+   "baaed471",
+   "כתיבה, כמו שירים או סיפורים"
+  ],
+  "setup.look.stage": [
+   "de838855",
+   "במה"
+  ],
+  "setup.look.stage.about": [
+   "d27c3b28",
+   "מוזיקאי או להקה"
+  ],
+  "setup.look.studio": [
+   "0aa91af2",
+   "סטודיו"
+  ],
+  "setup.look.studio.about": [
+   "a9b0755b",
+   "תיק עבודות"
+  ],
+  "setup.look.sunrise": [
+   "9c7c53e8",
+   "זריחה"
+  ],
+  "setup.look.sunrise.about": [
+   "6829eb08",
+   "אתר אישי או יומן"
+  ],
+  "setup.name_not_moved": [
+   "4c459c5c",
+   "Pressless לא הצליח להעביר את שם האתר שלך אל הקבצים של האתר עצמו, וינסה שוב בהפעלה הבאה: {reason}"
+  ],
+  "setup.narrow": [
+   "22dac239",
+   "האפליקציה של Pressless יכולה להגיע לכל מאגר בחשבון שלך. כדי שתגיע רק למאגר של האתר שלך: ב-GitHub, יש ללחוץ על התמונה שלך, ואז על <b>Settings</b>, ואז על <b>Applications</b>. ללחוץ על <b>Configure</b> ליד <b>Pressless App</b>, לבחור <b>Only select repositories</b>, לבחור את <b>{repository}</b>, וללחוץ על <b>Save</b>."
+  ],
+  "setup.new_key.1": [
+   "e7612ac1",
+   "ב-GitHub, יש ללחוץ על התמונה שלך בפינה העליונה, ואז על <b>Settings</b>."
+  ],
+  "setup.new_key.2": [
+   "1ff5c047",
+   "בתחתית הרשימה שבצד, יש ללחוץ על <b>Developer settings</b>, ואז על <b>Personal access tokens</b>, ואז על <b>Fine-grained tokens</b>."
+  ],
+  "setup.new_key.3": [
+   "0e2c490e",
+   "יש ללחוץ על <b>Generate new token</b>. לתת לו את השם <b>Pressless</b>, ולבחור כמה זמן הוא יהיה תקף. כשהתוקף שלו פג, יוצרים חדש באותה דרך ומדביקים אותו בהגדרות."
+  ],
+  "setup.new_key.4": [
+   "0cc91817",
+   "תחת <b>Repository access</b>, יש לבחור <b>Only select repositories</b>, ואז את המאגר של האתר שלך."
+  ],
+  "setup.new_key.5": [
+   "a2b102d9",
+   "תחת <b>Repository permissions</b>, יש להגדיר את <b>Contents</b>, ‏<b>Pages</b> ו-<b>Administration</b>, כל אחד ל-<b>Read and write</b>. ‏Pressless צריך את Administration כדי להפעיל את האתר שלך."
+  ],
+  "setup.new_key.6": [
+   "a2d8db20",
+   "יש ללחוץ על <b>Generate token</b>, ואז להעתיק אותו. GitHub מציג אותו רק פעם אחת."
+  ],
+  "setup.new_repository": [
+   "5a37d17f",
+   "עכשיו Pressless יוצר בית לאתר שלך ב-GitHub. השם שלו קובע את הכתובת של האתר."
+  ],
+  "setup.new_repository.1": [
+   "696c612a",
+   "יש לפתוח את <a href=\"https://github.com/new\" target=\"_blank\" rel=\"noopener\">github.com/new</a>. או, ב-GitHub, ללחוץ על <b>+</b> בפינה העליונה, ואז על <b>New repository</b>."
+  ],
+  "setup.new_repository.2": [
+   "9c107e11",
+   "תחת <b>Repository name</b>, יש להקליד <b>{account}.github.io</b>. אז הכתובת של האתר שלך היא https://{account}.github.io. גם כל שם אחר עובד, ונותן https://{account}.github.io/<i>the-name</i>/."
+  ],
+  "setup.new_repository.3": [
+   "fa131e81",
+   "יש לבחור <b>Public</b>. ‏GitHub מארח אתרים בחינם רק ממאגרים ציבוריים."
+  ],
+  "setup.new_repository.4": [
+   "bad217a0",
+   "יש ללחוץ על <b>Create repository</b>. את כל השאר משאירים כמו שהוא."
+  ],
+  "setup.new_repository.happening": [
+   "cc93ef31",
+   "הבית הוא מאגר: התיקייה ב-GitHub שבה האתר שלך נמצא. Pressless יוצר אותו כציבורי (Public), כי GitHub מארח אתרים בחינם רק ממאגרים ציבוריים."
+  ],
+  "setup.new_repository.named": [
+   "39156c52",
+   "אם השם הוא <b>{account}.github.io</b>, הכתובת של האתר שלך היא https://{account}.github.io. גם כל שם אחר עובד, ונותן https://{account}.github.io/<i>the-name</i>/."
+  ],
+  "setup.onward": [
+   "8b7290b0",
+   "מעבר לאתר שלך"
+  ],
+  "setup.pages": [
+   "49266583",
+   "בלחיצה על \"הבא\" Pressless בודק את האתר שלך מול GitHub. אם הוא עדיין לא ברשת, Pressless מפעיל אותו, וכל מה שכבר נמצא בבית של האתר שלך עולה גם הוא לרשת. אתר שכבר ברשת נשאר כמו שהוא."
+  ],
+  "setup.pages.happening": [
+   "5719890f",
+   "GitHub Pages הוא מה שמעלה את המאגר שלך לרשת. Pressless בודק אותו, ומפעיל אותו אם הוא כבוי."
+  ],
+  "setup.pages.nojekyll": [
+   "df70a052",
+   "הוא גם מוסיף למאגר שלך קובץ ריק בשם ‎.nojekyll, שאומר ל-GitHub להציג את קובצי האתר שלך בדיוק כמו ש-Pressless יוצר אותם."
+  ],
+  "setup.pick.new": [
+   "82f142a5",
+   "יצירת אתר חדש"
+  ],
+  "setup.pick.unlisted": [
+   "fb0e4c75",
+   "Pressless לא הצליח להציג את האתרים שכבר בחשבון GitHub שלך. כדי להשתמש באחד מהם, יש להקליד את השם שלו למטה."
+  ],
+  "setup.pick.which": [
+   "a1d08a70",
+   "בחשבון GitHub שלך כבר יש את האתרים האלה. אפשר לבחור אחד ולהכניס אותו ל-Pressless, או ליצור אתר חדש."
+  ],
+  "setup.picture.choose": [
+   "2132f604",
+   "בחירת תמונה"
+  ],
+  "setup.picture.remove": [
+   "c3812fc4",
+   "הסרה"
+  ],
+  "setup.privacy.failed": [
+   "04c085ed",
+   "ההגדרות שלך נשמרו, אבל לא ניתן היה להוסיף את דף הפרטיות או את הקישור אליו. שמירה חוזרת תנסה שוב."
+  ],
+  "setup.privacy.link": [
+   "2a059c6a",
+   "הכותרת התחתונה שלך מקשרת עכשיו לדף הפרטיות."
+  ],
+  "setup.privacy.page": [
+   "bed484e7",
+   "עכשיו יש באתר שלך דף פרטיות שמסביר מה הוא רושם על מבקרים. אפשר לפתוח אותו מתוך \"הדפים שלך\" ולהוסיף איך אפשר ליצור איתך קשר."
+  ],
+  "setup.repository": [
+   "ac7eb37f",
+   "מאגר הוא התיקייה ב-GitHub שבה האתר שלך נמצא. אפשר ליצור אחד:"
+  ],
+  "setup.save": [
+   "bd10af12",
+   "בדיקה חוזרת של המאגר ושמירה"
+  ],
+  "setup.section.address": [
+   "a1143188",
+   "הכתובת של האתר שלך"
+  ],
+  "setup.section.address.holds": [
+   "ca8aed93",
+   "איפה האתר שלך נמצא ברשת, והדומיין שלך."
+  ],
+  "setup.section.assistant": [
+   "c22bf759",
+   "עוזר בינה מלאכותית"
+  ],
+  "setup.section.assistant.holds": [
+   "f9d558c0",
+   "מתן אפשרות לאפליקציית בינה מלאכותית במחשב הזה לעבוד על האתר שלך."
+  ],
+  "setup.section.computer": [
+   "26f9f95a",
+   "המחשב הזה"
+  ],
+  "setup.section.computer.holds": [
+   "d63a87a8",
+   "Pressless בתפריט ובשולחן העבודה, הפעלה מחדש, עדכונים ו-JPEG XL."
+  ],
+  "setup.section.connection": [
+   "f911e414",
+   "GitHub"
+  ],
+  "setup.section.connection.holds": [
+   "23384fff",
+   "המאגר שאליו האתר שלך מתפרסם, והמפתח שלו."
+  ],
+  "setup.section.elsewhere": [
+   "f9ae5003",
+   "לא נשמר. קודם יש לשנות את זה ב{section}: {hint}"
+  ],
+  "setup.section.journal": [
+   "43b7c75d",
+   "יומן"
+  ],
+  "setup.section.journal.holds": [
+   "fb93902b",
+   "רשומות שהושמטו מהיומן לפי תגית, וסימוני \"אהבתי\"."
+  ],
+  "setup.section.saved": [
+   "fca046cc",
+   "נשמר."
+  ],
+  "setup.section.site": [
+   "b4aa72b0",
+   "השם והתמונות של האתר שלך"
+  ],
+  "setup.section.site.holds": [
+   "34c5f01c",
+   "השם שלו, השורה שמתארת אותו, הסמל שלו ותמונת השיתוף שלו."
+  ],
+  "setup.section.visitors": [
+   "60d3f52a",
+   "מבקרים ו-Google"
+  ],
+  "setup.section.visitors.holds": [
+   "57d91151",
+   "ספירת המבקרים שלך עם Google, וסרטוני YouTube שלך."
+  ],
+  "setup.shortcuts.app_menu": [
+   "5c8d4186",
+   "תפריט האפליקציות שלך"
+  ],
+  "setup.shortcuts.desktop": [
+   "0b01fa67",
+   "הוספת סמל של Pressless לשולחן העבודה"
+  ],
+  "setup.shortcuts.icon_added": [
+   "7a3baf14",
+   "יש סמל של Pressless בשולחן העבודה שלך."
+  ],
+  "setup.shortcuts.icon_removed": [
+   "8af7b672",
+   "הסמל של Pressless הוסר משולחן העבודה שלך."
+  ],
+  "setup.shortcuts.menu": [
+   "b6510faf",
+   "הוספת Pressless אל {menu}"
+  ],
+  "setup.shortcuts.pinning": [
+   "760ee349",
+   "Pressless נמצא בתפריט האפליקציות שלך. כדי להוסיף אותו ללוח, יש למצוא אותו בתפריט, ללחוץ עליו לחיצה ימנית ולבחור באפשרות שמצמידה אותו או מוסיפה אותו ללוח. השם שלה משתנה משולחן עבודה אחד לאחר."
+  ],
+  "setup.shortcuts.pinning.windows": [
+   "e06d4168",
+   "Pressless נמצא בתפריט \"התחל\". כדי להצמיד אותו לשורת המשימות, יש למצוא אותו בתפריט \"התחל\", ללחוץ עליו לחיצה ימנית ולבחור \"הצמד לשורת המשימות\"."
+  ],
+  "setup.shortcuts.removed": [
+   "f98ec97d",
+   "Pressless כבר לא נמצא ב{menu}."
+  ],
+  "setup.shortcuts.save": [
+   "f15a6c70",
+   "שמירת הבחירות"
+  ],
+  "setup.shortcuts.start_menu": [
+   "c3e61eb1",
+   "תפריט \"התחל\""
+  ],
+  "setup.shortcuts.title": [
+   "809c0f8f",
+   "תפריט האפליקציות ושולחן העבודה"
+  ],
+  "setup.shortcuts.title.windows": [
+   "63ae8b15",
+   "תפריט \"התחל\" ושולחן העבודה"
+  ],
+  "setup.shortcuts.unavailable": [
+   "ee2f6fd2",
+   "Pressless יכול להוסיף את עצמו לתפריט ולשולחן העבודה רק כשהוא פועל מהקובץ שהורדת."
+  ],
+  "setup.shortcuts.unchanged": [
+   "3d4a49e6",
+   "לא היה צורך לשנות שום דבר."
+  ],
+  "setup.shortcuts.untick": [
+   "50cd5e85",
+   "כדי להסיר אחד מהם שוב, מבטלים את הסימון בתיבה ושומרים."
+  ],
+  "setup.sign_up.1": [
+   "8d45e9d1",
+   "יש לפתוח את <a href=\"https://github.com/signup\" target=\"_blank\" rel=\"noopener\">github.com/signup</a>."
+  ],
+  "setup.sign_up.2": [
+   "d61a6c56",
+   "יש להקליד כתובת אימייל, סיסמה ושם משתמש, ולעקוב אחרי השלבים של GitHub. הוא שולח קוד לאימייל שלך כדי לוודא שהוא שלך."
+  ],
+  "setup.sign_up.3": [
+   "d34536d5",
+   "כש-GitHub שואל איזו תוכנית, התוכנית החינמית היא כל מה ש-Pressless צריך."
+  ],
+  "setup.signed_in": [
+   "23eb87a8",
+   "Pressless מחובר ל-GitHub. הקלדת מפתח למטה מחליפה את הכניסה. <a href=\"/setup/github\">כניסה מחדש ל-GitHub</a>."
+  ],
+  "setup.signin.account": [
+   "104b73d1",
+   "יש להקליד את השם של חשבון GitHub שבו האתר שלך יהיה. אם יש לך יותר מאחד, Pressless בודק שהכניסה היא לחשבון הזה."
+  ],
+  "setup.signin.continue_as": [
+   "07863def",
+   "המשך בתור {account}"
+  ],
+  "setup.signin.someone_else": [
+   "7fdf109b",
+   "כניסה כמשתמש אחר"
+  ],
+  "setup.signin.which": [
+   "06488a1f",
+   "אתר אחר שלך כבר מחובר ל-GitHub."
+  ],
+  "setup.site": [
+   "b82de6bd",
+   "הכתובת של האתר שלך היא {link}. אחרי הפרסום הראשון ייתכן שיעברו כמה דקות עד שהוא יופיע."
+  ],
+  "setup.site.finish": [
+   "6ff88876",
+   "יש ללחוץ על \"הבא\" כדי לבדוק הכול מול GitHub פעם אחרונה ולסיים."
+  ],
+  "setup.starter.box": [
+   "9c91ac53",
+   "להתחיל עם אתר התחלה: דף בית, דף אודות, תפריט, כותרת עליונה וכותרת תחתונה, מוכנים לשינוי."
+  ],
+  "setup.starter.box.empty": [
+   "f18aea9c",
+   "אם עומדים להכניס אתר שכבר קיים, משאירים בלי סימון: לשם כך צריך עותק ריק של Pressless."
+  ],
+  "setup.starter.look": [
+   "5f584679",
+   "המראה שלו (אפשר לשנות בו הכול אחר כך)"
+  ],
+  "setup.starter.publish": [
+   "758f0e48",
+   "כדי להעלות אותו לרשת, יש לפתוח את <b>דף הבית</b> במסך <b>דפים</b>, וללחוץ על <b>שליחה לאתר</b>."
+  ],
+  "setup.starter.unpublished": [
+   "abd9fb52",
+   "אתר ההתחלה שלך עדיין לא ברשת."
+  ],
+  "setup.step.account": [
+   "d9246f26",
+   "חשבון GitHub"
+  ],
+  "setup.step.install": [
+   "5878fcbd",
+   "גישה של Pressless לאתר שלך"
+  ],
+  "setup.step.key": [
+   "ba46cbad",
+   "מפתח ל-Pressless"
+  ],
+  "setup.step.pages": [
+   "38162e61",
+   "הפעלת האתר"
+  ],
+  "setup.step.repository": [
+   "e934e6e2",
+   "בית לאתר שלך"
+  ],
+  "setup.step.site": [
+   "5af93124",
+   "האתר שלך"
+  ],
+  "setup.step.welcome": [
+   "68058b67",
+   "הגדרת Pressless"
+  ],
+  "setup.takein": [
+   "8bd007c8",
+   "במאגר הזה כבר יש אתר ש-Pressless יצר. Pressless מצא:"
+  ],
+  "setup.takein.comments": [
+   "cdedde3e",
+   "רשומות עם תגובות: {count}"
+  ],
+  "setup.takein.entries": [
+   "6f35b08c",
+   "רשומות שפורסמו: {count}"
+  ],
+  "setup.takein.files": [
+   "6cc1174c",
+   "קבצים אחרים: {count}"
+  ],
+  "setup.takein.finish": [
+   "eaed4741",
+   "יש ללחוץ על \"הבא\" כדי להעתיק את האתר הזה ל-Pressless במחשב הזה ולסיים. שום דבר ב-GitHub לא משתנה."
+  ],
+  "setup.takein.left": [
+   "d6714dd9",
+   "אלה לא יועברו:"
+  ],
+  "setup.takein.left.path": [
+   "7cf3b401",
+   "{path}, ש-Pressless לא משתמש בו"
+  ],
+  "setup.takein.moved": [
+   "d17040b2",
+   "האתר שלך ב-GitHub השתנה אחרי ש-Pressless הציג אותו. שום דבר לא הועתק. כדי לראות אותו כפי שהוא עכשיו, יש לחזור לשלב GitHub Pages."
+  ],
+  "setup.takein.name": [
+   "f692ce9a",
+   "שם האתר: {name}"
+  ],
+  "setup.takein.never.drafts": [
+   "8c4bc8a8",
+   "הטיוטות שלך. הן אף פעם לא נמצאות ב-GitHub, כי הן אף פעם לא פורסמו."
+  ],
+  "setup.takein.never.originals": [
+   "638dbdb7",
+   "התמונות בגודל מלא. ב-GitHub נמצאים העותקים הקטנים שהאתר שלך מציג, והם כן מועברים."
+  ],
+  "setup.takein.never.settings": [
+   "e392377b",
+   "הגדרות שנשמרו במחשב האחר שלך: מזהה המדידה של Google Analytics, נכס Analytics, כפתורי \"אהבתי\" ו\"לא אהבתי\", ערוץ YouTube ומסנן Daily Prompt. יש להגדיר אותם שוב בהגדרות לפני ששולחים משהו לאתר: עד אז, הפרסום הבא שלך יוריד את Google Analytics ואת כפתורי \"אהבתי\" ו\"לא אהבתי\" מכל דף."
+  ],
+  "setup.takein.pages": [
+   "45aba1a4",
+   "דפים: {count}"
+  ],
+  "setup.takein.photographs": [
+   "6fb564f7",
+   "תמונות: {count}"
+  ],
+  "setup.takeover": [
+   "4d5bf7a4",
+   "GitHub Actions בונה את האתר הזה ממה שיש במאגר הזה. Pressless הוריד את האתר מהכתובת שלו, ויכול להחליף את הבנייה הזו, עם המראה של האתר והכתובות שלו. הוא מצא:"
+  ],
+  "setup.takeover.limits": [
+   "5ff4f221",
+   "Pressless יכול למצוא רק מה שקישור מגיע אליו, ולכן דף שאף קישור לא מוביל אליו לא הורד. דף שסקריפט בונה בדפדפן הועבר כמעטפת ריקה של אותו סקריפט. כדאי לעבור על הדפים שלך לפני הפרסום הראשון."
+  ],
+  "setup.takeover.owed": [
+   "ebb02d2c",
+   "האתר שלך ברשת עדיין מגיע מהבנייה של GitHub."
+  ],
+  "setup.takeover.unread": [
+   "66194fc5",
+   "לא ניתן היה לקרוא את אלה מהאתר, ולכן הם לא יועברו:"
+  ],
+  "setup.welcome": [
+   "9c5f9b94",
+   "Pressless מפרסם את האתר שלך ב-GitHub, שמארח אותו בחינם. השלבים האלה מלווים אותך בהכנה, מסך אחר מסך. צריך כתובת אימייל וכרבע שעה."
+  ],
+  "setup.welcome.beside": [
+   "3bc24a27",
+   "חלק מהשלבים קורים בדפים של GitHub עצמו. כדאי להשאיר את הדף הזה פתוח לידם. אם סוגרים את Pressless באמצע, הוא ממשיך מהמקום שבו עצרת."
+  ],
+  "setup.welcome.moving": [
+   "f14a1101",
+   "מעבירים את Pressless ממחשב אחר? במקום השלבים האלה, אפשר להשתמש ב\"פתיחת קובץ אתר\" במסך \"אתרים\" עבור כל אתר ששמרת שם."
+  ],
+  "setup.welcome.sites": [
+   "3c8d2fee",
+   "מעבר למסך \"אתרים\""
+  ],
+  "shortcuts.comment": [
+   "79219e42",
+   "כתיבה ופרסום של אתר משלך"
+  ],
+  "site.all_entries": [
+   "7c4c8197",
+   "→ כל רשומות היומן"
+  ],
+  "site.anonymous": [
+   "e7a8aa2d",
+   "אנונימי"
+  ],
+  "site.archive": [
+   "66f4804e",
+   "ארכיון"
+  ],
+  "site.archive.description": [
+   "043c926a",
+   "כל {entries} לפי שנה."
+  ],
+  "site.archive.lead": [
+   "0ec795a8",
+   "כל {entries}, מהחדשה לישנה."
+  ],
+  "site.category": [
+   "58fb160f",
+   "{entries} בקטגוריה {category}."
+  ],
+  "site.comments": [
+   "355f79f2",
+   "תגובות"
+  ],
+  "site.comments.closed": [
+   "1972d498",
+   "כרגע אי אפשר להוסיף תגובות חדשות."
+  ],
+  "site.comments.kept": [
+   "b3749dde",
+   "תגובות מהיומן המקורי, שנשמרו כפי שנכתבו."
+  ],
+  "site.comments.many": [
+   "3af8a7b7",
+   {
+    "two": "{count} תגובות",
+    "other": "{count} תגובות"
+   }
+  ],
+  "site.comments.one": [
+   "e9791dd3",
+   "{count} תגובה"
+  ],
+  "site.entries.many": [
+   "d06542eb",
+   {
+    "two": "{count} רשומות",
+    "other": "{count} רשומות"
+   }
+  ],
+  "site.entries.one": [
+   "c2448afb",
+   "{count} רשומה"
+  ],
+  "site.eyebrow": [
+   "43b7c75d",
+   "יומן"
+  ],
+  "site.journal": [
+   "0284923e",
+   "היומן"
+  ],
+  "site.journal.none": [
+   "43cc5ef0",
+   "{entries}."
+  ],
+  "site.journal.span": [
+   "6c21f3f9",
+   "{entries}, מ-{first} עד {last}."
+  ],
+  "site.moved.entry": [
+   "8694a882",
+   "הרשומה הזו עברה אל <a href=\"{link}\">{title}</a>."
+  ],
+  "site.moved.page": [
+   "689f7a36",
+   "הדף הזה עבר אל <a href=\"{link}\">{title}</a>."
+  ],
+  "site.newer": [
+   "71d4194e",
+   "→ חדשים יותר"
+  ],
+  "site.older": [
+   "ea0de0a0",
+   "ישנים יותר ←"
+  ],
+  "site.page_of": [
+   "e212d603",
+   "עמוד {number} מתוך {pages}"
+  ],
+  "site.pagination": [
+   "7b3f674b",
+   "מעבר בין עמודים"
+  ],
+  "site.tag": [
+   "fe4eb0ac",
+   "{entries} עם התגית \"{tag}\"."
+  ],
+  "site.unchanged": [
+   "c5108391",
+   "האתר שלך לא השתנה."
+  ],
+  "site.unknown": [
+   "906c50a7",
+   "Pressless לא יודע אם האתר שלך השתנה."
+  ],
+  "site.updated": [
+   "2a43a476",
+   "האתר שלך עודכן."
+  ],
+  "sites_screen.about": [
+   "0ac06d57",
+   "Pressless יכול לטפל ביותר מאתר אחד. פתיחה של אתר אחר מפעילה מחדש את Pressless בכרטיסייה חדשה, ולכן כדאי קודם לשמור כל מה שנכתב."
+  ],
+  "sites_screen.backups.about": [
+   "9eb6bbe3",
+   "בכל יום Pressless שומר מעצמו כל אתר לקובץ, ומשאיר את שבעת האחרונים של כל אחד. גיבוי בכונן אחר, בדיסק און קי או בתיקייה בענן נשאר בטוח גם אם המחשב הזה אובד."
+  ],
+  "sites_screen.backups.chosen": [
+   "299e603d",
+   "מעכשיו הגיבויים נשמרים בתיקייה שבחרת."
+  ],
+  "sites_screen.backups.chosen_folder": [
+   "90b0e09d",
+   "הגיבויים נשמרים בתיקייה שבחרת."
+  ],
+  "sites_screen.backups.default_folder": [
+   "d4c31027",
+   "הגיבויים נשמרים בתיקייה Pressless-backups ליד התוכנה."
+  ],
+  "sites_screen.backups.folder": [
+   "60049b2d",
+   "תיקייה אחרת: יש להדביק את הכתובת המלאה שלה"
+  ],
+  "sites_screen.backups.not_a_folder": [
+   "e3b298bf",
+   "זו לא כתובת של תיקייה. יש לפתוח את התיקייה, להעתיק את הכתובת המלאה שלה ולהדביק אותה כאן."
+  ],
+  "sites_screen.backups.title": [
+   "63289f00",
+   "גיבויים יומיים"
+  ],
+  "sites_screen.backups.use": [
+   "30cbaeca",
+   "שימוש בתיקייה הזו"
+  ],
+  "sites_screen.file_about": [
+   "f937fbbd",
+   "אתר שלם, עם הכתיבה, התמונות וההגדרות שלו, נשמר כקובץ אחד. אפשר לפתוח את הקובץ הזה כאן, או ב-Pressless במחשב אחר, והוא הופך שוב לאתר. מפתח הפרסום לא נמצא בקובץ, ולכן ההגדרות יבקשו אותו כשהאתר ייפתח."
+  ],
+  "sites_screen.file_newer": [
+   "ad569715",
+   "גרסה חדשה יותר של Pressless שמרה את הקובץ הזה. אף אתר לא השתנה. יש לעדכן את Pressless, ואז לפתוח שוב את הקובץ."
+  ],
+  "sites_screen.file_refused": [
+   "d11408a7",
+   "לא ניתן היה לפתוח את הקובץ הזה כאתר. אף אתר לא השתנה. יש לבחור קובץ ש-Pressless שמר."
+  ],
+  "sites_screen.file_title": [
+   "6b5eaf0e",
+   "שמירה או פתיחה של אתר שלם"
+  ],
+  "sites_screen.file_unnamed": [
+   "cc183fe4",
+   "אתר Pressless"
+  ],
+  "sites_screen.going": [
+   "5ce91cbb",
+   "הוא ייפתח שוב בכרטיסייה חדשה בעוד רגע. אפשר לסגור את הכרטיסייה הזו."
+  ],
+  "sites_screen.move.button": [
+   "8fb33101",
+   "העברת Pressless למחשב חדש"
+  ],
+  "sites_screen.move.carry": [
+   "77c69ecd",
+   "יש להעתיק את הקבצים לדיסק און קי, או לתיקייה בענן ששני המחשבים מגיעים אליה. אחר כך להוריד את Pressless במחשב החדש ולהפעיל אותו."
+  ],
+  "sites_screen.move.open": [
+   "aa1034d0",
+   "במחשב החדש, יש לעבור למסך \"אתרים\" ולהשתמש ב\"פתיחת קובץ אתר\" עבור כל קובץ. מפתח הפרסום אף פעם לא נמצא בקובץ, ולכן יש להזין אותו בהגדרות כשכל אתר נפתח."
+  ],
+  "sites_screen.move.save": [
+   "ceb734ba",
+   "יש לשמור כל אתר שרוצים לקחת. כל אחד יורד כקובץ, בדרך כלל לתיקיית ההורדות."
+  ],
+  "sites_screen.move.save_one": [
+   "45983840",
+   "שמירת {site}"
+  ],
+  "sites_screen.move.step_carry": [
+   "8922df10",
+   "2. העברת הקבצים למחשב החדש"
+  ],
+  "sites_screen.move.step_open": [
+   "a837d971",
+   "3. פתיחת כל קובץ שם"
+  ],
+  "sites_screen.move.step_save": [
+   "95d1e75f",
+   "1. שמירת כל אתר לקובץ"
+  ],
+  "sites_screen.move.title": [
+   "8fb33101",
+   "העברת Pressless למחשב חדש"
+  ],
+  "sites_screen.new": [
+   "f9269a4c",
+   "התחלת אתר חדש"
+  ],
+  "sites_screen.not_a_site": [
+   "d75ef7e8",
+   "האתר הזה כבר לא כאן. יש לבחור אתר מהרשימה."
+  ],
+  "sites_screen.open": [
+   "ed077f3d",
+   "פתיחה"
+  ],
+  "sites_screen.open_file": [
+   "e946f62d",
+   "פתיחת קובץ אתר"
+  ],
+  "sites_screen.open_now": [
+   "7ffdd653",
+   "(פתוח עכשיו)"
+  ],
+  "sites_screen.remove": [
+   "c3812fc4",
+   "הסרה"
+  ],
+  "sites_screen.remove.keep": [
+   "fdce5da2",
+   "השארה"
+  ],
+  "sites_screen.remove.title": [
+   "ac34126b",
+   "להסיר את {site} מהרשימה הזו?"
+  ],
+  "sites_screen.remove.what": [
+   "4f9e84b3",
+   "Pressless שומר אותו קודם כקובץ אחד בתיקייה {folder}, לשם הולכים הגיבויים שלך, ואז מוחק אותו מהמחשב הזה. האתר שלו ב-GitHub נשאר ברשת. כדי להחזיר אותו, פותחים את הקובץ הזה כאן."
+  ],
+  "sites_screen.removed": [
+   "83cb53fb",
+   "הוסר. הוא שמור בשם {file} בתיקייה {folder}, ואפשר לפתוח אותו כאן כדי להחזיר אותו."
+  ],
+  "sites_screen.save": [
+   "73b9c22a",
+   "שמירת האתר הזה לקובץ"
+  ],
+  "sites_screen.title": [
+   "775fb009",
+   "האתרים שלך"
+  ],
+  "sites_screen.unnamed": [
+   "a379f8be",
+   "אתר חדש"
+  ],
+  "starter.about": [
+   "4efca0d1",
+   "אודות"
+  ],
+  "starter.about.title": [
+   "ad153adc",
+   "אודות — {name}"
+  ],
+  "starter.about.words": [
+   "d057efb3",
+   "כאן מספרים מי את או אתה ולמה האתר הזה נועד."
+  ],
+  "starter.footer_note": [
+   "b1cf29f0",
+   "הכותרת התחתונה של האתר: כל דף נבנה איתה."
+  ],
+  "starter.header_note": [
+   "77817bca",
+   "הכותרת העליונה של האתר: כל דף נבנה איתה."
+  ],
+  "starter.home": [
+   "3a786953",
+   "דף הבית"
+  ],
+  "starter.home.words": [
+   "b8f9a62c",
+   "זה דף הבית שלך. אפשר לשנות את המילים האלה כדי לספר במה עוסק האתר שלך."
+  ],
+  "starter.menu": [
+   "efe10c80",
+   "ראשי"
+  ],
+  "starter.new_page.words": [
+   "3f4f4266",
+   "כאן כותבים את המילים של הדף הזה."
+  ],
+  "starter.privacy": [
+   "54a57c31",
+   "פרטיות"
+  ],
+  "starter.privacy.counted": [
+   "a9e8897a",
+   "מה נספר: הדפים שנקראו, המדינה והאזור שמהם מגיע ביקור, וסוג המכשיר והדפדפן. הספירה משמשת רק כדי לראות איך קוראים את האתר."
+  ],
+  "starter.privacy.counting": [
+   "79964aa6",
+   "האתר הזה סופר את הביקורים בו עם Google Analytics, שירות של Google. ‏Google Analytics משתמש בקובצי Cookie, קבצים קטנים שהדפדפן שלך שומר, כדי להבחין בין ביקור אחד לאחר."
+  ],
+  "starter.privacy.policy": [
+   "fcdfae96",
+   "מדיניות הפרטיות של Google מסבירה מה Google עושה עם המידע הזה: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. כדי למנוע מ-Google Analytics לספור את הביקורים שלך בכל אתר, אפשר להתקין את <a href=\"https://tools.google.com/dlpage/gaoptout\">תוסף הדפדפן לביטול ההשתתפות</a> של Google."
+  ],
+  "starter.privacy.questions": [
+   "20d25518",
+   "שאלות על המידע שלך: יש להחליף את המשפט הזה בדרך ליצור קשר עם מי שמנהל את האתר הזה."
+  ],
+  "starter.privacy.recaptcha": [
+   "a2a9b27c",
+   "כדי למנוע הצבעות אוטומטיות, כל דף רשומה טוען את reCAPTCHA של Google ואת App Check של Firebase בכל ביקור, לפני לחיצה על כפתור כלשהו."
+  ],
+  "starter.privacy.title": [
+   "9cc8e601",
+   "פרטיות — {name}"
+  ],
+  "starter.privacy.votes": [
+   "d4ef51df",
+   "לרשומות באתר הזה יש כפתורי \"אהבתי\" ו\"לא אהבתי\". לחיצה על אחד מהם שומרת מזהה אקראי בדפדפן שלך ואת ההצבעה שלך במסד נתונים של Google Firebase. כל אחד יכול לקרוא את ההצבעה שלך ואת המזהה האקראי."
+  ],
+  "starter.privacy.votes.who": [
+   "02450a8d",
+   "אין צורך בשם, בכתובת אימייל או בחשבון. Google רואה את כתובת האינטרנט שלך כשלוחצים על כפתור או קוראים את הספירה. מדיניות הפרטיות של Google מסבירה מה Google עושה עם המידע הזה: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>."
+  ],
+  "starter.this_site": [
+   "fb625242",
+   "האתר הזה"
+  ],
+  "starter.welcome": [
+   "bfd3c224",
+   "ברוכים הבאים אל {name}"
+  ],
+  "takeover.added": [
+   "6a015ed7",
+   "Pressless מוסיף קובץ ריק, ‎.nojekyll, כדי ש-GitHub יגיש את הדפים שלך כמו שהם."
+  ],
+  "takeover.added_domain": [
+   "a2b63a32",
+   "Pressless מוודא שקובץ בשם CNAME מכיל את {domain}, וכך הדומיין הזה נשאר על האתר."
+  ],
+  "takeover.address": [
+   "bbd7659d",
+   "האתר שלך שומר על הכתובת שלו, {address}."
+  ],
+  "takeover.branch": [
+   "6fbe604a",
+   "הענף {branch} נשאר במאגר כמו שהוא, אבל GitHub Pages מפסיק להגיש אותו."
+  ],
+  "takeover.changes": [
+   "fbabfeac",
+   "שום דבר לא משתנה ב-GitHub, והאתר הישן נשאר פעיל, עד הפרסום הראשון שלך. אז Pressless ישאל שוב. הפרסום הזה ישנה את אלה:"
+  ],
+  "takeover.domain": [
+   "88be4932",
+   "האתר שלך שומר על הדומיין שלו, {domain}."
+  ],
+  "takeover.file": [
+   "b53d2a4b",
+   "מסירים בעצמך את קובץ הבנייה {file} ב-GitHub. הוא נשאר בהיסטוריה של המאגר."
+  ],
+  "takeover.other_files": [
+   "90eec23e",
+   "כל קובץ אחר ב-‎.github/workflows נשאר."
+  ],
+  "takeover.pages": [
+   "62753140",
+   "GitHub Pages עובר מהבנייה אל מה ש-Pressless מפרסם."
+  ],
+  "takeover.stale": [
+   "659f2614",
+   "Pressless מסיר קובץ בשם CNAME, שמציין דומיין שהאתר הזה לא משתמש בו."
+  ],
+  "templates.about": [
+   "ea0a0d5b",
+   "התבנית <strong>{name}</strong>. היא אף פעם לא מופיעה\nבאתר שלך כדף; אפשר להתחיל ממנה משהו חדש."
+  ],
+  "templates.bin": [
+   "d753b8bf",
+   "העברת התבנית הזו לפח"
+  ],
+  "templates.journal": [
+   "b3434c06",
+   "רשומת יומן פשוטה"
+  ],
+  "templates.journal.body": [
+   "e9d366dc",
+   "מה קרה, במילים שלך."
+  ],
+  "templates.lyric": [
+   "b405b979",
+   "מילות שיר עם בתים"
+  ],
+  "templates.lyric.body": [
+   "47f51aa3",
+   "{{muted}}בית 1{{/}}\nהשורה הראשונה של הבית\nהשורה הבאה\n\n{{muted}}פזמון{{/}}\nהפזמון, שנכתב פעם אחת\n\n{{muted}}בית 2{{/}}\nהבית השני"
+  ],
+  "templates.name": [
+   "dcd1d522",
+   "שם"
+  ],
+  "templates.new": [
+   "30d87ec4",
+   "תבנית חדשה"
+  ],
+  "templates.photograph": [
+   "6a640ac4",
+   "רשומה סביב תמונה אחת"
+  ],
+  "templates.photograph.body": [
+   "569e395d",
+   "{{photo: your-photograph.jpg | כיתוב לתמונה}}\n\nכמה שורות על התמונה."
+  ],
+  "templates.poem": [
+   "3af49622",
+   "שיר"
+  ],
+  "templates.poem.body": [
+   "66c928ba",
+   "השורה הראשונה של השיר\nהשורה השנייה\n\nשורה ריקה מתחילה את הבית הבא."
+  ],
+  "templates.save": [
+   "1509f561",
+   "שמירה"
+  ],
+  "templates.unreadable": [
+   "0a54f0e2",
+   "Pressless לא יכול לפתוח את תיקיית התבניות שלך."
+  ],
+  "templates.yours": [
+   "bc183962",
+   "התבניות שלך"
+  ],
+  "themes.blocky_overworld": [
+   "b3b39675",
+   "עולם הקוביות"
+  ],
+  "themes.bonfire": [
+   "f5d1dce6",
+   "מדורה"
+  ],
+  "themes.bounty_hunter": [
+   "498f1172",
+   "צייד ראשים"
+  ],
+  "themes.contrast_dark": [
+   "aee3457a",
+   "ניגודיות גבוהה, כהה"
+  ],
+  "themes.contrast_light": [
+   "85ca5680",
+   "ניגודיות גבוהה, בהיר"
+  ],
+  "themes.dark": [
+   "60acc53f",
+   "כהה"
+  ],
+  "themes.desert_lab": [
+   "0b8e6c0e",
+   "מעבדה במדבר"
+  ],
+  "themes.digital_rain": [
+   "d6ccc2e6",
+   "גשם דיגיטלי"
+  ],
+  "themes.dream_house": [
+   "ae1b6a6b",
+   "בית החלומות"
+  ],
+  "themes.follow": [
+   "bdc54772",
+   "לפי המחשב שלי"
+  ],
+  "themes.forest_hero": [
+   "60a9e311",
+   "גיבור היער"
+  ],
+  "themes.group.basic": [
+   "0e35f6e9",
+   "בסיסי"
+  ],
+  "themes.group.films": [
+   "ffac2ae2",
+   "בהשראת סרטים"
+  ],
+  "themes.group.games": [
+   "f43590e7",
+   "בהשראת משחקים"
+  ],
+  "themes.group.tv": [
+   "ca7d7734",
+   "בהשראת טלוויזיה"
+  ],
+  "themes.hyperspace": [
+   "919df005",
+   "היפר-חלל"
+  ],
+  "themes.label": [
+   "efb52e71",
+   "ערכת נושא"
+  ],
+  "themes.light": [
+   "dbcd5e7b",
+   "בהיר"
+  ],
+  "themes.middle_realm": [
+   "cd6ed488",
+   "הממלכה התיכונה"
+  ],
+  "themes.neon_city": [
+   "c92c1c20",
+   "עיר הניאון"
+  ],
+  "themes.pipe_land": [
+   "40ee5503",
+   "ארץ הצינורות"
+  ],
+  "themes.replicant_night": [
+   "1912dbeb",
+   "ליל הרפליקנטים"
+  ],
+  "themes.ringworld": [
+   "9eba3257",
+   "עולם הטבעת"
+  ],
+  "themes.silver_sword": [
+   "2b22b355",
+   "חרב הכסף"
+  ],
+  "themes.size.label": [
+   "d68761cc",
+   "גודל הטקסט"
+  ],
+  "themes.size.large": [
+   "ab80540d",
+   "גדול"
+  ],
+  "themes.size.larger": [
+   "b05e2520",
+   "גדול יותר"
+  ],
+  "themes.size.largest": [
+   "5511a4b7",
+   "הכי גדול"
+  ],
+  "themes.size.normal": [
+   "a7248eeb",
+   "רגיל"
+  ],
+  "themes.speed_zone": [
+   "4846b5ee",
+   "אזור המהירות"
+  ],
+  "themes.spice_desert": [
+   "fd4388f7",
+   "מדבר התבלין"
+  ],
+  "themes.test_chamber": [
+   "cbea25ce",
+   "תא הניסויים"
+  ],
+  "themes.time_box": [
+   "933be42a",
+   "תיבת הזמן"
+  ],
+  "themes.upside_down": [
+   "f07f0eef",
+   "הצד ההפוך"
+  ],
+  "themes.valley_farm": [
+   "c0856021",
+   "חוות העמק"
+  ],
+  "themes.wasteland": [
+   "5a2b4539",
+   "מסוף השממה"
+  ],
+  "themes.winter_is_near": [
+   "068894ae",
+   "החורף קרב"
+  ],
+  "themes.yellow_town": [
+   "3861ac50",
+   "העיר הצהובה"
+  ],
+  "tray.open": [
+   "07d55f2a",
+   "פתיחת Pressless"
+  ],
+  "tray.restart": [
+   "6b983a81",
+   "הפעלה מחדש"
+  ],
+  "tray.stop": [
+   "dc86111c",
+   "עצירת Pressless"
+  ],
+  "tray.tooltip": [
+   "8afecbf2",
+   "Pressless פועל"
+  ],
+  "undo.demoted_many": [
+   "a23760ac",
+   {
+    "two": "{count} חזרו להיות טיוטות",
+    "other": "{count} חזרו להיות טיוטות"
+   }
+  ],
+  "undo.demoted_one": [
+   "6eef5137",
+   "{count} חזרה להיות טיוטה"
+  ],
+  "undo.entries": [
+   "d06542eb",
+   {
+    "two": "{count} רשומות",
+    "other": "{count} רשומות"
+   }
+  ],
+  "undo.kept_many": [
+   "e44c9638",
+   {
+    "two": "הגרסאות שלך של {count} נשמרו כטיוטות",
+    "other": "הגרסאות שלך של {count} נשמרו כטיוטות"
+   }
+  ],
+  "undo.kept_one": [
+   "fa733e32",
+   "הגרסה שלך של {count} נשמרה כטיוטה"
+  ],
+  "undo.one_entry": [
+   "c2448afb",
+   "{count} רשומה"
+  ],
+  "undo.one_page": [
+   "49bd2f7a",
+   "{count} דף"
+  ],
+  "undo.pages": [
+   "d46e57d6",
+   {
+    "two": "{count} דפים",
+    "other": "{count} דפים"
+   }
+  ],
+  "undo.restored": [
+   "e4cb041d",
+   "{count} הוחזרו"
+  ],
+  "undo.summary": [
+   "4d7a1137",
+   "האתר שלך חזר למצב הקודם: {clauses}."
+  ],
+  "undo.unchanged": [
+   "7714ec9e",
+   "האתר שלך כבר היה במצב שלפני הפרסום האחרון."
+  ],
+  "undo.waiting": [
+   "ba5b2b2b",
+   "{count} הוסרו מהאתר שלך ונשמרו בהמתנה"
+  ],
+  "updating.changes": [
+   "9f0f4eb7",
+   "מה חדש מאז גרסה {version}"
+  ],
+  "updating.changes.version": [
+   "a1874512",
+   "גרסה {version}"
+  ],
+  "updating.checking": [
+   "8ab7260e",
+   "Pressless מחפש גרסה חדשה בכל הפעלה."
+  ],
+  "updating.console": [
+   "7cfc5018",
+   "Pressless מתעדכן. אפשר לסגור את החלון הזה."
+  ],
+  "updating.installing": [
+   "72b6a77e",
+   "Pressless מתקין את גרסה {version} וייפתח שוב מעצמו בעוד רגע. הכרטיסייה הזו תמשיך מעצמה כשהוא יחזור. אם במקום זאת נפתחת כרטיסייה חדשה, אפשר להשתמש בה."
+  ],
+  "updating.later": [
+   "73b6e48a",
+   "אחר כך"
+  ],
+  "updating.look": [
+   "8c18e33f",
+   "חיפוש בהפעלת Pressless"
+  ],
+  "updating.not_checking": [
+   "79f81c0f",
+   "Pressless לא מחפש גרסאות חדשות."
+  ],
+  "updating.not_reopened": [
+   "180977cd",
+   "Pressless עודכן לגרסה {version} אבל לא הצליח להיפתח שוב מעצמו. יש לסגור את החלון שלו ולהפעיל אותו שוב."
+  ],
+  "updating.offer": [
+   "4fd99886",
+   "Pressless {version} מוכן להתקנה. האתרים שלך נשארים במקומם."
+  ],
+  "updating.skip": [
+   "6f4676c4",
+   "דילוג על הגרסה הזו"
+  ],
+  "updating.stop_looking": [
+   "86f92968",
+   "הפסקת החיפוש"
+  ],
+  "updating.update_now": [
+   "63bf0452",
+   "עדכון עכשיו"
+  ],
+  "usage.agree": [
+   "ec54804e",
+   "שליחת דוחות שימוש אנונימיים"
+  ],
+  "usage.explain": [
+   "a3875d82",
+   "Pressless יכול לשלוח דוחות אנונימיים על המסכים שבהם משתמשים, על המקום שבו ההגדרה נעצרת ועל מה שמשתבש, עם הגרסה שלו והמערכת שלך. הם עוזרים לנו לתקן את מה שמפריע לאנשים. הם אף פעם לא כוללים את הכתיבה שלך, את שמות הדפים שלך, את הכתובת של האתר שלך או את הקבצים שלך. אפשר לראות כל דוח שנשלח, ולכבות אותם בכל זמן, תחת \"דוחות שימוש\"."
+  ],
+  "usage.no": [
+   "49780701",
+   "לא, תודה"
+  ],
+  "usage.none_sent": [
+   "25e7e466",
+   "לא נשלחו דוחות."
+  ],
+  "usage.off": [
+   "cb89d62a",
+   "דוחות השימוש כבויים. שום דבר לא נשלח."
+  ],
+  "usage.on": [
+   "a3936d8e",
+   "דוחות השימוש פועלים."
+  ],
+  "usage.sent": [
+   "209449f5",
+   "דוחות שנשלחו, מהחדש לישן"
+  ],
+  "usage.title": [
+   "accbe5ad",
+   "דוחות שימוש"
+  ],
+  "usage.turn_off": [
+   "bc9bff47",
+   "כיבוי דוחות השימוש"
+  ],
+  "usage.turn_on": [
+   "cc591c78",
+   "הפעלת דוחות השימוש"
+  ],
+  "usage.unavailable": [
+   "244bbe61",
+   "דוחות שימוש לא זמינים בעותק הזה של Pressless, ולכן שום דבר לא נשלח."
+  ],
+  "usage.yes": [
+   "c7f45be5",
+   "כן, לשלוח"
+  ],
+  "votes.dislike": [
+   "119cec41",
+   "לא אהבתי"
+  ],
+  "votes.like": [
+   "64f915cb",
+   "אהבתי"
+  ],
+  "votes_setup.about": [
+   "618e5f62",
+   "הספירה נשמרת במסד נתונים חינמי משלך ב-Firebase, של Google. השלבים האלה יוצרים אותו. לא צריך חשבון חיוב, ובלעדיו שום דבר לא יכול לעלות לך כסף."
+  ],
+  "votes_setup.app_check": [
+   "ba5b1b80",
+   "App Check מקשה על הצבעה אוטומטית, אבל הוא שם את reCAPTCHA של Google בכל דף רשומה, וכל ביקור מנצל מהמכסה החינמית שלו של 10,000 בדיקות בחודש. בלי חשבון חיוב, הכפתורים מפסיקים לעבוד עד החודש הבא."
+  ],
+  "votes_setup.app_check.box": [
+   "64730ad2",
+   "מפתח האתר של reCAPTCHA Enterprise"
+  ],
+  "votes_setup.app_check.steps": [
+   "58f904e7",
+   "כדי להשתמש בו בכל זאת, יש לרשום את אפליקציית האינטרנט שלך ב-App Check של Firebase עם reCAPTCHA Enterprise, ולהדביק את מפתח האתר למטה. Pressless לא יכול לבדוק את זה מהמחשב שלך."
+  ],
+  "votes_setup.app_check.title": [
+   "070c78d8",
+   "לא חובה, ועדיף להשאיר כבוי: App Check"
+  ],
+  "votes_setup.back": [
+   "3f8e94e3",
+   "חזרה לדף הכפתורים"
+  ],
+  "votes_setup.box": [
+   "c86d1c3d",
+   "הטקסט firebaseConfig"
+  ],
+  "votes_setup.check": [
+   "6ba7dc7c",
+   "בדיקה שהכול מוכן"
+  ],
+  "votes_setup.check.anonymous": [
+   "faad4ebd",
+   "Google דחתה כניסה אנונימית. יש להפעיל את הכניסה Anonymous (שלב 4)."
+  ],
+  "votes_setup.check.busy": [
+   "d33997f8",
+   "Google ביקשה מ-Pressless להמתין, ולכן עדיין לא נמצאה בעיה. כדאי לנסות שוב בעוד כמה דקות."
+  ],
+  "votes_setup.check.database": [
+   "2056fe1c",
+   "עדיין אין מסד נתונים. יש ליצור אותו (שלב 2)."
+  ],
+  "votes_setup.check.key": [
+   "0b1873a7",
+   "Google דחתה את המפתח של הפרויקט. יש להדביק שוב את הטקסט של firebaseConfig (שלב 5). אם הגבלת את המפתח ב-Google Cloud, אי אפשר לבדוק את זה מהמחשב שלך: כדאי לנסות את הכפתורים באתר שפורסם."
+  ],
+  "votes_setup.check.ready": [
+   "71067583",
+   "מוכן: Google ענתה לכל בדיקה כמו שצריך."
+  ],
+  "votes_setup.check.recaptcha": [
+   "c2f7daa2",
+   "כש-App Check פועל, אי אפשר לבדוק את זה מהמחשב שלך. כדאי לנסות את הכפתורים באתר שפורסם."
+  ],
+  "votes_setup.check.rules": [
+   "b14c18b6",
+   "Google דחתה הצבעה. יש להדביק את הכללים ולפרסם אותם (שלב 3)."
+  ],
+  "votes_setup.check.rules_wrong": [
+   "c979c388",
+   "הכללים של מסד הנתונים אינם הכללים שמוצגים. יש להחליף אותם ולפרסם (שלב 3)."
+  ],
+  "votes_setup.check.unreachable": [
+   "0141f235",
+   "Pressless לא הצליח להתחבר ל-Google, ולכן עדיין לא נמצאה בעיה. כדאי לנסות שוב מאוחר יותר."
+  ],
+  "votes_setup.copied": [
+   "d249818e",
+   "הועתק."
+  ],
+  "votes_setup.copy": [
+   "07234cc9",
+   "העתקת הכללים"
+  ],
+  "votes_setup.hint": [
+   "40ac60d2",
+   "זה לא כל הטקסט של firebaseConfig. הוא צריך את apiKey,‏ projectId ו-appId, כמו ש-Firebase מציג אותם. שום דבר לא נשמר."
+  ],
+  "votes_setup.hint.recaptcha": [
+   "6bba5fc1",
+   "זה לא מפתח אתר של reCAPTCHA. אם לא בחרת ב-App Check, משאירים את התיבה ריקה. שום דבר לא נשמר."
+  ],
+  "votes_setup.not_on": [
+   "248d7c45",
+   "הכפתורים כבויים. האתר שלך לא מפרסם כפתורים עד שזה מוגדר."
+  ],
+  "votes_setup.off": [
+   "404e7c33",
+   "כיבוי הכפתורים"
+  ],
+  "votes_setup.off.done": [
+   "fccb1f9e",
+   "הכפתורים יוסרו בשליחה הבאה לאתר. ההצבעות נשארות במסד הנתונים שלך, ודף הפרטיות שלך שומר על הטקסט שלו."
+  ],
+  "votes_setup.on": [
+   "2e2d4600",
+   "הכפתורים פועלים, וסופרים בפרויקט Firebase‏ {project}."
+  ],
+  "votes_setup.save": [
+   "0a9315c0",
+   "שמירה ובדיקה"
+  ],
+  "votes_setup.saved": [
+   "814d3cca",
+   "הכפתורים יופיעו בשליחה הבאה לאתר, ודף הפרטיות שלך מסביר מה הם רושמים."
+  ],
+  "votes_setup.saved.title": [
+   "fca046cc",
+   "נשמר."
+  ],
+  "votes_setup.settings_link": [
+   "91ccf932",
+   "כפתורי \"אהבתי\" ו\"לא אהבתי\" מתחת לרשומות שלך, אם רוצים"
+  ],
+  "votes_setup.step.1": [
+   "28088834",
+   "יש לפתוח את <a href=\"https://console.firebase.google.com\" target=\"_blank\" rel=\"noopener\">console.firebase.google.com</a> ולהוסיף פרויקט. יש לסרב לכל הצעה לתוכנית בתשלום. אין צורך ב-Google Analytics."
+  ],
+  "votes_setup.step.2": [
+   "d2a1cf28",
+   "יש ליצור מסד נתונים <b>Firestore</b> במצב production, במיקום הקרוב אליך ביותר."
+  ],
+  "votes_setup.step.3": [
+   "2f4220a7",
+   "ב-<b>Rules</b> של מסד הנתונים, יש להחליף את הטקסט בטקסט שלמטה, ולפרסם."
+  ],
+  "votes_setup.step.4": [
+   "5bb19f18",
+   "ב-<b>Authentication</b>, יש ללחוץ על <b>Get started</b>, ואז להפעיל את שיטת הכניסה <b>Anonymous</b>."
+  ],
+  "votes_setup.step.5": [
+   "df6ca418",
+   "יש להוסיף לפרויקט אפליקציית אינטרנט, להעתיק את הטקסט <code>firebaseConfig</code> שהיא מציגה, ולהדביק אותו בתיבה שלמטה."
+  ],
+  "votes_setup.title": [
+   "8fa25537",
+   "כפתורי \"אהבתי\" ו\"לא אהבתי\""
+  ],
+  "votes_setup.warning": [
+   "6ce429dc",
+   "אחרי שהאתר שלך מתפרסם, ייתכן ש-GitHub יסמן את המפתח שבטקסט הזה, ו-Google תשלח לך אימייל על כך. זה צפוי: מפתח האינטרנט של Firebase הוא ציבורי מעצם תכנונו."
+  ],
+  "wizard.back": [
+   "76900f1b",
+   "חזרה"
+  ],
+  "wizard.close": [
+   "7d9eb7ac",
+   "סגירה"
+  ],
+  "wizard.happening": [
+   "336d92e9",
+   "מה קורה כאן"
+  ],
+  "wizard.help": [
+   "7a753a07",
+   "עזרה: {label}"
+  ],
+  "wizard.next": [
+   "1ff57a29",
+   "הבא"
+  ],
+  "wizard.step": [
+   "3dd79311",
+   "שלב {number} מתוך {total}"
+  ],
+  "youtube.about": [
+   "7ec6038b",
+   "בערך {count}"
+  ],
+  "youtube.about_key": [
+   "3711154d",
+   "YouTube נותן את הנתונים הציבוריים שלו לכל מי שיש לו מפתח. יוצרים מפתח משלך, מחשבון Google שלך, והוא נשאר במחשב הזה. השלבים האלה יוצרים אחד."
+  ],
+  "youtube.box.channel": [
+   "59277551",
+   "הכתובת של הערוץ שלך, למשל youtube.com/@yourname"
+  ],
+  "youtube.box.key": [
+   "9d9c9fa2",
+   "מפתח ה-API"
+  ],
+  "youtube.card.ask": [
+   "91563a0d",
+   "<a href=\"{page}\">צפייה בנתוני הערוץ שלך</a>."
+  ],
+  "youtube.card.read": [
+   "4bb3fe2c",
+   "{title}: {views} צפיות, נכון ל-{when}. <a href=\"{page}\">עוד</a>."
+  ],
+  "youtube.comments": [
+   "355f79f2",
+   "תגובות"
+  ],
+  "youtube.hidden": [
+   "e564b408",
+   "מוסתר"
+  ],
+  "youtube.hint.channel": [
+   "ea2afa8a",
+   "זו לא כתובת של ערוץ. יש להשתמש בכתובת שיש בה @, או בכתובת שיש בה ‎/channel/‎."
+  ],
+  "youtube.hint.key": [
+   "07c97c64",
+   "יש להדביק גם את מפתח ה-API. שום דבר לא נשמר."
+  ],
+  "youtube.hint.not_found": [
+   "efa185e1",
+   "ל-YouTube אין ערוץ בשם הזה. שום דבר לא נשמר."
+  ],
+  "youtube.hint.refused": [
+   "3c2f21e2",
+   "YouTube לא קיבל את המפתח הזה. כדאי לבדוק את שלבים 2 ו-3. שום דבר לא נשמר."
+  ],
+  "youtube.hint.unreachable": [
+   "2fbeee57",
+   "Pressless לא הצליח לפנות ל-YouTube, ולכן שום דבר לא נשמר. כדאי לנסות שוב מאוחר יותר."
+  ],
+  "youtube.key_kept": [
+   "fe59f988",
+   "כדי לשמור את המפתח הקיים, משאירים ריק."
+  ],
+  "youtube.likes": [
+   "cca0662f",
+   "לייקים"
+  ],
+  "youtube.not_on": [
+   "9721be43",
+   "לא הוגדר ערוץ."
+  ],
+  "youtube.not_removed": [
+   "490f0982",
+   "Pressless לא הצליח להסיר את כל מה ששמר. אפשר גם למחוק את המפתח במסוף של Google."
+  ],
+  "youtube.off": [
+   "7563080d",
+   "לא הוגדר ערוץ. <a href=\"{page}\">אפשר להגדיר ערוץ</a> כדי לראות את הנתונים שלו."
+  ],
+  "youtube.off.done": [
+   "e7e8e820",
+   "זה כבוי. Pressless הסיר את המפתח ואת הנתונים ששמר."
+  ],
+  "youtube.on": [
+   "6e6accef",
+   "מוצג הערוץ {channel}."
+  ],
+  "youtube.published": [
+   "2ef42ec2",
+   "פורסם"
+  ],
+  "youtube.save": [
+   "0a9315c0",
+   "שמירה ובדיקה"
+  ],
+  "youtube.saved": [
+   "b52095e4",
+   "נשמר. YouTube מכיר את הערוץ {title}. <a href=\"{page}\">צפייה בנתונים שלו</a>."
+  ],
+  "youtube.settings_link": [
+   "3c7d0b22",
+   "הנתונים הציבוריים של ערוץ YouTube שלך, אם רוצים"
+  ],
+  "youtube.some": [
+   "0752ea06",
+   "מוצגים {shown} מתוך {read} שנקראו, מתוך {total} בערוץ."
+  ],
+  "youtube.source": [
+   "eba3bcc2",
+   "מ-YouTube: הנתונים הציבוריים שלו, לא חישוב של Pressless."
+  ],
+  "youtube.stale": [
+   "6f57aa9a",
+   "לא ניתן היה לפנות ל-YouTube, ולכן הנתונים האלה הם מ-{when}."
+  ],
+  "youtube.step.1": [
+   "323eb62c",
+   "יש להיכנס ל-<b>console.cloud.google.com</b> עם חשבון Google שלך. ללחוץ על כפתור הפרויקט בפינה העליונה, ליד \"Google Cloud\", ואז על <b>New project</b>. לתת לו שם כלשהו וללחוץ על <b>Create</b>. כשהוא מוכן, לבחור אותו עם אותו כפתור. גם פרויקט שכבר יש לך מתאים: אפשר לבחור אותו במקום."
+  ],
+  "youtube.step.2": [
+   "6186ff5d",
+   "בתיבת החיפוש למעלה, יש להקליד <b>YouTube Data API v3</b>, לפתוח אותו וללחוץ על <b>Enable</b>."
+  ],
+  "youtube.step.3": [
+   "ee7bd5a4",
+   "באותו דף, יש לפתוח את הכרטיסייה <b>Credentials</b> וללחוץ על <b>Create credentials</b>, ואז על <b>API key</b>, מפתח חדש גם אם יש לך אחרים. תחת \"Select API restrictions\", לסמן רק את <b>YouTube Data API v3</b>. להשאיר את \"Application restrictions\" על <b>None</b>: ‏Pressless פועל במחשב שלך, לא באתר אינטרנט. ללחוץ על <b>Create</b>, ואז להעתיק את המפתח."
+  ],
+  "youtube.step.4": [
+   "14df0c94",
+   "יש להדביק את המפתח למטה, עם הכתובת של הערוץ שלך, וללחוץ על <b>שמירה ובדיקה</b>."
+  ],
+  "youtube.subscribers": [
+   "a344c89d",
+   "מנויים"
+  ],
+  "youtube.table": [
+   "3872f607",
+   "הסרטונים הנצפים ביותר שלך"
+  ],
+  "youtube.terms": [
+   "1901aa79",
+   "זה משתמש בשירותים של YouTube: ראו את <a href=\"{terms}\">תנאי השימוש של YouTube</a> ואת <a href=\"{privacy}\">מדיניות הפרטיות של Google</a>."
+  ],
+  "youtube.title": [
+   "fb7accff",
+   "YouTube"
+  ],
+  "youtube.to_setup": [
+   "65b266d1",
+   "שינוי הערוץ או המפתח"
+  ],
+  "youtube.turn_off": [
+   "1780e028",
+   "כיבוי והסרת המפתח"
+  ],
+  "youtube.updated": [
+   "1563a89d",
+   "נשלף {when}."
+  ],
+  "youtube.video": [
+   "d534be82",
+   "סרטון"
+  ],
+  "youtube.videos": [
+   "c9a96394",
+   "סרטונים"
+  ],
+  "youtube.views": [
+   "69c40459",
+   "צפיות"
+  ]
+ }
+}

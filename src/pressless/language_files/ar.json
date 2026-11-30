@@ -1,0 +1,7483 @@
+{
+ "name": "العربية",
+ "one": [
+  1
+ ],
+ "thousands": ",",
+ "words": {
+  "about.independent": [
+   "db462f93",
+   "Pressless مشروع مستقل. لم تصنعه GitHub أو Google أو WordPress، وليس تابعًا لها ولا معتمدًا منها. أنت مسؤول عما تنشره، وعن اتباع شروط استخدام GitHub Pages، التي تستضيف موقعك."
+  ],
+  "about.licence": [
+   "1a5d3feb",
+   "استخدامه وتغييره ومشاركته مجاني، بموجب ترخيص MIT. شيفرته المصدرية في <a href=\"{address}\" target=\"_blank\" rel=\"noopener noreferrer\">صفحة Pressless على GitHub</a>."
+  ],
+  "about.version": [
+   "1505db47",
+   "هذا Pressless {version}."
+  ],
+  "assistant.about": [
+   "832ce931",
+   "يستطيع تطبيق ذكاء اصطناعي على هذا الكمبيوتر، مثل Claude، كتابة موقعك وتحريره عبر Pressless. لا يُنشر شيء ولا يُتراجع عنه ولا يُنقل إلى سلة المهملات حتى تنقر «نعم» في Pressless. ولا يستطيع الوصول إلى مفاتيحك أو إعداداتك أو شيفرة أي صفحة."
+  ],
+  "assistant.app.claude_code": [
+   "246ef8c1",
+   "Claude Code"
+  ],
+  "assistant.app.claude_desktop": [
+   "6a7fb117",
+   "Claude Desktop"
+  ],
+  "assistant.app.other": [
+   "3ff585c5",
+   "تطبيق ذكاء اصطناعي آخر"
+  ],
+  "assistant.bad_call": [
+   "12d8e751",
+   "لا يمكن تنفيذ هذا الاستدعاء: {why}."
+  ],
+  "assistant.bad_data": [
+   "e221e284",
+   "بيانات الملف ليست بترميز base64."
+  ],
+  "assistant.block": [
+   "773d603f",
+   "أو، حيث يطلب التطبيق إعداداته كنص:"
+  ],
+  "assistant.box.bin": [
+   "ba43bdf3",
+   "نقل «{name}» إلى سلة المهملات."
+  ],
+  "assistant.box.discard": [
+   "aa257907",
+   "التخلص من التغييرات المنتظرة على «{name}»."
+  ],
+  "assistant.box.remove": [
+   "0843c732",
+   "إزالة الصفحة «{name}» من موقعك، الآن."
+  ],
+  "assistant.box.rename": [
+   "bfda25ea",
+   "إعادة تسمية الصفحة «{name}» إلى «{to}»، الآن."
+  ],
+  "assistant.box.undo": [
+   "7d062601",
+   "إعادة موقعك كما كان قبل آخر نشر."
+  ],
+  "assistant.connect": [
+   "87973d1d",
+   "توصيل تطبيق ذكاء اصطناعي"
+  ],
+  "assistant.connect.about": [
+   "e6023283",
+   "يستطيع Pressless توصيل Claude Desktop نيابةً عنك. يضيف الزر Pressless إلى ملف إعدادات Claude Desktop ويُبقي كل ما فيه غير ذلك. وتُحفظ نسخة من الملف كما كان بجانبه."
+  ],
+  "assistant.connect.button": [
+   "e91e2794",
+   "توصيل Claude Desktop"
+  ],
+  "assistant.connect.done": [
+   "f6e3aaf4",
+   "تم توصيل Claude Desktop. أغلق Claude Desktop كليًا وشغّله مرة أخرى. إغلاق نافذته قد يتركه يعمل."
+  ],
+  "assistant.connect.not_found": [
+   "76f5992b",
+   "تعذّر على Pressless العثور على Claude Desktop على هذا الكمبيوتر، لذا لم يغيّر شيئًا. ثبّت Claude Desktop وافتحه مرة واحدة، ثم انقر الزر مرة أخرى."
+  ],
+  "assistant.connect.unreadable": [
+   "5b0e5bde",
+   "تعذّر على Pressless قراءة ملف إعدادات Claude Desktop أو تغييره، لذا بقي كما كان. اتبع الخطوات أدناه بدلًا من ذلك."
+  ],
+  "assistant.copy": [
+   "e21f935f",
+   "نسخ"
+  ],
+  "assistant.entry_or_page": [
+   "5c0632b3",
+   "سمِّ تدوينة أو صفحة، لا كلتيهما."
+  ],
+  "assistant.links_owed": [
+   "6d59398a",
+   "يقبل شريط التنقل روابط، لا أقسامًا."
+  ],
+  "assistant.locked_section": [
+   "38507359",
+   "هذا التغيير يضيف قسم برنامج نصي أو تنسيق أو شيفرة أو يغيّره أو ينقله أو يزيله، وهذا ما لا يُسمح للمساعد الذكي بفعله. أبقِ كل قسم مقفل كما هو، في مكانه."
+  ],
+  "assistant.log": [
+   "b0fae8b7",
+   "سجل Pressless ({file}، في مجلد Pressless-data بجانب البرنامج)"
+  ],
+  "assistant.next.again": [
+   "e8a50681",
+   "حاول مرة أخرى. إن تكرر ذلك، يستطيع الكاتب إرسال {log} إلى من يساعده."
+  ],
+  "assistant.next.again_later": [
+   "ee3f6ee1",
+   "حاول مرة أخرى لاحقًا. إن تكرر ذلك، يستطيع الكاتب إرسال {log} إلى من يساعده."
+  ],
+  "assistant.next.build_stopped": [
+   "ec717dc2",
+   "يذكر {log} الملف. يستطيع الكاتب التحقق منه، ثم اطلب مرة أخرى. إن تكرر ذلك، يستطيع إرسال السجل إلى من يساعده."
+  ],
+  "assistant.next.credential": [
+   "f4d3d78f",
+   "إن كانت سلسلة مفاتيح الكاتب مقفلة، فإنه يفتح قفلها، ثم اطلب مرة أخرى؛ وإلا فإنه يدخله مرة أخرى في إعدادات Pressless. إن تكرر ذلك، يستطيع إرسال {log} إلى من يساعده."
+  ],
+  "assistant.next.nothing_to_publish": [
+   "69522758",
+   "انشر تدوينة أولًا، أو يوقف الكاتب اليوميات في شاشة اليوميات في Pressless. إن اختفت تدوينات، يستطيع إرسال {log} إلى من يساعده."
+  ],
+  "assistant.next.send_log": [
+   "cd499ccb",
+   "يستطيع الكاتب إرسال {log} إلى من يساعده."
+  ],
+  "assistant.next.settings": [
+   "f5f673f5",
+   "لم يغيّر Pressless فيها شيئًا. يستطيع الكاتب إرسال {log} إلى من يساعده."
+  ],
+  "assistant.next.takeover": [
+   "46936a2b",
+   "ينقر الكاتب «نشر» في Pressless ويتبع «تحويل موقعك إلى Pressless»، الذي يوضح ما سيتغير أولًا؛ ثم اطلب النشر مرة أخرى."
+  ],
+  "assistant.next.too_large": [
+   "c4293322",
+   "إن أُضيف ملف كبير، فاحذفه أو صغّره، ثم حاول مرة أخرى. إن تكرر ذلك، يستطيع الكاتب إرسال {log} إلى من يساعده."
+  ],
+  "assistant.next.unfetchable": [
+   "befb1dc5",
+   "يذكر {log} الملف. يغيّر الكاتب اسمه على الموقع وينشر؛ ثم اطلب مرة أخرى."
+  ],
+  "assistant.next.unforeseen": [
+   "09842849",
+   "حاول مرة أخرى، ويستطيع الكاتب إرسال {log} إلى من يساعده."
+  ],
+  "assistant.next.would_replace": [
+   "992dcafe",
+   "إن كان الكاتب يقصد استبداله، فإنه ينقر «نشر» في Pressless ويختار «استبدال الموقع على GitHub»؛ ثم اطلب النشر مرة أخرى."
+  ],
+  "assistant.no_program": [
+   "663b312e",
+   "لا يستطيع Pressless معرفة مكان برنامجه، لذا لا يوجد ما يشغّله تطبيق ذكاء اصطناعي. إن نُقل Pressless أو حُذف وهو مفتوح، فشغّله مرة أخرى من مكانه الحالي."
+  ],
+  "assistant.not_json": [
+   "46e57d27",
+   "لا يمكن تنفيذ هذا الاستدعاء: ليس كائن JSON."
+  ],
+  "assistant.off": [
+   "0d2ca6ca",
+   "متوقف: لا يستطيع أي تطبيق ذكاء اصطناعي الاتصال."
+  ],
+  "assistant.on": [
+   "f6d08087",
+   "مُفعّل: يستطيع تطبيق ذكاء اصطناعي الاتصال ما دام Pressless مفتوحًا."
+  ],
+  "assistant.one_waiting": [
+   "3feee57b",
+   "هناك طلب ينتظر بالفعل رد الكاتب. استعلم عبر request_status حتى يُرد عليه."
+  ],
+  "assistant.open_pressless": [
+   "997d09a2",
+   "Pressless غير مفتوح، أو مساعده الذكي متوقف. اطلب من الكاتب فتح Pressless وتشغيل المساعد الذكي، ثم حاول مرة أخرى."
+  ],
+  "assistant.own_stylesheets": [
+   "65e7dc90",
+   "يستخدم هذا الموقع أوراق أنماطه الخاصة، لذا يُغيَّر مظهره في شاشة المظهر في Pressless، لا عبر المساعد الذكي."
+  ],
+  "assistant.program": [
+   "586765bd",
+   "يشغّل تطبيق الذكاء الاصطناعي هذا البرنامج، مع هذه المُعامِلة:"
+  ],
+  "assistant.restart_app": [
+   "e39dbe99",
+   "حُدّث Pressless بعد أن شغّل تطبيق الذكاء الاصطناعي هذا مساعده. أعد تشغيل تطبيق الذكاء الاصطناعي."
+  ],
+  "assistant.sections_owed": [
+   "33c841df",
+   "أعطِ أقسام الصفحة."
+  ],
+  "assistant.status.done": [
+   "ed251864",
+   "تم."
+  ],
+  "assistant.status.expired": [
+   "078ba92d",
+   "لم يردّ أحد خلال 30 دقيقة. لم يتغير شيء."
+  ],
+  "assistant.status.failed": [
+   "e478d55d",
+   "لم يكتمل."
+  ],
+  "assistant.status.refused": [
+   "b6688763",
+   "قال الكاتب: ليس الآن. لم يتغير شيء."
+  ],
+  "assistant.status.running": [
+   "a6f05661",
+   "قيد التنفيذ الآن."
+  ],
+  "assistant.status.unknown": [
+   "4d86c1cb",
+   "لا يعرف Pressless ذلك الطلب. ربما أُعيد تشغيله منذ ذلك الحين."
+  ],
+  "assistant.status.waiting": [
+   "c3801da7",
+   "بانتظار رد الكاتب في نافذة Pressless نفسها. أخبر الكاتب، واسأل مرة أخرى بعد أن يقول إنه ردّ. ينتظر حتى 30 دقيقة."
+  ],
+  "assistant.steps.claude_code": [
+   "30ef7965",
+   "انسخ هذا السطر، والصقه في الطرفية، واضغط Enter. سيجد Claude Code حينها Pressless أيًّا كان المجلد الذي يبدأ فيه."
+  ],
+  "assistant.steps.claude_desktop": [
+   "162c7571",
+   "لفعل ذلك يدويًا بدلًا من ذلك: افتح Settings، ثم Desktop app. في أسفل تلك الصفحة، انقر Manage بجانب Extensions، ثم Edit config. يُفتح مجلد وفيه ملف محدد: افتح ذلك الملف في محرر نصوص. الصق النص أعلاه فيه، مع الإبقاء على ما فيه، واحفظه، وشغّل Claude Desktop مرة أخرى."
+  ],
+  "assistant.steps.other": [
+   "91903512",
+   "قد يعمل أيضًا تطبيق يستطيع تشغيل خادم MCP محلي: أعطه البرنامج والمُعامِلة أعلاه. لم يُختبر Pressless إلا مع التطبيقين المذكورين هنا."
+  ],
+  "assistant.still_working": [
+   "38bd395c",
+   "استغرق Pressless وقتًا طويلًا للرد، وقد يكون لا يزال يفعل ذلك. تحقق عبر site_overview، أو request_status لطلب ما، قبل المحاولة مرة أخرى."
+  ],
+  "assistant.switch_off": [
+   "73b18d52",
+   "إيقاف"
+  ],
+  "assistant.switch_on": [
+   "6d30f572",
+   "تشغيل"
+  ],
+  "assistant.title": [
+   "c22bf759",
+   "المساعد الذكي"
+  ],
+  "assistant.unopened": [
+   "ad8af321",
+   "تعذّر على Pressless كتابة الملف الذي يعثر عليه تطبيق الذكاء الاصطناعي من خلاله، في مجلد Pressless الخاص، لذا لا يستطيع أي تطبيق ذكاء اصطناعي الاتصال. تأكد من إمكانية الكتابة في المجلد، ثم شغّل المساعد مرة أخرى."
+  ],
+  "assistant.why.items": [
+   "e72f0c6e",
+   "يجب أن يكون كل عنصر في {argument} من النوع {type}"
+  ],
+  "assistant.why.needs": [
+   "5748723a",
+   "تحتاج {tool} إلى {argument}"
+  ],
+  "assistant.why.no_tool": [
+   "994fa304",
+   "لا توجد أداة {tool}"
+  ],
+  "assistant.why.not_object": [
+   "3d81c78c",
+   "المُعامِلات ليست كائنًا"
+  ],
+  "assistant.why.one_of": [
+   "b66196ca",
+   "يجب أن تكون {argument} إحدى القيم {choices}"
+  ],
+  "assistant.why.takes_no": [
+   "45e29d26",
+   "لا تقبل {tool} المُعامِلة {argument}"
+  ],
+  "assistant.why.type": [
+   "6b88340d",
+   "يجب أن تكون {argument} من النوع {type}"
+  ],
+  "assistant.why.whole_number": [
+   "c5a752f6",
+   "يجب أن تكون {argument} عددًا صحيحًا"
+  ],
+  "backups.trouble": [
+   "0bf0fd99",
+   "تعذّر إنشاء آخر نسخة احتياطية في المجلد {folder}: {reason}."
+  ],
+  "cheatsheet.does": [
+   "c74ea9dc",
+   "ما يفعله"
+  ],
+  "cheatsheet.panel": [
+   "92850bf5",
+   "ورقة مساعدة: كيف تنسّق كلماتك"
+  ],
+  "cheatsheet.print": [
+   "8d32967d",
+   "صفحة للطباعة"
+  ],
+  "cheatsheet.title": [
+   "0a5c8a6c",
+   "ورقة مساعدة Pressless"
+  ],
+  "cheatsheet.where": [
+   "ee932aa4",
+   "اكتب هذه في المربع الذي تكتب فيه التدوينة."
+  ],
+  "cheatsheet.you_type": [
+   "327280db",
+   "ما تكتبه"
+  ],
+  "checklist.count": [
+   "79e658a3",
+   "اكتمل {done} من {total}."
+  ],
+  "checklist.describe": [
+   "7413d26e",
+   "صِف موقعك في سطر واحد"
+  ],
+  "checklist.done": [
+   "11a6767d",
+   "تم"
+  ],
+  "checklist.home": [
+   "b437ac50",
+   "اجعل الصفحة الرئيسية خاصة بك"
+  ],
+  "checklist.icon": [
+   "b70602ac",
+   "اختر أيقونة موقعك"
+  ],
+  "checklist.menu": [
+   "ffa34423",
+   "أعِدّ القائمة"
+  ],
+  "checklist.publish": [
+   "72c582e7",
+   "انشر موقعك على الويب"
+  ],
+  "checklist.title": [
+   "51eb40d7",
+   "إكمال الإعداد"
+  ],
+  "checklist.to_do": [
+   "be2d4e04",
+   "لم يُنجز بعد"
+  ],
+  "country.AD": [
+   "3e340be4",
+   "أندورا"
+  ],
+  "country.AE": [
+   "dd64913c",
+   "الإمارات العربية المتحدة"
+  ],
+  "country.AF": [
+   "5dbddf91",
+   "أفغانستان"
+  ],
+  "country.AG": [
+   "100c4768",
+   "أنتيغوا وبربودا"
+  ],
+  "country.AI": [
+   "a4a0c7e7",
+   "أنغويلا"
+  ],
+  "country.AL": [
+   "1af00b87",
+   "ألبانيا"
+  ],
+  "country.AM": [
+   "2ddc5634",
+   "أرمينيا"
+  ],
+  "country.AO": [
+   "22b96532",
+   "أنغولا"
+  ],
+  "country.AQ": [
+   "c43f33f0",
+   "أنتاركتيكا"
+  ],
+  "country.AR": [
+   "ea0b937e",
+   "الأرجنتين"
+  ],
+  "country.AS": [
+   "1eb48c03",
+   "ساموا الأمريكية"
+  ],
+  "country.AT": [
+   "c9cab023",
+   "النمسا"
+  ],
+  "country.AU": [
+   "c1ef40ce",
+   "أستراليا"
+  ],
+  "country.AW": [
+   "b566255e",
+   "أروبا"
+  ],
+  "country.AX": [
+   "6fc656b1",
+   "جزر أولاند"
+  ],
+  "country.AZ": [
+   "efa9150a",
+   "أذربيجان"
+  ],
+  "country.BA": [
+   "b0772b9c",
+   "البوسنة والهرسك"
+  ],
+  "country.BB": [
+   "8e8dfae9",
+   "بربادوس"
+  ],
+  "country.BD": [
+   "2f1d47eb",
+   "بنغلاديش"
+  ],
+  "country.BE": [
+   "348841ef",
+   "بلجيكا"
+  ],
+  "country.BF": [
+   "a564371a",
+   "بوركينا فاسو"
+  ],
+  "country.BG": [
+   "66b86bf0",
+   "بلغاريا"
+  ],
+  "country.BH": [
+   "94b2859b",
+   "البحرين"
+  ],
+  "country.BI": [
+   "c835bd1c",
+   "بوروندي"
+  ],
+  "country.BJ": [
+   "69d0a7b8",
+   "بنين"
+  ],
+  "country.BL": [
+   "d47eb13f",
+   "سان بارتليمي"
+  ],
+  "country.BM": [
+   "79c89fd4",
+   "برمودا"
+  ],
+  "country.BN": [
+   "f196e55e",
+   "بروناي"
+  ],
+  "country.BO": [
+   "9621c073",
+   "بوليفيا"
+  ],
+  "country.BQ": [
+   "c90faa11",
+   "بونير وسينت أوستاتيوس وسابا"
+  ],
+  "country.BR": [
+   "07f62b02",
+   "البرازيل"
+  ],
+  "country.BS": [
+   "58f91a2a",
+   "جزر البهاما"
+  ],
+  "country.BT": [
+   "d889e217",
+   "بوتان"
+  ],
+  "country.BV": [
+   "f6b5c9fb",
+   "جزيرة بوفيه"
+  ],
+  "country.BW": [
+   "1672f60c",
+   "بوتسوانا"
+  ],
+  "country.BY": [
+   "4bef16df",
+   "بيلاروسيا"
+  ],
+  "country.BZ": [
+   "71dc81f1",
+   "بليز"
+  ],
+  "country.CA": [
+   "be55ef3f",
+   "كندا"
+  ],
+  "country.CC": [
+   "b8e56e41",
+   "جزر كوكوس (كيلينغ)"
+  ],
+  "country.CD": [
+   "098c6424",
+   "جمهورية الكونغو الديمقراطية"
+  ],
+  "country.CF": [
+   "e509cda4",
+   "جمهورية أفريقيا الوسطى"
+  ],
+  "country.CG": [
+   "7491ff18",
+   "جمهورية الكونغو"
+  ],
+  "country.CH": [
+   "22755831",
+   "سويسرا"
+  ],
+  "country.CI": [
+   "95ffc51d",
+   "ساحل العاج"
+  ],
+  "country.CK": [
+   "56850f3e",
+   "جزر كوك"
+  ],
+  "country.CL": [
+   "f5273e23",
+   "تشيلي"
+  ],
+  "country.CM": [
+   "085807f2",
+   "الكاميرون"
+  ],
+  "country.CN": [
+   "10436829",
+   "الصين"
+  ],
+  "country.CO": [
+   "6b615adb",
+   "كولومبيا"
+  ],
+  "country.CP": [
+   "51814bd9",
+   "جزيرة كليبرتون"
+  ],
+  "country.CR": [
+   "e26742d7",
+   "كوستاريكا"
+  ],
+  "country.CU": [
+   "0d0b4e41",
+   "كوبا"
+  ],
+  "country.CV": [
+   "881f7fcc",
+   "الرأس الأخضر"
+  ],
+  "country.CW": [
+   "9b1d93b3",
+   "كوراساو"
+  ],
+  "country.CX": [
+   "10d025c2",
+   "جزيرة عيد الميلاد"
+  ],
+  "country.CY": [
+   "5f1162c5",
+   "قبرص"
+  ],
+  "country.CZ": [
+   "1c769ecb",
+   "جمهورية التشيك"
+  ],
+  "country.DE": [
+   "80db4ccd",
+   "ألمانيا"
+  ],
+  "country.DG": [
+   "409d610c",
+   "دييغو غارسيا"
+  ],
+  "country.DJ": [
+   "4678a57b",
+   "جيبوتي"
+  ],
+  "country.DK": [
+   "c5270975",
+   "الدنمارك"
+  ],
+  "country.DM": [
+   "be2a7f56",
+   "دومينيكا"
+  ],
+  "country.DO": [
+   "81e884cb",
+   "جمهورية الدومينيكان"
+  ],
+  "country.DZ": [
+   "30e23022",
+   "الجزائر"
+  ],
+  "country.EC": [
+   "2ca26c60",
+   "الإكوادور"
+  ],
+  "country.EE": [
+   "10aeba69",
+   "إستونيا"
+  ],
+  "country.EG": [
+   "557c1599",
+   "مصر"
+  ],
+  "country.EH": [
+   "89b94e52",
+   "الصحراء الغربية"
+  ],
+  "country.ER": [
+   "01bc4009",
+   "إريتريا"
+  ],
+  "country.ES": [
+   "8ef41e6f",
+   "إسبانيا"
+  ],
+  "country.ET": [
+   "7d94977e",
+   "إثيوبيا"
+  ],
+  "country.EU": [
+   "e595f45d",
+   "أوروبا"
+  ],
+  "country.FI": [
+   "aed8f531",
+   "فنلندا"
+  ],
+  "country.FJ": [
+   "679c02dc",
+   "فيجي"
+  ],
+  "country.FK": [
+   "c387e2d5",
+   "جزر فوكلاند"
+  ],
+  "country.FM": [
+   "14d55e84",
+   "ميكرونيزيا"
+  ],
+  "country.FO": [
+   "773ca4d6",
+   "جزر فارو"
+  ],
+  "country.FR": [
+   "7a1ca4ef",
+   "فرنسا"
+  ],
+  "country.GA": [
+   "7e222a78",
+   "الغابون"
+  ],
+  "country.GB": [
+   "8d23a6e3",
+   "المملكة المتحدة"
+  ],
+  "country.GD": [
+   "0593aa0c",
+   "غرينادا"
+  ],
+  "country.GE": [
+   "46914921",
+   "جورجيا"
+  ],
+  "country.GF": [
+   "2b457cd8",
+   "غويانا الفرنسية"
+  ],
+  "country.GG": [
+   "b9c48cb1",
+   "غيرنزي"
+  ],
+  "country.GH": [
+   "583201c1",
+   "غانا"
+  ],
+  "country.GI": [
+   "097ced58",
+   "جبل طارق"
+  ],
+  "country.GL": [
+   "48e10296",
+   "غرينلاند"
+  ],
+  "country.GM": [
+   "c6e681b1",
+   "غامبيا"
+  ],
+  "country.GN": [
+   "dd591d77",
+   "غينيا"
+  ],
+  "country.GP": [
+   "35c9de3c",
+   "غوادلوب"
+  ],
+  "country.GQ": [
+   "89946878",
+   "غينيا الاستوائية"
+  ],
+  "country.GR": [
+   "9c93ad43",
+   "اليونان"
+  ],
+  "country.GS": [
+   "baf802b2",
+   "جورجيا الجنوبية وجزر ساندويتش الجنوبية"
+  ],
+  "country.GT": [
+   "45a15a24",
+   "غواتيمالا"
+  ],
+  "country.GU": [
+   "5c4b321e",
+   "غوام"
+  ],
+  "country.GW": [
+   "75e8f462",
+   "غينيا بيساو"
+  ],
+  "country.GY": [
+   "ea3bfc26",
+   "غيانا"
+  ],
+  "country.HK": [
+   "1ed8c7e5",
+   "هونغ كونغ"
+  ],
+  "country.HM": [
+   "e3a00ae6",
+   "جزيرة هيرد وجزر ماكدونالد"
+  ],
+  "country.HN": [
+   "b79b5f97",
+   "هندوراس"
+  ],
+  "country.HR": [
+   "7328d3f8",
+   "كرواتيا"
+  ],
+  "country.HT": [
+   "d090b87e",
+   "هايتي"
+  ],
+  "country.HU": [
+   "504be308",
+   "المجر"
+  ],
+  "country.IC": [
+   "a03ef3b6",
+   "جزر الكناري"
+  ],
+  "country.ID": [
+   "dbc74a36",
+   "إندونيسيا"
+  ],
+  "country.IE": [
+   "02bf1dfa",
+   "أيرلندا"
+  ],
+  "country.IL": [
+   "3552ac0c",
+   "إسرائيل"
+  ],
+  "country.IM": [
+   "34096f96",
+   "جزيرة مان"
+  ],
+  "country.IN": [
+   "abd14921",
+   "الهند"
+  ],
+  "country.IO": [
+   "397d494b",
+   "الإقليم البريطاني في المحيط الهندي"
+  ],
+  "country.IQ": [
+   "de5008d1",
+   "العراق"
+  ],
+  "country.IR": [
+   "18d4e170",
+   "إيران"
+  ],
+  "country.IS": [
+   "595d6d91",
+   "آيسلندا"
+  ],
+  "country.IT": [
+   "5a9cf672",
+   "إيطاليا"
+  ],
+  "country.JE": [
+   "764a8c04",
+   "جيرسي"
+  ],
+  "country.JM": [
+   "42c298ba",
+   "جامايكا"
+  ],
+  "country.JO": [
+   "e8bfe1ed",
+   "الأردن"
+  ],
+  "country.JP": [
+   "64729438",
+   "اليابان"
+  ],
+  "country.KE": [
+   "74e1891d",
+   "كينيا"
+  ],
+  "country.KG": [
+   "6f189bf0",
+   "قيرغيزستان"
+  ],
+  "country.KH": [
+   "0c2cb01a",
+   "كمبوديا"
+  ],
+  "country.KI": [
+   "81912314",
+   "كيريباتي"
+  ],
+  "country.KM": [
+   "e814fdb4",
+   "جزر القمر"
+  ],
+  "country.KN": [
+   "0e89123f",
+   "سانت كيتس ونيفيس"
+  ],
+  "country.KP": [
+   "ae6175f1",
+   "كوريا الشمالية"
+  ],
+  "country.KR": [
+   "c85329e3",
+   "كوريا الجنوبية"
+  ],
+  "country.KW": [
+   "10c3c2e2",
+   "الكويت"
+  ],
+  "country.KY": [
+   "83f2b333",
+   "جزر كايمان"
+  ],
+  "country.KZ": [
+   "75c02b8d",
+   "كازاخستان"
+  ],
+  "country.LA": [
+   "98e18f46",
+   "لاوس"
+  ],
+  "country.LB": [
+   "e34dd616",
+   "لبنان"
+  ],
+  "country.LC": [
+   "abe06aae",
+   "سانت لوسيا"
+  ],
+  "country.LI": [
+   "6ff080c0",
+   "ليختنشتاين"
+  ],
+  "country.LK": [
+   "07f8d114",
+   "سريلانكا"
+  ],
+  "country.LR": [
+   "c9d2604d",
+   "ليبيريا"
+  ],
+  "country.LS": [
+   "5c2e4745",
+   "ليسوتو"
+  ],
+  "country.LT": [
+   "5c83a631",
+   "ليتوانيا"
+  ],
+  "country.LU": [
+   "ed76f191",
+   "لوكسمبورغ"
+  ],
+  "country.LV": [
+   "988c8160",
+   "لاتفيا"
+  ],
+  "country.LY": [
+   "2aa2fcef",
+   "ليبيا"
+  ],
+  "country.MA": [
+   "b675f5df",
+   "المغرب"
+  ],
+  "country.MC": [
+   "935018cc",
+   "موناكو"
+  ],
+  "country.MD": [
+   "14ad63a1",
+   "مولدوفا"
+  ],
+  "country.ME": [
+   "7ab597e1",
+   "الجبل الأسود"
+  ],
+  "country.MF": [
+   "00d7cbfb",
+   "سان مارتن"
+  ],
+  "country.MG": [
+   "d6804464",
+   "مدغشقر"
+  ],
+  "country.MH": [
+   "fe33c925",
+   "جزر مارشال"
+  ],
+  "country.MK": [
+   "cd847226",
+   "مقدونيا الشمالية"
+  ],
+  "country.ML": [
+   "ee5721a5",
+   "مالي"
+  ],
+  "country.MM": [
+   "ba2039a4",
+   "ميانمار"
+  ],
+  "country.MN": [
+   "99a7c065",
+   "منغوليا"
+  ],
+  "country.MO": [
+   "a5e28dc5",
+   "ماكاو"
+  ],
+  "country.MP": [
+   "66545d35",
+   "جزر ماريانا الشمالية"
+  ],
+  "country.MQ": [
+   "c65906dc",
+   "مارتينيك"
+  ],
+  "country.MR": [
+   "bfb0c8d3",
+   "موريتانيا"
+  ],
+  "country.MS": [
+   "127bcfe9",
+   "مونتسرات"
+  ],
+  "country.MT": [
+   "71e9eb10",
+   "مالطا"
+  ],
+  "country.MU": [
+   "aa8057ec",
+   "موريشيوس"
+  ],
+  "country.MV": [
+   "8fb54471",
+   "جزر المالديف"
+  ],
+  "country.MW": [
+   "611025cd",
+   "ملاوي"
+  ],
+  "country.MX": [
+   "a7d355b2",
+   "المكسيك"
+  ],
+  "country.MY": [
+   "08450416",
+   "ماليزيا"
+  ],
+  "country.MZ": [
+   "c9054826",
+   "موزمبيق"
+  ],
+  "country.NA": [
+   "ea5bd398",
+   "ناميبيا"
+  ],
+  "country.NC": [
+   "be60011f",
+   "كاليدونيا الجديدة"
+  ],
+  "country.NE": [
+   "2cbebc54",
+   "النيجر"
+  ],
+  "country.NF": [
+   "4d0dfb87",
+   "جزيرة نورفولك"
+  ],
+  "country.NG": [
+   "04952a0f",
+   "نيجيريا"
+  ],
+  "country.NI": [
+   "94e6bd57",
+   "نيكاراغوا"
+  ],
+  "country.NL": [
+   "3a386c13",
+   "هولندا"
+  ],
+  "country.NO": [
+   "bea54a34",
+   "النرويج"
+  ],
+  "country.NP": [
+   "e15a18aa",
+   "نيبال"
+  ],
+  "country.NR": [
+   "57e90088",
+   "ناورو"
+  ],
+  "country.NU": [
+   "4956c209",
+   "نيوي"
+  ],
+  "country.NZ": [
+   "2898e16d",
+   "نيوزيلندا"
+  ],
+  "country.OM": [
+   "c3ce4bf8",
+   "عُمان"
+  ],
+  "country.PA": [
+   "c3668f58",
+   "بنما"
+  ],
+  "country.PC": [
+   "27b6b867",
+   "جماعة المحيط الهادئ"
+  ],
+  "country.PE": [
+   "508731a3",
+   "بيرو"
+  ],
+  "country.PF": [
+   "0b6e276f",
+   "بولينيزيا الفرنسية"
+  ],
+  "country.PG": [
+   "c65742ce",
+   "بابوا غينيا الجديدة"
+  ],
+  "country.PH": [
+   "c3782c86",
+   "الفلبين"
+  ],
+  "country.PK": [
+   "e2567312",
+   "باكستان"
+  ],
+  "country.PL": [
+   "7f69649a",
+   "بولندا"
+  ],
+  "country.PM": [
+   "0d7ea61e",
+   "سان بيير وميكلون"
+  ],
+  "country.PN": [
+   "0f8a1e6a",
+   "جزر بيتكيرن"
+  ],
+  "country.PR": [
+   "d9aa43ea",
+   "بورتوريكو"
+  ],
+  "country.PS": [
+   "1d13389b",
+   "دولة فلسطين"
+  ],
+  "country.PT": [
+   "4c7de2c3",
+   "البرتغال"
+  ],
+  "country.PW": [
+   "7fa64773",
+   "بالاو"
+  ],
+  "country.PY": [
+   "7fb4d179",
+   "باراغواي"
+  ],
+  "country.QA": [
+   "55ccc501",
+   "قطر"
+  ],
+  "country.RE": [
+   "7cdf573b",
+   "لا ريونيون"
+  ],
+  "country.RO": [
+   "ea23726d",
+   "رومانيا"
+  ],
+  "country.RS": [
+   "e8739c83",
+   "صربيا"
+  ],
+  "country.RU": [
+   "33a3d8ed",
+   "روسيا"
+  ],
+  "country.RW": [
+   "12c8f8f4",
+   "رواندا"
+  ],
+  "country.SA": [
+   "ed9ad136",
+   "المملكة العربية السعودية"
+  ],
+  "country.SB": [
+   "cff4c58d",
+   "جزر سليمان"
+  ],
+  "country.SC": [
+   "d1d63320",
+   "سيشل"
+  ],
+  "country.SD": [
+   "ed68d4de",
+   "السودان"
+  ],
+  "country.SE": [
+   "85363713",
+   "السويد"
+  ],
+  "country.SG": [
+   "c96dd81d",
+   "سنغافورة"
+  ],
+  "country.SH": [
+   "7a80d902",
+   "سانت هيلينا وأسينشن وتريستان دا كونا"
+  ],
+  "country.SI": [
+   "56059e7f",
+   "سلوفينيا"
+  ],
+  "country.SJ": [
+   "4bfb49f1",
+   "سفالبارد ويان ماين"
+  ],
+  "country.SK": [
+   "a2ea3384",
+   "سلوفاكيا"
+  ],
+  "country.SL": [
+   "f405b98d",
+   "سيراليون"
+  ],
+  "country.SM": [
+   "230450a2",
+   "سان مارينو"
+  ],
+  "country.SN": [
+   "364e5f65",
+   "السنغال"
+  ],
+  "country.SO": [
+   "bd05d324",
+   "الصومال"
+  ],
+  "country.SR": [
+   "b1cb8eac",
+   "سورينام"
+  ],
+  "country.SS": [
+   "8fe5a931",
+   "جنوب السودان"
+  ],
+  "country.ST": [
+   "82204175",
+   "ساو تومي وبرينسيب"
+  ],
+  "country.SV": [
+   "c408d26c",
+   "السلفادور"
+  ],
+  "country.SX": [
+   "bba28b08",
+   "سينت مارتن"
+  ],
+  "country.SY": [
+   "cf6ac29b",
+   "سوريا"
+  ],
+  "country.SZ": [
+   "e0568e4c",
+   "إسواتيني"
+  ],
+  "country.TC": [
+   "8cef06ec",
+   "جزر توركس وكايكوس"
+  ],
+  "country.TD": [
+   "4256e512",
+   "تشاد"
+  ],
+  "country.TF": [
+   "e0591152",
+   "الأقاليم الجنوبية الفرنسية"
+  ],
+  "country.TG": [
+   "4080343e",
+   "توغو"
+  ],
+  "country.TH": [
+   "6e49e650",
+   "تايلاند"
+  ],
+  "country.TJ": [
+   "066b0213",
+   "طاجيكستان"
+  ],
+  "country.TK": [
+   "39fc1503",
+   "توكيلاو"
+  ],
+  "country.TL": [
+   "6303e847",
+   "تيمور الشرقية"
+  ],
+  "country.TM": [
+   "b3dfc850",
+   "تركمانستان"
+  ],
+  "country.TN": [
+   "4609682a",
+   "تونس"
+  ],
+  "country.TO": [
+   "310bc325",
+   "تونغا"
+  ],
+  "country.TR": [
+   "d15b2145",
+   "تركيا"
+  ],
+  "country.TT": [
+   "0c0177b5",
+   "ترينيداد وتوباغو"
+  ],
+  "country.TV": [
+   "30b1ff9a",
+   "توفالو"
+  ],
+  "country.TW": [
+   "dd76af19",
+   "تايوان"
+  ],
+  "country.TZ": [
+   "9555664f",
+   "تنزانيا"
+  ],
+  "country.UA": [
+   "580eedc6",
+   "أوكرانيا"
+  ],
+  "country.UG": [
+   "893d5385",
+   "أوغندا"
+  ],
+  "country.UM": [
+   "6691c798",
+   "جزر الولايات المتحدة النائية"
+  ],
+  "country.UN": [
+   "c3c27cfe",
+   "الأمم المتحدة"
+  ],
+  "country.US": [
+   "dbab4112",
+   "الولايات المتحدة الأمريكية"
+  ],
+  "country.UY": [
+   "fe2403f2",
+   "الأوروغواي"
+  ],
+  "country.UZ": [
+   "4bc2f1c2",
+   "أوزبكستان"
+  ],
+  "country.VA": [
+   "5683fdbf",
+   "الكرسي الرسولي"
+  ],
+  "country.VC": [
+   "b225fd33",
+   "سانت فنسنت وجزر غرينادين"
+  ],
+  "country.VE": [
+   "020e438b",
+   "فنزويلا"
+  ],
+  "country.VG": [
+   "9695b367",
+   "جزر العذراء البريطانية"
+  ],
+  "country.VI": [
+   "d407b5fa",
+   "جزر العذراء الأمريكية"
+  ],
+  "country.VN": [
+   "2e5e8106",
+   "فيتنام"
+  ],
+  "country.VU": [
+   "c5b2a6de",
+   "فانواتو"
+  ],
+  "country.WF": [
+   "a9f21d07",
+   "واليس وفوتونا"
+  ],
+  "country.WS": [
+   "0ea781cd",
+   "ساموا"
+  ],
+  "country.XK": [
+   "4a867424",
+   "كوسوفو"
+  ],
+  "country.XX": [
+   "b764cdc0",
+   "غير معروف"
+  ],
+  "country.YE": [
+   "21c1903a",
+   "اليمن"
+  ],
+  "country.YT": [
+   "d08b4a0f",
+   "مايوت"
+  ],
+  "country.ZA": [
+   "3e049d78",
+   "جنوب أفريقيا"
+  ],
+  "country.ZM": [
+   "b5f9221a",
+   "زامبيا"
+  ],
+  "country.ZW": [
+   "c72199a8",
+   "زيمبابوي"
+  ],
+  "dashboard.came_from": [
+   "9cf1e825",
+   "جاؤوا من"
+  ],
+  "dashboard.channel.direct": [
+   "55728b07",
+   "كتبوا العنوان أو استخدموا إشارة مرجعية"
+  ],
+  "dashboard.channel.email": [
+   "427a953c",
+   "بريد إلكتروني"
+  ],
+  "dashboard.channel.organic_search": [
+   "fbc631bc",
+   "محرك بحث"
+  ],
+  "dashboard.channel.organic_social": [
+   "b904a771",
+   "وسائل التواصل الاجتماعي"
+  ],
+  "dashboard.channel.organic_video": [
+   "4d718f6a",
+   "موقع فيديو"
+  ],
+  "dashboard.channel.paid_search": [
+   "32af1487",
+   "إعلان بحث"
+  ],
+  "dashboard.channel.paid_social": [
+   "24dc027d",
+   "إعلان على وسائل التواصل الاجتماعي"
+  ],
+  "dashboard.channel.referral": [
+   "a49859b9",
+   "رابط على موقع آخر"
+  ],
+  "dashboard.channel.unassigned": [
+   "bb76b66a",
+   "لم تستطع Google التحديد"
+  ],
+  "dashboard.count.many": [
+   "b7692abe",
+   {
+    "zero": "<b>{count}</b> <span>أشخاص قرؤوا موقعك خلال {window}.</span>",
+    "two": "<b>{count}</b> <span>شخصان قرآ موقعك خلال {window}.</span>",
+    "few": "<b>{count}</b> <span>أشخاص قرؤوا موقعك خلال {window}.</span>",
+    "many": "<b>{count}</b> <span>شخصًا قرؤوا موقعك خلال {window}.</span>",
+    "other": "<b>{count}</b> <span>شخص قرؤوا موقعك خلال {window}.</span>"
+   }
+  ],
+  "dashboard.count.none": [
+   "4bfdbbf9",
+   "لم يقرأ أحد موقعك خلال {window}، على حد علم Google."
+  ],
+  "dashboard.count.one": [
+   "473234ed",
+   "<b>{count}</b> <span>شخص قرأ موقعك خلال {window}.</span>"
+  ],
+  "dashboard.country": [
+   "701d021d",
+   "البلد"
+  ],
+  "dashboard.day": [
+   "89d27939",
+   "{day}: {people}"
+  ],
+  "dashboard.each_day": [
+   "3ec85e36",
+   "الأشخاص كل يوم"
+  ],
+  "dashboard.each_month": [
+   "4db23579",
+   "الأشخاص كل شهر"
+  ],
+  "dashboard.how": [
+   "e7e003e8",
+   "كيف وجدوك"
+  ],
+  "dashboard.minutes": [
+   "c4521614",
+   "{minutes} د {seconds} ث"
+  ],
+  "dashboard.nobody": [
+   "6382b3cc",
+   "لا أحد"
+  ],
+  "dashboard.off": [
+   "49409ef6",
+   "أعداد الزوار متوقفة. يستطيع Pressless قراءتها من Google Analytics إن سجّلت الدخول باستخدام Google: <a href=\"{page}\">شغّل أعداد الزوار</a>."
+  ],
+  "dashboard.page": [
+   "0a30a815",
+   "الصفحة"
+  ],
+  "dashboard.people": [
+   "7db20897",
+   "الأشخاص"
+  ],
+  "dashboard.people.many": [
+   "7dbd74fb",
+   {
+    "zero": "{count} أشخاص",
+    "two": "{count} شخصان",
+    "few": "{count} أشخاص",
+    "many": "{count} شخصًا",
+    "other": "{count} شخص"
+   }
+  ],
+  "dashboard.people.one": [
+   "7af98524",
+   "{count} شخص"
+  ],
+  "dashboard.region": [
+   "7db4aedb",
+   "المقاطعة أو الولاية"
+  ],
+  "dashboard.seconds": [
+   "5307d20d",
+   "{seconds} ث"
+  ],
+  "dashboard.sign_in_again": [
+   "621c7620",
+   "إن لم تعد Google تقبل تسجيل الدخول، <a href=\"{page}\">فسجّل الدخول مجددًا</a>."
+  ],
+  "dashboard.stale": [
+   "83994e7d",
+   "لم تعطِ Google أرقامًا جديدة الآن، لذا هذه أرقام {when}."
+  ],
+  "dashboard.time_on_page": [
+   "b0a87c6b",
+   "الوقت في الصفحة"
+  ],
+  "dashboard.title": [
+   "ea6d49cb",
+   "من يقرأ"
+  ],
+  "dashboard.unknown_country": [
+   "6460bed6",
+   "مكان لم تستطع Google تحديده"
+  ],
+  "dashboard.updated": [
+   "ac49c7bf",
+   "آخر تحديث {when}."
+  ],
+  "dashboard.views": [
+   "69c40459",
+   "المشاهدات"
+  ],
+  "dashboard.visits": [
+   "f514c310",
+   "الزيارات"
+  ],
+  "dashboard.what": [
+   "9eec6ba2",
+   "ماذا قرؤوا"
+  ],
+  "dashboard.when": [
+   "71b4bbae",
+   "{date} الساعة {clock}"
+  ],
+  "dashboard.where": [
+   "a8609d48",
+   "أين هم"
+  ],
+  "dashboard.where_within": [
+   "83dcd42c",
+   "أي مقاطعة أو ولاية"
+  ],
+  "dashboard.window.28": [
+   "91914158",
+   "آخر 4 أسابيع"
+  ],
+  "dashboard.window.28.phrase": [
+   "ae673a5d",
+   "آخر 4 أسابيع"
+  ],
+  "dashboard.window.365": [
+   "b77eef69",
+   "آخر 12 شهرًا"
+  ],
+  "dashboard.window.365.phrase": [
+   "2ac8091b",
+   "آخر 12 شهرًا"
+  ],
+  "dashboard.window.7": [
+   "0603deca",
+   "آخر 7 أيام"
+  ],
+  "dashboard.window.7.phrase": [
+   "0485c747",
+   "آخر 7 أيام"
+  ],
+  "date.day.0": [
+   "f40d7f51",
+   "الاثنين"
+  ],
+  "date.day.1": [
+   "d1eb39b0",
+   "الثلاثاء"
+  ],
+  "date.day.2": [
+   "58339f45",
+   "الأربعاء"
+  ],
+  "date.day.3": [
+   "7da11212",
+   "الخميس"
+  ],
+  "date.day.4": [
+   "66dab40c",
+   "الجمعة"
+  ],
+  "date.day.5": [
+   "fdeb71b5",
+   "السبت"
+  ],
+  "date.day.6": [
+   "db18f17f",
+   "الأحد"
+  ],
+  "date.long": [
+   "ade39ee8",
+   "{day} {month} {year}"
+  ],
+  "date.medium": [
+   "70fba1e6",
+   "{day} {mon} {year}"
+  ],
+  "date.mon.1": [
+   "5c5db120",
+   "يناير"
+  ],
+  "date.mon.10": [
+   "6877e849",
+   "أكتوبر"
+  ],
+  "date.mon.11": [
+   "3e630d29",
+   "نوفمبر"
+  ],
+  "date.mon.12": [
+   "f2a0cfbc",
+   "ديسمبر"
+  ],
+  "date.mon.2": [
+   "caf71b3f",
+   "فبراير"
+  ],
+  "date.mon.3": [
+   "b4b7d381",
+   "مارس"
+  ],
+  "date.mon.4": [
+   "617531b4",
+   "أبريل"
+  ],
+  "date.mon.5": [
+   "8c78fe5b",
+   "مايو"
+  ],
+  "date.mon.6": [
+   "b27fd46e",
+   "يونيو"
+  ],
+  "date.mon.7": [
+   "c43f56b9",
+   "يوليو"
+  ],
+  "date.mon.8": [
+   "41e1d82a",
+   "أغسطس"
+  ],
+  "date.mon.9": [
+   "451e2b71",
+   "سبتمبر"
+  ],
+  "date.mon_year": [
+   "d5ea3a95",
+   "{mon} {year}"
+  ],
+  "date.month.1": [
+   "37082e68",
+   "يناير"
+  ],
+  "date.month.10": [
+   "fdd79178",
+   "أكتوبر"
+  ],
+  "date.month.11": [
+   "9de6fe1d",
+   "نوفمبر"
+  ],
+  "date.month.12": [
+   "8fb204ca",
+   "ديسمبر"
+  ],
+  "date.month.2": [
+   "c877c6ff",
+   "فبراير"
+  ],
+  "date.month.3": [
+   "9d95a2cf",
+   "مارس"
+  ],
+  "date.month.4": [
+   "4afe6ea1",
+   "أبريل"
+  ],
+  "date.month.5": [
+   "8c78fe5b",
+   "مايو"
+  ],
+  "date.month.6": [
+   "d5808c0e",
+   "يونيو"
+  ],
+  "date.month.7": [
+   "e9cf7a1c",
+   "يوليو"
+  ],
+  "date.month.8": [
+   "a66d8970",
+   "أغسطس"
+  ],
+  "date.month.9": [
+   "cd559ea0",
+   "سبتمبر"
+  ],
+  "date.month_year": [
+   "d2d73eec",
+   "{month} {year}"
+  ],
+  "date.of.1": [
+   "37082e68",
+   "يناير"
+  ],
+  "date.of.10": [
+   "fdd79178",
+   "أكتوبر"
+  ],
+  "date.of.11": [
+   "9de6fe1d",
+   "نوفمبر"
+  ],
+  "date.of.12": [
+   "8fb204ca",
+   "ديسمبر"
+  ],
+  "date.of.2": [
+   "c877c6ff",
+   "فبراير"
+  ],
+  "date.of.3": [
+   "9d95a2cf",
+   "مارس"
+  ],
+  "date.of.4": [
+   "4afe6ea1",
+   "أبريل"
+  ],
+  "date.of.5": [
+   "8c78fe5b",
+   "مايو"
+  ],
+  "date.of.6": [
+   "d5808c0e",
+   "يونيو"
+  ],
+  "date.of.7": [
+   "e9cf7a1c",
+   "يوليو"
+  ],
+  "date.of.8": [
+   "a66d8970",
+   "أغسطس"
+  ],
+  "date.of.9": [
+   "cd559ea0",
+   "سبتمبر"
+  ],
+  "date.short": [
+   "13346039",
+   "{day} {mon}"
+  ],
+  "date.weekday": [
+   "4cb90d35",
+   "{weekday} {day} {mon}"
+  ],
+  "domain.change": [
+   "38804fcf",
+   "النقر على «التالي» يغيّر هذه على GitHub:"
+  ],
+  "domain.change.address": [
+   "c3689a57",
+   "يصبح عنوان موقعك {domain}."
+  ],
+  "domain.change.file": [
+   "3b037137",
+   "يضيف Pressless ملفًا، CNAME، يحتوي على {domain}. ويبقى في سجل المستودع."
+  ],
+  "domain.change.gap": [
+   "4ff78d25",
+   "سيُحوَّل عنوانك القديم إلى {domain}. إلى أن يحصل بائع نطاقك على السجلات أدناه، لا يمكن الوصول إلى موقعك، لذا جهّزها لإدخالها فورًا."
+  ],
+  "domain.change.next": [
+   "9cedfcec",
+   "انقر «التالي» عندما تكون جاهزًا."
+  ],
+  "domain.change.ready": [
+   "7c32b914",
+   "هذه ما ستدخله لدى بائع نطاقك:"
+  ],
+  "domain.change.verify": [
+   "5cbbe037",
+   "ينصح GitHub بالتحقق من الاسم لدى GitHub أولًا، حتى لا يستطيع أي حساب آخر المطالبة به. هذا اختياري، ويتم في إعدادات Pages لحسابك على GitHub."
+  ],
+  "domain.done": [
+   "f788fa26",
+   "عنوان موقعك الآن {link}، ويُفتح بأمان."
+  ],
+  "domain.done.heading": [
+   "e849d39d",
+   "أصبح لموقعك اسم نطاق خاص"
+  ],
+  "domain.done.publish": [
+   "5228064b",
+   "انشر مرة أخرى، حتى تحمل خريطة موقعك لمحركات البحث وتحويلاته العنوان الجديد."
+  ],
+  "domain.done.remove": [
+   "feae9791",
+   "للتوقف عن استخدام هذا الاسم، أزِله من إعدادات Pages لمستودعك على GitHub، ثم غيّر عنوان موقعك في الإعدادات."
+  ],
+  "domain.field": [
+   "4cbcc019",
+   "اسم نطاقك"
+  ],
+  "domain.hint.alphabet": [
+   "50e36ff0",
+   "لا يستطيع Pressless التحقق من اسم بهذه الأبجدية بعد. اكتبه كما يعرضه بائع نطاقك بالحروف من a إلى z، بالصيغة التي تبدأ بـ xn--."
+  ],
+  "domain.hint.certificate_failed": [
+   "bcb86cb8",
+   "تعذّر على GitHub إنشاء الشهادة. تأكد من أن بائع نطاقك لا يملك إلا السجلات المعروضة في الخطوة السابقة، ثم انتظر وانقر «التالي» مرة أخرى."
+  ],
+  "domain.hint.certificate_wait": [
+   "10f9fd83",
+   "الشهادة ليست جاهزة بعد. لا يوجد خطأ، ويمكنك المغادرة والعودة. يقول GitHub إن ذلك قد يستغرق حتى 24 ساعة."
+  ],
+  "domain.hint.name": [
+   "6689b686",
+   "اكتب الاسم الذي اشتريته، مثل example.com."
+  ],
+  "domain.hint.not_serving": [
+   "8bdd65e1",
+   "لا يقدّم GitHub Pages المجلد الرئيسي لهذا المستودع، لذا لن يصل اسم النطاق إلى موقعك. انشر موقعك أولًا، ثم عُد."
+  ],
+  "domain.hint.takeover": [
+   "b4dce39b",
+   "لا يزال موقعك يُبنى بواسطة GitHub Actions. حوّله إلى Pressless أولًا، بالنشر، ثم عُد."
+  ],
+  "domain.intro": [
+   "6b2d1229",
+   "إن كنت قد اشتريت عنوان ويب، مثل example.com، يمكن أن يظهر موقعك عليه. اكتبه أدناه. لن يتغير شيء بعد."
+  ],
+  "domain.leave": [
+   "b1c80427",
+   "يمكنك إغلاق هذا والعودة. الإعدادات، ثم «استخدام اسم نطاقك الخاص»، يفتح هذه الخطوة مجددًا. انقر «التالي» عندما يقود الاسم إلى GitHub."
+  ],
+  "domain.records.name": [
+   "c7e114e7",
+   "الاسم أو المضيف"
+  ],
+  "domain.records.part": [
+   "bdabd056",
+   "{domain} جزء من {bought}. سجّل الدخول حيث اشتريت {bought}، وافتح إعدادات DNS الخاصة به، وأضف هذا السجل. أزِل أي سجل آخر بالاسم {part}، لأنه قد يمنع العنوان الآمن من العمل:"
+  ],
+  "domain.records.type": [
+   "baaddf70",
+   "النوع"
+  ],
+  "domain.records.value": [
+   "99fad8cf",
+   "القيمة أو يشير إلى"
+  ],
+  "domain.records.whole": [
+   "a0fcce1a",
+   "سجّل الدخول حيث اشتريت {domain}، وافتح إعدادات DNS الخاصة به، وأضف كلًّا من هذه. أزِل أي سجل A أو AAAA آخر بالاسم @، لأنه قد يمنع العنوان الآمن من العمل:"
+  ],
+  "domain.records.www": [
+   "4ecab56c",
+   "اشتريت {bought}، وتريد {domain}. سجّل الدخول حيث اشتريته، وافتح إعدادات DNS الخاصة به، وأضف كلًّا من هذه. أزِل أي سجل آخر بالاسم نفسه، لأنه قد يمنع العنوان الآمن من العمل:"
+  ],
+  "domain.secure": [
+   "d79b33df",
+   "ينشئ GitHub الآن شهادة أمان لـ {domain}، تتيح فتحه عبر https. قد يستغرق ذلك بعض الوقت بعد أن يقود الاسم إلى GitHub. انقر «التالي» للتحقق. إن كانت جاهزة، يشغّل Pressless العنوان الآمن."
+  ],
+  "domain.set": [
+   "a2ed1d0a",
+   "يعرف GitHub الآن أن موقعك ينتمي إلى {domain}. أدخل هذه لدى بائع نطاقك الآن:"
+  ],
+  "domain.settings_link": [
+   "9d3805b8",
+   "استخدام اسم نطاقك الخاص"
+  ],
+  "domain.state.elsewhere": [
+   "229832ad",
+   "يقود الاسم إلى مكان غير GitHub. ابحث عن سجل آخر، إلا إن كنت تستخدم خدمة مثل Cloudflare أمام موقعك."
+  ],
+  "domain.state.not_yet": [
+   "ca5b2e5d",
+   "لا يستطيع هذا الكمبيوتر العثور على الاسم بعد. بعد إدخال السجلات، قد يستغرق وصوله إلى كل مكان حتى 24 ساعة."
+  ],
+  "domain.state.ready": [
+   "ecd13fe9",
+   "يقود الاسم الآن إلى GitHub، على حد ما يراه هذا الكمبيوتر."
+  ],
+  "domain.step.change": [
+   "6eb4bc42",
+   "ما الذي سيتغير"
+  ],
+  "domain.step.name": [
+   "ce3be6a7",
+   "اسم نطاقك الخاص"
+  ],
+  "domain.step.records": [
+   "2dc2a535",
+   "أخبر بائع نطاقك"
+  ],
+  "domain.step.secure": [
+   "5ad14205",
+   "العنوان الآمن"
+  ],
+  "editor.add_photograph": [
+   "c1bab482",
+   "إضافة صورة"
+  ],
+  "editor.address": [
+   "56ef8f20",
+   "عنوان الويب"
+  ],
+  "editor.bin_proof": [
+   "21858b04",
+   "التخلص من هذه النسخة التجريبية"
+  ],
+  "editor.categories": [
+   "b8b1d894",
+   "التصنيفات"
+  ],
+  "editor.change_address": [
+   "924eb001",
+   "تغيير العنوان"
+  ],
+  "editor.hint.bad_address": [
+   "f5d480f3",
+   "لا يستخدم العنوان إلا الحروف من a إلى z، والأرقام من 0 إلى 9، والشرطة -."
+  ],
+  "editor.hint.forwarded": [
+   "5d0c22a4",
+   "العنوان القديم لتدوينة أخرى يُحوَّل من هناك."
+  ],
+  "editor.hint.gone": [
+   "879ba4ad",
+   "هذه التدوينة لم تعد موجودة."
+  ],
+  "editor.hint.proof": [
+   "d3e0e4ad",
+   "لا يمكن تغيير عنوان النسخة التجريبية."
+  ],
+  "editor.hint.proof_waiting": [
+   "afef866f",
+   "أرسل تغييراتك إلى موقعك، أو تخلّص من هذه النسخة التجريبية، ثم غيّر العنوان."
+  ],
+  "editor.hint.taken": [
+   "17e5d79d",
+   "تستخدم تدوينة أخرى هذا العنوان بالفعل."
+  ],
+  "editor.journal.kept_off": [
+   "8afafd72",
+   "هذه التدوينات محفوظة هنا، ولا تظهر على موقعك ما دامت اليوميات متوقفة."
+  ],
+  "editor.journal.off": [
+   "8b8f6a27",
+   "يومياتك متوقفة. اليوميات هي الجزء المؤرّخ من الموقع، مثل المدونة: لكل تدوينة صفحة خاصة بها، وتسردها اليوميات من الأحدث إلى الأقدم. ما دامت متوقفة، تبقى تدويناتك هنا ولا تظهر على موقعك. إن كانت قائمتك ترتبط باليوميات، يبقى ذلك الرابط حتى تزيله من الترويسة أو شريط التنقل في شاشة الصفحات."
+  ],
+  "editor.journal.on": [
+   "d5265f93",
+   "يومياتك مُفعّلة: لكل تدوينة منشورة صفحة خاصة بها على موقعك، وتسردها يومياتك من الأحدث إلى الأقدم."
+  ],
+  "editor.journal.on_published": [
+   "7c42bf2e",
+   "إيقافها يزيل تدويناتك المنشورة من موقعك عند النشر التالي؛ وتشغيلها مرة أخرى يعيدها."
+  ],
+  "editor.journal.turn_off": [
+   "96578d8e",
+   "إيقاف اليوميات"
+  ],
+  "editor.journal.turn_on": [
+   "a0e2064c",
+   "تشغيل اليوميات"
+  ],
+  "editor.list.add_home": [
+   "5deea97c",
+   "إضافة صفحة رئيسية"
+  ],
+  "editor.list.add_menu": [
+   "e949e9be",
+   "إضافة قائمة"
+  ],
+  "editor.list.blank": [
+   "ccb49471",
+   "تدوينة فارغة"
+  ],
+  "editor.list.carry_on": [
+   "134be546",
+   "تابع العمل على:"
+  ],
+  "editor.list.changed": [
+   "766017a2",
+   "تغييرات لم تصل إلى موقعك بعد"
+  ],
+  "editor.list.drafts": [
+   "f592e6a4",
+   "المسودات"
+  ],
+  "editor.list.later_changes": [
+   "dc04a91e",
+   "تغييراتك اللاحقة"
+  ],
+  "editor.list.new": [
+   "a62a7c03",
+   "تدوينة جديدة"
+  ],
+  "editor.list.new_page": [
+   "40126b0e",
+   "صفحة جديدة"
+  ],
+  "editor.list.none": [
+   "bd3ce633",
+   "لا شيء بعد."
+  ],
+  "editor.list.on_site": [
+   "c9050e71",
+   "على موقعك"
+  ],
+  "editor.list.page_name": [
+   "25f322d1",
+   "اسم الصفحة"
+  ],
+  "editor.list.pages": [
+   "a14fbf2a",
+   "صفحاتك"
+  ],
+  "editor.list.pages_unreadable": [
+   "f4cecabb",
+   "لا يستطيع Pressless فتح مجلد صفحاتك."
+  ],
+  "editor.list.parts": [
+   "fd83f20a",
+   "أجزاء كل صفحة"
+  ],
+  "editor.list.parts_note": [
+   "dc883e5f",
+   "يظهر أي تغيير في أحد هذه الأجزاء على كل صفحة من موقعك."
+  ],
+  "editor.list.start_from": [
+   "eb3f51dc",
+   "ابدأ من"
+  ],
+  "editor.list.undone": [
+   "b15b95cc",
+   "أُزيلت من موقعك بالتراجع"
+  ],
+  "editor.list.unreadable": [
+   "bdfcabe9",
+   "لا يستطيع Pressless فتح هذا الملف"
+  ],
+  "editor.list.untitled": [
+   "630c74b2",
+   "بلا عنوان"
+  ],
+  "editor.pages.footer": [
+   "26c87bb5",
+   "التذييل"
+  ],
+  "editor.pages.header": [
+   "ba5caa42",
+   "الترويسة"
+  ],
+  "editor.pages.home": [
+   "3a786953",
+   "الرئيسية"
+  ],
+  "editor.pages.navigation": [
+   "3db65f8c",
+   "شريط التنقل"
+  ],
+  "editor.panel.add": [
+   "f552a1e7",
+   "إضافة:"
+  ],
+  "editor.panel.add_button": [
+   "9fd728c6",
+   "إضافة"
+  ],
+  "editor.panel.bold": [
+   "94fee62e",
+   "عريض"
+  ],
+  "editor.panel.caption": [
+   "7e6568d1",
+   "تعليق توضيحي، إن وُجد"
+  ],
+  "editor.panel.choose": [
+   "29afaa1f",
+   "اختيار صورة"
+  ],
+  "editor.panel.colour.accent": [
+   "4caf506b",
+   "لون التمييز في موقعك"
+  ],
+  "editor.panel.colour.muted": [
+   "00bc622b",
+   "الحبر الأهدأ في موقعك"
+  ],
+  "editor.panel.colour.picked": [
+   "b0043728",
+   "أي لون:"
+  ],
+  "editor.panel.colour.use": [
+   "a2b26ff7",
+   "استخدام هذا اللون"
+  ],
+  "editor.panel.italic": [
+   "9bf37cb5",
+   "مائل"
+  ],
+  "editor.panel.link": [
+   "a6a32dbc",
+   "رابط"
+  ],
+  "editor.panel.marks": [
+   "f9b91c22",
+   "علاماته"
+  ],
+  "editor.panel.marks_note": [
+   "098cc6aa",
+   "يستخدم هذا الجزء علامات لا تستطيع الصفحة عرضها أثناء الكتابة، مثل حروف بألوان قوس قزح أو عدد سنوات يُحسب لك. غيّر علاماته هنا."
+  ],
+  "editor.panel.move_down": [
+   "40bb50da",
+   "نقل لأسفل"
+  ],
+  "editor.panel.move_up": [
+   "c66feb5e",
+   "نقل لأعلى"
+  ],
+  "editor.panel.photograph": [
+   "bb1de972",
+   "صورة"
+  ],
+  "editor.panel.remove": [
+   "c3812fc4",
+   "إزالة"
+  ],
+  "editor.panel.title": [
+   "b03b2a01",
+   "هذا القسم"
+  ],
+  "editor.press": [
+   "b277e095",
+   "إرسال إلى الموقع"
+  ],
+  "editor.proof_title": [
+   "70b2a0d1",
+   "نسخة تجريبية (معاينة)"
+  ],
+  "editor.show_marks": [
+   "7371b65a",
+   "عرض العلامات"
+  ],
+  "editor.show_visual": [
+   "a49757bd",
+   "عرض المحرر"
+  ],
+  "editor.site_line": [
+   "36c6c8e2",
+   "تحرير <b>{name}</b> على {address}"
+  ],
+  "editor.site_line.unnamed": [
+   "5af93124",
+   "موقعك"
+  ],
+  "editor.standing.draft": [
+   "47021a76",
+   "مسودة. ليست على موقعك."
+  ],
+  "editor.standing.published": [
+   "b0a3405c",
+   "هذه التدوينة على موقعك. تبقى تغييراتك على هذا الكمبيوتر حتى تنشرها."
+  ],
+  "editor.standing.waiting": [
+   "05e9b3fa",
+   "هذه التغييرات لم تصل إلى موقعك بعد."
+  ],
+  "editor.tags": [
+   "1331275b",
+   "الوسوم"
+  ],
+  "editor.throw_draft": [
+   "02c6fc6a",
+   "التخلص من هذه المسودة"
+  ],
+  "editor.title": [
+   "7e8cd205",
+   "العنوان"
+  ],
+  "editor.undo": [
+   "99607c29",
+   "التراجع عن آخر إرسال"
+  ],
+  "face.about": [
+   "4efca0d1",
+   "حول"
+  ],
+  "face.after_setup": [
+   "4ca59375",
+   "جاهز بعد اكتمال الإعداد"
+  ],
+  "face.files": [
+   "abc7e989",
+   "الملفات"
+  ],
+  "face.forbidden": [
+   "78342a09",
+   "ممنوع"
+  ],
+  "face.help": [
+   "b79cac92",
+   "المساعدة"
+  ],
+  "face.journal": [
+   "43b7c75d",
+   "اليوميات"
+  ],
+  "face.link_spent": [
+   "ea6f3577",
+   "استُخدم هذا الرابط بالفعل. أغلق علامة التبويب هذه وشغّل Pressless مرة أخرى."
+  ],
+  "face.look": [
+   "a0de5719",
+   "المظهر"
+  ],
+  "face.message.ok": [
+   "565339bc",
+   "حسنًا"
+  ],
+  "face.more": [
+   "d47d7cb0",
+   "المزيد"
+  ],
+  "face.not_found": [
+   "e3ebaa16",
+   "غير موجود"
+  ],
+  "face.pages": [
+   "9046da16",
+   "الصفحات"
+  ],
+  "face.report": [
+   "f9154cd7",
+   "اقترح أو أبلغ عن مشكلة"
+  ],
+  "face.running": [
+   "3011c9a3",
+   "Pressless يعمل."
+  ],
+  "face.settings": [
+   "74a883a0",
+   "الإعدادات"
+  ],
+  "face.sites": [
+   "9d769093",
+   "المواقع"
+  ],
+  "face.true_colours": [
+   "971d676a",
+   "عرض المعاينة بألوانها الحقيقية"
+  ],
+  "face.usage": [
+   "accbe5ad",
+   "تقارير الاستخدام"
+  ],
+  "face.view_site": [
+   "155a64f0",
+   "عرض موقعك"
+  ],
+  "face.visitors": [
+   "68f7d7fb",
+   "الزوار"
+  ],
+  "face.your_site": [
+   "5af93124",
+   "موقعك"
+  ],
+  "failure.again": [
+   "aa3090fa",
+   "حاول مرة أخرى. إن تكرر ذلك، فأرسل التفاصيل أدناه إلى من يساعدك."
+  ],
+  "failure.assistant.Refused.next": [
+   "874ab5c8",
+   "لم يتغير شيء."
+  ],
+  "failure.assistant.Refused.what": [
+   "98146f33",
+   "{said}"
+  ],
+  "failure.blocks.SectionRefused.what": [
+   "8f76a556",
+   "تعذّر على Pressless كتابة ذلك الجزء من صفحتك."
+  ],
+  "failure.builder.BuildStopped.next": [
+   "24708dc0",
+   "تحقق من الملف المذكور في التفاصيل أدناه، ثم حاول مرة أخرى. إن تكرر ذلك، فأرسل التفاصيل إلى من يساعدك."
+  ],
+  "failure.builder.BuildStopped.what": [
+   "8b31515d",
+   "تعذّر على Pressless بناء موقعك من أحد ملفاتك."
+  ],
+  "failure.builder.SiteFolderUnusable.what": [
+   "950cabe7",
+   "تعذّر على Pressless الكتابة في المجلد الذي يُبنى فيه موقعك."
+  ],
+  "failure.copy_location": [
+   "83bb108f",
+   "نسخ المسار"
+  ],
+  "failure.credentials.CredentialError.next": [
+   "b9d9e5ef",
+   "إن كانت سلسلة المفاتيح مقفلة، فافتح قفلها وحاول مرة أخرى؛ وإلا فأدخله مرة أخرى في الإعدادات. إن تكرر ذلك، فأرسل التفاصيل أدناه إلى من يساعدك."
+  ],
+  "failure.credentials.CredentialError.what": [
+   "60275a96",
+   "تعذّر على Pressless الوصول بأمان إلى {secret} في سلسلة مفاتيح هذا الكمبيوتر."
+  ],
+  "failure.credentials.NoStore.next": [
+   "12d27946",
+   "أرسل التفاصيل أدناه إلى من يساعدك."
+  ],
+  "failure.credentials.NoStore.what": [
+   "83315ee8",
+   "لم يجد Pressless مكانًا آمنًا على هذا الكمبيوتر لحفظ {secret}."
+  ],
+  "failure.credentials.NotStored.next": [
+   "8dcf995c",
+   "أدخله مرة أخرى في الإعدادات."
+  ],
+  "failure.credentials.NotStored.what": [
+   "c16ff192",
+   "لا يملك Pressless {secret} بعد."
+  ],
+  "failure.editor.AddressRefused.next": [
+   "c47a6c9f",
+   "اختر عنوانًا آخر، أو أبقِ العنوان الحالي."
+  ],
+  "failure.editor.AddressRefused.what": [
+   "e8231168",
+   "{hint}"
+  ],
+  "failure.editor.BlocksUnreadable.next": [
+   "17fb3548",
+   "افتح هذه التدوينة مرة أخرى لمتابعة العمل، أو استخدم «عرض العلامات»."
+  ],
+  "failure.editor.BlocksUnreadable.what": [
+   "8761ef49",
+   "لم يُحفظ: تعذّر على Pressless الإبقاء على فقرات تدوينتك كما تركتها."
+  ],
+  "failure.editor.ChangedElsewhere.next": [
+   "0fc7bebf",
+   "انسخ ما كتبته منذ ذلك الحين، ثم افتح التدوينة مرة أخرى من اليوميات."
+  ],
+  "failure.editor.ChangedElsewhere.what": [
+   "c16d3e94",
+   "تغيّرت هذه التدوينة في نافذة أخرى أو خارج Pressless، لذا لم يحفظ Pressless فوقها."
+  ],
+  "failure.editor.TooManyCopies.next": [
+   "67292a1b",
+   "افتح مجلد Pressless-data، واحتفظ بإحدى تلك المسودات، وانقل الأخرى خارج مجلد المسودات."
+  ],
+  "failure.editor.TooManyCopies.what": [
+   "624d68b1",
+   "تحتوي أكثر من مسودة على تغييرات غير منشورة لهذه التدوينة، لذا لم يفتحها Pressless."
+  ],
+  "failure.face.FolderNotOpened.next": [
+   "984dbe3d",
+   "استخدم «نسخ المسار» بدلًا من ذلك، والصقه في مدير الملفات."
+  ],
+  "failure.face.FolderNotOpened.what": [
+   "ac17c864",
+   "تعذّر على Pressless فتح المجلد."
+  ],
+  "failure.face.NoRoom.next": [
+   "09cd5804",
+   "وفّر بعض المساحة على قرص هذا الكمبيوتر، ثم أرسل الملف مرة أخرى."
+  ],
+  "failure.face.NoRoom.what": [
+   "b7bce042",
+   "لا توجد مساحة كافية على قرص هذا الكمبيوتر لاستيعاب ذلك الملف."
+  ],
+  "failure.files.NotAllowed.next": [
+   "b8c81905",
+   "اختر ملف MP3 أو Ogg أو WAV أو M4A أو MP4 أو WebM أو PDF أو ZIP أو ملفًا نصيًا عاديًا، باسم ينتهي بامتداد نوعه."
+  ],
+  "failure.files.NotAllowed.what": [
+   "8bb26fa2",
+   "ذلك الملف ليس من نوع يستطيع Pressless وضعه على موقعك، أو أن اسمه لا يطابق محتواه، لذا لم يُضف."
+  ],
+  "failure.files.TooLarge.next": [
+   "549bb90a",
+   "صغّر الملف، أو ضعه في مكان آخر واكتب عنوانه بدلًا منه."
+  ],
+  "failure.files.TooLarge.what": [
+   "e1d6166f",
+   "ذلك الملف أكبر من {mib} MiB (نحو {mb} MB)، لذا لم يُضف."
+  ],
+  "failure.files_screen.FileInUse.next": [
+   "328ea32a",
+   "أخرجه من تلك الصفحات أولًا، مع نشر أي صفحة لا تزال قيد التحرير أو تجاهل تغييراتها، ثم احذفه."
+  ],
+  "failure.files_screen.FileInUse.what": [
+   "3b0a0c8f",
+   "ذلك الملف مستخدم في {pages}، لذا لم يُحذف."
+  ],
+  "failure.github_signin.Declined.next": [
+   "21bc03fd",
+   "سجّل الدخول إلى GitHub مجددًا من الإعدادات متى شئت."
+  ],
+  "failure.github_signin.Declined.what": [
+   "27af435a",
+   "أُلغي تسجيل الدخول على GitHub."
+  ],
+  "failure.github_signin.Expired.next": [
+   "8ef472f6",
+   "سجّل الدخول إلى GitHub مجددًا من الإعدادات."
+  ],
+  "failure.github_signin.Expired.what": [
+   "e815cc08",
+   "انتهت صلاحية رمز تسجيل الدخول إلى GitHub."
+  ],
+  "failure.github_signin.Pending.next": [
+   "9e9fd091",
+   "اكتب الرمز في صفحة GitHub، وانقر Authorize، ثم حاول مرة أخرى."
+  ],
+  "failure.github_signin.Pending.what": [
+   "56f5cf02",
+   "لم يتلقَّ GitHub ردك بعد."
+  ],
+  "failure.github_signin.SignedOut.link": [
+   "2e5f7935",
+   "سجّل الدخول إلى GitHub مجددًا"
+  ],
+  "failure.github_signin.SignedOut.next": [
+   "af9a7566",
+   "سجّل الدخول إلى GitHub مجددًا في الإعدادات، ثم حاول مرة أخرى."
+  ],
+  "failure.github_signin.SignedOut.what": [
+   "5d4e3573",
+   "سجّل GitHub خروج Pressless."
+  ],
+  "failure.google_signin.Declined.next": [
+   "4eda45a3",
+   "سجّل الدخول باستخدام Google من الإعدادات متى شئت."
+  ],
+  "failure.google_signin.Declined.what": [
+   "4bdf3691",
+   "اخترت ألا تسمح لـ Pressless بقراءة أعداد زوارك."
+  ],
+  "failure.google_signin.Expired.next": [
+   "3a295ead",
+   "سجّل الدخول باستخدام Google مجددًا من الإعدادات."
+  ],
+  "failure.google_signin.Expired.what": [
+   "0330fd79",
+   "استغرق تسجيل الدخول باستخدام Google وقتًا طويلًا."
+  ],
+  "failure.insights.InsightsError.next": [
+   "43f14899",
+   "حاول مرة أخرى لاحقًا. إن تكرر ذلك، فأرسل التفاصيل أدناه إلى من يساعدك."
+  ],
+  "failure.insights.InsightsError.what": [
+   "6cd49fb1",
+   "أرسلت Google ردًا لا يستطيع Pressless استخدامه."
+  ],
+  "failure.insights.NotConfigured.next": [
+   "bf1da4d7",
+   "أعِدّ لوحة المعلومات في الإعدادات إن أردت رؤيتها."
+  ],
+  "failure.insights.NotConfigured.what": [
+   "78e4e2f2",
+   "أعداد الزوار غير مُعدّة."
+  ],
+  "failure.insights.RateLimited.next": [
+   "ef7fbdb0",
+   "حاول مرة أخرى لاحقًا."
+  ],
+  "failure.insights.RateLimited.what": [
+   "b511ced8",
+   "طلبت Google من Pressless الانتظار قبل أن يسأل مرة أخرى."
+  ],
+  "failure.insights.Refused.next": [
+   "1d81187f",
+   "سجّل الدخول إلى Google مجددًا من الإعدادات."
+  ],
+  "failure.insights.Refused.what": [
+   "7b8142da",
+   "لم تسمح Google لـ Pressless بقراءة أعداد زوارك."
+  ],
+  "failure.insights.Unreachable.next": [
+   "176afd02",
+   "تحقق من اتصالك بالإنترنت وحاول مرة أخرى."
+  ],
+  "failure.insights.Unreachable.what": [
+   "c9bce398",
+   "تعذّر على Pressless الوصول إلى Google."
+  ],
+  "failure.installer.InstallFailed.next": [
+   "43f14899",
+   "حاول مرة أخرى لاحقًا. إن تكرر ذلك، فأرسل التفاصيل أدناه إلى من يساعدك."
+  ],
+  "failure.installer.InstallFailed.what": [
+   "53de59ca",
+   "تعذّر على Pressless وضع الإصدار الجديد في مكانه. لا يزال هذا الإصدار مثبتًا."
+  ],
+  "failure.installer.UpdateError.next": [
+   "0081b8ae",
+   "تابع استخدام هذا الإصدار، وحاول مرة أخرى لاحقًا."
+  ],
+  "failure.installer.UpdateError.what": [
+   "6ddd6d70",
+   "تعذّر على Pressless تحديث نفسه."
+  ],
+  "failure.jpegxl.NotInstalled.next": [
+   "10d8e131",
+   "أضف دعم JPEG XL من الإعدادات أولًا."
+  ],
+  "failure.jpegxl.NotInstalled.what": [
+   "a88c9a6e",
+   "هذه صورة بصيغة JPEG XL."
+  ],
+  "failure.log": [
+   "f9dbf2f5",
+   "السجل هو {log}، والجزء الأقدم منه {old}، في مجلد Pressless-data بجانب البرنامج."
+  ],
+  "failure.look.LookUnreadable.next": [
+   "3cebd3fa",
+   "يحتفظ موقعك بمظهره الحالي. إن عُدّل الملف look/choices.json في مجلد Pressless الخاص يدويًا، فأعد النسخة السابقة من سلة المهملات."
+  ],
+  "failure.look.LookUnreadable.what": [
+   "dfdee5ac",
+   "تعذّر على Pressless قراءة الإعدادات التي يُبنى منها مظهر موقعك، لذا لم يغيّر شيئًا."
+  ],
+  "failure.look_screen.LookRefused.next": [
+   "61ccabad",
+   "افتح شاشة المظهر مرة أخرى واختر من جديد."
+  ],
+  "failure.look_screen.LookRefused.what": [
+   "17d11667",
+   "أحد خيارات المظهر ليس مما يقدمه Pressless، لذا لم يُحفظ شيء."
+  ],
+  "failure.main.PortHeld.next": [
+   "de9b2831",
+   "أغلق ذلك البرنامج، أو شغّل Pressless من دون {name}."
+  ],
+  "failure.main.PortHeld.what": [
+   "6c330b98",
+   "تعذّر تشغيل Pressless على المنفذ {port} الذي يطلبه {name}: برنامج آخر يستخدمه."
+  ],
+  "failure.manual.ManualMissing.next": [
+   "7757150f",
+   "كل شيء آخر لا يزال يعمل. نزّل Pressless مرة أخرى لاستعادة الدليل."
+  ],
+  "failure.manual.ManualMissing.what": [
+   "7cd26e5c",
+   "تعذّر على Pressless العثور على دليله، لذا قد تكون هذه النسخة من Pressless تالفة."
+  ],
+  "failure.marks.Unwritable.next": [
+   "952eae21",
+   "أزل التنسيق عن تلك الكلمات، أو استخدم «عرض العلامات» لرؤيتها."
+  ],
+  "failure.marks.Unwritable.what": [
+   "4261755a",
+   "لم يُحفظ: لا يستطيع Pressless الإبقاء على ذلك التنسيق في علامات تدوينتك."
+  ],
+  "failure.menu.Refused.next": [
+   "af80b8df",
+   "افتح القائمة مرة أخرى لمتابعة العمل، أو استخدم «عرض الشيفرة»."
+  ],
+  "failure.menu.Refused.what": [
+   "138dff01",
+   "لم يُحفظ: تعذّر على Pressless الإبقاء على روابط قائمتك كما تركتها."
+  ],
+  "failure.menu.Unusual.next": [
+   "31818ced",
+   "غيّر الرابط في شيفرة شريط التنقل."
+  ],
+  "failure.menu.Unusual.what": [
+   "af84b27c",
+   "لا يحرّر Pressless قائمة مرتبة مثل قائمتك."
+  ],
+  "failure.open_folder": [
+   "6a908402",
+   "فتح المجلد"
+  ],
+  "failure.page_editor.NameRefused.next": [
+   "9e1a5957",
+   "اختر اسمًا آخر، أو اترك الصفحة كما هي."
+  ],
+  "failure.page_editor.NameRefused.what": [
+   "e8231168",
+   "{hint}"
+  ],
+  "failure.page_editor.SectionsUnreadable.next": [
+   "73a1edd3",
+   "افتح هذه الصفحة مرة أخرى لمتابعة العمل، أو استخدم «عرض الشيفرة»."
+  ],
+  "failure.page_editor.SectionsUnreadable.what": [
+   "1793b273",
+   "لم يُحفظ: تعذّر على Pressless الإبقاء على أقسام صفحتك كما تركتها."
+  ],
+  "failure.paths.FolderUnusable.next": [
+   "5953cce2",
+   "انقل Pressless إلى مجلد يمكنك حفظ الملفات فيه، ثم شغّله مرة أخرى."
+  ],
+  "failure.paths.FolderUnusable.what": [
+   "315082f2",
+   "تعذّر على Pressless إنشاء مجلد Pressless-data الخاص به أو الكتابة فيه."
+  ],
+  "failure.paths.NotPackaged.next": [
+   "7ce1618e",
+   "شغّل Pressless بالنقر مرتين على الملف الذي نزّلته."
+  ],
+  "failure.paths.NotPackaged.what": [
+   "c9e38700",
+   "تعذّر على Pressless معرفة المكان الذي يعمل منه."
+  ],
+  "failure.photographs.NotAPhotograph.next": [
+   "8f81cdce",
+   "اختر صورة بصيغة JPEG أو PNG أو WebP أو GIF أو AVIF أو JPEG XL."
+  ],
+  "failure.photographs.NotAPhotograph.what": [
+   "51719a92",
+   "ذلك الملف ليس صورة يستطيع Pressless وضعها على موقعك، لذا لم يُضف."
+  ],
+  "failure.pressless_import.ImportStopped.next": [
+   "ff3c92cb",
+   "توضح التفاصيل أدناه السبب. إن تكرر ذلك، فأرسلها إلى من يساعدك."
+  ],
+  "failure.pressless_import.ImportStopped.what": [
+   "2a198a6a",
+   "تعذّر على Pressless جلب موقعك."
+  ],
+  "failure.publisher.Conflict.next": [
+   "a0c2cc13",
+   "حاول مرة أخرى."
+  ],
+  "failure.publisher.Conflict.what": [
+   "4c8f2731",
+   "تغيّر موقعك على GitHub أثناء النشر من Pressless."
+  ],
+  "failure.publisher.FetchNotWritten.next": [
+   "1cb6acfa",
+   "وفّر بعض المساحة على قرص هذا الكمبيوتر، ثم حاول مرة أخرى."
+  ],
+  "failure.publisher.FetchNotWritten.what": [
+   "85fde611",
+   "تعذّر على Pressless حفظ النسخة السابقة من موقعك على هذا الكمبيوتر."
+  ],
+  "failure.publisher.NoPreviousState.next": [
+   "6755356e",
+   "لا شيء يحتاج إلى تراجع."
+  ],
+  "failure.publisher.NoPreviousState.what": [
+   "3c441739",
+   "لا توجد نسخة سابقة من موقعك للعودة إليها."
+  ],
+  "failure.publisher.OutcomeUnknown.next": [
+   "c2711176",
+   "تحقق من اتصالك بالإنترنت وانقر «إرسال إلى الموقع» مرة أخرى. النشر مرة أخرى آمن ويحسم الأمر."
+  ],
+  "failure.publisher.OutcomeUnknown.what": [
+   "68259b15",
+   "لم يوضح رد GitHub إن كان موقعك قد حُدّث."
+  ],
+  "failure.publisher.PublishError.what": [
+   "20bf4b5a",
+   "أجاب GitHub بطريقة لم يتوقعها Pressless."
+  ],
+  "failure.publisher.RateLimited.next": [
+   "2c75cedd",
+   "انتظر قليلًا، ثم حاول مرة أخرى."
+  ],
+  "failure.publisher.RateLimited.what": [
+   "0b19c178",
+   "طلب GitHub من Pressless أن يبطئ."
+  ],
+  "failure.publisher.Refused.next": [
+   "f0962cd9",
+   "أدخل مفتاح النشر مرة أخرى في الإعدادات، ثم حاول مرة أخرى."
+  ],
+  "failure.publisher.Refused.what": [
+   "4783f1a5",
+   "لم يقبل GitHub مفتاح النشر الخاص بك."
+  ],
+  "failure.publisher.RemoteStateMissing.next": [
+   "a0c2cc13",
+   "حاول مرة أخرى."
+  ],
+  "failure.publisher.RemoteStateMissing.what": [
+   "a49acd0b",
+   "شيء كان Pressless يحتاج إليه من GitHub لم يكن موجودًا."
+  ],
+  "failure.publisher.RepositoryMissing.next": [
+   "fd060be7",
+   "تحقق من اسم المستودع في الإعدادات، ثم انقر «إرسال إلى الموقع» مرة أخرى."
+  ],
+  "failure.publisher.RepositoryMissing.what": [
+   "6fcb0f62",
+   "تعذّر على GitHub العثور على مستودع موقعك."
+  ],
+  "failure.publisher.RepositoryMoved.next": [
+   "dc4e8915",
+   "أدخل اسمه الجديد في الإعدادات، ثم انقر «إرسال إلى الموقع» مرة أخرى."
+  ],
+  "failure.publisher.RepositoryMoved.what": [
+   "10c7bf8a",
+   "يقول GitHub إن مستودع موقعك قد أُعيدت تسميته أو نُقل."
+  ],
+  "failure.publisher.SignInRefused.link": [
+   "2e5f7935",
+   "سجّل الدخول إلى GitHub مجددًا"
+  ],
+  "failure.publisher.SignInRefused.next": [
+   "af9a7566",
+   "سجّل الدخول إلى GitHub مجددًا في الإعدادات، ثم حاول مرة أخرى."
+  ],
+  "failure.publisher.SignInRefused.what": [
+   "ceb97be0",
+   "لم يقبل GitHub تسجيل دخول Pressless."
+  ],
+  "failure.publisher.SiteFolderMissing.next": [
+   "167dbc4d",
+   "ابنِ موقعك مرة أخرى، ثم انقر «إرسال إلى الموقع» مرة أخرى. إن تكرر ذلك، فأرسل التفاصيل أدناه إلى من يساعدك."
+  ],
+  "failure.publisher.SiteFolderMissing.what": [
+   "67f565b5",
+   "تعذّر على Pressless العثور على المجلد الذي يُبنى فيه موقعك."
+  ],
+  "failure.publisher.SiteWouldBeEmptied.next": [
+   "026bd2f4",
+   "ابنِ موقعك مرة أخرى، ثم انقر «إرسال إلى الموقع» مرة أخرى."
+  ],
+  "failure.publisher.SiteWouldBeEmptied.what": [
+   "6eb52f00",
+   "النشر الآن سيُفرغ موقعك، لذا توقف Pressless."
+  ],
+  "failure.publisher.StrayFile.next": [
+   "927f5f8e",
+   "احذف ذلك الملف من مجلد موقعك، ثم انقر «إرسال إلى الموقع» مرة أخرى."
+  ],
+  "failure.publisher.StrayFile.what": [
+   "75614c06",
+   "يحتوي مجلد موقعك على ملف لم ينشئه Pressless."
+  ],
+  "failure.publisher.TooLarge.next": [
+   "6cbc925f",
+   "إن كنت أضفت ملفًا كبيرًا، فاحذفه أو صغّره. ثم حاول مرة أخرى، وإن تكرر ذلك، فأرسل التفاصيل أدناه إلى من يساعدك."
+  ],
+  "failure.publisher.TooLarge.what": [
+   "bcfe21c5",
+   "شيء مما تنشره أكبر مما يقبله GitHub."
+  ],
+  "failure.publisher.UnfetchablePath.next": [
+   "fab9c9ab",
+   "غيّر اسم الملف المذكور أدناه على موقعك، وانشر، ثم حاول مرة أخرى."
+  ],
+  "failure.publisher.UnfetchablePath.what": [
+   "bd4cd389",
+   "تذكر النسخة السابقة من موقعك ملفًا لا يستطيع هذا الكمبيوتر حفظه."
+  ],
+  "failure.publisher.Unreachable.next": [
+   "176afd02",
+   "تحقق من اتصالك بالإنترنت وحاول مرة أخرى."
+  ],
+  "failure.publisher.Unreachable.what": [
+   "611332c7",
+   "تعذّر على Pressless الوصول إلى GitHub."
+  ],
+  "failure.publishing.JournalOff.next": [
+   "29c2c049",
+   "شغّل اليوميات من شاشة اليوميات، ثم انشر هذه التدوينة مرة أخرى."
+  ],
+  "failure.publishing.JournalOff.what": [
+   "378794e6",
+   "يومياتك متوقفة، لذا لا تظهر التدوينات على موقعك. هذه التدوينة لا تزال محفوظة كمسودة."
+  ],
+  "failure.publishing.KeptFolderBuilt.next": [
+   "8aefb81c",
+   "غيّر اسم {folder} أو انقله في مستودعك على GitHub، ثم احفظ صفحة الإعدادات مرة أخرى وانشر."
+  ],
+  "failure.publishing.KeptFolderBuilt.what": [
+   "306da5a1",
+   "أصبح موقعك ينشئ {folder}، والإعدادات تُبقي {folder} على GitHub كما هو، لذا سيترك النشر ملفاتك الجديدة خارجه."
+  ],
+  "failure.publishing.NothingToPublish.next": [
+   "7e324b55",
+   "انشر تدوينة أولًا، أو انقر «إيقاف اليوميات» في شاشة اليوميات. إن اختفت بعض تدويناتك، فأرسل التفاصيل أدناه إلى من يساعدك."
+  ],
+  "failure.publishing.NothingToPublish.what": [
+   "6dd87fa3",
+   "النشر الآن سيترك موقعك بلا تدوينات، لذا توقف Pressless."
+  ],
+  "failure.publishing.TakeoverOwed.next": [
+   "b1442736",
+   "اتبع الرابط أدناه لتحويله إلى Pressless. ستعرف أولًا ما الذي سيتغير."
+  ],
+  "failure.publishing.TakeoverOwed.what": [
+   "bb3a951a",
+   "لا يزال موقعك يُبنى بواسطة GitHub Actions، لذا لم يُنشر شيء."
+  ],
+  "failure.publishing.WouldReplaceASite.next": [
+   "2c432687",
+   "إن كنت تقصد استبداله، فاختر «استبدال الموقع على GitHub» أدناه، ثم انشر مرة أخرى."
+  ],
+  "failure.publishing.WouldReplaceASite.what": [
+   "66b01a4b",
+   "يحتوي مستودعك على GitHub على موقع ويب بالفعل، ونشر موقعك المبدئي سيستبدله، لذا توقف Pressless."
+  ],
+  "failure.secret.github_sign_in": [
+   "8feb3d43",
+   "تسجيل دخولك إلى GitHub"
+  ],
+  "failure.secret.google_sign_in": [
+   "31e7ed82",
+   "تسجيل دخولك إلى Google"
+  ],
+  "failure.secret.publishing_key": [
+   "fb417fb1",
+   "مفتاح النشر الخاص بك"
+  ],
+  "failure.secret.youtube_key": [
+   "b91874e7",
+   "مفتاح YouTube الخاص بك"
+  ],
+  "failure.sendlog.LogNotSent.next": [
+   "5bc3df77",
+   "تأكد من أن هذا الكمبيوتر متصل بالإنترنت، ثم حاول مرة أخرى بعد بضع دقائق."
+  ],
+  "failure.sendlog.LogNotSent.what": [
+   "293f0c8a",
+   "لم يُرسل سجلّك."
+  ],
+  "failure.settings.NotSetUp.next": [
+   "e625bb8c",
+   "أكمل الإعداد أولًا."
+  ],
+  "failure.settings.NotSetUp.what": [
+   "c9bc0ce4",
+   "لم يُعدّ Pressless بعد."
+  ],
+  "failure.settings.SettingsError.next": [
+   "e48c19c8",
+   "لم يغيّر Pressless فيها شيئًا. أرسل التفاصيل أدناه إلى من يساعدك."
+  ],
+  "failure.settings.SettingsError.what": [
+   "a8a38f0a",
+   "تعذّر على Pressless قراءة إعداداته أو حفظها."
+  ],
+  "failure.shortcuts.ShortcutError.what": [
+   "a0f1bcf8",
+   "تعذّر على Pressless تغيير اختصاره في القائمة أو على سطح المكتب."
+  ],
+  "failure.show_details": [
+   "1af77ee2",
+   "عرض التفاصيل"
+  ],
+  "failure.sitefile.Refused.next": [
+   "ce1f0a68",
+   "اختر ملفًا حفظه Pressless، وافتحه مرة أخرى."
+  ],
+  "failure.sitefile.Refused.what": [
+   "376d86f5",
+   "تعذّر على Pressless فتح ذلك الملف كموقع."
+  ],
+  "failure.store.DanglingReply.next": [
+   "12d27946",
+   "أرسل التفاصيل أدناه إلى من يساعدك."
+  ],
+  "failure.store.DanglingReply.what": [
+   "37fd8092",
+   "يشير رد إلى تعليق غير موجود، لذا لم يُحفظ شيء."
+  ],
+  "failure.store.EntryNotFound.next": [
+   "ee32bee4",
+   "عُد إلى اليوميات واختر التدوينة مرة أخرى."
+  ],
+  "failure.store.EntryNotFound.what": [
+   "439a6745",
+   "تعذّر على Pressless العثور على تلك التدوينة."
+  ],
+  "failure.store.SlugInUse.next": [
+   "75d7eb6e",
+   "اختر عنوانًا آخر واحفظ مرة أخرى."
+  ],
+  "failure.store.SlugInUse.what": [
+   "7bb388ea",
+   "تستخدم تدوينة أخرى هذا العنوان بالفعل، لذا لم يُنقل شيء."
+  ],
+  "failure.store.StoreError.what": [
+   "8715fc6e",
+   "تعذّر على Pressless استخدام أحد ملفاتك."
+  ],
+  "failure.takein.TakeInStopped.next": [
+   "bd568bcf",
+   "لم يتغير شيء. افتح ذلك الموقع من المواقع، أو أعِدّ هذا الموقع في مجلد جديد."
+  ],
+  "failure.takein.TakeInStopped.what": [
+   "0cd23c6d",
+   "يحتفظ Pressless بالفعل بموقع على هذا الكمبيوتر، لذا لم ينسخ هذا الموقع إليه."
+  ],
+  "failure.undo.FetchAreaInUse.next": [
+   "dd117890",
+   "قد يكون برنامج آخر يفتح ملفًا في مجلد Pressless الخاص. أغلقه، ثم حاول مرة أخرى."
+  ],
+  "failure.undo.FetchAreaInUse.what": [
+   "04add40c",
+   "تعذّر على Pressless إفراغ مجلد عمله، لذا لم يغيّر شيئًا."
+  ],
+  "failure.undo.NothingToUndo.next": [
+   "3c441739",
+   "لا توجد نسخة سابقة من موقعك للعودة إليها."
+  ],
+  "failure.undo.NothingToUndo.what": [
+   "d42ccd28",
+   "لا يستطيع Pressless التراجع عن أول نشر لك."
+  ],
+  "failure.unforeseen.next": [
+   "1cfd21ff",
+   "حاول مرة أخرى، وأرسل التفاصيل أدناه إلى من يساعدك."
+  ],
+  "failure.unforeseen.what": [
+   "3a35733a",
+   "حدث خطأ لم يتوقعه Pressless."
+  ],
+  "failure.unnamed_secret": [
+   "dca0d328",
+   "ذلك السر"
+  ],
+  "failure.updater.DiskFull.next": [
+   "fef6cb29",
+   "وفّر بعض المساحة على هذا الكمبيوتر، ثم انقر «حدّث الآن» مرة أخرى."
+  ],
+  "failure.updater.DiskFull.what": [
+   "66e6055a",
+   "لا توجد مساحة كافية على هذا الكمبيوتر لتنزيل الإصدار الجديد."
+  ],
+  "failure.updater.DownloadEndedEarly.next": [
+   "00746f37",
+   "انقر «حدّث الآن» مرة أخرى."
+  ],
+  "failure.updater.DownloadEndedEarly.what": [
+   "56b98f51",
+   "توقف التنزيل قبل أن يكتمل."
+  ],
+  "failure.updater.DownloadFailed.next": [
+   "8704c9b4",
+   "تحقق من اتصالك بالإنترنت وانقر «حدّث الآن» مرة أخرى."
+  ],
+  "failure.updater.DownloadFailed.what": [
+   "e0e68c42",
+   "تعذّر على Pressless تنزيل الإصدار الجديد."
+  ],
+  "failure.updater.NotWritable.next": [
+   "701c1207",
+   "اطلب ممن يعتني بهذا الكمبيوتر أن يسمح لك بتغيير ذلك المجلد، ثم انقر «حدّث الآن» مرة أخرى."
+  ],
+  "failure.updater.NotWritable.what": [
+   "1d081379",
+   "لا يستطيع Pressless حفظ الإصدار الجديد، لأنه لا يُسمح له بتغيير المجلد الذي يعمل منه."
+  ],
+  "failure.updater.UpdateRejected.next": [
+   "4c1823b8",
+   "تابع استخدام هذا الإصدار، وأرسل التفاصيل أدناه إلى من يساعدك."
+  ],
+  "failure.updater.UpdateRejected.what": [
+   "785916d9",
+   "لم يُثبت التنزيل أنه من Pressless، لذا لم يُثبَّت شيء."
+  ],
+  "failure.youtube.ChannelNotFound.next": [
+   "0e55d9a8",
+   "تحقق من عنوان القناة في إعداد YouTube."
+  ],
+  "failure.youtube.ChannelNotFound.what": [
+   "553c3a2f",
+   "لا يعرف YouTube قناة بهذا الاسم."
+  ],
+  "failure.youtube.RateLimited.next": [
+   "46b96bda",
+   "حاول مرة أخرى غدًا."
+  ],
+  "failure.youtube.RateLimited.what": [
+   "94be8ad5",
+   "استنفد مفتاحك حصته لهذا اليوم."
+  ],
+  "failure.youtube.Refused.next": [
+   "bb0a0036",
+   "تحقق من المفتاح في إعداد YouTube. يعرض «عرض التفاصيل» كلام YouTube."
+  ],
+  "failure.youtube.Refused.what": [
+   "848dc37c",
+   "لم يقبل YouTube مفتاحك."
+  ],
+  "failure.youtube.Unreachable.next": [
+   "176afd02",
+   "تحقق من اتصالك بالإنترنت وحاول مرة أخرى."
+  ],
+  "failure.youtube.Unreachable.what": [
+   "08536e4d",
+   "تعذّر على Pressless الوصول إلى YouTube."
+  ],
+  "failure.youtube.YouTubeError.next": [
+   "4e983278",
+   "حاول مرة أخرى لاحقًا. يعرض «عرض التفاصيل» كلام YouTube."
+  ],
+  "failure.youtube.YouTubeError.what": [
+   "af01c083",
+   "أجاب YouTube بطريقة لم يتوقعها Pressless."
+  ],
+  "files_screen.about": [
+   "c7dc8fdd",
+   "الأغاني والفيديوهات وملفات PDF وملفات ZIP والملفات النصية التي رفعتها. يُوضع الملف على موقعك عندما تستخدمه صفحة."
+  ],
+  "files_screen.bytes": [
+   "0d2a0d3c",
+   "{n} بايت"
+  ],
+  "files_screen.footer": [
+   "5bd1ea30",
+   "التذييل"
+  ],
+  "files_screen.header": [
+   "ea0d8b25",
+   "الترويسة"
+  ],
+  "files_screen.kb": [
+   "eb236725",
+   "{n} KB"
+  ],
+  "files_screen.look": [
+   "5e5076e7",
+   "المظهر"
+  ],
+  "files_screen.mb": [
+   "47bee220",
+   "{n} MB"
+  ],
+  "files_screen.name": [
+   "50009ce1",
+   "الملف"
+  ],
+  "files_screen.navigation": [
+   "b24ccab7",
+   "القائمة"
+  ],
+  "files_screen.none": [
+   "9998d7de",
+   "لم ترفع أي ملفات بعد. ارفع ملفًا من قسم فيديو أو موسيقى أو تنزيل في صفحة."
+  ],
+  "files_screen.remove": [
+   "c3812fc4",
+   "إزالة"
+  ],
+  "files_screen.removed": [
+   "6771fb4c",
+   "نُقل الملف إلى سلة المهملات."
+  ],
+  "files_screen.size": [
+   "1af85190",
+   "الحجم"
+  ],
+  "files_screen.title": [
+   "a2b8baaa",
+   "ملفاتك"
+  ],
+  "files_screen.unused": [
+   "bd1ead47",
+   "لا صفحة"
+  ],
+  "files_screen.used_by": [
+   "d5b46b2b",
+   "مستخدم في"
+  ],
+  "github_setup.cancelled": [
+   "69deb0d4",
+   "أُلغي تسجيل الدخول على GitHub. انقر «التالي» للبدء من جديد."
+  ],
+  "github_setup.cannot_write": [
+   "cc7b5b24",
+   "سجّلت الدخول إلى GitHub باسم {signed_in}، وذلك الحساب لا يستطيع تغيير {repository}. لم يُحفظ شيء، لذا لا يزال تسجيل دخولك السابق يعمل. لاستخدام حساب آخر، انتقل إليه على github.com، ثم انقر «التالي» لتسجيل الدخول مجددًا."
+  ],
+  "github_setup.code": [
+   "eeba8207",
+   "رمزك: <strong>{code}</strong>"
+  ],
+  "github_setup.how": [
+   "7e8447e8",
+   "يسجّل Pressless الدخول إلى GitHub برمز قصير بدلًا من كلمة مرورك."
+  ],
+  "github_setup.how.1": [
+   "d25e27d7",
+   "انقر <b>التالي</b>. يعرض Pressless رمزًا ورابطًا إلى GitHub."
+  ],
+  "github_setup.how.2": [
+   "0510dd85",
+   "افتح الرابط، وسجّل الدخول إلى GitHub إن طلب ذلك، واكتب الرمز."
+  ],
+  "github_setup.how.3": [
+   "53fb70b5",
+   "انقر <b>Authorize</b> في صفحة GitHub."
+  ],
+  "github_setup.how.4": [
+   "ab21827c",
+   "عُد إلى هنا وانقر <b>التالي</b> مرة أخرى."
+  ],
+  "github_setup.not_heard": [
+   "4348ebc1",
+   "لم يتلقَّ GitHub ردك بعد. اكتب الرمز في صفحة GitHub، وانقر Authorize، ثم انقر «التالي» هنا."
+  ],
+  "github_setup.title": [
+   "47e9895d",
+   "تسجيل الدخول إلى GitHub"
+  ],
+  "github_setup.type_at": [
+   "85e49155",
+   "اكتبه في {link}"
+  ],
+  "github_setup.type_it": [
+   "832b672d",
+   "اكتب هذا الرمز في صفحة GitHub، وانقر Authorize، ثم انقر «التالي» هنا."
+  ],
+  "github_setup.unavailable": [
+   "f1e70b95",
+   "لا تستطيع هذه النسخة من Pressless تسجيل الدخول إلى GitHub. الصق مفتاح نشر في الإعدادات بدلًا من ذلك."
+  ],
+  "google_setup.choose_hint": [
+   "0aa2b0d0",
+   "اختر أحد المواقع في القائمة."
+  ],
+  "google_setup.choose_other": [
+   "73a89b89",
+   "اختيار موقع آخر"
+  ],
+  "google_setup.continue": [
+   "31fbef16",
+   "متابعة"
+  ],
+  "google_setup.counting.also": [
+   "c0b6e864",
+   "تذكر Google أيضًا {ids} لهذا الموقع."
+  ],
+  "google_setup.counting.failed": [
+   "95f74f14",
+   "تعذّر على Pressless قراءة شيفرة العدّ لهذا الموقع من Google، لذا لا يزال العدّ متوقفًا. يمكنك كتابة معرّف القياس في صفحة الإعدادات."
+  ],
+  "google_setup.counting.failed_kept": [
+   "9ccadac8",
+   "تعذّر على Pressless قراءة شيفرة العدّ لهذا الموقع من Google، لذا يبقى العدّ مُفعّلًا بـ {id}. يمكنك تغييره في صفحة الإعدادات."
+  ],
+  "google_setup.counting.found": [
+   "21e98d91",
+   "وجد Pressless شيفرة العدّ لهذا الموقع ({id}) وسيضعها في كل صفحة تنشرها."
+  ],
+  "google_setup.counting.kept": [
+   "88d1f426",
+   "يبقى العدّ مُفعّلًا بـ {id}."
+  ],
+  "google_setup.counting.none": [
+   "536bd3ba",
+   "لا يملك هذا الموقع مصدر بيانات ويب في Google Analytics بعد، لذا العدّ متوقف. في Google Analytics افتح «المشرف» (Admin)، ثم «مصادر البيانات» (Data streams)، ثم «إضافة مصدر» (Add stream)، واختر «الويب» (Web) وأدخل عنوان موقعك. ثم اكتب معرّف القياس الذي يظهر في صفحة الإعدادات."
+  ],
+  "google_setup.counting.removed": [
+   "da6716e9",
+   "أزال Pressless {id}، شيفرة العدّ للموقع السابق."
+  ],
+  "google_setup.counting.several": [
+   "348268f3",
+   "تذكر Google عدة مصادر بيانات ويب لهذا الموقع: {ids}. اكتب معرّف القياس الصحيح في صفحة الإعدادات لبدء العدّ."
+  ],
+  "google_setup.list_expired": [
+   "a205914c",
+   "انتهت صلاحية قائمة المواقع تلك، لذا لم يتغير شيء. اطلب قائمة جديدة أدناه."
+  ],
+  "google_setup.none_found": [
+   "8ec6329f",
+   "لا يرى حساب Google هذا أي موقع (property) في Google Analytics. سجّل الدخول بالحساب الذي يراه."
+  ],
+  "google_setup.none_found.title": [
+   "58ad4b86",
+   "لم يُعثر على موقع في Analytics"
+  ],
+  "google_setup.not_forgotten": [
+   "bdf3c5b3",
+   "تعذّر على Pressless مسح أرقام زوار الموقع السابق من هذا الكمبيوتر، لذا قد تعرضها لوحة المعلومات على أنها لهذا الموقع حتى تسأل Google في المرة القادمة."
+  ],
+  "google_setup.not_removed": [
+   "e86972b4",
+   "تعذّر على Pressless إزالة مفتاح Google أو أرقام الزوار، لذا قد تكون لا تزال على هذا الكمبيوتر."
+  ],
+  "google_setup.not_told": [
+   "92e357ae",
+   "تعذّر على Pressless أن يطلب من Google نسيان إذنه. يمكنك إزالته بنفسك في {link}."
+  ],
+  "google_setup.off": [
+   "401edb07",
+   "أعداد الزوار متوقفة."
+  ],
+  "google_setup.offer": [
+   "3e12a457",
+   "يستطيع Pressless أن يعرض عدد من يقرؤون موقعك، ومن أي البلدان، بقراءتها من Google Analytics. هذا اختياري: من دونه، لا ينقص إلا أعداد الزوار."
+  ],
+  "google_setup.privacy": [
+   "b5190c41",
+   "<a href=\"{url}\" target=\"_blank\" rel=\"noopener\">الخصوصية: كيف يتعامل Pressless مع بياناتك في Google</a>"
+  ],
+  "google_setup.privacy_failed": [
+   "92435822",
+   "عدّ الزوار مُفعّل، لكن تعذّرت إضافة صفحة الخصوصية أو رابطها. حفظ الإعدادات يحاول مرة أخرى."
+  ],
+  "google_setup.reading": [
+   "a6e97bd0",
+   "يقرأ Pressless أعداد الزوار لموقع Analytics رقم {property}."
+  ],
+  "google_setup.ready": [
+   "f8b7cb95",
+   "أعداد الزوار جاهزة."
+  ],
+  "google_setup.sign_in": [
+   "1dbcee68",
+   "تسجيل الدخول باستخدام Google"
+  ],
+  "google_setup.sign_in_again": [
+   "51fbe1dc",
+   "تسجيل الدخول مجددًا"
+  ],
+  "google_setup.signed_in": [
+   "5cc04d1e",
+   "أنت مسجّل الدخول إلى Google."
+  ],
+  "google_setup.title": [
+   "a2768400",
+   "أعداد الزوار"
+  ],
+  "google_setup.turn_off": [
+   "e7df10ea",
+   "إيقاف أعداد الزوار"
+  ],
+  "google_setup.unavailable": [
+   "8330b6b8",
+   "لا تستطيع هذه النسخة من Pressless الاتصال بـ Google، لذا لا يمكنها عرض أعداد زوارك."
+  ],
+  "google_setup.unverified": [
+   "64e8c90d",
+   "لا تزال Google تتحقق من Pressless، لذا ستقول إنها لم تتحقق من هذا التطبيق. لا يقرأ Pressless إلا أعداد زوارك. للمتابعة، انقر <strong>إعدادات متقدمة (Advanced)</strong>، ثم <strong>الانتقال إلى Pressless (Go to Pressless)</strong>."
+  ],
+  "google_setup.use": [
+   "f86b5282",
+   "استخدام هذا الموقع"
+  ],
+  "google_setup.which": [
+   "9e6e2b7f",
+   "لأي موقع يعرض Pressless الأرقام؟"
+  ],
+  "import.bring": [
+   "8f23e6f7",
+   "انقر «التالي» لجلب موقعك. يُكتب دفعة واحدة، ولا يظهر شيء على الويب حتى تنشره."
+  ],
+  "import.count.comments.many": [
+   "3af8a7b7",
+   {
+    "zero": "{count} تعليقات",
+    "two": "{count} تعليقان",
+    "few": "{count} تعليقات",
+    "many": "{count} تعليقًا",
+    "other": "{count} تعليق"
+   }
+  ],
+  "import.count.comments.one": [
+   "e9791dd3",
+   "{count} تعليق"
+  ],
+  "import.count.drafts.many": [
+   "edbc8a6d",
+   {
+    "zero": "{count} مسودات",
+    "two": "{count} مسودتان",
+    "few": "{count} مسودات",
+    "many": "{count} مسودة",
+    "other": "{count} مسودة"
+   }
+  ],
+  "import.count.drafts.one": [
+   "c18593b2",
+   "{count} مسودة"
+  ],
+  "import.count.files.many": [
+   "63352fdc",
+   {
+    "zero": "{count} ملفات",
+    "two": "{count} ملفان",
+    "few": "{count} ملفات",
+    "many": "{count} ملفًا",
+    "other": "{count} ملف"
+   }
+  ],
+  "import.count.files.one": [
+   "0358ab76",
+   "{count} ملف"
+  ],
+  "import.count.held.many": [
+   "085f5ad3",
+   {
+    "zero": "{count} صور وملفات",
+    "two": "{count} صورتان أو ملفان",
+    "few": "{count} صور وملفات",
+    "many": "{count} صورةً وملفًا",
+    "other": "{count} صورة وملف"
+   }
+  ],
+  "import.count.held.one": [
+   "af2d7ecf",
+   "{count} صورة أو ملف"
+  ],
+  "import.count.pages.many": [
+   "d46e57d6",
+   {
+    "zero": "{count} صفحات",
+    "two": "{count} صفحتان",
+    "few": "{count} صفحات",
+    "many": "{count} صفحة",
+    "other": "{count} صفحة"
+   }
+  ],
+  "import.count.pages.one": [
+   "49bd2f7a",
+   "{count} صفحة"
+  ],
+  "import.count.photographs.many": [
+   "f2b1e954",
+   {
+    "zero": "{count} صور",
+    "two": "{count} صورتان",
+    "few": "{count} صور",
+    "many": "{count} صورة",
+    "other": "{count} صورة"
+   }
+  ],
+  "import.count.photographs.one": [
+   "ddd8b519",
+   "{count} صورة"
+  ],
+  "import.count.posts.many": [
+   "c778d9da",
+   {
+    "zero": "{count} منشورات",
+    "two": "{count} منشوران",
+    "few": "{count} منشورات",
+    "many": "{count} منشورًا",
+    "other": "{count} منشور"
+   }
+  ],
+  "import.count.posts.one": [
+   "dccc847f",
+   "{count} منشور"
+  ],
+  "import.count.published.many": [
+   "9afb20e3",
+   {
+    "zero": "{count} تدوينات منشورة",
+    "two": "{count} تدوينتان منشورتان",
+    "few": "{count} تدوينات منشورة",
+    "many": "{count} تدوينة منشورة",
+    "other": "{count} تدوينة منشورة"
+   }
+  ],
+  "import.count.published.one": [
+   "4f879548",
+   "{count} تدوينة منشورة"
+  ],
+  "import.export.1": [
+   "90374d51",
+   "اختر <b>أدوات (Tools)</b>، ثم <b>تصدير (Export)</b>."
+  ],
+  "import.export.2": [
+   "1ebc2690",
+   "اختر <b>كل المحتوى (All content)</b>."
+  ],
+  "import.export.3": [
+   "59d8bd83",
+   "انقر <b>تنزيل ملف التصدير (Download Export File)</b>. يحفظ متصفحك ملفًا ينتهي بـ .xml."
+  ],
+  "import.export.choose": [
+   "1e8f4771",
+   "اختيار ملف التصدير"
+  ],
+  "import.export.held": [
+   "56822729",
+   "لدى Pressless ملف التصدير الخاص بك. انقر «التالي»."
+  ],
+  "import.export.how": [
+   "cfda5952",
+   "يقرأ Pressless الملف الذي ينشئه WordPress لموقعك كله. لإنشائه، سجّل الدخول إلى موقع WordPress الخاص بك و:"
+  ],
+  "import.export.none": [
+   "3ca6e74c",
+   "اختر ملف التصدير من WordPress أولًا."
+  ],
+  "import.export.refused": [
+   "d9b0aec7",
+   "ذلك الملف ليس ملف تصدير WordPress يستطيع Pressless قراءته، لذا لم يُحفظ. اختر ملف .xml الذي أنشأه WordPress."
+  ],
+  "import.export.too_large": [
+   "da5e2ab9",
+   "ذلك الملف أكبر من أي ملف تصدير WordPress يقرؤه Pressless، لذا لم يُحفظ."
+  ],
+  "import.fetch.why.answered": [
+   "e87f1b57",
+   "أجاب الموقع القديم بـ {status}"
+  ],
+  "import.fetch.why.connection": [
+   "154bb526",
+   "فشل الاتصال ({what})"
+  ],
+  "import.fetch.why.cut_short": [
+   "d4619ed2",
+   "توقف الموقع القديم عن الإرسال قبل النهاية"
+  ],
+  "import.fetch.why.inside": [
+   "1dfb87e9",
+   "عنوانه يقود إلى داخل هذا الكمبيوتر أو شبكته"
+  ],
+  "import.fetch.why.moved_nowhere": [
+   "4cd4c85c",
+   "أجاب الموقع القديم بـ {status} ولم يذكر أي عنوان"
+  ],
+  "import.fetch.why.no_room": [
+   "4de57391",
+   "لم تبقَ مساحة على هذا القرص"
+  ],
+  "import.fetch.why.not_found": [
+   "842ad00e",
+   "تعذّر العثور على اسم الموقع القديم"
+  ],
+  "import.fetch.why.not_web": [
+   "86aaf4e2",
+   "عنوانه ليس عنوان ويب"
+  ],
+  "import.fetch.why.out_of_the_site": [
+   "d7921a10",
+   "حُوِّل إلى خارج الموقع"
+  ],
+  "import.fetch.why.parent": [
+   "57b5e5e9",
+   "عنوانه يخرج من الموقع"
+  ],
+  "import.fetch.why.port": [
+   "86292a9f",
+   "عنوانه لا يذكر منفذًا يستطيع Pressless استخدامه"
+  ],
+  "import.fetch.why.redirects": [
+   "c32123bd",
+   "حوّله الموقع القديم أكثر من {most} مرات"
+  ],
+  "import.fetch.why.silent": [
+   "df9cb956",
+   "لم يرسل الموقع القديم شيئًا لمدة {seconds} ثانية"
+  ],
+  "import.fetch.why.too_many": [
+   "2a24a50b",
+   "يحتوي الموقع على ملفات أكثر من أن تُجلب كلها"
+  ],
+  "import.fetch.why.too_slow": [
+   "c1037c24",
+   "كان لا يزال يصل بعد {minutes} دقيقة"
+  ],
+  "import.folder.base": [
+   "6cd52d56",
+   "فيه عنصر base، يغيّر معنى روابطه، لذا تُركت كما كُتبت"
+  ],
+  "import.folder.built": [
+   "dd3eb83b",
+   "يحتوي هذا المجلد على ما تبني منه أداةٌ موقعًا، لا على صفحات الويب الخاصة بالموقع. ابنِ الموقع بتلك الأداة، ثم اختر مجلد الصفحات الذي تنشئه."
+  ],
+  "import.folder.carried_link": [
+   "4be8d77e",
+   "رابط إلى {path}، الذي لم يُنقل إلا داخل الصفحات التي تستخدمه، لا كملف يستطيع رابط الوصول إليه"
+  ],
+  "import.folder.choose": [
+   "3edeb529",
+   "اختيار ملف ZIP"
+  ],
+  "import.folder.choose_folder": [
+   "10471dd3",
+   "اختيار المجلد"
+  ],
+  "import.folder.counts": [
+   "3d4857a9",
+   "وجد Pressless {pages} و{photographs} و{files}."
+  ],
+  "import.folder.current_marks": [
+   "573c5d29",
+   "يعلّم Pressless الآن الرابط الحالي بـ aria-current، لذا لم تعد قاعدة الموقع الخاصة بفئة active أو current أو selected تنطبق"
+  ],
+  "import.folder.front": [
+   "ae6d9a46",
+   "لعدم وجود صفحة index، أصبح {path} الصفحة الأولى"
+  ],
+  "import.folder.held": [
+   "930feb46",
+   "لدى Pressless مجلدك. انقر «التالي»."
+  ],
+  "import.folder.how": [
+   "3785612a",
+   "اختر مجلد موقعك. إن كان في ملف ZIP بالفعل، فاختره بدلًا من ذلك."
+  ],
+  "import.folder.left": [
+   "d6714dd9",
+   "لن تُنقل هذه:"
+  ],
+  "import.folder.linux": [
+   "33108959",
+   "في Linux، انقر بزر الفأرة الأيمن على المجلد في مدير الملفات واختر <b>Compress</b>، مع <b>.zip</b> كنوع."
+  ],
+  "import.folder.look": [
+   "feb5fef5",
+   "يحتفظ موقعك بمظهره الخاص. تصبح أوراق أنماطه شيفرة التنسيق للموقع، ويمكنك تغييرها لاحقًا."
+  ],
+  "import.folder.make_zip": [
+   "4337c9ec",
+   "كيف تنشئ ملف ZIP"
+  ],
+  "import.folder.marks": [
+   "b7d46752",
+   "كان يحتوي على علامات يستخدمها Pressless نفسه، وقد أُزيلت"
+  ],
+  "import.folder.menu_stays": [
+   "5eec02f2",
+   "تبقى القائمة في كل صفحة، لذا لا تغيّر شاشة القائمة شيئًا مما يعرضه الموقع"
+  ],
+  "import.folder.menu_unusual": [
+   "5d4d5d6c",
+   "تُحفظ هذه القائمة كما كُتبت، لذا لن تنضم إليها صفحة جديدة من تلقاء نفسها"
+  ],
+  "import.folder.no_footer": [
+   "40f1fa1a",
+   "لا تشترك الصفحات في تذييل، لذا لم يُفصل أي تذييل"
+  ],
+  "import.folder.no_header": [
+   "cd9b8841",
+   "لا تشترك الصفحات في ترويسة، لذا لم تُفصل أي ترويسة"
+  ],
+  "import.folder.no_main": [
+   "8fe5dc2a",
+   "تعذّر تحديد محتواه الرئيسي، لذا لا يستطيع المحرر المرئي الوصول إليه"
+  ],
+  "import.folder.no_menu": [
+   "91dd0aec",
+   "لا تشترك الصفحات في قائمة، لذا لا تغيّر شاشة القائمة شيئًا مما يظهر"
+  ],
+  "import.folder.no_page": [
+   "914dc77d",
+   "لا يحتوي ملف ZIP أو المجلد ذاك على أي صفحة ويب، لذا لم يُحفظ شيء."
+  ],
+  "import.folder.none": [
+   "fe39b0e2",
+   "اختر مجلد موقعك أولًا."
+  ],
+  "import.folder.not_carried": [
+   "cac9e024",
+   "رابط إلى {path}، الذي لم يُنقل"
+  ],
+  "import.folder.older": [
+   "34901c38",
+   "كان بترميز أقدم، وأصبح الآن UTF-8"
+  ],
+  "import.folder.own_footer": [
+   "38f5be2c",
+   "يحتفظ بتذييله الخاص"
+  ],
+  "import.folder.own_header": [
+   "e1f065e3",
+   "يحتفظ بترويسته الخاصة"
+  ],
+  "import.folder.own_menu": [
+   "90670c30",
+   "يحتفظ بقائمته الخاصة، التي لا تغيّرها شاشة القائمة"
+  ],
+  "import.folder.refused": [
+   "7fa4d4aa",
+   "تعذّر على Pressless قراءة ملف ZIP أو المجلد ذاك، أو تعذّر وضعه على هذا القرص، أو أنه يذكر ملفًا خارج مجلده. لم يُحفظ شيء."
+  ],
+  "import.folder.unnamed": [
+   "b0c4c598",
+   "لا شيء يذكر هذا الملف، لذا يُحفظ لكنه لا يُنشر"
+  ],
+  "import.folder.up": [
+   "5db71ae7",
+   "يحتوي على الكلمات {{{{UP}}}}، التي يملؤها Pressless بالطريق صعودًا إلى جذر الموقع"
+  ],
+  "import.folder.why.cname": [
+   "01f497cc",
+   "يحدد عنوان الويب الذي يقدّمه GitHub، ويبقى على GitHub"
+  ],
+  "import.folder.why.deep": [
+   "71bd5cbb",
+   "لا يُوصل إليه إلا عبر أكثر من {most} أوراق أنماط، تستورد كل منها التالية"
+  ],
+  "import.folder.why.dot": [
+   "90b99ce2",
+   "يبدأ اسمه بنقطة، وهذا يعني ملفًا ليس للموقع"
+  ],
+  "import.folder.why.kind": [
+   "b07ad1ff",
+   "ليس من أنواع الملفات التي يحتفظ بها Pressless"
+  ],
+  "import.folder.why.large": [
+   "3187c5a1",
+   "حجمه أكبر من {mib} MiB التي يحتفظ بها Pressless"
+  ],
+  "import.folder.why.long": [
+   "6155c9d9",
+   "اسم في مساره أطول مما يستطيع Linux حفظه"
+  ],
+  "import.folder.why.lost": [
+   "49f54f84",
+   "سيقدّمه GitHub عند كل عنوان مفقود، حيث سيُعاد تحميل تحويل العنوان القديم إلى ما لا نهاية"
+  ],
+  "import.folder.why.script": [
+   "3f26aa83",
+   "لا تستخدم أي صفحة هذا البرنامج النصي بطريقة يستطيع Pressless حملها داخل الصفحة"
+  ],
+  "import.folder.why.segment": [
+   "403b1edc",
+   "لا يستطيع Windows حفظ اسم في مساره"
+  ],
+  "import.folder.why.sheet": [
+   "39b94d10",
+   "لا تربط أي صفحة ورقة الأنماط هذه"
+  ],
+  "import.folder.why.svg": [
+   "25d2e9f8",
+   "لا يحتفظ Pressless بملف SVG إلا كصورة صغيرة تعرضها صفحة، وهذا ليس كذلك"
+  ],
+  "import.folder.why.too_long": [
+   "b3faceea",
+   "مساره كله أطول مما يستطيع هذا الكمبيوتر حفظه"
+  ],
+  "import.folder.why.twin": [
+   "2414e117",
+   "ملف آخر له الاسم نفسه، باستثناء الحروف الكبيرة"
+  ],
+  "import.folder.why.twin_folder": [
+   "475aeb5d",
+   "مجلد في مساره له الاسم نفسه لمجلد آخر، باستثناء الحروف الكبيرة"
+  ],
+  "import.folder.why.unwritable": [
+   "174f1c23",
+   "تعذّر على هذا الكمبيوتر كتابته هناك ({why})"
+  ],
+  "import.folder.why.verification": [
+   "fa79a2f4",
+   "يُثبت لمحرك بحث أن الموقع لك"
+  ],
+  "import.folder.windows": [
+   "542703ba",
+   "في Windows، انقر بزر الفأرة الأيمن على المجلد في File Explorer، واختر <b>Send to</b>، ثم <b>Compressed (zipped) folder</b>. في Windows 11، اختر <b>Show more options</b> أولًا."
+  ],
+  "import.gaps.choose": [
+   "d4d9d3c5",
+   "اختيار ملف ZIP"
+  ],
+  "import.gaps.damaged": [
+   "393e8288",
+   "ملف ZIP ذاك تالف في منتصفه، لذا توقف Pressless عن أخذ الملفات منه. الملفات التي أخذها محفوظة."
+  ],
+  "import.gaps.filled.many": [
+   "4ca9a647",
+   {
+    "zero": "أُخذ {count} من ملف ZIP.",
+    "two": "أُخذ {count} من ملف ZIP.",
+    "few": "أُخذ {count} من ملف ZIP.",
+    "many": "أُخذ {count} من ملف ZIP.",
+    "other": "أُخذ {count} من ملف ZIP."
+   }
+  ],
+  "import.gaps.filled.one": [
+   "34ef5956",
+   "أُخذ {count} من ملف ZIP."
+  ],
+  "import.gaps.how": [
+   "dc8a1199",
+   "إن استطعت، فنزّل المجلد <b>wp-content/uploads</b> من مستضيف موقعك كملف ZIP واحد: يستطيع مدير الملفات لدى معظم المستضيفين ضغط مجلد وتنزيله. ثم اختر ملف ZIP ذاك هنا، وسيأخذ Pressless منه ما هو مفقود. أو انقر «التالي» للمتابعة من دونها؛ وكل منها مذكور في النهاية."
+  ],
+  "import.gaps.list.many": [
+   "a43304cc",
+   {
+    "zero": "تعذّر نسخ هذه الـ {count} من موقعك القديم:",
+    "two": "تعذّر نسخ هذين الـ {count} من موقعك القديم:",
+    "few": "تعذّر نسخ هذه الـ {count} من موقعك القديم:",
+    "many": "تعذّر نسخ هذه الـ {count} من موقعك القديم:",
+    "other": "تعذّر نسخ هذه الـ {count} من موقعك القديم:"
+   }
+  ],
+  "import.gaps.list.one": [
+   "0c1288f4",
+   "تعذّر نسخ {count} من موقعك القديم:"
+  ],
+  "import.gaps.none": [
+   "c0d48da8",
+   "لا شيء مفقود. انقر «التالي»."
+  ],
+  "import.gaps.refused": [
+   "319be7f2",
+   "تعذّر استخدام ذلك الملف. اختر ملف ZIP لمجلد uploads."
+  ],
+  "import.gaps.unwritten": [
+   "64ef27d2",
+   "تعذّر على Pressless حفظ كل الملفات من ملف ZIP ذاك على هذا الكمبيوتر: {why}. الملفات التي حفظها محفوظة."
+  ],
+  "import.look": [
+   "67434d3f",
+   "لا يُنقل قالب WordPress الخاص بك، لذا اختر مظهر موقعك. يمكنك تغييره لاحقًا في شاشة المظهر."
+  ],
+  "import.look.choose": [
+   "7411e643",
+   "اختر أحد المظاهر."
+  ],
+  "import.media.counts": [
+   "0b20c718",
+   "يحتوي ملف التصدير على {posts} و{pages} و{files}."
+  ],
+  "import.media.done": [
+   "5f99519b",
+   "نُقلت كل الصور والملفات. انقر «التالي»."
+  ],
+  "import.media.fetching": [
+   "d06e32f7",
+   "ينسخها Pressless من موقعك القديم: {done} من {total} حتى الآن. أبقِ هذه الصفحة مفتوحة؛ وإن أُغلق Pressless، يتابع من هنا في المرة القادمة."
+  ],
+  "import.media.missing": [
+   "5aef11ef",
+   "تعذّر نسخ {count} من موقعك القديم. انقر «التالي» لترى أيها."
+  ],
+  "import.media.retry": [
+   "fb63b71f",
+   "انقر «التالي» لمحاولة نسخها مرة أخرى."
+  ],
+  "import.media.wait": [
+   "dde03850",
+   "لا يزال Pressless ينسخ. انتظر حتى يقول إنه انتهى."
+  ],
+  "import.offer": [
+   "94356e3e",
+   "هل لديك موقع WordPress؟ <a href=\"{link}\">اجلبه إلى Pressless</a>: منشوراته وصفحاته وقائمته وتعليقاته وصوره وملفاته."
+  ],
+  "import.offer.folder": [
+   "77aa4a88",
+   "هل موقعك مجلد من صفحات الويب؟ <a href=\"{link}\">اجلب ذلك بدلًا منه</a>: يحتفظ بمظهره وعناوينه."
+  ],
+  "import.report.about": [
+   "7edf5467",
+   "هذا ما نُقل، وكل ما لم يُنقل كما كُتب. وهو محفوظ أيضًا في مجلد الاستيراد، باسم report.txt."
+  ],
+  "import.report.counts": [
+   "d60f6022",
+   "{published}، و{drafts}، و{comments}، و{photographs}، و{files}."
+  ],
+  "import.report.counts.folder": [
+   "885f596d",
+   "{photographs} و{files}."
+  ],
+  "import.report.dropped": [
+   "7b407092",
+   "{where}: {what}."
+  ],
+  "import.report.inside": [
+   "a2d5be15",
+   "أصبح {path} الآن جزءًا من كل صفحة استخدمته. تأكد من أن أي برنامج نصي لا يزال يعمل: البرنامج الذي يذكر ملفًا بعنوانه القديم لن يجده."
+  ],
+  "import.report.menu": [
+   "2686a43e",
+   "جاءت القائمة من {menu}."
+  ],
+  "import.report.moved": [
+   "da71dcaf",
+   "أصبح {path} الآن الصفحة {name}. وعنوانه القديم يُحوَّل إليها."
+  ],
+  "import.report.other_menus": [
+   "92a1b068",
+   "قوائم أخرى لم تُجلب: {menus}."
+  ],
+  "import.report.other_type.many": [
+   "3c06ea61",
+   {
+    "zero": "لم يُجلب {count} عناصر من النوع {kind}.",
+    "two": "لم يُجلب {count} عنصران من النوع {kind}.",
+    "few": "لم يُجلب {count} عناصر من النوع {kind}.",
+    "many": "لم يُجلب {count} عنصرًا من النوع {kind}.",
+    "other": "لم يُجلب {count} عنصر من النوع {kind}."
+   }
+  ],
+  "import.report.other_type.one": [
+   "0f26d13c",
+   "لم يُجلب {count} عنصر من النوع {kind}."
+  ],
+  "import.report.pages": [
+   "d36f7d8d",
+   "الصفحات: {pages}."
+  ],
+  "import.report.renamed": [
+   "812d7e68",
+   "كان {wanted} مأخوذًا بالفعل، لذا أصبح الآن {given}."
+  ],
+  "import.report.renamed_file": [
+   "b964c619",
+   "كان {place} يشارك غيره في الاسم، لذا أصبح الآن {name}."
+  ],
+  "import.report.review": [
+   "e83e7e06",
+   "وصلت {slug} كمسودة: كانت تنتظر المراجعة."
+  ],
+  "import.report.scheduled": [
+   "e81370f7",
+   "وصلت {slug} كمسودة: كانت مجدولة في {date}."
+  ],
+  "import.report.sheet_for_some": [
+   "49622ea1",
+   "لم يستخدم {path} إلا بعض الصفحات. قواعده تصل الآن إلى كل صفحة."
+  ],
+  "import.report.title": [
+   "1776f776",
+   "موقعك الآن في Pressless"
+  ],
+  "import.report.unfetched": [
+   "e35892ce",
+   "لم يُنقل {place}: {why}."
+  ],
+  "import.step.bring": [
+   "321f12cb",
+   "الجلب"
+  ],
+  "import.step.export": [
+   "6f0ef038",
+   "ملف التصدير من WordPress"
+  ],
+  "import.step.folder": [
+   "ecf42c87",
+   "مجلد صفحات الويب الخاص بك"
+  ],
+  "import.step.found": [
+   "89853bc6",
+   "ما الذي سيُنقل"
+  ],
+  "import.step.gaps": [
+   "a8b1908a",
+   "أي شيء مفقود"
+  ],
+  "import.step.look": [
+   "d130118b",
+   "مظهر"
+  ],
+  "import.step.media": [
+   "09a4ac0b",
+   "صورك وملفاتك"
+  ],
+  "jpegxl.add": [
+   "dd145d3e",
+   "إضافة دعم JPEG XL ({size} MB)"
+  ],
+  "jpegxl.disk_full": [
+   "fcb76801",
+   "لا توجد مساحة كافية على هذا الكمبيوتر لدعم JPEG XL. وفّر بعض المساحة، ثم حاول مرة أخرى."
+  ],
+  "jpegxl.line": [
+   "334e81e8",
+   "صور JPEG XL: لم يُضف الدعم بعد."
+  ],
+  "jpegxl.no_connection": [
+   "ad13ac93",
+   "تعذّر تنزيل دعم JPEG XL. تحقق من اتصالك بالإنترنت وحاول مرة أخرى."
+  ],
+  "jpegxl.no_decoder": [
+   "5d310a82",
+   "لا يمكن قراءة صور JPEG XL على هذا الكمبيوتر. يعمل مفكك الترميز في Pressless على Windows، وعلى Linux بمعالجات Intel أو AMD بنظام 64 بت."
+  ],
+  "jpegxl.not_writable": [
+   "7c1f60df",
+   "تعذّر حفظ دعم JPEG XL، لأنه لا يُسمح لـ Pressless بتغيير المجلد الذي يعمل منه."
+  ],
+  "jpegxl.ready": [
+   "15422327",
+   "صور JPEG XL: جاهزة."
+  ],
+  "jpegxl.rejected": [
+   "1481ac92",
+   "لم يكن التنزيل هو الملف المتوقع، لذا تم التخلص منه."
+  ],
+  "languages.follow": [
+   "e2332d2a",
+   "اتباع لغة الكمبيوتر"
+  ],
+  "languages.label": [
+   "a4fe6526",
+   "اللغة"
+  ],
+  "languages.offer": [
+   "dd7d8951",
+   "تعذّر على Pressless معرفة لغة كمبيوترك. اختر لغة:"
+  ],
+  "look.extra_note": [
+   "c283ab80",
+   "CSS الخاص بك، من المربع في أسفل شاشة المظهر."
+  ],
+  "look.journal_note": [
+   "9d714014",
+   "صفحات اليوميات، إن شغّلتها."
+  ],
+  "look.style_note": [
+   "c9e85910",
+   "مظهر موقعك، من صنع شاشة المظهر في Pressless. غيّره هناك: أي تغيير يدوي هنا يُستبدل عند الحفظ التالي، مع حفظ نسخة في سلة المهملات."
+  ],
+  "look_screen.about": [
+   "b4bb3417",
+   "غيّر خيارًا وستعرضه المعاينة بجانبه فورًا. «حفظ» يحتفظ به هنا، ويعرضه موقعك بعد أن ترسل المظهر إلى موقعك."
+  ],
+  "look_screen.back": [
+   "a008eb46",
+   "إرسال هذا إلى موقعك يعيد أوراق أنماطه الخاصة. يحتفظ Pressless بنسخة من شيفرة التنسيق الحالية في سلة المهملات."
+  ],
+  "look_screen.bin": [
+   "b3893164",
+   "نقل هذا المظهر إلى سلة المهملات"
+  ],
+  "look_screen.body_font": [
+   "b39fa052",
+   "خط النص"
+  ],
+  "look_screen.colour.accent": [
+   "7c97e7df",
+   "مؤشر القائمة"
+  ],
+  "look_screen.colour.band": [
+   "488d5d16",
+   "خلفية الترويسة"
+  ],
+  "look_screen.colour.band-soft": [
+   "3bb2865a",
+   "وصف الترويسة"
+  ],
+  "look_screen.colour.foot": [
+   "a750600f",
+   "خلفية التذييل"
+  ],
+  "look_screen.colour.foot-link": [
+   "b8e78ad4",
+   "روابط التذييل"
+  ],
+  "look_screen.colour.heading": [
+   "a3e7821c",
+   "العناوين"
+  ],
+  "look_screen.colour.ink": [
+   "71988c4d",
+   "النص"
+  ],
+  "look_screen.colour.line": [
+   "3b26a542",
+   "الخطوط الفاصلة"
+  ],
+  "look_screen.colour.link": [
+   "9024c197",
+   "الروابط"
+  ],
+  "look_screen.colour.on-band": [
+   "a16987ba",
+   "نص الترويسة"
+  ],
+  "look_screen.colour.on-foot": [
+   "0b02725a",
+   "نص التذييل"
+  ],
+  "look_screen.colour.paper": [
+   "54962022",
+   "خلفية الصفحة"
+  ],
+  "look_screen.colour.soft": [
+   "4ef09d1d",
+   "النص الأهدأ"
+  ],
+  "look_screen.colours": [
+   "88f20221",
+   "الألوان"
+  ],
+  "look_screen.colours.about": [
+   "b314f30c",
+   "يُستخدم الفاتح عندما يكون كمبيوتر الزائر مضبوطًا على الفاتح، والداكن عندما يكون مضبوطًا على الداكن."
+  ],
+  "look_screen.colours_kept": [
+   "15250786",
+   "اختيار تخطيط آخر يُبقي ألوانك."
+  ],
+  "look_screen.effect.lift": [
+   "197eaec4",
+   "ترتفع الصور قليلًا تحت المؤشر"
+  ],
+  "look_screen.effect.reveal": [
+   "540695d2",
+   "يظهر كل جزء من الصفحة تدريجيًا عند التمرير إليه"
+  ],
+  "look_screen.effect.smooth": [
+   "3a0ef598",
+   "تنساب الروابط داخل الصفحة بدلًا من القفز"
+  ],
+  "look_screen.effects": [
+   "358511c8",
+   "التأثيرات"
+  ],
+  "look_screen.effects.about": [
+   "84859946",
+   "الزائر الذي طلب من كمبيوتره حركة أقل لا يرى أيًّا منها."
+  ],
+  "look_screen.extra": [
+   "7551db76",
+   "CSS الخاص بك"
+  ],
+  "look_screen.extra.about": [
+   "7b9a3fe8",
+   "لمن يعرف CSS: يُضاف أخيرًا، بعد كل ما سبق."
+  ],
+  "look_screen.extra.own_about": [
+   "4755b1e0",
+   "لمن يعرف CSS: يُضاف بعد أوراق أنماط موقعك الخاصة."
+  ],
+  "look_screen.font.humanist": [
+   "679370d4",
+   "مستدير وودود"
+  ],
+  "look_screen.font.mono": [
+   "b15b792b",
+   "آلة كاتبة"
+  ],
+  "look_screen.font.serif": [
+   "0aac3dba",
+   "كلاسيكي، بزوائد"
+  ],
+  "look_screen.font.system": [
+   "1bd1b9ff",
+   "خط كمبيوتر الزائر"
+  ],
+  "look_screen.heading_font": [
+   "070d746c",
+   "خط العناوين"
+  ],
+  "look_screen.layout": [
+   "a5119091",
+   "التخطيط"
+  ],
+  "look_screen.live": [
+   "18237b48",
+   "هذا مظهر موقعك. تبقى تغييراتك على هذا الكمبيوتر حتى ترسل المظهر إلى موقعك."
+  ],
+  "look_screen.own_colours": [
+   "eac98611",
+   "استخدام ألوان هذا التخطيط الخاصة"
+  ],
+  "look_screen.preview_title": [
+   "d00c21c9",
+   "صفحتك الرئيسية بهذا المظهر"
+  ],
+  "look_screen.replaces": [
+   "d05dc3a7",
+   "إرسال هذا إلى موقعك يستبدل شيفرة التنسيق الحالية بأخرى مصنوعة من هذه الخيارات. يحتفظ Pressless بنسخة من الحالية في سلة المهملات."
+  ],
+  "look_screen.restart": [
+   "b1cbeef3",
+   "اختيار تخطيط هنا يبدأ من جديد من ألوانه وخطوطه الخاصة."
+  ],
+  "look_screen.route": [
+   "df81de8b",
+   "كيف يُنسَّق موقعك"
+  ],
+  "look_screen.route.own": [
+   "813b0220",
+   "الإبقاء على أوراق أنماطه الخاصة، وإضافة CSS فوقها"
+  ],
+  "look_screen.route.pressless": [
+   "b0545604",
+   "استخدام تصميم من Pressless"
+  ],
+  "look_screen.save": [
+   "1509f561",
+   "حفظ"
+  ],
+  "look_screen.saved": [
+   "39d4e96b",
+   "تم الحفظ. يحتفظ موقعك بمظهره الحالي حتى ترسل هذا المظهر إلى موقعك."
+  ],
+  "look_screen.size.large": [
+   "ab80540d",
+   "كبير"
+  ],
+  "look_screen.size.larger": [
+   "b05e2520",
+   "أكبر"
+  ],
+  "look_screen.size.normal": [
+   "a7248eeb",
+   "عادي"
+  ],
+  "look_screen.style.coral": [
+   "56ac628a",
+   "مرجان"
+  ],
+  "look_screen.style.coral.about": [
+   "ab93e345",
+   "عائلة أو مجموعة أطفال"
+  ],
+  "look_screen.style.harbour": [
+   "d712d28b",
+   "ميناء"
+  ],
+  "look_screen.style.harbour.about": [
+   "b89a4307",
+   "الأخبار أو نشرة إخبارية"
+  ],
+  "look_screen.style.ink": [
+   "f089d622",
+   "حبر"
+  ],
+  "look_screen.style.ink.about": [
+   "94b4e64f",
+   "أي موقع، الأسهل قراءة"
+  ],
+  "look_screen.style.meadow": [
+   "02957438",
+   "مرج"
+  ],
+  "look_screen.style.meadow.about": [
+   "baaed471",
+   "الكتابة، مثل القصائد أو القصص"
+  ],
+  "look_screen.style.night": [
+   "4e9f8db8",
+   "ليل"
+  ],
+  "look_screen.style.night.about": [
+   "f477b3c2",
+   "فرقة أو فعالية مسائية"
+  ],
+  "look_screen.style.plum": [
+   "c8b2fae9",
+   "برقوق"
+  ],
+  "look_screen.style.plum.about": [
+   "8ddf1b92",
+   "فنان أو صانع"
+  ],
+  "look_screen.style.sand": [
+   "82855c11",
+   "رمل"
+  ],
+  "look_screen.style.sand.about": [
+   "dacc7088",
+   "مقهى أو متجر أو حرفة"
+  ],
+  "look_screen.style.sky": [
+   "b72804af",
+   "سماء"
+  ],
+  "look_screen.style.sky.about": [
+   "a600c739",
+   "مدرسة أو مجموعة مجتمعية"
+  ],
+  "look_screen.style.slate": [
+   "10ad4c38",
+   "أردواز"
+  ],
+  "look_screen.style.slate.about": [
+   "96339945",
+   "عمل تجاري أو خدمة"
+  ],
+  "look_screen.style.sunrise": [
+   "9c7c53e8",
+   "شروق"
+  ],
+  "look_screen.style.sunrise.about": [
+   "6829eb08",
+   "موقع شخصي أو يوميات"
+  ],
+  "look_screen.style.teal": [
+   "fa15a5c1",
+   "أزرق مخضر"
+  ],
+  "look_screen.style.teal.about": [
+   "f0b585ef",
+   "الصحة أو العافية"
+  ],
+  "look_screen.styles": [
+   "296ebb48",
+   "أنماط الألوان"
+  ],
+  "look_screen.styles.about": [
+   "7263bc04",
+   "اختيار أحدها يملأ مربعات الألوان أدناه. يمكنك تغيير أي لون بعد ذلك."
+  ],
+  "look_screen.text_size": [
+   "d68761cc",
+   "حجم النص"
+  ],
+  "look_screen.title": [
+   "517f6627",
+   "مظهر موقعك"
+  ],
+  "look_screen.type": [
+   "38ecfc9a",
+   "النص والعرض"
+  ],
+  "look_screen.waiting": [
+   "22516bb0",
+   "هذا المظهر ليس على موقعك بعد."
+  ],
+  "look_screen.width": [
+   "217fbef1",
+   "عرض الصفحة"
+  ],
+  "look_screen.width.medium": [
+   "07b6af29",
+   "عرض التخطيط الخاص"
+  ],
+  "look_screen.width.narrow": [
+   "ba227109",
+   "ضيق"
+  ],
+  "look_screen.width.wide": [
+   "147170e7",
+   "عريض"
+  ],
+  "main.already": [
+   "b4dff8ff",
+   "Pressless يعمل بالفعل. استخدم علامة تبويب المتصفح التي فتحها، أو أغلق نافذته وشغّله مرة أخرى."
+  ],
+  "main.could_not_start": [
+   "f2983d0b",
+   "تعذّر تشغيل Pressless ({kind}). أغلق هذه النافذة وشغّل Pressless مرة أخرى. إن تكرر ذلك، فأرسل ذلك الاسم إلى من يساعدك."
+  ],
+  "main.moving_in": [
+   "75b96938",
+   "تعذّر على Pressless نقل موقعك إلى مجلد المواقع داخل مجلده {folder}: {reason}. لم يضِع شيء. أغلق أي شيء يستخدم ذلك المجلد وشغّل Pressless مرة أخرى."
+  ],
+  "main.open_link": [
+   "b07fafb2",
+   "افتح هذا الرابط في متصفحك: {link}"
+  ],
+  "main.port_unusable": [
+   "343ea1db",
+   "يجب أن يكون {name} رقم منفذ من 1 إلى 65535، لكنه {value}. صحّحه، أو شغّل Pressless من دون {name}."
+  ],
+  "main.running": [
+   "c37fe663",
+   "Pressless يعمل. أبقِ هذه النافذة مفتوحة أثناء استخدامه، وأغلقها لإيقاف Pressless."
+  ],
+  "manual.search": [
+   "34259ab4",
+   "البحث في الدليل"
+  ],
+  "manual.title": [
+   "754d8e78",
+   "دليل Pressless"
+  ],
+  "mark.accent": [
+   "65483a56",
+   "لون التمييز الخاص بالموقع."
+  ],
+  "mark.accent.example": [
+   "b529bbbe",
+   "{{accent}}his own name{{/}}"
+  ],
+  "mark.bold": [
+   "6141b6af",
+   "عريض، لكلمة تريدها أعلى صوتًا."
+  ],
+  "mark.bold.example": [
+   "19877635",
+   "**said out loud**"
+  ],
+  "mark.colour": [
+   "19ccb079",
+   "أي لون تختاره، يُكتب بعلامة # ثم رمزه الست عشري."
+  ],
+  "mark.colour.example": [
+   "8e1e21d0",
+   "{{#c0453a}}the red line{{/}}"
+  ],
+  "mark.italic": [
+   "f27a25b6",
+   "مائل، لكلمة تميل بعيدًا عن البقية."
+  ],
+  "mark.italic.example": [
+   "2007e7f6",
+   "*whispered*"
+  ],
+  "mark.link": [
+   "9bfb74bd",
+   "رابط: العنوان، ثم الكلمات التي ينقرها القارئ."
+  ],
+  "mark.link.example": [
+   "7a42826e",
+   "{{link: https://example.org}}the words{{/}}"
+  ],
+  "mark.muted": [
+   "0f5519f8",
+   "الحبر الأهدأ الخاص بالموقع، لسطر يتراجع قليلًا."
+  ],
+  "mark.muted.example": [
+   "0fbc2df8",
+   "{{muted}}a quieter aside{{/}}"
+  ],
+  "mark.photo": [
+   "5023f781",
+   "صورة في سطر خاص بها، مع تعليق توضيحي إن أردت."
+  ],
+  "mark.photo.example": [
+   "7e40d8ea",
+   "{{photo: seaside.jpg | Late light}}"
+  ],
+  "mark.quote": [
+   "3e49953a",
+   "اقتباس: ابدأ كل سطر منه بـ >. السطر الفارغ ينهيه."
+  ],
+  "mark.quote.example": [
+   "04352220",
+   "> a line someone else wrote"
+  ],
+  "mark.rainbow": [
+   "087840aa",
+   "كل حرف بلون مختلف. تبقى العلامات داخله كما كُتبت."
+  ],
+  "mark.rainbow.example": [
+   "c02e1315",
+   "{{rainbow}}every colour at once{{/}}"
+  ],
+  "mark.years_since": [
+   "c8c6cebe",
+   "عدد السنوات الكاملة منذ تاريخ ما، يُحسب في كل مرة تنشر فيها."
+  ],
+  "mark.years_since.example": [
+   "0388bfb8",
+   "{{years_since: 2010-01-01}}"
+  ],
+  "notice.editor.left_out.categories": [
+   "316ba6c1",
+   "تُرك «{name}» خارج التصنيفات: لا يستطيع Pressless جعله جزءًا من عنوان ويب. أعطه اسمًا آخر."
+  ],
+  "notice.editor.left_out.tags": [
+   "ba2839a2",
+   "تُرك «{name}» خارج الوسوم: لا يستطيع Pressless جعله جزءًا من عنوان ويب. أعطه اسمًا آخر."
+  ],
+  "notice.look_screen.kept": [
+   "b05c6afb",
+   "نُشر مظهرك، لكن نسخته المنتظرة بقيت في مكانها. يمكنك نقلها إلى سلة المهملات."
+  ],
+  "notice.look_screen.kept_unknown": [
+   "b5f4fc6b",
+   "لا يستطيع Pressless معرفة إن كان مظهرك قد نُشر، وبقيت نسخته المنتظرة في مكانها. يمكنك نقلها إلى سلة المهملات."
+  ],
+  "notice.next": [
+   "913ee744",
+   "لم يضِع شيء. أرسل هذا إلى من يساعدك إن لم تكن تتوقعه."
+  ],
+  "notice.page_editor.code_only": [
+   "883f03e3",
+   "لا يستطيع Pressless العثور على الجزء الرئيسي من هذه الصفحة لتحريره فيها، لذا يُفتح كشيفرة."
+  ],
+  "notice.page_editor.furniture_code_only": [
+   "f8d01dc5",
+   "لا يستطيع Pressless معرفة أين يبدأ هذا الجزء من موقعك وأين ينتهي، لذا يُفتح كشيفرة."
+  ],
+  "notice.page_editor.kept_copy": [
+   "11f4425e",
+   "نُشرت تغييراتك، لكن نسختها المنتظرة بقيت في مكانها. يمكنك التخلص منها."
+  ],
+  "notice.page_editor.kept_copy_unknown": [
+   "33d1142b",
+   "لا يستطيع Pressless معرفة إن كانت تغييراتك قد نُشرت، وبقيت نسختها المنتظرة في مكانها. يمكنك التخلص منها."
+  ],
+  "notice.page_editor.menu_code_only": [
+   "b52a0c7c",
+   "يحرّر Pressless القائمة التي تكون قائمة روابط واحدة. قائمتك مرتبة بطريقة أخرى، لذا تُفتح كشيفرة."
+  ],
+  "notice.page_editor.stray": [
+   "59086b9c",
+   "النص الذي وضعته بين علامات الترويسة أو التذييل سيُستبدل بمحتوى «الترويسة» أو «التذييل» الموحّد عند بناء موقعك. حرّر «الترويسة» أو «التذييل» بدلًا من ذلك."
+  ],
+  "notice.pages.menu_unusual": [
+   "6303364a",
+   "قائمتك مرتبة بطريقة لا يحرّرها Pressless، لذا تُركت كما هي. غيّر الرابط إلى هذه الصفحة في شيفرة شريط التنقل."
+  ],
+  "notice.pages.no_link": [
+   "6afda825",
+   "لم يجد Pressless رابطًا إلى هذه الصفحة في قائمتك. تحقق من شيفرة شريط التنقل."
+  ],
+  "notice.pages.other_links": [
+   "65333654",
+   "لا تزال الترويسة أو التذييل يربطان إلى هذه الصفحة. أزِل ذلك الرابط من شيفرتهما."
+  ],
+  "notice.publishing.import_kept": [
+   "c7aba2f0",
+   "تعذّر على Pressless تسجيل أن موقعك قد نُشر الآن، لذا ستظل «إكمال الإعداد» تذكر نشره على الويب حتى النشر التالي."
+  ],
+  "notice.publishing.kept_copy": [
+   "5b858eb6",
+   "بقيت مسودة منتظرة من هذا النشر في مكانها بعد النشر. يمكنك التخلص منها."
+  ],
+  "notice.publishing.kept_copy_unknown": [
+   "8b5b0692",
+   "لا يستطيع Pressless معرفة إن كانت تغييراتك قد نُشرت، وبقيت مسودة منتظرة من هذا النشر في مكانها. يمكنك التخلص منها."
+  ],
+  "notice.publishing.starter_kept": [
+   "448962aa",
+   "تعذّر على Pressless تسجيل أن موقعك المبدئي قد نُشر الآن، لذا سيسألك النشر التالي مرة أخرى قبل أن يستبدل موقعًا."
+  ],
+  "notice.publishing.takeover_kept": [
+   "ab9b83b0",
+   "تعذّر على Pressless تسجيل أن الانتقال من GitHub Actions قد اكتمل، لذا سيعيدك النشر التالي إليه. انقره هناك مرة أخرى للإنهاء."
+  ],
+  "notice.settings.not_private": [
+   "9827a6cb",
+   "تعذّر جعل ملف الإعدادات خاصًا: منح نظام الملفات هذا الوضع {mode} بدلًا من المالك وحده، لذا يمكن لمن لديهم حساب على هذا الجهاز قراءته"
+  ],
+  "notice.store.not_private": [
+   "da4be8e5",
+   "تعذّر جعل {file} خاصًا: منح نظام الملفات هذا الوضع {mode} بدلًا من المالك وحده، لذا يمكن لمن لديهم حساب على هذا الجهاز قراءته"
+  ],
+  "notice.store.passed_over": [
+   "7ba27a7c",
+   "تم تخطي {file}: {reason}"
+  ],
+  "notice.store.twin": [
+   "d1a4edf9",
+   "يشير {twin} إلى التدوينة نفسها التي يشير إليها {target} وليس هو الملف الذي يقرؤه Pressless؛ بعد هذا النقل يحتوي المجلد على كليهما، ولا يمكن الوصول إلى {twin} إلا بإعادة تسميته"
+  ],
+  "notice.undo.look_kept": [
+   "9440d3d3",
+   "تعذّرت قراءة المظهر في الحالة التي عدت إليها، لذا يحتفظ موقعك بمظهره الحالي؛ وأُعيد كل شيء آخر"
+  ],
+  "overview.drafts.many": [
+   "edbc8a6d",
+   {
+    "zero": "{count} مسودات",
+    "two": "{count} مسودتان",
+    "few": "{count} مسودات",
+    "many": "{count} مسودة",
+    "other": "{count} مسودة"
+   }
+  ],
+  "overview.drafts.one": [
+   "c18593b2",
+   "{count} مسودة"
+  ],
+  "overview.files.many": [
+   "3a8e322e",
+   {
+    "zero": "{count} ملفات.",
+    "two": "{count} ملفان.",
+    "few": "{count} ملفات.",
+    "many": "{count} ملفًا.",
+    "other": "{count} ملف."
+   }
+  ],
+  "overview.files.one": [
+   "b8f4c600",
+   "{count} ملف."
+  ],
+  "overview.journal.figures": [
+   "231f47fc",
+   "{published} على موقعك، {drafts}."
+  ],
+  "overview.journal.off": [
+   "c1fc792d",
+   "متوقفة."
+  ],
+  "overview.open_files": [
+   "433fa20d",
+   "افتح ملفاتك"
+  ],
+  "overview.open_journal": [
+   "d2fb3b68",
+   "افتح يومياتك"
+  ],
+  "overview.open_look": [
+   "5b28e28a",
+   "غيّر المظهر"
+  ],
+  "overview.open_pages": [
+   "7320e4c5",
+   "افتح صفحاتك"
+  ],
+  "overview.open_visitors": [
+   "37a424fe",
+   "اعرف من يقرأ"
+  ],
+  "overview.parts": [
+   "b5c74681",
+   "القائمة والترويسة والتذييل"
+  ],
+  "overview.parts.none": [
+   "a833973d",
+   "لم يُعدّ بعد."
+  ],
+  "overview.publish": [
+   "859390eb",
+   "نشر"
+  ],
+  "overview.publish.nothing.many": [
+   "de5c4903",
+   {
+    "zero": "لن يتغير شيء على موقعك. {count} تغييرات لم تصل إليه بعد: {kinds}. يُرسَل كل منها من زر «إرسال إلى الموقع» الخاص به، لا من «نشر».",
+    "two": "لن يتغير شيء على موقعك. {count} تغييران لم يصلا إليه بعد: {kinds}. يُرسَل كل منهما من زر «إرسال إلى الموقع» الخاص به، لا من «نشر».",
+    "few": "لن يتغير شيء على موقعك. {count} تغييرات لم تصل إليه بعد: {kinds}. يُرسَل كل منها من زر «إرسال إلى الموقع» الخاص به، لا من «نشر».",
+    "many": "لن يتغير شيء على موقعك. {count} تغييرًا لم تصل إليه بعد: {kinds}. يُرسَل كل منها من زر «إرسال إلى الموقع» الخاص به، لا من «نشر».",
+    "other": "لن يتغير شيء على موقعك. {count} تغيير لم تصل إليه بعد: {kinds}. يُرسَل كل منها من زر «إرسال إلى الموقع» الخاص به، لا من «نشر»."
+   }
+  ],
+  "overview.publish.nothing.one": [
+   "4d4075d7",
+   "لن يتغير شيء على موقعك. {count} تغيير لم يصل إليه بعد: {kinds}. يُرسَل من زر «إرسال إلى الموقع» الخاص به، لا من «نشر»."
+  ],
+  "overview.visitors.none_yet": [
+   "8f22773e",
+   "لا أرقام بعد."
+  ],
+  "overview.visitors.not_set_up": [
+   "a833973d",
+   "لم يُعدّ بعد."
+  ],
+  "overview.visitors.read": [
+   "05085723",
+   "قرأ {people} موقعك خلال {window}."
+  ],
+  "overview.waiting.entries.many": [
+   "e5e8e1c7",
+   {
+    "zero": "{count} تدوينات في اليوميات",
+    "two": "{count} تدوينتان في اليوميات",
+    "few": "{count} تدوينات في اليوميات",
+    "many": "{count} تدوينة في اليوميات",
+    "other": "{count} تدوينة في اليوميات"
+   }
+  ],
+  "overview.waiting.entries.one": [
+   "fdb3e667",
+   "{count} تدوينة في اليوميات"
+  ],
+  "overview.waiting.look": [
+   "5e5076e7",
+   "المظهر"
+  ],
+  "overview.waiting.many": [
+   "20f7e292",
+   {
+    "zero": "{count} تغييرات لم تصل إلى موقعك بعد: {kinds}. يُرسَل كل منها من زر «إرسال إلى الموقع» الخاص به.",
+    "two": "{count} تغييران لم يصلا إلى موقعك بعد: {kinds}. يُرسَل كل منهما من زر «إرسال إلى الموقع» الخاص به.",
+    "few": "{count} تغييرات لم تصل إلى موقعك بعد: {kinds}. يُرسَل كل منها من زر «إرسال إلى الموقع» الخاص به.",
+    "many": "{count} تغييرًا لم تصل إلى موقعك بعد: {kinds}. يُرسَل كل منها من زر «إرسال إلى الموقع» الخاص به.",
+    "other": "{count} تغيير لم تصل إلى موقعك بعد: {kinds}. يُرسَل كل منها من زر «إرسال إلى الموقع» الخاص به."
+   }
+  ],
+  "overview.waiting.one": [
+   "0c5488d8",
+   "{count} تغيير لم يصل إلى موقعك بعد: {kinds}. يُرسَل من زر «إرسال إلى الموقع» الخاص به."
+  ],
+  "overview.waiting.pages.many": [
+   "d46e57d6",
+   {
+    "zero": "{count} صفحات",
+    "two": "{count} صفحتان",
+    "few": "{count} صفحات",
+    "many": "{count} صفحة",
+    "other": "{count} صفحة"
+   }
+  ],
+  "overview.waiting.pages.one": [
+   "49bd2f7a",
+   "{count} صفحة"
+  ],
+  "overview.waiting.parts.many": [
+   "1e920871",
+   {
+    "zero": "{count} أجزاء من كل صفحة",
+    "two": "{count} جزءان من كل صفحة",
+    "few": "{count} أجزاء من كل صفحة",
+    "many": "{count} جزءًا من كل صفحة",
+    "other": "{count} جزء من كل صفحة"
+   }
+  ],
+  "overview.waiting.parts.one": [
+   "0af6f024",
+   "{count} جزء من كل صفحة"
+  ],
+  "page_editor.drag": [
+   "442e96ec",
+   "اسحب"
+  ],
+  "page_editor.menu.add": [
+   "b1109578",
+   "إضافة رابط"
+  ],
+  "page_editor.menu.address": [
+   "c485e60e",
+   "يذهب إلى"
+  ],
+  "page_editor.menu.title": [
+   "5dcb3d37",
+   "روابط القائمة"
+  ],
+  "page_editor.menu.words": [
+   "0a8be89a",
+   "الكلمات"
+  ],
+  "page_editor.newest": [
+   "7de8a7df",
+   "أحدث تدويناتك"
+  ],
+  "page_editor.panel.add": [
+   "f552a1e7",
+   "إضافة:"
+  ],
+  "page_editor.panel.add_button": [
+   "9fd728c6",
+   "إضافة"
+  ],
+  "page_editor.panel.add_file": [
+   "e44f3a85",
+   "رفع ملف"
+  ],
+  "page_editor.panel.add_picture": [
+   "4058365d",
+   "إضافة صورة"
+  ],
+  "page_editor.panel.add_question": [
+   "8d62c67a",
+   "إضافة سؤال"
+  ],
+  "page_editor.panel.add_to_column": [
+   "f6aec72a",
+   "إضافة إلى العمود {number}"
+  ],
+  "page_editor.panel.address": [
+   "56ef8f20",
+   "العنوان"
+  ],
+  "page_editor.panel.alt": [
+   "2a65964d",
+   "كلمات تصفه"
+  ],
+  "page_editor.panel.bold": [
+   "94fee62e",
+   "عريض"
+  ],
+  "page_editor.panel.caption": [
+   "7e6568d1",
+   "تعليق توضيحي، إن وُجد"
+  ],
+  "page_editor.panel.code": [
+   "4395a602",
+   "شيفرته"
+  ],
+  "page_editor.panel.columns": [
+   "7cf5c34b",
+   "عدد الأعمدة"
+  ],
+  "page_editor.panel.ends": [
+   "866e3f08",
+   "متى ينتهي"
+  ],
+  "page_editor.panel.italic": [
+   "9bf37cb5",
+   "مائل"
+  ],
+  "page_editor.panel.label": [
+   "bf27dd42",
+   "الكلمات المكتوبة عليه"
+  ],
+  "page_editor.panel.level": [
+   "18720478",
+   "حجم العنوان، 1 الأكبر"
+  ],
+  "page_editor.panel.link": [
+   "a6a32dbc",
+   "رابط"
+  ],
+  "page_editor.panel.move": [
+   "6ecc3df6",
+   "نقل"
+  ],
+  "page_editor.panel.move_down": [
+   "40bb50da",
+   "نقل لأسفل"
+  ],
+  "page_editor.panel.move_to": [
+   "beb8194b",
+   "نقل إلى"
+  ],
+  "page_editor.panel.move_up": [
+   "c66feb5e",
+   "نقل لأعلى"
+  ],
+  "page_editor.panel.photograph": [
+   "d377becb",
+   "صورة لديك، أو عنوان"
+  ],
+  "page_editor.panel.remove": [
+   "c3812fc4",
+   "إزالة"
+  ],
+  "page_editor.panel.style_note": [
+   "f80c0b0f",
+   "ينسّق الصفحة كلها التي هو فيها، أو كل الصفحات إن كان في الترويسة أو التذييل. الصور والخطوط من مواقع أخرى تظهر على موقعك المنشور، لا هنا."
+  ],
+  "page_editor.panel.title": [
+   "b03b2a01",
+   "هذا القسم"
+  ],
+  "page_editor.remove": [
+   "1ec1e329",
+   "إزالة هذه الصفحة"
+  ],
+  "page_editor.rename": [
+   "1d8a5510",
+   "إعادة تسمية هذه الصفحة"
+  ],
+  "page_editor.show_code": [
+   "76a1de59",
+   "عرض الشيفرة"
+  ],
+  "page_editor.show_on": [
+   "eae20d52",
+   "اعرضها على:"
+  ],
+  "page_editor.show_visual": [
+   "a49757bd",
+   "عرض المحرر"
+  ],
+  "page_editor.standing": [
+   "541b7167",
+   "تبقى تغييراتك على هذا الكمبيوتر حتى تنشر هذه الصفحة."
+  ],
+  "page_editor.video_title": [
+   "4d78938a",
+   "فيديو YouTube"
+  ],
+  "page_hint.changes": [
+   "0ee20088",
+   "أرسل تغييراتك إلى موقعك، أو تخلّص منها، ثم أعِد تسمية هذه الصفحة."
+  ],
+  "page_hint.empty": [
+   "5a0e0f80",
+   "أعطِ الصفحة اسمًا يحتوي على حرف أو رقم واحد على الأقل."
+  ],
+  "page_hint.forwarded": [
+   "f24e9067",
+   "العنوان القديم لصفحة أُعيدت تسميتها يُحوَّل من هناك. اختر اسمًا آخر."
+  ],
+  "page_hint.home": [
+   "e4233998",
+   "لا يمكن إزالة الصفحة الرئيسية أو إعادة تسميتها."
+  ],
+  "page_hint.menu_empty": [
+   "2a98e168",
+   "تربط القائمة بين صفحات موقعك. أنشئ صفحة وأرسلها إلى موقعك، ثم أضف القائمة."
+  ],
+  "page_hint.not_on_site": [
+   "0b77c7e9",
+   "هذه الصفحة ليست على موقعك بعد. تخلّص من تغييراتها لإزالتها."
+  ],
+  "page_hint.privacy_remove": [
+   "03b0bd55",
+   "تبقى صفحة الخصوصية ما دام موقعك يحصي الزوار أو فيه زرّا «أعجبني» و«لم يعجبني»."
+  ],
+  "page_hint.privacy_rename": [
+   "7b088b06",
+   "تحتفظ صفحة الخصوصية باسمها: يبحث عنها Pressless بهذا الاسم."
+  ],
+  "page_hint.taken": [
+   "0b818bf4",
+   "لديك بالفعل صفحة بهذا الاسم."
+  ],
+  "page_hint.unusable": [
+   "7be6636a",
+   "لا يمكن أن يكون ذلك الاسم عنوانًا لصفحة. اختر اسمًا آخر."
+  ],
+  "progress.bare": [
+   "b21944cb",
+   "{what}."
+  ],
+  "progress.bringing": [
+   "34c2391a",
+   "جارٍ جلب موقعك"
+  ],
+  "progress.building": [
+   "5062673c",
+   "جارٍ بناء صفحاتك"
+  ],
+  "progress.checking": [
+   "979ee491",
+   "جارٍ التحقق من الملفات التي تغيّرت"
+  ],
+  "progress.downloading": [
+   "becedb76",
+   "جارٍ تنزيل موقعك"
+  ],
+  "progress.line": [
+   "db0373f5",
+   "{what}: {parts}."
+  ],
+  "progress.of": [
+   "305d3a3d",
+   "{done} من {total} ملف"
+  ],
+  "progress.packing": [
+   "d706dcd8",
+   "جارٍ حزم ملف الموقع"
+  ],
+  "progress.photographs": [
+   "1b76bb3b",
+   "جارٍ تجهيز صورك للويب"
+  ],
+  "progress.sending": [
+   "cacd2f5e",
+   "جارٍ إرسال موقعك إلى GitHub"
+  ],
+  "progress.size_of": [
+   "a8168903",
+   "{size} من {whole}"
+  ],
+  "progress.so_far": [
+   "bf528546",
+   "{done} ملف حتى الآن"
+  ],
+  "progress.unpacking": [
+   "b017713c",
+   "جارٍ فك حزم ملف الموقع"
+  ],
+  "progress.updating": [
+   "8de06159",
+   "جارٍ تنزيل الإصدار الجديد"
+  ],
+  "progress.waiting": [
+   "090cb4fd",
+   "استُنفدت حصة GitHub لهذه الساعة؛ سيُستأنف العمل بعد {left}."
+  ],
+  "publishing.hint": [
+   "9567d670",
+   "اكتب اسم المستودع تمامًا كما يظهر أعلاه."
+  ],
+  "publishing.keep": [
+   "3efb0275",
+   "لن يمس Pressless هذه. أزِل العلامة عن أي شيء من الموقع القديم يجب أن يُحذف:"
+  ],
+  "publishing.keep_none": [
+   "5c37018b",
+   "لا شيء فيه معلّم ليُترك كما هو."
+  ],
+  "publishing.nothing": [
+   "f7494b96",
+   "نُشر موقعك بالفعل."
+  ],
+  "publishing.nothing.heading": [
+   "c7a8ce9a",
+   "لا شيء لاستبداله"
+  ],
+  "publishing.ready": [
+   "a134c216",
+   "انشر الآن مرة أخرى من حيث كنت. سيستبدل موقعك المبدئي الموقع الموجود في {repository}."
+  ],
+  "publishing.ready.heading": [
+   "5e14676a",
+   "جاهز لاستبدال موقعك"
+  ],
+  "publishing.replace": [
+   "e1fbba80",
+   "استبدال الموقع على GitHub"
+  ],
+  "publishing.replace.button": [
+   "7485abff",
+   "استبداله"
+  ],
+  "publishing.replace.confirm": [
+   "3bdb95cf",
+   "اكتب <strong>{repository}</strong> للتأكيد"
+  ],
+  "publishing.replace.intro": [
+   "baaf948a",
+   "يحتوي مستودعك، {repository}، على موقع ويب بالفعل. نشر موقعك المبدئي يستبدل صفحاته بصفحاتك."
+  ],
+  "publishing.takeover": [
+   "3471ff25",
+   "تحويل موقعك إلى Pressless"
+  ],
+  "publishing.takeover.already.elsewhere": [
+   "5c77340c",
+   "تغيّر GitHub Pages بالفعل، وأصبح يقدّم مجلدًا أو فرعًا آخر، لذا لن يصل ما ينشره Pressless إلى الويب حتى تعيده كما كان."
+  ],
+  "publishing.takeover.already.off": [
+   "df092691",
+   "تغيّر GitHub Pages بالفعل، وأصبح متوقفًا، لذا لن يصل ما ينشره Pressless إلى الويب حتى تشغّله."
+  ],
+  "publishing.takeover.already.root": [
+   "adb40c6f",
+   "تغيّر GitHub Pages بالفعل، وأصبح يقدّم المجلد الرئيسي لهذا المستودع. سينشر Pressless هناك من الآن فصاعدًا."
+  ],
+  "publishing.takeover.button": [
+   "c771c27e",
+   "النشر والتحويل إلى Pressless"
+  ],
+  "publishing.takeover.delete": [
+   "ea357dfe",
+   "حذف {file} على GitHub"
+  ],
+  "publishing.takeover.done.added": [
+   "79ded52e",
+   "أضاف Pressless ملفًا فارغًا، .nojekyll."
+  ],
+  "publishing.takeover.done.added_domain": [
+   "702f68e4",
+   "تأكد Pressless من أن ملفًا، CNAME، يحتوي على ذلك النطاق."
+  ],
+  "publishing.takeover.done.address": [
+   "0f9f32ba",
+   "احتفظ موقعك بعنوانه، {address}."
+  ],
+  "publishing.takeover.done.branch": [
+   "bd1298dc",
+   "لا يزال الفرع {branch} في المستودع، ولم يعد GitHub Pages يقدّمه."
+  ],
+  "publishing.takeover.done.counts": [
+   "4dd3d07c",
+   "{uploaded}، و{removed}. ويبقى كل ذلك في سجل المستودع."
+  ],
+  "publishing.takeover.done.domain": [
+   "6d5f2f68",
+   "احتفظ موقعك بنطاقه الخاص، {domain}."
+  ],
+  "publishing.takeover.done.earlier": [
+   "bbf100ac",
+   "نشر إرسال سابق الموقع بالفعل."
+  ],
+  "publishing.takeover.done.file": [
+   "a0b4d87f",
+   "اختفى {file}، ويبقى في سجل المستودع."
+  ],
+  "publishing.takeover.done.heading": [
+   "ecce9eac",
+   "أصبح موقعك يُنشر من Pressless"
+  ],
+  "publishing.takeover.done.pages": [
+   "d2781d2d",
+   "تحوّل GitHub Pages إلى ما ينشره Pressless."
+  ],
+  "publishing.takeover.done.removed.many": [
+   "7b37e3b6",
+   {
+    "zero": "حُذف {count}",
+    "two": "حُذف {count}",
+    "few": "حُذف {count}",
+    "many": "حُذف {count}",
+    "other": "حُذف {count}"
+   }
+  ],
+  "publishing.takeover.done.removed.one": [
+   "83be9a5a",
+   "حُذف {count}"
+  ],
+  "publishing.takeover.done.stale": [
+   "610ee8cf",
+   "حذف Pressless ملفًا، CNAME، كان يذكر نطاقًا لا يستخدمه هذا الموقع."
+  ],
+  "publishing.takeover.done.uploaded.many": [
+   "4912dda6",
+   {
+    "zero": "رُفع أو تغيّر {count} ملفات",
+    "two": "رُفع أو تغيّر {count} ملفان",
+    "few": "رُفع أو تغيّر {count} ملفات",
+    "many": "رُفع أو تغيّر {count} ملفًا",
+    "other": "رُفع أو تغيّر {count} ملف"
+   }
+  ],
+  "publishing.takeover.done.uploaded.one": [
+   "b3b2f3e4",
+   "رُفع أو تغيّر {count} ملف"
+  ],
+  "publishing.takeover.done.wait": [
+   "d27310c9",
+   "يستغرق GitHub بضع دقائق لبناء الموقع في المرة الأولى، لذا قد يظهر الموقع القديم حتى ذلك الحين."
+  ],
+  "publishing.takeover.intro": [
+   "6c1f862c",
+   "لا يزال موقعك على الويب يأتي مما يبنيه GitHub Actions في {repository}. تحويله إلى Pressless يغيّر ما يلي:"
+  ],
+  "publishing.takeover.not_switched": [
+   "6a9a7a18",
+   "موقعك الجديد على GitHub، لكنه ليس على الويب بعد، لأن GitHub Pages لم يتحوّل. لا يزال موقعك القديم يعمل. انقر الزر مرة أخرى."
+  ],
+  "publishing.takeover.removed": [
+   "a5b82e3f",
+   "اختفى ملف البناء من المستودع، لذا أصبح هذا جاهزًا."
+  ],
+  "publishing.takeover.steps": [
+   "022b8a72",
+   "أولًا، احذف ملف البناء بنفسك، لأن Pressless غير مسموح له بتغييره. انقر كل رابط أدناه. يفتح GitHub في علامة تبويب جديدة. انقر Commit changes هناك، ثم عُد إلى هنا."
+  ],
+  "publishing.takeover.still_there": [
+   "385d298e",
+   "لا يزال ملف البناء في المستودع. احذفه على GitHub أولًا. لم يتغير شيء."
+  ],
+  "report.log": [
+   "3e2038c6",
+   "هل حدث خطأ؟ أرسل سجلّك أيضًا، حتى يرى المطوّر ما حدث."
+  ],
+  "report.open": [
+   "cdf87d16",
+   "<a href=\"{address}\" target=\"_blank\" rel=\"noopener noreferrer\">فتح البلاغ على GitHub</a>"
+  ],
+  "report.public": [
+   "cb233f0a",
+   "<strong>البلاغ عام</strong>: يستطيع أي شخص قراءته. لا تذكر فيه عنوان موقعك ولا كتاباتك ولا مفتاح النشر الخاص بك."
+  ],
+  "report.security": [
+   "6e122766",
+   "هل وجدت مشكلة أمنية؟ من فضلك لا تبلغ عنها هنا. استخدم <a href=\"{address}\" target=\"_blank\" rel=\"noopener noreferrer\">البلاغ الخاص</a> في GitHub بدلًا من ذلك."
+  ],
+  "report.what": [
+   "b5ef92b1",
+   "يفتح هذا بلاغًا جديدًا في صفحة Pressless على GitHub، مع نموذج قصير معبأ مسبقًا: إصدار Pressless لديك، والنظام الذي يعمل عليه، وثلاثة أسئلة لتجيب عنها. لا يُرسل شيء آخر، ويمكنك قراءة كل ذلك وتغييره قبل إرساله."
+  ],
+  "restarting.ask": [
+   "6d878e2f",
+   "سيُغلق Pressless ويُفتح مجددًا. تتابع علامات تبويب Pressless المفتوحة الآن بعد عودته، لكن أي شيء كُتب في علامة تبويب أخرى ولم يُحفظ سيضيع، لذا احفظه أولًا."
+  ],
+  "restarting.ask.title": [
+   "bcdf11e1",
+   "هل تريد إعادة تشغيل Pressless؟"
+  ],
+  "restarting.back": [
+   "be7700e4",
+   "العودة إلى الإعدادات"
+  ],
+  "restarting.going": [
+   "cd0a86e9",
+   "تتابع علامة التبويب هذه من تلقاء نفسها بعد عودة Pressless. إن فُتحت علامة تبويب جديدة بدلًا من ذلك، فاستخدمها."
+  ],
+  "restarting.going.title": [
+   "56281953",
+   "يُعاد تشغيل Pressless."
+  ],
+  "restarting.link": [
+   "510b6dc6",
+   "إعادة تشغيل Pressless"
+  ],
+  "restarting.restart": [
+   "6b983a81",
+   "إعادة التشغيل"
+  ],
+  "script.assistant.go": [
+   "8d7dd5ec",
+   "نعم، نفّذ ذلك"
+  ],
+  "script.assistant.title": [
+   "76730b3b",
+   "يطلب مساعدك الذكي تغيير موقعك"
+  ],
+  "script.assistant.wait": [
+   "a9549d7d",
+   "ليس الآن"
+  ],
+  "script.editor.adding_file": [
+   "cc95c83a",
+   "جارٍ إضافة الملف…"
+  ],
+  "script.editor.adding_photograph": [
+   "5788f365",
+   "جارٍ إضافة الصورة…"
+  ],
+  "script.editor.confirm_address": [
+   "4f36dc2c",
+   "هل تريد تغيير عنوان هذه التدوينة؟ ينتقل الآن في مجلد Pressless-data، وعلى موقعك في المرة القادمة التي ترسل فيها إلى الموقع. ستظل الروابط إلى العنوان القديم توصل إليها."
+  ],
+  "script.editor.confirm_throw_draft": [
+   "e8e53920",
+   "هل تريد التخلص من هذه المسودة؟ تنتقل إلى سلة المهملات في مجلد Pressless-data."
+  ],
+  "script.editor.confirm_throw_entry": [
+   "ad76485e",
+   "هل تريد التخلص من هذه التدوينة؟ تنتقل الآن إلى سلة المهملات في مجلد Pressless-data، وتغادر موقعك في المرة القادمة التي ترسل فيها إلى الموقع. يمكن لـ«التراجع عن آخر إرسال» إعادتها بعد ذلك."
+  ],
+  "script.editor.missing_many": [
+   "fc2de995",
+   "صور مفقودة: {names}. أضف كلًّا منها عبر «إضافة صورة»، أو صحّح الأسماء، قبل الإرسال."
+  ],
+  "script.editor.missing_one": [
+   "c81fdd69",
+   "صورة مفقودة: {names}. أضفها عبر «إضافة صورة»، أو صحّح اسمها، قبل الإرسال."
+  ],
+  "script.editor.not_saved": [
+   "22b3467c",
+   "لم يُحفظ"
+  ],
+  "script.editor.photograph_added": [
+   "a73d8b5a",
+   "أُضيف {name}."
+  ],
+  "script.editor.saved": [
+   "b5c120b3",
+   "تم الحفظ"
+  ],
+  "script.editor.saving": [
+   "096b7362",
+   "جارٍ الحفظ"
+  ],
+  "script.editor.throw_entry": [
+   "9ef7fd7e",
+   "التخلص من هذه التدوينة"
+  ],
+  "script.entry.below": [
+   "5ca94fe2",
+   "يُضاف أسفل الجزء الذي اخترته."
+  ],
+  "script.entry.end": [
+   "97ee0fe2",
+   "يُضاف في نهاية تدوينتك."
+  ],
+  "script.entry.kind.paragraph": [
+   "c3b03dd2",
+   "فقرة"
+  ],
+  "script.entry.kind.photo": [
+   "bb1de972",
+   "صورة"
+  ],
+  "script.entry.kind.quote": [
+   "0d0c6df9",
+   "اقتباس"
+  ],
+  "script.entry.link_refused": [
+   "233e03c6",
+   "يحتاج الرابط في التدوينة إلى عنوان يبدأ بـ https:// أو http://."
+  ],
+  "script.entry.nothing": [
+   "162851ff",
+   "انقر فقرة أو صورة أو اقتباسًا لتغييره."
+  ],
+  "script.entry.unpaired": [
+   "7936f3df",
+   "تعذّر على Pressless العثور على فقرات تدوينتك في الصفحة، لذا يعرض العلامات بدلًا منها."
+  ],
+  "script.file_box.sending_folder": [
+   "e1c27aa7",
+   "جارٍ إرسال المجلد…"
+  ],
+  "script.file_box.too_large": [
+   "db7ad1af",
+   "ذلك المجلد أكبر من أن يُرسل دفعة واحدة، لذا لم يُرسل شيء. ضعه في ملف ZIP، ثم اختره."
+  ],
+  "script.file_box.unreachable": [
+   "ca9944b0",
+   "تعذّر على Pressless الوصول إلى نفسه، لذا لم يُرسل الملف. لم يتغير شيء. تأكد من أن Pressless لا يزال يعمل، ثم حاول مرة أخرى."
+  ],
+  "script.file_box.unreadable": [
+   "e72cc64e",
+   "تعذّر على Pressless قراءة ملف في ذلك المجلد، لذا لم يُرسل شيء. تأكد من أن المجلد لا يزال موجودًا، ثم حاول مرة أخرى."
+  ],
+  "script.look.dark": [
+   "60acc53f",
+   "داكن"
+  ],
+  "script.look.light": [
+   "dbcd5e7b",
+   "فاتح"
+  ],
+  "script.look.no_preview": [
+   "d2f46949",
+   "تعذّر على المعاينة عرض آخر تغيير لك. خياراتك لا تزال هنا؛ و«حفظ» يحتفظ بها."
+  ],
+  "script.look.warning": [
+   "4d9e62a6",
+   "صعب القراءة في {scheme}: {text} على {background} نسبته {ratio}:1، أي أقل من 4.5:1."
+  ],
+  "script.manual.found": [
+   "0f76bd3e",
+   {
+    "zero": "{count} مهام مطابقة.",
+    "two": "{count} مهمتان مطابقتان.",
+    "few": "{count} مهام مطابقة.",
+    "many": "{count} مهمة مطابقة.",
+    "other": "{count} مهمة مطابقة."
+   }
+  ],
+  "script.manual.found_one": [
+   "a29bee0f",
+   "{count} مهمة مطابقة."
+  ],
+  "script.manual.none": [
+   "1cbdd43e",
+   "لا توجد مهمة مطابقة. جرّب كلمات أقل."
+  ],
+  "script.message.ok": [
+   "565339bc",
+   "حسنًا"
+  ],
+  "script.opening": [
+   "c926c2c5",
+   "جارٍ الفتح…"
+  ],
+  "script.page.unreachable": [
+   "e852d035",
+   "لم يُجب Pressless، لذا توقفت هذه الصفحة عن الحفظ. تأكد من أن Pressless لا يزال يعمل، ثم افتح الصفحة مرة أخرى."
+  ],
+  "script.pages.ask_rename": [
+   "a36a0f29",
+   "ما الاسم الذي تريده لهذه الصفحة؟ يتغير موقعك الآن، وسيظل العنوان القديم يوصل إلى الصفحة."
+  ],
+  "script.pages.confirm_remove": [
+   "a9f578f4",
+   "هل تريد إزالة هذه الصفحة؟ تنتقل إلى سلة المهملات في مجلد Pressless-data، مع أي تغييرات لم تنشرها. وتغادر موقعك وقائمتك الآن."
+  ],
+  "script.plan.added": [
+   "8fe2f752",
+   {
+    "zero": "سيُضاف {count} ملفات أخرى أو تتغير.",
+    "two": "سيُضاف {count} ملفان آخران أو يتغيران.",
+    "few": "سيُضاف {count} ملفات أخرى أو تتغير.",
+    "many": "سيُضاف {count} ملفًا آخر أو يتغير.",
+    "other": "سيُضاف {count} ملف آخر أو يتغير."
+   }
+  ],
+  "script.plan.added_one": [
+   "b0b4a9d0",
+   "سيُضاف {count} ملف آخر أو يتغير."
+  ],
+  "script.plan.go": [
+   "bf74ddc5",
+   "انشر الآن"
+  ],
+  "script.plan.nothing": [
+   "ea6ac433",
+   "لن يتغير شيء على موقعك."
+  ],
+  "script.plan.pages": [
+   "89ec71ff",
+   "ستتغير هذه الصفحات:"
+  ],
+  "script.plan.removed": [
+   "0a1e9a88",
+   {
+    "zero": "سيُحذف {count} ملفات.",
+    "two": "سيُحذف {count} ملفان.",
+    "few": "سيُحذف {count} ملفات.",
+    "many": "سيُحذف {count} ملفًا.",
+    "other": "سيُحذف {count} ملف."
+   }
+  ],
+  "script.plan.removed_one": [
+   "cda6069c",
+   "سيُحذف {count} ملف."
+  ],
+  "script.plan.title": [
+   "8c9c9b01",
+   "قبل أن يتغير موقعك"
+  ],
+  "script.plan.wait": [
+   "a9549d7d",
+   "ليس الآن"
+  ],
+  "script.press.checking": [
+   "d5331b91",
+   "جارٍ التحقق مما سيتغير على موقعك…"
+  ],
+  "script.press.not_published": [
+   "a2223bc0",
+   "لم يُنشر. السبب أدناه."
+  ],
+  "script.press.not_undone": [
+   "e4fedb6b",
+   "لم يُرجَع موقعك. السبب أدناه."
+  ],
+  "script.press.published": [
+   "3b1e53b9",
+   "تم النشر. سيظهر على موقعك خلال بضع دقائق."
+  ],
+  "script.press.publishing": [
+   "8689979a",
+   "جارٍ النشر… قد يستغرق ذلك بضع دقائق في المرة الأولى."
+  ],
+  "script.press.undoing": [
+   "7c922372",
+   "جارٍ إرجاع موقعك… قد يستغرق ذلك بضع دقائق."
+  ],
+  "script.press.undone": [
+   "99bc4b8f",
+   "أُرجع موقعك."
+  ],
+  "script.press.unreachable": [
+   "79b80f2b",
+   "تعذّر على Pressless الوصول إلى نفسه، لذا لا تستطيع هذه الصفحة معرفة كيف انتهى الإرسال. تأكد من أن Pressless لا يزال يعمل."
+  ],
+  "script.sendlog.unreachable": [
+   "25bb1978",
+   "تعذّر على Pressless الوصول إلى نفسه. لم يُرسل سجلّك."
+  ],
+  "script.sites.opening": [
+   "c926c2c5",
+   "جارٍ الفتح…"
+  ],
+  "script.standing.changes": [
+   "007d0282",
+   "تغييرات لم تُنشر بعد"
+  ],
+  "script.standing.off_site": [
+   "57163c8f",
+   "ليست على موقعك بعد"
+  ],
+  "script.standing.on_site": [
+   "c9050e71",
+   "على موقعك"
+  ],
+  "script.undo.back": [
+   "78cc4f9e",
+   "العودة إلى «موقعك»"
+  ],
+  "script.undo.unreachable": [
+   "478fff3b",
+   "تعذّر على Pressless الوصول إلى نفسه. لم يتغير موقعك."
+  ],
+  "script.visual.ask_link": [
+   "4127c879",
+   "العنوان الذي تريد الربط به:"
+  ],
+  "script.visual.below": [
+   "fb30d1a5",
+   "يُضاف أسفل القسم الذي اخترته."
+  ],
+  "script.visual.caption_linked": [
+   "d44678b2",
+   "يحتوي هذا التعليق التوضيحي على رابط. غيّره في عرض الشيفرة حتى يبقى الرابط."
+  ],
+  "script.visual.end": [
+   "941ec19a",
+   "يُضاف في نهاية الصفحة."
+  ],
+  "script.visual.fewer_columns": [
+   "733b3608",
+   "انقل محتوى العمود الأخير أو أزِله أولًا."
+  ],
+  "script.visual.file_too_large": [
+   "9094961b",
+   "ذلك الملف أكبر من {mib} MiB (نحو {mb} MB)، لذا لم يُرسل."
+  ],
+  "script.visual.kind.button": [
+   "707eab0c",
+   "زر"
+  ],
+  "script.visual.kind.code": [
+   "340f4630",
+   "شيفرة"
+  ],
+  "script.visual.kind.columns": [
+   "53aade77",
+   "أعمدة"
+  ],
+  "script.visual.kind.countdown": [
+   "a9b7f3f1",
+   "عدّ تنازلي"
+  ],
+  "script.visual.kind.download": [
+   "d6eafe82",
+   "تنزيل"
+  ],
+  "script.visual.kind.enlarge": [
+   "236ca859",
+   "صورة تتكبّر"
+  ],
+  "script.visual.kind.heading": [
+   "b34f17f0",
+   "عنوان"
+  ],
+  "script.visual.kind.music": [
+   "6eb00b4b",
+   "موسيقى"
+  ],
+  "script.visual.kind.picture": [
+   "9a1c54f5",
+   "صورة"
+  ],
+  "script.visual.kind.pictures": [
+   "385434f2",
+   "صف من الصور"
+  ],
+  "script.visual.kind.questions": [
+   "402ad619",
+   "أسئلة قابلة للطي"
+  ],
+  "script.visual.kind.script": [
+   "382b5dc6",
+   "برنامجك النصي الخاص"
+  ],
+  "script.visual.kind.slideshow": [
+   "dee52690",
+   "عرض شرائح للصور"
+  ],
+  "script.visual.kind.style": [
+   "7551db76",
+   "CSS الخاص بك"
+  ],
+  "script.visual.kind.text": [
+   "c3b03dd2",
+   "فقرة"
+  ],
+  "script.visual.kind.top": [
+   "b05d95c6",
+   "العودة إلى الأعلى"
+  ],
+  "script.visual.kind.video": [
+   "d534be82",
+   "فيديو"
+  ],
+  "script.visual.link_refused": [
+   "9a39afe8",
+   "لا يمكن أن يذهب الرابط إلى ذلك العنوان. استخدم عنوانًا يبدأ بـ https:// أو http:// أو mailto:."
+  ],
+  "script.visual.move.below": [
+   "ad9341ca",
+   "أسفل الأعمدة"
+  ],
+  "script.visual.move.column": [
+   "e9a03bca",
+   "العمود {number}"
+  ],
+  "script.visual.move.nowhere": [
+   "67d34be5",
+   "لا يوجد مكان آخر"
+  ],
+  "script.visual.needs_address": [
+   "243ea7f3",
+   "اكتب عنوانه أولًا."
+  ],
+  "script.visual.nothing": [
+   "7ef07750",
+   "انقر عنوانًا أو فقرة أو أي قسم في الصفحة لتغييره."
+  ],
+  "script.visual.picked": [
+   "fcb745d7",
+   "تغيير: {kind}"
+  ],
+  "script.visual.top_label": [
+   "b05d95c6",
+   "العودة إلى الأعلى"
+  ],
+  "script.working": [
+   "b3abb348",
+   "جارٍ العمل… قد يستغرق ذلك بضع دقائق. أبقِ هذه الصفحة مفتوحة."
+  ],
+  "sendlog.button": [
+   "1b42f5b6",
+   "إرسال سجلّي"
+  ],
+  "sendlog.holds": [
+   "ee8a8fe5",
+   "يوضح السجل ما فعله Pressless وما الخطأ الذي حدث. ويذكر موقعك وصفحاته وملفاته. وهو مكتوب بحيث يستبعد مفاتيحك وكلمات مرورك وأسماء حساباتك والمسارات الكاملة. إن رفضت Google طلبًا، يحتفظ برسالة الخطأ القصيرة من Google نفسها، التي قد تذكر موقعك في Analytics أو قناتك على YouTube."
+  ],
+  "sendlog.not_now": [
+   "a0e63d7c",
+   "ليس الآن"
+  ],
+  "sendlog.send": [
+   "f6f4688f",
+   "إرسال"
+  ],
+  "sendlog.sent": [
+   "dc0e7de1",
+   "أُرسل. شكرًا لك. إن كتبت إلى المطوّر بشأن هذا، فاذكر المرجع <strong>{reference}</strong>."
+  ],
+  "sendlog.what": [
+   "36a0c73b",
+   "يرسل هذا ملفَّي سجل Pressless إلى مطوّره، مع إصدار Pressless لديك واسم نظامك."
+  ],
+  "sendlog.where": [
+   "0cf316ab",
+   "يذهب بشكل خاص إلى المطوّر، عبر Cloudflare وGitHub، ويُحفظ حيث لا يستطيع قراءته إلا المطوّر."
+  ],
+  "setup.account.have": [
+   "535869e2",
+   "إن كان لديك حساب على GitHub بالفعل، فاكتب اسمه أدناه."
+  ],
+  "setup.account.make": [
+   "16ab0ad1",
+   "وإلا، فأنشئ حسابًا:"
+  ],
+  "setup.account.need": [
+   "047d4fd4",
+   "تحتاج إلى حساب على GitHub. إن لم يكن لديك حساب بعد، فأنشئه الآن:"
+  ],
+  "setup.back": [
+   "ea37ec29",
+   "العودة إلى الإعدادات"
+  ],
+  "setup.bringin": [
+   "917d90cb",
+   "يحتوي هذا المستودع على موقع مكوّن من صفحات ويب، لم يصنعه Pressless. يستطيع Pressless جلبه، بمظهره وعناوينه. وجد:"
+  ],
+  "setup.bringin.gone": [
+   "4e4715ac",
+   "من بينها، لن تُنقل هذه، لذا سيستبدلها ذلك النشر أو يحذفها:"
+  ],
+  "setup.bringin.kept": [
+   "813a6bbb",
+   "من بين تلك، لن تُنقل هذه إلى Pressless:"
+  ],
+  "setup.bringin.link": [
+   "dd55503b",
+   "يربط {page} إلى {path}، لذا سيتوقف ذلك الرابط عن العمل حينها."
+  ],
+  "setup.bringin.not_kept": [
+   "7b69093f",
+   "لن تُنقل هذه إلى Pressless:"
+  ],
+  "setup.bringin.publish": [
+   "46f25722",
+   "سيغيّر نشرك التالي حينها هذه على GitHub. تصبح الصفحات القديمة تحويلات إلى عناوينها الجديدة، وأي شيء آخر هنا يُستبدل أو يُحذف. ويبقى كل ذلك في سجل المستودع:"
+  ],
+  "setup.bringin.stays": [
+   "ad43d80d",
+   "تبقى هذه على GitHub، ولن يمسها Pressless:"
+  ],
+  "setup.cannot_finish": [
+   "52812e2c",
+   "لا يمكن إكمال الإعداد على هذا الكمبيوتر."
+  ],
+  "setup.done": [
+   "d5a378c4",
+   "اكتمل الإعداد."
+  ],
+  "setup.done.address": [
+   "c90b949f",
+   "عنوان موقعك هو {link}."
+  ],
+  "setup.done.brought": [
+   "a514cc23",
+   "وصل موقعك. هذا ما نُقل:"
+  ],
+  "setup.done.in_a_file": [
+   "fce09c97",
+   "لم يُعثر على سلسلة مفاتيح على هذا الكمبيوتر، لذا يُحفظ في ملف لا يقرؤه إلا حسابك، في مجلد Pressless-data."
+  ],
+  "setup.done.kept_key": [
+   "291dca5b",
+   "مفتاح النشر الخاص بك محفوظ في {store}."
+  ],
+  "setup.done.kept_sign_in": [
+   "657cea78",
+   "تسجيل دخولك إلى GitHub محفوظ في {store}."
+  ],
+  "setup.done.left_alone": [
+   "e1932b2a",
+   "لن يمس Pressless هذه على موقعك:"
+  ],
+  "setup.done.nothing_left_alone": [
+   "6368d046",
+   "لم يجد Pressless على موقعك شيئًا يجب ألا يمسه."
+  ],
+  "setup.done.starter": [
+   "ec2b499e",
+   "موقعك المبدئي في مكانه. لن يكون على الويب حتى تنشره."
+  ],
+  "setup.done.take_over": [
+   "7115c440",
+   "لم يتغير موقعك على الويب. راجع صفحاتك هنا أولًا. سيطلب منك أول نشر حذف ملف البناء، ثم يحوّل الموقع إلى Pressless."
+  ],
+  "setup.done.taken_in": [
+   "c638685b",
+   "وصل موقعك من GitHub. يحتوي Pressless الآن على:"
+  ],
+  "setup.field.account": [
+   "2f6afca6",
+   "اسم حسابك على GitHub"
+  ],
+  "setup.field.daily_prompt_filter": [
+   "f0faec9c",
+   "استبعد التدوينات التي لها وسم يطابق (اختياري، مثلًا dailyprompt-*)"
+  ],
+  "setup.field.home_name": [
+   "80be9928",
+   "اسمه"
+  ],
+  "setup.field.key": [
+   "5eea8cc6",
+   "مفتاح النشر الخاص بك"
+  ],
+  "setup.field.measurement_id": [
+   "33131be3",
+   "معرّف القياس من Google، لعدّ زوارك (اختياري، يبدأ بـ G-)"
+  ],
+  "setup.field.paste_key": [
+   "e2ef3c9c",
+   "الصق المفتاح هنا"
+  ],
+  "setup.field.repository": [
+   "197019fd",
+   "مستودع موقعك على GitHub (owner/name)"
+  ],
+  "setup.field.repository_name": [
+   "c201b15b",
+   "اسم المستودع"
+  ],
+  "setup.field.site_address": [
+   "a1143188",
+   "عنوان موقعك"
+  ],
+  "setup.field.site_description": [
+   "704e2ae9",
+   "وصف قصير لموقعك (اختياري)"
+  ],
+  "setup.field.site_icon": [
+   "0f8bf84f",
+   "أيقونة موقعك (اختيارية)"
+  ],
+  "setup.field.site_language": [
+   "e35b28cd",
+   "لغة الموقع"
+  ],
+  "setup.field.site_name": [
+   "9f3726d0",
+   "اسم موقعك"
+  ],
+  "setup.field.site_picture": [
+   "b8efe721",
+   "صورة المشاركة لموقعك (اختيارية)"
+  ],
+  "setup.first": [
+   "3c5ad849",
+   "أعِدّ Pressless أولًا، <a href=\"/setup\">في صفحة الإعداد</a>."
+  ],
+  "setup.google.offer": [
+   "229c3d44",
+   "اختياري: <a href=\"/setup/google\">اعرف عدد من يقرؤون موقعك</a>، من Google Analytics."
+  ],
+  "setup.google.on": [
+   "07b16a0e",
+   "أعداد الزوار مُفعّلة: <a href=\"/setup/google\">غيّر الموقع أو أوقفها</a>."
+  ],
+  "setup.help.daily_prompt_filter": [
+   "6c89385c",
+   "يستبعد Pressless من موقعك كل تدوينة لها وسم يطابق هذا. علامة <b>*</b> تعني أي حروف، لذا <b>dailyprompt-*</b> تطابق dailyprompt-1 وdailyprompt-2024. ويجب أن تتطابق الحروف الكبيرة أيضًا."
+  ],
+  "setup.help.daily_prompt_filter.empty": [
+   "cbecb753",
+   "اتركه فارغًا للاحتفاظ بكل تدوينة."
+  ],
+  "setup.help.key": [
+   "ae329dc4",
+   "يتيح المفتاح لـ Pressless تغيير مستودع موقعك وإعداداته، ولا أي مستودع آخر. اترك المربع فارغًا للاحتفاظ بالمفتاح الذي لدى Pressless. لإنشاء مفتاح جديد:"
+  ],
+  "setup.help.measurement_id": [
+   "b5787eb4",
+   "يخبر Google Analytics بالعدّاد الذي يُحصى عليه زوارك. اتركه فارغًا ولن يضيف Pressless أي شيفرة عدّ إلى موقعك. للعثور عليه:"
+  ],
+  "setup.help.measurement_id.1": [
+   "1b5db3bc",
+   "افتح <a href=\"https://analytics.google.com\" target=\"_blank\" rel=\"noopener\">analytics.google.com</a> وسجّل الدخول."
+  ],
+  "setup.help.measurement_id.2": [
+   "79104a28",
+   "انقر <b>المشرف (Admin)</b>، الترس في أسفل اليسار."
+  ],
+  "setup.help.measurement_id.3": [
+   "34eb63d7",
+   "تحت <b>جمع البيانات وتعديلها (Data collection and modification)</b>، انقر <b>مصادر البيانات (Data streams)</b>، ثم مصدر موقعك. إن لم يوجد، فانقر <b>إضافة مصدر (Add stream)</b>، ثم <b>الويب (Web)</b>، واكتب عنوان موقعك."
+  ],
+  "setup.help.measurement_id.4": [
+   "e70ce3b9",
+   "انسخ <b>معرّف القياس (Measurement ID)</b>. يبدأ بـ G-."
+  ],
+  "setup.help.repository": [
+   "79cec522",
+   "اكتب مالك المستودع واسمه بينهما شرطة مائلة، كما يعرضهما GitHub أعلى صفحة المستودع: <b>owner/name</b>. وهما أيضًا نهاية عنوان تلك الصفحة، بعد github.com/."
+  ],
+  "setup.help.repository.new": [
+   "0806c9e0",
+   "لإنشاء مستودع جديد:"
+  ],
+  "setup.help.site_address": [
+   "1a26d74f",
+   "العنوان الذي يكتبه الناس للوصول إلى موقعك، بدءًا بـ https://. على GitHub، افتح مستودع موقعك وانقر <b>Settings</b>، ثم <b>Pages</b>: عندما يصبح الموقع متاحًا، يظهر عنوانه هناك."
+  ],
+  "setup.help.site_address.named": [
+   "0ff3494b",
+   "المستودع المسمّى <b>your-name.github.io</b> يكون على https://your-name.github.io. وأي اسم آخر يكون على https://your-name.github.io/<i>the-name</i>/. إن أعطيت موقعك نطاقًا خاصًا بك تحت <b>Custom domain</b> في تلك الصفحة، فاكتبه بدلًا من ذلك."
+  ],
+  "setup.help.site_description": [
+   "50d940f5",
+   "سطر واحد عن موقعك، بكلماتك. يضعه Pressless حيثما كان في ترويسة موقعك وتذييله مكان له. اتركه فارغًا إن لم ترد وصفًا."
+  ],
+  "setup.help.site_icon": [
+   "e23d01dd",
+   "الصورة الصغيرة في علامة تبويب المتصفح بجانب اسم موقعك. يقص Pressless وسط صورتك إلى مربع، لذا تصلح أكثر صورةٌ موضوعها في وسطها."
+  ],
+  "setup.help.site_language": [
+   "8be30159",
+   "لغة الكلمات التي يكتبها Pressless على موقعك، مثل التواريخ و«الأقدم ←». تحتفظ هذه الشاشات بلغتها الخاصة، التي تُختار من «المزيد»."
+  ],
+  "setup.help.site_name": [
+   "5194ca7e",
+   "من اختيارك. يضعه Pressless حيثما كان في ترويسة موقعك وتذييله مكان لاسم الموقع."
+  ],
+  "setup.help.site_picture": [
+   "4cddcb86",
+   "الصورة التي يراها الناس بجانب رابط موقعك عند مشاركته، مثلًا على Facebook. تصلح أكثر صورة عريضة. الصفحة التي تحدد صورة المشاركة الخاصة بها تحتفظ بها."
+  ],
+  "setup.hint.add_to_app": [
+   "f73a10d7",
+   "أنشأ Pressless المستودع، لكن تطبيق Pressless لا يستطيع الوصول إليه بعد. على GitHub، انقر صورتك، ثم Settings، ثم Applications. انقر Configure بجانب Pressless App، وانقر Select repositories، واختر {repository}، وانقر Save. ثم انقر «التالي» مرة أخرى."
+  ],
+  "setup.hint.app_cannot_reach": [
+   "ed150a81",
+   "لا يستطيع تطبيق Pressless الوصول إلى هذا المستودع. على GitHub، انقر صورتك، ثم Settings، ثم Applications، وتأكد من أن تثبيت Pressless App يشمله. ثم انقر «التالي» مرة أخرى."
+  ],
+  "setup.hint.elsewhere": [
+   "6ce5b053",
+   "يضع هذا المستودع بالفعل موقعًا على الويب بطريقة أخرى، لذا لا يستطيع Pressless النشر إليه. انقر «رجوع» واختر مستودعًا آخر جديدًا. اترك إعدادات GitHub Pages لهذا المستودع كما هي: تغييرها سيوقف الموقع الموجود هناك."
+  ],
+  "setup.hint.key_malformed": [
+   "48b5bf5b",
+   "لا يحتوي مفتاح النشر على مسافات أو فواصل أسطر. الصقه مرة أخرى."
+  ],
+  "setup.hint.key_missing": [
+   "a6d5102c",
+   "الصق مفتاح النشر الخاص بك."
+  ],
+  "setup.hint.key_not_granted": [
+   "9be0608c",
+   "لا يستطيع هذا المفتاح الوصول إلى ذلك المستودع. على GitHub، حرّر المفتاح واختر مستودع موقعك تحت Repository access."
+  ],
+  "setup.hint.made_elsewhere": [
+   "1bce5cca",
+   "يحتوي هذا المستودع على ما تبني منه أداةٌ موقعًا، لا على صفحات الويب الخاصة بالموقع، ولا يستطيع Pressless جلب ذلك بعد. انقر «رجوع» واختر مستودعًا آخر."
+  ],
+  "setup.hint.measurement_id": [
+   "800be4bf",
+   "اكتب معرّف القياس كما تعرضه Google: G- ثم حروف كبيرة وأرقام، أو اتركه فارغًا."
+  ],
+  "setup.hint.name_alone": [
+   "dc6f333b",
+   "اكتب اسم المستودع وحده، كما يعرضه GitHub بعد اسم حسابك."
+  ],
+  "setup.hint.no_account": [
+   "4d954191",
+   "لا يوجد على GitHub حساب بهذا الاسم. تحقق من الكتابة، أو أكمل إنشاءه أولًا."
+  ],
+  "setup.hint.no_pages_read": [
+   "8019e313",
+   "لا يستطيع هذا المفتاح رؤية GitHub Pages. على GitHub، حرّر المفتاح واضبط Pages على Read and write تحت Repository permissions."
+  ],
+  "setup.hint.no_pages_write": [
+   "05f5ce77",
+   "لا يستطيع هذا المفتاح تشغيل GitHub Pages. على GitHub، حرّر المفتاح واضبط Pages وAdministration على Read and write تحت Repository permissions، ثم انقر «التالي» مرة أخرى."
+  ],
+  "setup.hint.no_such_repository": [
+   "8fe6ccf9",
+   "لا يملك GitHub مستودعًا بهذا الاسم يستطيع هذا المفتاح الوصول إليه."
+  ],
+  "setup.hint.not_installed": [
+   "d861b927",
+   "لا يعرض GitHub أي تطبيق Pressless مثبتًا على حسابك بعد. اتبع الخطوات أعلاه، ثم انقر «التالي» مرة أخرى."
+  ],
+  "setup.hint.not_public": [
+   "18a10e42",
+   "لا يعرض GitHub مستودعًا عامًا بهذا الاسم. تحقق من الكتابة، ومن أنك اخترت Public عند إنشائه."
+  ],
+  "setup.hint.other_account": [
+   "942815db",
+   "سجّلت الدخول إلى GitHub باسم {signed_in}، لا {typed}. لاستخدام {typed}، انتقل إليه على github.com، أو صحّح الاسم أعلاه. ثم انقر «التالي» لتسجيل الدخول مجددًا."
+  ],
+  "setup.hint.repository": [
+   "6b113953",
+   "اكتبه بصيغة owner/name، كما يعرضه GitHub."
+  ],
+  "setup.hint.sign_in_gone": [
+   "16636b4d",
+   "لم يعد تسجيل الدخول ذاك على هذا الكمبيوتر. سجّل الدخول باسم شخص آخر، أدناه."
+  ],
+  "setup.hint.site_address": [
+   "b257ed1d",
+   "اكتب العنوان الكامل للموقع، بدءًا بـ https://."
+  ],
+  "setup.hint.site_description": [
+   "aee6cfa0",
+   "اكتب الوصف في سطر واحد، أو اتركه فارغًا."
+  ],
+  "setup.hint.site_icon": [
+   "bfd99683",
+   "اختر الصورة مرة أخرى، أو أزِلها."
+  ],
+  "setup.hint.site_language": [
+   "08376646",
+   "اختر إحدى اللغات المعروضة."
+  ],
+  "setup.hint.site_name": [
+   "7dd593dd",
+   "اكتب اسم الموقع في سطر واحد."
+  ],
+  "setup.hint.site_picture": [
+   "bfd99683",
+   "اختر الصورة مرة أخرى، أو أزِلها."
+  ],
+  "setup.hint.site_unreadable": [
+   "d1b6e116",
+   "يبني GitHub Actions موقع هذا المستودع، لكن Pressless تعذّر عليه قراءة صفحته الأولى على عنوانه. تأكد من أن الموقع يُفتح في متصفحك، ثم انقر «التالي» مرة أخرى. إن لم يُفتح، فانقر «رجوع» واختر مستودعًا آخر. لم يتغير شيء."
+  ],
+  "setup.hint.taken": [
+   "e0d73217",
+   "يوجد مستودع بهذا الاسم في حسابك بالفعل. اختر اسمًا آخر."
+  ],
+  "setup.hint.type_account": [
+   "a7a0a5f3",
+   "اكتب اسم حسابك على GitHub، كما يعرضه GitHub."
+  ],
+  "setup.install": [
+   "2bccb307",
+   "سيكون موقعك على GitHub، الذي يستضيفه مجانًا. امنح Pressless الإذن بوضعه هناك:"
+  ],
+  "setup.install.1": [
+   "6057c012",
+   "افتح {link}."
+  ],
+  "setup.install.2": [
+   "83eadfbb",
+   "إن طلب منك GitHub اختيار مستخدم، فانقر <b>Continue</b> بجانب <b>{account}</b>."
+  ],
+  "setup.install.3": [
+   "ac4ea87e",
+   "تحت <b>for these repositories</b>، أبقِ <b>All repositories</b> مختارًا. يضيّق Pressless ذلك في النهاية."
+  ],
+  "setup.install.4": [
+   "4d18a292",
+   "انقر <b>Install</b>، ثم عُد إلى هنا وانقر <b>التالي</b>."
+  ],
+  "setup.install.already": [
+   "758303b8",
+   "إن عرض GitHub إعدادات بدلًا من ذلك، من دون زر <b>Install</b>، فلدى Pressless الإذن بالفعل. عُد إلى هنا وانقر <b>التالي</b>."
+  ],
+  "setup.install.happening": [
+   "a77c1b3c",
+   "يعمل Pressless عبر تطبيقه الخاص على GitHub، وهو Pressless App، الذي لا يصل إلا إلى المستودعات التي تسمح له بها. المستودع هو المجلد على GitHub الذي يوجد فيه الموقع. ينشئ Pressless مستودع موقعك بعد ذلك، ويخبرك في النهاية كيف تجعل التطبيق لا يصل إلا إليه."
+  ],
+  "setup.key": [
+   "5b5a0c9e",
+   "يحتاج Pressless إلى مفتاح يصل إلى مستودع موقعك ولا شيء غيره. أنشئ واحدًا:"
+  ],
+  "setup.key.kept": [
+   "55a05d66",
+   "لدى Pressless بالفعل المفتاح الذي أعطيته إياه. اترك المربع فارغًا للاحتفاظ به، أو الصق مفتاحًا جديدًا."
+  ],
+  "setup.key.safe": [
+   "d1680310",
+   "يحفظ Pressless المفتاح في المخزن الآمن الخاص بكمبيوترك، ولا يحفظه أبدًا في ملف يعرضه لأحد."
+  ],
+  "setup.key_kept": [
+   "a8bb39cc",
+   "اترك مربع المفتاح فارغًا للاحتفاظ بالمفتاح الذي لدى Pressless."
+  ],
+  "setup.look.commons": [
+   "6aa9f1a4",
+   "ساحة"
+  ],
+  "setup.look.commons.about": [
+   "eb83496f",
+   "نادٍ أو مجتمع"
+  ],
+  "setup.look.harbour": [
+   "d712d28b",
+   "ميناء"
+  ],
+  "setup.look.harbour.about": [
+   "b89a4307",
+   "الأخبار أو نشرة إخبارية"
+  ],
+  "setup.look.letter": [
+   "1bf163f2",
+   "رسالة"
+  ],
+  "setup.look.letter.about": [
+   "d0b465c6",
+   "مستند بسيط"
+  ],
+  "setup.look.market": [
+   "5238d9bd",
+   "سوق"
+  ],
+  "setup.look.market.about": [
+   "4ca6b44b",
+   "عمل تجاري صغير"
+  ],
+  "setup.look.meadow": [
+   "02957438",
+   "مرج"
+  ],
+  "setup.look.meadow.about": [
+   "baaed471",
+   "الكتابة، مثل القصائد أو القصص"
+  ],
+  "setup.look.stage": [
+   "de838855",
+   "مسرح"
+  ],
+  "setup.look.stage.about": [
+   "d27c3b28",
+   "موسيقي أو فرقة"
+  ],
+  "setup.look.studio": [
+   "0aa91af2",
+   "استوديو"
+  ],
+  "setup.look.studio.about": [
+   "a9b0755b",
+   "معرض أعمال"
+  ],
+  "setup.look.sunrise": [
+   "9c7c53e8",
+   "شروق"
+  ],
+  "setup.look.sunrise.about": [
+   "6829eb08",
+   "موقع شخصي أو يوميات"
+  ],
+  "setup.name_not_moved": [
+   "4c459c5c",
+   "تعذّر على Pressless نقل اسم موقعك إلى ملفات موقعك، وسيحاول مجددًا في المرة القادمة التي يبدأ فيها: {reason}"
+  ],
+  "setup.narrow": [
+   "22dac239",
+   "يستطيع تطبيق Pressless الوصول إلى كل مستودع في حسابك. لجعله لا يصل إلا إلى مستودع موقعك: على GitHub، انقر صورتك، ثم <b>Settings</b>، ثم <b>Applications</b>. انقر <b>Configure</b> بجانب <b>Pressless App</b>، واختر <b>Only select repositories</b>، واختر <b>{repository}</b>، وانقر <b>Save</b>."
+  ],
+  "setup.new_key.1": [
+   "e7612ac1",
+   "على GitHub، انقر صورتك في أعلى اليمين، ثم <b>Settings</b>."
+  ],
+  "setup.new_key.2": [
+   "1ff5c047",
+   "في أسفل القائمة اليسرى، انقر <b>Developer settings</b>، ثم <b>Personal access tokens</b>، ثم <b>Fine-grained tokens</b>."
+  ],
+  "setup.new_key.3": [
+   "0e2c490e",
+   "انقر <b>Generate new token</b>. سمّه <b>Pressless</b>، واختر مدة صلاحيته. عندما تنتهي، أنشئ مفتاحًا جديدًا بالطريقة نفسها والصقه في الإعدادات."
+  ],
+  "setup.new_key.4": [
+   "0cc91817",
+   "تحت <b>Repository access</b>، اختر <b>Only select repositories</b>، ثم مستودع موقعك."
+  ],
+  "setup.new_key.5": [
+   "a2b102d9",
+   "تحت <b>Repository permissions</b>، اضبط كلًّا من <b>Contents</b> و<b>Pages</b> و<b>Administration</b> على <b>Read and write</b>. يحتاج Pressless إلى Administration لتشغيل موقعك."
+  ],
+  "setup.new_key.6": [
+   "a2d8db20",
+   "انقر <b>Generate token</b>، ثم انسخه. يعرضه GitHub مرة واحدة فقط."
+  ],
+  "setup.new_repository": [
+   "5a37d17f",
+   "ينشئ Pressless الآن منزلًا لموقعك على GitHub. اسمه يحدد عنوان موقعك."
+  ],
+  "setup.new_repository.1": [
+   "696c612a",
+   "افتح <a href=\"https://github.com/new\" target=\"_blank\" rel=\"noopener\">github.com/new</a>. أو، على GitHub، انقر <b>+</b> في أعلى اليمين، ثم <b>New repository</b>."
+  ],
+  "setup.new_repository.2": [
+   "9c107e11",
+   "تحت <b>Repository name</b>، اكتب <b>{account}.github.io</b>. يكون عنوان موقعك حينها https://{account}.github.io. ويصلح أي اسم آخر أيضًا، ويعطي https://{account}.github.io/<i>the-name</i>/."
+  ],
+  "setup.new_repository.3": [
+   "fa131e81",
+   "اختر <b>Public</b>. لا يستضيف GitHub المواقع مجانًا إلا من المستودعات العامة."
+  ],
+  "setup.new_repository.4": [
+   "bad217a0",
+   "انقر <b>Create repository</b>. اترك كل شيء آخر كما هو."
+  ],
+  "setup.new_repository.happening": [
+   "cc93ef31",
+   "المنزل هو مستودع: المجلد على GitHub الذي يوجد فيه موقعك. يجعله Pressless عامًا (Public)، لأن GitHub لا يستضيف المواقع مجانًا إلا من المستودعات العامة."
+  ],
+  "setup.new_repository.named": [
+   "39156c52",
+   "إن سمّيته <b>{account}.github.io</b>، يكون عنوان موقعك https://{account}.github.io. ويصلح أي اسم آخر أيضًا، ويعطي https://{account}.github.io/<i>the-name</i>/."
+  ],
+  "setup.onward": [
+   "8b7290b0",
+   "الانتقال إلى موقعك"
+  ],
+  "setup.pages": [
+   "49266583",
+   "انقر «التالي» وسيتحقق Pressless من موقعك مع GitHub. إن لم يكن على الويب بعد، يشغّله Pressless، وأي شيء موجود بالفعل في منزل موقعك يُنشر على الويب أيضًا. الموقع الموجود على الويب بالفعل يبقى كما هو."
+  ],
+  "setup.pages.happening": [
+   "5719890f",
+   "GitHub Pages هو ما يضع مستودعك على الويب. يتحقق منه Pressless، ويشغّله إن كان متوقفًا."
+  ],
+  "setup.pages.nojekyll": [
+   "df70a052",
+   "ويضيف أيضًا ملفًا فارغًا اسمه .nojekyll إلى مستودعك، يطلب من GitHub عرض ملفات موقعك تمامًا كما يصنعها Pressless."
+  ],
+  "setup.pick.new": [
+   "82f142a5",
+   "إنشاء موقع جديد"
+  ],
+  "setup.pick.unlisted": [
+   "fb0e4c75",
+   "تعذّر على Pressless عرض المواقع الموجودة في حسابك على GitHub. لاستخدام أحدها، اكتب اسمه أدناه."
+  ],
+  "setup.pick.which": [
+   "a1d08a70",
+   "يحتوي حسابك على GitHub على هذه المواقع بالفعل. اختر واحدًا لجلبه إلى Pressless، أو أنشئ موقعًا جديدًا."
+  ],
+  "setup.picture.choose": [
+   "2132f604",
+   "اختيار صورة"
+  ],
+  "setup.picture.remove": [
+   "c3812fc4",
+   "إزالة"
+  ],
+  "setup.privacy.failed": [
+   "04c085ed",
+   "حُفظت إعداداتك، لكن تعذّرت إضافة صفحة الخصوصية أو رابطها. الحفظ مرة أخرى يحاول من جديد."
+  ],
+  "setup.privacy.link": [
+   "2a059c6a",
+   "أصبح تذييلك يربط إلى صفحة الخصوصية."
+  ],
+  "setup.privacy.page": [
+   "bed484e7",
+   "أصبح لموقعك صفحة خصوصية توضح ما يسجله عن الزوار. افتحها من «صفحاتك» وأضف كيف يمكن للناس التواصل معك."
+  ],
+  "setup.repository": [
+   "ac7eb37f",
+   "المستودع هو المجلد على GitHub الذي يوجد فيه موقعك. أنشئ واحدًا:"
+  ],
+  "setup.save": [
+   "bd10af12",
+   "التحقق من المستودع مجددًا والحفظ"
+  ],
+  "setup.section.address": [
+   "a1143188",
+   "عنوان موقعك"
+  ],
+  "setup.section.address.holds": [
+   "ca8aed93",
+   "مكان موقعك على الويب، واسم نطاقك الخاص."
+  ],
+  "setup.section.assistant": [
+   "c22bf759",
+   "المساعد الذكي"
+  ],
+  "setup.section.assistant.holds": [
+   "f9d558c0",
+   "السماح لتطبيق ذكاء اصطناعي على هذا الكمبيوتر بالعمل على موقعك."
+  ],
+  "setup.section.computer": [
+   "26f9f95a",
+   "هذا الكمبيوتر"
+  ],
+  "setup.section.computer.holds": [
+   "d63a87a8",
+   "Pressless في القائمة وعلى سطح المكتب، وإعادة التشغيل، والتحديثات، وJPEG XL."
+  ],
+  "setup.section.connection": [
+   "f911e414",
+   "GitHub"
+  ],
+  "setup.section.connection.holds": [
+   "23384fff",
+   "المستودع الذي يُنشر إليه موقعك، ومفتاحه."
+  ],
+  "setup.section.elsewhere": [
+   "f9ae5003",
+   "لم يُحفظ. غيّر هذا أولًا في {section}: {hint}"
+  ],
+  "setup.section.journal": [
+   "43b7c75d",
+   "اليوميات"
+  ],
+  "setup.section.journal.holds": [
+   "fb93902b",
+   "التدوينات المستبعدة من اليوميات حسب الوسم، والإعجابات."
+  ],
+  "setup.section.saved": [
+   "fca046cc",
+   "تم الحفظ."
+  ],
+  "setup.section.site": [
+   "b4aa72b0",
+   "اسم موقعك وصوره"
+  ],
+  "setup.section.site.holds": [
+   "34c5f01c",
+   "اسمه، والسطر الذي يصفه، وأيقونته، وصورة المشاركة الخاصة به."
+  ],
+  "setup.section.visitors": [
+   "60d3f52a",
+   "الزوار وGoogle"
+  ],
+  "setup.section.visitors.holds": [
+   "57d91151",
+   "عدّ زوارك باستخدام Google، ومقاطع الفيديو الخاصة بك على YouTube."
+  ],
+  "setup.shortcuts.app_menu": [
+   "5c8d4186",
+   "قائمة تطبيقاتك"
+  ],
+  "setup.shortcuts.desktop": [
+   "0b01fa67",
+   "وضع أيقونة Pressless على سطح المكتب"
+  ],
+  "setup.shortcuts.icon_added": [
+   "7a3baf14",
+   "توجد أيقونة Pressless على سطح المكتب."
+  ],
+  "setup.shortcuts.icon_removed": [
+   "8af7b672",
+   "اختفت أيقونة Pressless من سطح المكتب."
+  ],
+  "setup.shortcuts.menu": [
+   "b6510faf",
+   "وضع Pressless في {menu}"
+  ],
+  "setup.shortcuts.pinning": [
+   "760ee349",
+   "Pressless في قائمة تطبيقاتك. لإضافته إلى لوحتك، ابحث عنه في القائمة، وانقر عليه بزر الفأرة الأيمن واختر الخيار الذي يثبّته أو يضيفه إلى اللوحة. يختلف اسمه بين أسطح المكتب."
+  ],
+  "setup.shortcuts.pinning.windows": [
+   "e06d4168",
+   "Pressless في قائمة Start. لتثبيته على شريط المهام، ابحث عنه في قائمة Start، وانقر عليه بزر الفأرة الأيمن واختر Pin to taskbar."
+  ],
+  "setup.shortcuts.removed": [
+   "f98ec97d",
+   "لم يعد Pressless في {menu}."
+  ],
+  "setup.shortcuts.save": [
+   "f15a6c70",
+   "حفظ هذه"
+  ],
+  "setup.shortcuts.start_menu": [
+   "c3e61eb1",
+   "قائمة Start"
+  ],
+  "setup.shortcuts.title": [
+   "809c0f8f",
+   "قائمة التطبيقات وسطح المكتب"
+  ],
+  "setup.shortcuts.title.windows": [
+   "63ae8b15",
+   "قائمة Start وسطح المكتب"
+  ],
+  "setup.shortcuts.unavailable": [
+   "ee2f6fd2",
+   "لا يستطيع Pressless إضافة نفسه إلى القائمة وسطح المكتب إلا عندما يعمل من الملف الذي نزّلته."
+  ],
+  "setup.shortcuts.unchanged": [
+   "3d4a49e6",
+   "لا شيء احتاج إلى تغيير."
+  ],
+  "setup.shortcuts.untick": [
+   "50cd5e85",
+   "أزِل العلامة عن مربع واحفظ لإزالة ذلك مرة أخرى."
+  ],
+  "setup.sign_up.1": [
+   "8d45e9d1",
+   "افتح <a href=\"https://github.com/signup\" target=\"_blank\" rel=\"noopener\">github.com/signup</a>."
+  ],
+  "setup.sign_up.2": [
+   "d61a6c56",
+   "اكتب عنوان بريدك الإلكتروني وكلمة مرور واسم مستخدم، واتبع خطوات GitHub. يرسل رمزًا إلى بريدك للتأكد من أنه لك."
+  ],
+  "setup.sign_up.3": [
+   "d34536d5",
+   "عندما يسألك GitHub عن الخطة، فالخطة المجانية هي كل ما يحتاج إليه Pressless."
+  ],
+  "setup.signed_in": [
+   "23eb87a8",
+   "Pressless مسجّل الدخول إلى GitHub. كتابة مفتاح أدناه تحل محل تسجيل الدخول. <a href=\"/setup/github\">سجّل الدخول إلى GitHub مجددًا</a>."
+  ],
+  "setup.signin.account": [
+   "104b73d1",
+   "اكتب اسم حساب GitHub الذي سيكون فيه موقعك. إن كان لديك أكثر من حساب، يتحقق Pressless من أنك تسجّل الدخول إلى هذا الحساب."
+  ],
+  "setup.signin.continue_as": [
+   "07863def",
+   "المتابعة باسم {account}"
+  ],
+  "setup.signin.someone_else": [
+   "7fdf109b",
+   "تسجيل الدخول باسم شخص آخر"
+  ],
+  "setup.signin.which": [
+   "06488a1f",
+   "أحد مواقعك الأخرى مسجّل الدخول إلى GitHub بالفعل."
+  ],
+  "setup.site": [
+   "b82de6bd",
+   "عنوان موقعك هو {link}. قد يستغرق ظهوره بضع دقائق بعد أول نشر."
+  ],
+  "setup.site.finish": [
+   "6ff88876",
+   "انقر «التالي» للتحقق من كل شيء مع GitHub مرة أخيرة والإنهاء."
+  ],
+  "setup.starter.box": [
+   "9c91ac53",
+   "ابدأ بموقع مبدئي: صفحة رئيسية، وصفحة «حول»، وقائمة، وترويسة، وتذييل، جاهزة لتغيّرها."
+  ],
+  "setup.starter.box.empty": [
+   "f18aea9c",
+   "اتركه من دون علامة إن كنت ستجلب موقعًا لديك بالفعل: فذلك يحتاج إلى نسخة فارغة من Pressless."
+  ],
+  "setup.starter.look": [
+   "5f584679",
+   "مظهره (يمكنك تغيير أي شيء فيه لاحقًا)"
+  ],
+  "setup.starter.publish": [
+   "758f0e48",
+   "لنشره على الويب، افتح <b>الرئيسية</b> في شاشة <b>الصفحات</b>، وانقر <b>إرسال إلى الموقع</b>."
+  ],
+  "setup.starter.unpublished": [
+   "abd9fb52",
+   "موقعك المبدئي ليس على الويب بعد."
+  ],
+  "setup.step.account": [
+   "d9246f26",
+   "حساب على GitHub"
+  ],
+  "setup.step.install": [
+   "5878fcbd",
+   "اسمح لـ Pressless بالوصول إلى موقعك"
+  ],
+  "setup.step.key": [
+   "ba46cbad",
+   "مفتاح لـ Pressless"
+  ],
+  "setup.step.pages": [
+   "38162e61",
+   "تشغيل الموقع"
+  ],
+  "setup.step.repository": [
+   "e934e6e2",
+   "منزل لموقعك"
+  ],
+  "setup.step.site": [
+   "5af93124",
+   "موقعك"
+  ],
+  "setup.step.welcome": [
+   "68058b67",
+   "إعداد Pressless"
+  ],
+  "setup.takein": [
+   "8bd007c8",
+   "يحتوي هذا المستودع بالفعل على موقع صنعه Pressless. وجد Pressless:"
+  ],
+  "setup.takein.comments": [
+   "cdedde3e",
+   "تدوينات عليها تعليقات: {count}"
+  ],
+  "setup.takein.entries": [
+   "6f35b08c",
+   "التدوينات المنشورة: {count}"
+  ],
+  "setup.takein.files": [
+   "6cc1174c",
+   "ملفات أخرى: {count}"
+  ],
+  "setup.takein.finish": [
+   "eaed4741",
+   "انقر «التالي» لنسخ هذا الموقع إلى Pressless على هذا الكمبيوتر والإنهاء. لا يتغير شيء على GitHub."
+  ],
+  "setup.takein.left": [
+   "d6714dd9",
+   "لن تُنقل هذه:"
+  ],
+  "setup.takein.left.path": [
+   "7cf3b401",
+   "{path}، الذي لا يستخدمه Pressless"
+  ],
+  "setup.takein.moved": [
+   "d17040b2",
+   "تغيّر موقعك على GitHub بعد أن عرضه Pressless. لم يُنسخ شيء. ارجع إلى خطوة GitHub Pages لتراه كما هو الآن."
+  ],
+  "setup.takein.name": [
+   "f692ce9a",
+   "اسم الموقع: {name}"
+  ],
+  "setup.takein.never.drafts": [
+   "8c4bc8a8",
+   "مسوداتك. لا يحتفظ بها GitHub أبدًا، لأنها لم تُنشر قط."
+  ],
+  "setup.takein.never.originals": [
+   "638dbdb7",
+   "الصور بحجمها الكامل. يحتفظ GitHub بالنسخ الأصغر التي يعرضها موقعك، وهذه تُنقل."
+  ],
+  "setup.takein.never.settings": [
+   "e392377b",
+   "الإعدادات المحفوظة على كمبيوترك الآخر: معرّف القياس في Google Analytics، وموقع Analytics، وزرّا «أعجبني» و«لم يعجبني»، وقناة YouTube، ومرشّح Daily Prompt. اضبطها مجددًا في الإعدادات قبل أن ترسل أي شيء إلى موقعك: حتى ذلك الحين، سيترك نشرك التالي Google Analytics وزرّي «أعجبني» و«لم يعجبني» خارج كل صفحة."
+  ],
+  "setup.takein.pages": [
+   "45aba1a4",
+   "الصفحات: {count}"
+  ],
+  "setup.takein.photographs": [
+   "6fb564f7",
+   "الصور: {count}"
+  ],
+  "setup.takeover": [
+   "4d5bf7a4",
+   "يبني GitHub Actions هذا الموقع مما يحتويه هذا المستودع. نزّل Pressless الموقع من عنوانه، ويستطيع أن يحل محل ذلك البناء، بمظهره وعناوينه. وجد:"
+  ],
+  "setup.takeover.limits": [
+   "5ff4f221",
+   "لا يجد Pressless إلا ما يصل إليه رابط، لذا لم تُنزّل الصفحة التي لا يربط إليها شيء. والصفحة التي يبنيها برنامج نصي في المتصفح نُقلت كهيكل فارغ لذلك البرنامج. راجع صفحاتك قبل أول نشر."
+  ],
+  "setup.takeover.owed": [
+   "ebb02d2c",
+   "لا يزال موقعك على الويب يأتي من بناء GitHub."
+  ],
+  "setup.takeover.unread": [
+   "66194fc5",
+   "تعذّرت قراءة هذه من الموقع، لذا لن تُنقل:"
+  ],
+  "setup.welcome": [
+   "9c5f9b94",
+   "ينشر Pressless موقعك على GitHub، الذي يستضيفه مجانًا. ترشدك هذه الخطوات خلال تجهيزه، شاشة بعد شاشة. تحتاج إلى عنوان بريد إلكتروني ونحو خمس عشرة دقيقة."
+  ],
+  "setup.welcome.beside": [
+   "3bc24a27",
+   "تجري بعض الخطوات في صفحات GitHub نفسها. أبقِ هذه الصفحة مفتوحة بجانبها. إن أغلقت Pressless في منتصف الطريق، يبدأ مجددًا من حيث توقفت."
+  ],
+  "setup.welcome.moving": [
+   "f14a1101",
+   "هل تنقل Pressless من كمبيوتر آخر؟ استخدم «فتح ملف موقع» في شاشة المواقع لكل موقع حفظته هناك، بدلًا من هذه الخطوات."
+  ],
+  "setup.welcome.sites": [
+   "3c8d2fee",
+   "الانتقال إلى شاشة المواقع"
+  ],
+  "shortcuts.comment": [
+   "79219e42",
+   "اكتب موقعك وانشره بنفسك"
+  ],
+  "site.all_entries": [
+   "7c4c8197",
+   "→ كل تدوينات اليوميات"
+  ],
+  "site.anonymous": [
+   "e7a8aa2d",
+   "مجهول"
+  ],
+  "site.archive": [
+   "66f4804e",
+   "الأرشيف"
+  ],
+  "site.archive.description": [
+   "043c926a",
+   "كل {entries} حسب السنة."
+  ],
+  "site.archive.lead": [
+   "0ec795a8",
+   "كل {entries}، الأحدث أولًا."
+  ],
+  "site.category": [
+   "58fb160f",
+   "{entries} في {category}."
+  ],
+  "site.comments": [
+   "355f79f2",
+   "التعليقات"
+  ],
+  "site.comments.closed": [
+   "1972d498",
+   "التعليقات الجديدة غير مفتوحة حاليًا."
+  ],
+  "site.comments.kept": [
+   "b3749dde",
+   "تعليقات من اليوميات الأصلية، محفوظة كما كُتبت."
+  ],
+  "site.comments.many": [
+   "3af8a7b7",
+   {
+    "zero": "{count} تعليقات",
+    "two": "{count} تعليقان",
+    "few": "{count} تعليقات",
+    "many": "{count} تعليقًا",
+    "other": "{count} تعليق"
+   }
+  ],
+  "site.comments.one": [
+   "e9791dd3",
+   "{count} تعليق"
+  ],
+  "site.entries.many": [
+   "d06542eb",
+   {
+    "zero": "{count} تدوينات",
+    "two": "{count} تدوينتان",
+    "few": "{count} تدوينات",
+    "many": "{count} تدوينة",
+    "other": "{count} تدوينة"
+   }
+  ],
+  "site.entries.one": [
+   "c2448afb",
+   "{count} تدوينة"
+  ],
+  "site.eyebrow": [
+   "43b7c75d",
+   "اليوميات"
+  ],
+  "site.journal": [
+   "0284923e",
+   "اليوميات"
+  ],
+  "site.journal.none": [
+   "43cc5ef0",
+   "{entries}."
+  ],
+  "site.journal.span": [
+   "6c21f3f9",
+   "{entries}، من {first} إلى {last}."
+  ],
+  "site.moved.entry": [
+   "8694a882",
+   "انتقلت هذه التدوينة إلى <a href=\"{link}\">{title}</a>."
+  ],
+  "site.moved.page": [
+   "689f7a36",
+   "انتقلت هذه الصفحة إلى <a href=\"{link}\">{title}</a>."
+  ],
+  "site.newer": [
+   "71d4194e",
+   "→ الأحدث"
+  ],
+  "site.older": [
+   "ea0de0a0",
+   "الأقدم ←"
+  ],
+  "site.page_of": [
+   "e212d603",
+   "الصفحة {number} من {pages}"
+  ],
+  "site.pagination": [
+   "7b3f674b",
+   "التنقل بين الصفحات"
+  ],
+  "site.tag": [
+   "fe4eb0ac",
+   "{entries} بالوسم «{tag}»."
+  ],
+  "site.unchanged": [
+   "c5108391",
+   "لم يتغير موقعك."
+  ],
+  "site.unknown": [
+   "906c50a7",
+   "لا يستطيع Pressless معرفة إن كان موقعك قد تغيّر."
+  ],
+  "site.updated": [
+   "2a43a476",
+   "حُدّث موقعك."
+  ],
+  "sites_screen.about": [
+   "0ac06d57",
+   "يستطيع Pressless الاعتناء بأكثر من موقع ويب. فتح موقع آخر يعيد تشغيل Pressless في علامة تبويب جديدة، لذا احفظ أي شيء تكتبه أولًا."
+  ],
+  "sites_screen.backups.about": [
+   "9eb6bbe3",
+   "يحفظ Pressless كل يوم كل موقع في ملف من تلقاء نفسه، ويحتفظ بآخر سبع نسخ لكل موقع. النسخة الاحتياطية على قرص آخر، أو ذاكرة USB، أو مجلد سحابي، تبقى آمنة حتى لو ضاع هذا الكمبيوتر."
+  ],
+  "sites_screen.backups.chosen": [
+   "299e603d",
+   "أصبحت النسخ الاحتياطية تُحفظ في المجلد الذي اخترته."
+  ],
+  "sites_screen.backups.chosen_folder": [
+   "90b0e09d",
+   "تُحفظ النسخ الاحتياطية في المجلد الذي اخترته."
+  ],
+  "sites_screen.backups.default_folder": [
+   "d4c31027",
+   "تُحفظ النسخ الاحتياطية في مجلد Pressless-backups بجانب البرنامج."
+  ],
+  "sites_screen.backups.folder": [
+   "60049b2d",
+   "مجلد آخر: الصق عنوانه الكامل"
+  ],
+  "sites_screen.backups.not_a_folder": [
+   "e3b298bf",
+   "هذا ليس عنوان مجلد. افتح المجلد، وانسخ عنوانه الكامل، والصقه هنا."
+  ],
+  "sites_screen.backups.title": [
+   "63289f00",
+   "نسخ احتياطية يومية"
+  ],
+  "sites_screen.backups.use": [
+   "30cbaeca",
+   "استخدام هذا المجلد"
+  ],
+  "sites_screen.file_about": [
+   "f937fbbd",
+   "يُحفظ الموقع الكامل، بكتاباته وصوره وإعداداته، كملف واحد. افتح ذلك الملف هنا، أو في Pressless على كمبيوتر آخر، فيعود موقعًا من جديد. مفتاح النشر ليس في الملف، لذا تطلبه الإعدادات بعد فتح الموقع."
+  ],
+  "sites_screen.file_newer": [
+   "ad569715",
+   "حفظ ذلك الملفَّ إصدارٌ أحدث من Pressless. لم يتغير أي موقع. حدّث Pressless، ثم افتح الملف مرة أخرى."
+  ],
+  "sites_screen.file_refused": [
+   "d11408a7",
+   "تعذّر فتح ذلك الملف كموقع. لم يتغير أي موقع. اختر ملفًا حفظه Pressless."
+  ],
+  "sites_screen.file_title": [
+   "6b5eaf0e",
+   "حفظ موقع كامل أو فتحه"
+  ],
+  "sites_screen.file_unnamed": [
+   "cc183fe4",
+   "موقع Pressless"
+  ],
+  "sites_screen.going": [
+   "5ce91cbb",
+   "يُفتح مجددًا في علامة تبويب جديدة بعد لحظات. يمكنك إغلاق هذه."
+  ],
+  "sites_screen.move.button": [
+   "8fb33101",
+   "نقل Pressless إلى كمبيوتر جديد"
+  ],
+  "sites_screen.move.carry": [
+   "77c69ecd",
+   "انسخ الملفات إلى ذاكرة USB، أو إلى مجلد سحابي يصل إليه الكمبيوتران. ثم نزّل Pressless على الكمبيوتر الجديد وشغّله."
+  ],
+  "sites_screen.move.open": [
+   "aa1034d0",
+   "على الكمبيوتر الجديد، انتقل إلى شاشة المواقع واستخدم «فتح ملف موقع» لكل ملف. مفتاح النشر لا يكون في ملف أبدًا، لذا أدخله في الإعدادات بعد فتح كل موقع."
+  ],
+  "sites_screen.move.save": [
+   "ceb734ba",
+   "احفظ كل موقع تريد أخذه. يُنزَّل كل واحد كملف، عادةً في مجلد التنزيلات."
+  ],
+  "sites_screen.move.save_one": [
+   "45983840",
+   "حفظ {site}"
+  ],
+  "sites_screen.move.step_carry": [
+   "8922df10",
+   "2. انقل الملفات إلى الكمبيوتر الجديد"
+  ],
+  "sites_screen.move.step_open": [
+   "a837d971",
+   "3. افتح كل ملف هناك"
+  ],
+  "sites_screen.move.step_save": [
+   "95d1e75f",
+   "1. احفظ كل موقع في ملف"
+  ],
+  "sites_screen.move.title": [
+   "8fb33101",
+   "نقل Pressless إلى كمبيوتر جديد"
+  ],
+  "sites_screen.new": [
+   "f9269a4c",
+   "بدء موقع جديد"
+  ],
+  "sites_screen.not_a_site": [
+   "d75ef7e8",
+   "ذلك الموقع لم يعد هنا. اختر موقعًا من القائمة."
+  ],
+  "sites_screen.open": [
+   "ed077f3d",
+   "فتح"
+  ],
+  "sites_screen.open_file": [
+   "e946f62d",
+   "فتح ملف موقع"
+  ],
+  "sites_screen.open_now": [
+   "7ffdd653",
+   "(مفتوح الآن)"
+  ],
+  "sites_screen.remove": [
+   "c3812fc4",
+   "إزالة"
+  ],
+  "sites_screen.remove.keep": [
+   "fdce5da2",
+   "الإبقاء عليه"
+  ],
+  "sites_screen.remove.title": [
+   "ac34126b",
+   "هل تريد إزالة {site} من هذه القائمة؟"
+  ],
+  "sites_screen.remove.what": [
+   "4f9e84b3",
+   "يحفظه Pressless أولًا كملف واحد في المجلد {folder}، حيث تُحفظ نسخك الاحتياطية، ثم يحذفه من هذا الكمبيوتر. يبقى موقعه على GitHub على الويب. لاستعادته، افتح ذلك الملف هنا."
+  ],
+  "sites_screen.removed": [
+   "83cb53fb",
+   "أُزيل. وهو محفوظ باسم {file} في المجلد {folder}، ويمكنك فتحه هنا لاستعادته."
+  ],
+  "sites_screen.save": [
+   "73b9c22a",
+   "حفظ هذا الموقع في ملف"
+  ],
+  "sites_screen.title": [
+   "775fb009",
+   "مواقعك"
+  ],
+  "sites_screen.unnamed": [
+   "a379f8be",
+   "موقع جديد"
+  ],
+  "starter.about": [
+   "4efca0d1",
+   "حول"
+  ],
+  "starter.about.title": [
+   "ad153adc",
+   "حول — {name}"
+  ],
+  "starter.about.words": [
+   "d057efb3",
+   "قل من أنت وما الغرض من هذا الموقع."
+  ],
+  "starter.footer_note": [
+   "b1cf29f0",
+   "تذييل الموقع: تُبنى به كل صفحة."
+  ],
+  "starter.header_note": [
+   "77817bca",
+   "ترويسة الموقع: تُبنى بها كل صفحة."
+  ],
+  "starter.home": [
+   "3a786953",
+   "الرئيسية"
+  ],
+  "starter.home.words": [
+   "b8f9a62c",
+   "هذه صفحتك الرئيسية. غيّر هذه الكلمات لتقول عمّ يتحدث موقعك."
+  ],
+  "starter.menu": [
+   "efe10c80",
+   "القائمة الأساسية"
+  ],
+  "starter.new_page.words": [
+   "3f4f4266",
+   "اكتب كلمات هذه الصفحة هنا."
+  ],
+  "starter.privacy": [
+   "54a57c31",
+   "الخصوصية"
+  ],
+  "starter.privacy.counted": [
+   "a9e8897a",
+   "ما يُحصى: الصفحات المقروءة، والبلد والمنطقة التي تأتي منها الزيارة، ونوع الجهاز والمتصفح المستخدَمين. لا تُستخدم الأعداد إلا لمعرفة كيف يُقرأ الموقع."
+  ],
+  "starter.privacy.counting": [
+   "79964aa6",
+   "يحصي هذا الموقع زياراته باستخدام Google Analytics، وهي خدمة تديرها Google. تستخدم Google Analytics ملفات تعريف الارتباط، وهي ملفات صغيرة يحتفظ بها متصفحك، للتمييز بين زيارة وأخرى."
+  ],
+  "starter.privacy.policy": [
+   "fcdfae96",
+   "توضح سياسة الخصوصية الخاصة بـ Google ما تفعله Google بهذه المعلومات: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. لمنع Google Analytics من إحصاء زياراتك لأي موقع، يمكنك تثبيت <a href=\"https://tools.google.com/dlpage/gaoptout\">إضافة المتصفح لإلغاء الاشتراك</a> من Google."
+  ],
+  "starter.privacy.questions": [
+   "20d25518",
+   "أسئلة عن معلوماتك: استبدل هذه الجملة بطريقة التواصل مع الشخص الذي يدير هذا الموقع."
+  ],
+  "starter.privacy.recaptcha": [
+   "a2a9b27c",
+   "لمنع التصويت الآلي، تحمّل كل صفحة تدوينة reCAPTCHA من Google وApp Check من Firebase في كل زيارة، قبل الضغط على أي زر."
+  ],
+  "starter.privacy.title": [
+   "9cc8e601",
+   "الخصوصية — {name}"
+  ],
+  "starter.privacy.votes": [
+   "d4ef51df",
+   "للتدوينات في هذا الموقع زرّا «أعجبني» و«لم يعجبني». الضغط على أحدهما يحفظ معرّفًا عشوائيًا في متصفحك وتصويتك في قاعدة بيانات Google Firebase. ويستطيع أي شخص قراءة تصويتك والمعرّف العشوائي."
+  ],
+  "starter.privacy.votes.who": [
+   "02450a8d",
+   "لا يُستخدم أي اسم أو عنوان بريد إلكتروني أو حساب. ترى Google عنوانك على الإنترنت عندما تضغط زرًا أو تقرأ الأعداد. توضح سياسة الخصوصية الخاصة بـ Google ما تفعله Google بهذه المعلومات: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>."
+  ],
+  "starter.this_site": [
+   "fb625242",
+   "هذا الموقع"
+  ],
+  "starter.welcome": [
+   "bfd3c224",
+   "مرحبًا بك في {name}"
+  ],
+  "takeover.added": [
+   "6a015ed7",
+   "يضيف Pressless ملفًا فارغًا، .nojekyll، حتى يقدّم GitHub صفحاتك كما هي."
+  ],
+  "takeover.added_domain": [
+   "a2b63a32",
+   "يتأكد Pressless من أن ملفًا، CNAME، يحتوي على {domain}، مما يُبقي ذلك النطاق على الموقع."
+  ],
+  "takeover.address": [
+   "bbd7659d",
+   "يحتفظ موقعك بعنوانه، {address}."
+  ],
+  "takeover.branch": [
+   "6fbe604a",
+   "يبقى الفرع {branch} في المستودع كما هو، لكن GitHub Pages يتوقف عن تقديمه."
+  ],
+  "takeover.changes": [
+   "fbabfeac",
+   "لا يتغير شيء على GitHub، ويبقى الموقع القديم يعمل، حتى أول نشر لك. سيسألك Pressless مرة أخرى حينها. سيغيّر ذلك النشر ما يلي:"
+  ],
+  "takeover.domain": [
+   "88be4932",
+   "يحتفظ موقعك بنطاقه الخاص، {domain}."
+  ],
+  "takeover.file": [
+   "b53d2a4b",
+   "تحذف ملف البناء {file} على GitHub. ويبقى في سجل المستودع."
+  ],
+  "takeover.other_files": [
+   "90eec23e",
+   "يبقى أي ملف آخر في .github/workflows."
+  ],
+  "takeover.pages": [
+   "62753140",
+   "يتحول GitHub Pages من البناء إلى ما ينشره Pressless."
+  ],
+  "takeover.stale": [
+   "659f2614",
+   "يحذف Pressless ملفًا، CNAME، يذكر نطاقًا لا يستخدمه هذا الموقع."
+  ],
+  "templates.about": [
+   "ea0a0d5b",
+   "القالب <strong>{name}</strong>. لا يُوضع أبدًا على\nموقعك كصفحة؛ ويمكن أن يبدأ منه أي شيء جديد."
+  ],
+  "templates.bin": [
+   "d753b8bf",
+   "نقل هذا القالب إلى سلة المهملات"
+  ],
+  "templates.journal": [
+   "b3434c06",
+   "تدوينة يوميات بسيطة"
+  ],
+  "templates.journal.body": [
+   "e9d366dc",
+   "ما حدث، بكلماتك."
+  ],
+  "templates.lyric": [
+   "b405b979",
+   "أغنية بمقاطع"
+  ],
+  "templates.lyric.body": [
+   "47f51aa3",
+   "{{muted}}المقطع 1{{/}}\nالسطر الأول من المقطع\nالسطر التالي\n\n{{muted}}اللازمة{{/}}\nاللازمة، تُكتب مرة واحدة\n\n{{muted}}المقطع 2{{/}}\nالمقطع الثاني"
+  ],
+  "templates.name": [
+   "dcd1d522",
+   "الاسم"
+  ],
+  "templates.new": [
+   "30d87ec4",
+   "قالب جديد"
+  ],
+  "templates.photograph": [
+   "6a640ac4",
+   "تدوينة حول صورة واحدة"
+  ],
+  "templates.photograph.body": [
+   "569e395d",
+   "{{photo: your-photograph.jpg | تعليق توضيحي لها}}\n\nبضعة أسطر عن الصورة."
+  ],
+  "templates.poem": [
+   "3af49622",
+   "قصيدة"
+  ],
+  "templates.poem.body": [
+   "66c928ba",
+   "البيت الأول من القصيدة\nالبيت الثاني\n\nالسطر الفارغ يبدأ المقطع التالي."
+  ],
+  "templates.save": [
+   "1509f561",
+   "حفظ"
+  ],
+  "templates.unreadable": [
+   "0a54f0e2",
+   "لا يستطيع Pressless فتح مجلد قوالبك."
+  ],
+  "templates.yours": [
+   "bc183962",
+   "قوالبك"
+  ],
+  "themes.blocky_overworld": [
+   "b3b39675",
+   "عالم المكعبات"
+  ],
+  "themes.bonfire": [
+   "f5d1dce6",
+   "نار المخيم"
+  ],
+  "themes.bounty_hunter": [
+   "498f1172",
+   "صائد الجوائز"
+  ],
+  "themes.contrast_dark": [
+   "aee3457a",
+   "تباين عالٍ، داكنة"
+  ],
+  "themes.contrast_light": [
+   "85ca5680",
+   "تباين عالٍ، فاتحة"
+  ],
+  "themes.dark": [
+   "60acc53f",
+   "داكنة"
+  ],
+  "themes.desert_lab": [
+   "0b8e6c0e",
+   "مختبر الصحراء"
+  ],
+  "themes.digital_rain": [
+   "d6ccc2e6",
+   "المطر الرقمي"
+  ],
+  "themes.dream_house": [
+   "ae1b6a6b",
+   "بيت الأحلام"
+  ],
+  "themes.follow": [
+   "bdc54772",
+   "اتباع إعداد كمبيوتري"
+  ],
+  "themes.forest_hero": [
+   "60a9e311",
+   "بطل الغابة"
+  ],
+  "themes.group.basic": [
+   "0e35f6e9",
+   "أساسية"
+  ],
+  "themes.group.films": [
+   "ffac2ae2",
+   "مستوحاة من الأفلام"
+  ],
+  "themes.group.games": [
+   "f43590e7",
+   "مستوحاة من الألعاب"
+  ],
+  "themes.group.tv": [
+   "ca7d7734",
+   "مستوحاة من التلفاز"
+  ],
+  "themes.hyperspace": [
+   "919df005",
+   "الفضاء الفائق"
+  ],
+  "themes.label": [
+   "efb52e71",
+   "السمة"
+  ],
+  "themes.light": [
+   "dbcd5e7b",
+   "فاتحة"
+  ],
+  "themes.middle_realm": [
+   "cd6ed488",
+   "المملكة الوسطى"
+  ],
+  "themes.neon_city": [
+   "c92c1c20",
+   "مدينة النيون"
+  ],
+  "themes.pipe_land": [
+   "40ee5503",
+   "أرض الأنابيب"
+  ],
+  "themes.replicant_night": [
+   "1912dbeb",
+   "ليلة المستنسخين"
+  ],
+  "themes.ringworld": [
+   "9eba3257",
+   "العالم الحلقي"
+  ],
+  "themes.silver_sword": [
+   "2b22b355",
+   "السيف الفضي"
+  ],
+  "themes.size.label": [
+   "d68761cc",
+   "حجم النص"
+  ],
+  "themes.size.large": [
+   "ab80540d",
+   "كبير"
+  ],
+  "themes.size.larger": [
+   "b05e2520",
+   "أكبر"
+  ],
+  "themes.size.largest": [
+   "5511a4b7",
+   "الأكبر"
+  ],
+  "themes.size.normal": [
+   "a7248eeb",
+   "عادي"
+  ],
+  "themes.speed_zone": [
+   "4846b5ee",
+   "منطقة السرعة"
+  ],
+  "themes.spice_desert": [
+   "fd4388f7",
+   "صحراء التوابل"
+  ],
+  "themes.test_chamber": [
+   "cbea25ce",
+   "غرفة الاختبار"
+  ],
+  "themes.time_box": [
+   "933be42a",
+   "صندوق الزمن"
+  ],
+  "themes.upside_down": [
+   "f07f0eef",
+   "العالم المقلوب"
+  ],
+  "themes.valley_farm": [
+   "c0856021",
+   "مزرعة الوادي"
+  ],
+  "themes.wasteland": [
+   "5a2b4539",
+   "طرفية الأرض الخراب"
+  ],
+  "themes.winter_is_near": [
+   "068894ae",
+   "الشتاء قريب"
+  ],
+  "themes.yellow_town": [
+   "3861ac50",
+   "البلدة الصفراء"
+  ],
+  "tray.open": [
+   "07d55f2a",
+   "فتح Pressless"
+  ],
+  "tray.restart": [
+   "6b983a81",
+   "إعادة التشغيل"
+  ],
+  "tray.stop": [
+   "dc86111c",
+   "إيقاف Pressless"
+  ],
+  "tray.tooltip": [
+   "8afecbf2",
+   "Pressless يعمل"
+  ],
+  "undo.demoted_many": [
+   "a23760ac",
+   {
+    "zero": "أُعيدت {count} إلى مسودات",
+    "two": "أُعيدت {count} إلى مسودتين",
+    "few": "أُعيدت {count} إلى مسودات",
+    "many": "أُعيدت {count} إلى مسودات",
+    "other": "أُعيدت {count} إلى مسودات"
+   }
+  ],
+  "undo.demoted_one": [
+   "6eef5137",
+   "أُعيدت {count} إلى مسودة"
+  ],
+  "undo.entries": [
+   "d06542eb",
+   {
+    "zero": "{count} تدوينات",
+    "two": "{count} تدوينتان",
+    "few": "{count} تدوينات",
+    "many": "{count} تدوينة",
+    "other": "{count} تدوينة"
+   }
+  ],
+  "undo.kept_many": [
+   "e44c9638",
+   {
+    "zero": "احتُفظ بنسخك الخاصة من {count} كمسودات",
+    "two": "احتُفظ بنسختيك الخاصتين من {count} كمسودتين",
+    "few": "احتُفظ بنسخك الخاصة من {count} كمسودات",
+    "many": "احتُفظ بنسخك الخاصة من {count} كمسودات",
+    "other": "احتُفظ بنسخك الخاصة من {count} كمسودات"
+   }
+  ],
+  "undo.kept_one": [
+   "fa733e32",
+   "احتُفظ بنسختك الخاصة من {count} كمسودة"
+  ],
+  "undo.one_entry": [
+   "c2448afb",
+   "{count} تدوينة"
+  ],
+  "undo.one_page": [
+   "49bd2f7a",
+   "{count} صفحة"
+  ],
+  "undo.pages": [
+   "d46e57d6",
+   {
+    "zero": "{count} صفحات",
+    "two": "{count} صفحتان",
+    "few": "{count} صفحات",
+    "many": "{count} صفحة",
+    "other": "{count} صفحة"
+   }
+  ],
+  "undo.restored": [
+   "e4cb041d",
+   "أُعيدت {count}"
+  ],
+  "undo.summary": [
+   "4d7a1137",
+   "عاد موقعك كما كان: {clauses}."
+  ],
+  "undo.unchanged": [
+   "7714ec9e",
+   "كان موقعك بالفعل كما كان قبل آخر نشر."
+  ],
+  "undo.waiting": [
+   "ba5b2b2b",
+   "أُزيلت {count} من موقعك وبقيت منتظرة"
+  ],
+  "updating.changes": [
+   "9f0f4eb7",
+   "ما الجديد منذ الإصدار {version}"
+  ],
+  "updating.changes.version": [
+   "a1874512",
+   "الإصدار {version}"
+  ],
+  "updating.checking": [
+   "8ab7260e",
+   "يبحث Pressless عن إصدار جديد في كل مرة يبدأ فيها."
+  ],
+  "updating.console": [
+   "7cfc5018",
+   "يجري تحديث Pressless. يمكنك إغلاق هذه النافذة."
+  ],
+  "updating.installing": [
+   "72b6a77e",
+   "يثبّت Pressless الإصدار {version} وسيُفتح مجددًا من تلقاء نفسه بعد لحظات. تتابع علامة التبويب هذه من تلقاء نفسها بعد عودته. إن فُتحت علامة تبويب جديدة بدلًا من ذلك، فاستخدمها."
+  ],
+  "updating.later": [
+   "73b6e48a",
+   "لاحقًا"
+  ],
+  "updating.look": [
+   "8c18e33f",
+   "البحث عند بدء Pressless"
+  ],
+  "updating.not_checking": [
+   "79f81c0f",
+   "لا يبحث Pressless عن إصدارات جديدة."
+  ],
+  "updating.not_reopened": [
+   "180977cd",
+   "حُدّث Pressless إلى الإصدار {version} لكنه تعذّر عليه أن يُفتح مجددًا من تلقاء نفسه. أغلق نافذته وشغّله مرة أخرى."
+  ],
+  "updating.offer": [
+   "4fd99886",
+   "Pressless {version} جاهز للتثبيت. تبقى مواقعك في مكانها."
+  ],
+  "updating.skip": [
+   "6f4676c4",
+   "تخطي هذا الإصدار"
+  ],
+  "updating.stop_looking": [
+   "86f92968",
+   "التوقف عن البحث"
+  ],
+  "updating.update_now": [
+   "63bf0452",
+   "حدّث الآن"
+  ],
+  "usage.agree": [
+   "ec54804e",
+   "إرسال تقارير استخدام مجهولة الهوية"
+  ],
+  "usage.explain": [
+   "a3875d82",
+   "يستطيع Pressless إرسال تقارير مجهولة الهوية عن الشاشات التي تستخدمها، وأين يتوقف الإعداد، وما الخطأ الذي يحدث، مع إصداره ونظامك. تساعدنا على إصلاح ما يعترض طريق الناس. ولا تحتوي أبدًا على كتاباتك ولا أسماء صفحاتك ولا عنوان موقعك ولا ملفاتك. يمكنك رؤية كل تقرير أُرسل، وإيقافها في أي وقت، من «تقارير الاستخدام»."
+  ],
+  "usage.no": [
+   "49780701",
+   "لا، شكرًا"
+  ],
+  "usage.none_sent": [
+   "25e7e466",
+   "لم يُرسل أي تقرير."
+  ],
+  "usage.off": [
+   "cb89d62a",
+   "تقارير الاستخدام متوقفة. لا يُرسل شيء."
+  ],
+  "usage.on": [
+   "a3936d8e",
+   "تقارير الاستخدام مُفعّلة."
+  ],
+  "usage.sent": [
+   "209449f5",
+   "التقارير المرسلة، الأحدث أولًا"
+  ],
+  "usage.title": [
+   "accbe5ad",
+   "تقارير الاستخدام"
+  ],
+  "usage.turn_off": [
+   "bc9bff47",
+   "إيقاف تقارير الاستخدام"
+  ],
+  "usage.turn_on": [
+   "cc591c78",
+   "تشغيل تقارير الاستخدام"
+  ],
+  "usage.unavailable": [
+   "244bbe61",
+   "تقارير الاستخدام غير متاحة في هذه النسخة من Pressless، لذا لا يُرسل شيء."
+  ],
+  "usage.yes": [
+   "c7f45be5",
+   "نعم، أرسلها"
+  ],
+  "votes.dislike": [
+   "119cec41",
+   "لم يعجبني"
+  ],
+  "votes.like": [
+   "64f915cb",
+   "أعجبني"
+  ],
+  "votes_setup.about": [
+   "618e5f62",
+   "تُحفظ الأعداد في قاعدة بيانات Firebase المجانية الخاصة بك، من Google. هذه الخطوات تنشئ واحدة. لا تحتاج إلى حساب فوترة، ومن دونه لا شيء يمكن أن يكلفك مالًا."
+  ],
+  "votes_setup.app_check": [
+   "ba5b1b80",
+   "يجعل App Check التصويت الآلي أصعب، لكنه يضع reCAPTCHA من Google في كل صفحة تدوينة، وكل زيارة تستهلك من حصته المجانية البالغة 10,000 عملية تحقق شهريًا. ومن دون حساب فوترة، يتوقف الزران حينها عن العمل حتى الشهر التالي."
+  ],
+  "votes_setup.app_check.box": [
+   "64730ad2",
+   "مفتاح الموقع في reCAPTCHA Enterprise"
+  ],
+  "votes_setup.app_check.steps": [
+   "58f904e7",
+   "لاستخدامه رغم ذلك، سجّل تطبيق الويب الخاص بك في App Check في Firebase باستخدام reCAPTCHA Enterprise، والصق مفتاح الموقع أدناه. لا يستطيع Pressless التحقق من هذا من كمبيوترك."
+  ],
+  "votes_setup.app_check.title": [
+   "070c78d8",
+   "اختياري، ومن الأفضل تركه متوقفًا: App Check"
+  ],
+  "votes_setup.back": [
+   "3f8e94e3",
+   "العودة إلى صفحة الزرين"
+  ],
+  "votes_setup.box": [
+   "c86d1c3d",
+   "نص firebaseConfig"
+  ],
+  "votes_setup.check": [
+   "6ba7dc7c",
+   "التحقق من الجاهزية"
+  ],
+  "votes_setup.check.anonymous": [
+   "faad4ebd",
+   "رفضت Google تسجيل دخول مجهول. شغّل تسجيل الدخول Anonymous (الخطوة 4)."
+  ],
+  "votes_setup.check.busy": [
+   "d33997f8",
+   "طلبت Google من Pressless الانتظار، لذا لا يوجد خطأ بعد. حاول مرة أخرى بعد بضع دقائق."
+  ],
+  "votes_setup.check.database": [
+   "2056fe1c",
+   "لا توجد قاعدة بيانات بعد. أنشئها (الخطوة 2)."
+  ],
+  "votes_setup.check.key": [
+   "0b1873a7",
+   "رفضت Google مفتاح المشروع. الصق نص firebaseConfig مرة أخرى (الخطوة 5). إن كنت قد قيّدت المفتاح في Google Cloud، فلا يمكن التحقق من هذا من كمبيوترك: جرّب الزرين على موقعك المنشور."
+  ],
+  "votes_setup.check.ready": [
+   "71067583",
+   "جاهز: أجابت Google عن كل عملية تحقق كما ينبغي."
+  ],
+  "votes_setup.check.recaptcha": [
+   "c2f7daa2",
+   "مع تشغيل App Check، لا يمكن التحقق من هذا من كمبيوترك. جرّب الزرين على موقعك المنشور."
+  ],
+  "votes_setup.check.rules": [
+   "b14c18b6",
+   "رفضت Google تصويتًا. الصق القواعد وانشرها (الخطوة 3)."
+  ],
+  "votes_setup.check.rules_wrong": [
+   "c979c388",
+   "قواعد قاعدة البيانات ليست القواعد المعروضة. استبدلها وانشرها (الخطوة 3)."
+  ],
+  "votes_setup.check.unreachable": [
+   "0141f235",
+   "تعذّر على Pressless الوصول إلى Google، لذا لا يوجد خطأ بعد. حاول مرة أخرى لاحقًا."
+  ],
+  "votes_setup.copied": [
+   "d249818e",
+   "تم النسخ."
+  ],
+  "votes_setup.copy": [
+   "07234cc9",
+   "نسخ القواعد"
+  ],
+  "votes_setup.hint": [
+   "40ac60d2",
+   "هذا ليس نص firebaseConfig كاملًا. يحتاج إلى apiKey وprojectId وappId، كما يعرضها Firebase. لم يُحفظ شيء."
+  ],
+  "votes_setup.hint.recaptcha": [
+   "6bba5fc1",
+   "هذا ليس مفتاح موقع reCAPTCHA. اترك المربع فارغًا إلا إن اخترت App Check. لم يُحفظ شيء."
+  ],
+  "votes_setup.not_on": [
+   "248d7c45",
+   "الزران متوقفان. لا ينشر موقعك أي أزرار حتى يُعدّ هذا."
+  ],
+  "votes_setup.off": [
+   "404e7c33",
+   "إيقاف الزرين"
+  ],
+  "votes_setup.off.done": [
+   "fccb1f9e",
+   "يختفي الزران عند «إرسال إلى الموقع» التالي. تبقى الأصوات في قاعدة بياناتك، وتحتفظ صفحة الخصوصية بكلماتها."
+  ],
+  "votes_setup.on": [
+   "2e2d4600",
+   "الزران مُفعّلان، ويُحصيان في مشروع Firebase {project}."
+  ],
+  "votes_setup.save": [
+   "0a9315c0",
+   "حفظ وتحقق"
+  ],
+  "votes_setup.saved": [
+   "814d3cca",
+   "يظهر الزران عند «إرسال إلى الموقع» التالي، وتوضح صفحة الخصوصية ما يسجلانه."
+  ],
+  "votes_setup.saved.title": [
+   "fca046cc",
+   "تم الحفظ."
+  ],
+  "votes_setup.settings_link": [
+   "91ccf932",
+   "زرّا «أعجبني» و«لم يعجبني» أسفل تدويناتك، إن أردتهما"
+  ],
+  "votes_setup.step.1": [
+   "28088834",
+   "افتح <a href=\"https://console.firebase.google.com\" target=\"_blank\" rel=\"noopener\">console.firebase.google.com</a> وأضف مشروعًا. ارفض أي عرض لخطة مدفوعة. لا حاجة إلى Google Analytics."
+  ],
+  "votes_setup.step.2": [
+   "d2a1cf28",
+   "أنشئ قاعدة بيانات <b>Firestore</b> في وضع الإنتاج (production mode)، في الموقع الأقرب إليك."
+  ],
+  "votes_setup.step.3": [
+   "2f4220a7",
+   "في <b>Rules</b> الخاصة بقاعدة البيانات، استبدل النص بالنص أدناه، وانشر."
+  ],
+  "votes_setup.step.4": [
+   "5bb19f18",
+   "في <b>Authentication</b>، انقر <b>Get started</b>، ثم شغّل طريقة تسجيل الدخول <b>Anonymous</b>."
+  ],
+  "votes_setup.step.5": [
+   "df6ca418",
+   "أضف تطبيق ويب إلى المشروع، وانسخ نص <code>firebaseConfig</code> الذي يعرضه، والصقه في المربع أدناه."
+  ],
+  "votes_setup.title": [
+   "8fa25537",
+   "زرّا «أعجبني» و«لم يعجبني»"
+  ],
+  "votes_setup.warning": [
+   "6ce429dc",
+   "بعد نشر موقعك، قد يُنبّه GitHub إلى المفتاح في ذلك النص، وقد ترسل لك Google بريدًا إلكترونيًا بشأنه. هذا متوقع: مفتاح الويب في Firebase عام بطبيعة تصميمه."
+  ],
+  "wizard.back": [
+   "76900f1b",
+   "رجوع"
+  ],
+  "wizard.close": [
+   "7d9eb7ac",
+   "إغلاق"
+  ],
+  "wizard.happening": [
+   "336d92e9",
+   "ما الذي يحدث"
+  ],
+  "wizard.help": [
+   "7a753a07",
+   "مساعدة: {label}"
+  ],
+  "wizard.next": [
+   "1ff57a29",
+   "التالي"
+  ],
+  "wizard.step": [
+   "3dd79311",
+   "الخطوة {number} من {total}"
+  ],
+  "youtube.about": [
+   "7ec6038b",
+   "نحو {count}"
+  ],
+  "youtube.about_key": [
+   "3711154d",
+   "يعطي YouTube أرقامه العامة لأي شخص لديه مفتاح. تنشئ مفتاحك بنفسك، من حسابك على Google، ويبقى على هذا الكمبيوتر. هذه الخطوات تنشئ واحدًا."
+  ],
+  "youtube.box.channel": [
+   "59277551",
+   "عنوان قناتك، مثل youtube.com/@yourname"
+  ],
+  "youtube.box.key": [
+   "9d9c9fa2",
+   "مفتاح API"
+  ],
+  "youtube.card.ask": [
+   "91563a0d",
+   "<a href=\"{page}\">اعرض أرقام قناتك</a>."
+  ],
+  "youtube.card.read": [
+   "4bb3fe2c",
+   "{title}: {views} مشاهدة، حتى {when}. <a href=\"{page}\">المزيد</a>."
+  ],
+  "youtube.comments": [
+   "355f79f2",
+   "التعليقات"
+  ],
+  "youtube.hidden": [
+   "e564b408",
+   "مخفي"
+  ],
+  "youtube.hint.channel": [
+   "ea2afa8a",
+   "هذا ليس عنوان قناة. استخدم العنوان الذي فيه @، أو الذي فيه /channel/."
+  ],
+  "youtube.hint.key": [
+   "07c97c64",
+   "الصق مفتاح API أيضًا. لم يُحفظ شيء."
+  ],
+  "youtube.hint.not_found": [
+   "efa185e1",
+   "لا يعرف YouTube قناة بهذا الاسم. لم يُحفظ شيء."
+  ],
+  "youtube.hint.refused": [
+   "3c2f21e2",
+   "لم يقبل YouTube ذلك المفتاح. تحقق من الخطوتين 2 و3. لم يُحفظ شيء."
+  ],
+  "youtube.hint.unreachable": [
+   "2fbeee57",
+   "تعذّر على Pressless سؤال YouTube، لذا لم يُحفظ شيء. حاول مرة أخرى لاحقًا."
+  ],
+  "youtube.key_kept": [
+   "fe59f988",
+   "اترك المفتاح فارغًا للاحتفاظ بالمفتاح الذي لديك."
+  ],
+  "youtube.likes": [
+   "cca0662f",
+   "الإعجابات"
+  ],
+  "youtube.not_on": [
+   "9721be43",
+   "لم تُعدّ أي قناة."
+  ],
+  "youtube.not_removed": [
+   "490f0982",
+   "تعذّر على Pressless إزالة كل ما كان يحتفظ به. يمكنك أيضًا حذف المفتاح في وحدة تحكم Google."
+  ],
+  "youtube.off": [
+   "7563080d",
+   "لم تُعدّ أي قناة. <a href=\"{page}\">أعِدّ قناة</a> لترى أرقامها."
+  ],
+  "youtube.off.done": [
+   "e7e8e820",
+   "هذا متوقف. أزال Pressless المفتاح والأرقام التي كان يحتفظ بها."
+  ],
+  "youtube.on": [
+   "6e6accef",
+   "تُعرض القناة {channel}."
+  ],
+  "youtube.published": [
+   "2ef42ec2",
+   "تاريخ النشر"
+  ],
+  "youtube.save": [
+   "0a9315c0",
+   "حفظ وتحقق"
+  ],
+  "youtube.saved": [
+   "b52095e4",
+   "تم الحفظ. يعرف YouTube القناة {title}. <a href=\"{page}\">اعرض أرقامها</a>."
+  ],
+  "youtube.settings_link": [
+   "3c7d0b22",
+   "الأرقام العامة لقناتك على YouTube، إن أردتها"
+  ],
+  "youtube.some": [
+   "0752ea06",
+   "يُعرض {shown} من {read} قُرئت، من أصل {total} في القناة."
+  ],
+  "youtube.source": [
+   "eba3bcc2",
+   "من YouTube: أرقامه العامة، لا يحسبها Pressless."
+  ],
+  "youtube.stale": [
+   "6f57aa9a",
+   "تعذّر سؤال YouTube، لذا هذه الأرقام من {when}."
+  ],
+  "youtube.step.1": [
+   "323eb62c",
+   "انتقل إلى <b>console.cloud.google.com</b> وسجّل الدخول بحسابك على Google. انقر زر المشروع في أعلى اليسار، بجانب \"Google Cloud\"، ثم <b>New project</b>. أعطه أي اسم وانقر <b>Create</b>. عندما يجهز، اختره بالزر نفسه. يصلح أيضًا مشروع لديك بالفعل: اختره بدلًا من ذلك."
+  ],
+  "youtube.step.2": [
+   "6186ff5d",
+   "في مربع البحث في الأعلى، اكتب <b>YouTube Data API v3</b>، وافتحه، وانقر <b>Enable</b>."
+  ],
+  "youtube.step.3": [
+   "ee7bd5a4",
+   "في تلك الصفحة، افتح علامة التبويب <b>Credentials</b> وانقر <b>Create credentials</b>، ثم <b>API key</b>، مفتاحًا جديدًا حتى لو كانت لديك مفاتيح أخرى. تحت \"Select API restrictions\"، حدّد <b>YouTube Data API v3</b> فقط. اترك \"Application restrictions\" على <b>None</b>: يعمل Pressless على كمبيوترك، لا على موقع ويب. انقر <b>Create</b>، ثم انسخ المفتاح."
+  ],
+  "youtube.step.4": [
+   "14df0c94",
+   "الصق المفتاح أدناه، مع عنوان قناتك، وانقر <b>حفظ وتحقق</b>."
+  ],
+  "youtube.subscribers": [
+   "a344c89d",
+   "المشتركون"
+  ],
+  "youtube.table": [
+   "3872f607",
+   "فيديوهاتك الأكثر مشاهدة"
+  ],
+  "youtube.terms": [
+   "1901aa79",
+   "يستخدم هذا خدمات YouTube نفسها: راجع <a href=\"{terms}\">شروط خدمة YouTube</a> و<a href=\"{privacy}\">سياسة خصوصية Google</a>."
+  ],
+  "youtube.title": [
+   "fb7accff",
+   "YouTube"
+  ],
+  "youtube.to_setup": [
+   "65b266d1",
+   "تغيير القناة أو المفتاح"
+  ],
+  "youtube.turn_off": [
+   "1780e028",
+   "إيقاف هذا وإزالة المفتاح"
+  ],
+  "youtube.updated": [
+   "1563a89d",
+   "جُلبت {when}."
+  ],
+  "youtube.video": [
+   "d534be82",
+   "الفيديو"
+  ],
+  "youtube.videos": [
+   "c9a96394",
+   "الفيديوهات"
+  ],
+  "youtube.views": [
+   "69c40459",
+   "المشاهدات"
+  ]
+ }
+}

@@ -146,7 +146,7 @@ def forms_for_scripts() -> str:
 FOLDER = Path(str(importlib.resources.files("pressless") / "language_files"))
 # The order the pickers show; each language § 4.6 adds puts its code here.
 LANGUAGES: tuple[str, ...] = ("en", "es", "af", "fr", "de", "pt", "it", "nl", "ru", "pl", "uk",
-                             "zh-hans", "zh-hant", "ja", "ko")
+                             "zh-hans", "zh-hant", "ja", "ko", "ar", "he")
 
 # Keyed by folder as well as code because tests point FOLDER elsewhere.
 _files: dict[tuple[Path, str], dict] = {}     # a file as read, by folder and code
