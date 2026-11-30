@@ -48,8 +48,9 @@ does:
 - keep more than one site, back a site up to one file, and move
   everything to a new computer;
 - open a manual from inside Pressless, under Help (from 0.15.0);
-- show its screens and manual in Spanish, Afrikaans, French or German,
-  following your computer's language (from 1.1.0);
+- show its screens and manual in Spanish, Afrikaans, French, German
+  (from 1.1.0), Portuguese, Italian or Dutch (from 1.3.0), following your
+  computer's language;
 - keep an icon by the clock to open, restart or stop it once the
   browser is closed (from 1.1.0);
 - update itself when a new version is out.

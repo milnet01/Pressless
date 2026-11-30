@@ -12,6 +12,13 @@ The `[Unreleased]` block stays at the top, always, even when empty.
 
 ## [Unreleased]
 
+### Added
+
+- **Pressless in Portuguese, Italian and Dutch** (PRESS-0497)
+  The screens, the manual and its video captions, in Brazilian
+  Portuguese, Italian and Dutch. Pressless uses them on a computer set
+  to one of these languages, and each can be chosen under More.
+
 ### Changed
 
 - **Every release is checked on the exact versions its build installs, before it is tagged** (PRESS-0495)

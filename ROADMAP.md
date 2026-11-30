@@ -10218,6 +10218,13 @@ A site can be published to a free host other than GitHub Pages.
   and prints its link instead. Part two, still to agree with LWSM:
   how its Open button reads a fresh link (a printed line, or a file
   only the user can read), and a fresh link once one is spent.
+  Part one shipped in 345c93c. Part two agreed with LWSM 2026-11-30
+  (its ADR-0006, LWSM-1587, in LWSM 0.7.0): with LWSM_MANAGED=1, LWSM
+  sets LWSM_OPEN_URL_FILE to an absolute path in a 0700 folder of its
+  own. Pressless writes the link there, one line, 0600, by temp file and
+  rename. It rewrites the file in the request that spends a link,
+  removes it on a clean stop, and writes nothing where the folder is not
+  this user's 0700 folder. LWSM's Open reads the file at click time.
   **Layman:** When your web-server manager starts Pressless, no page pops up; you open it with the manager's own Open button.
   Kind: fix.
   Source: localwebservermanager message 2026-11-28.
@@ -10232,6 +10239,13 @@ A site can be published to a free host other than GitHub Pages.
   languages beyond the four out of scope, which this item amends.
   Decided by the user 2026-11-30: Portuguese is Brazilian Portuguese,
   under the code pt, for Brazil and Portugal alike.
+  2026-11-30: pt, it and nl written (table, manual, captions) by three
+  helpers, each made as PRESS-0241 § 4.5 says,
+  each spot-read; translations.py --report says up to date; gate green
+  (Linux and the Windows box). Fit check: 34 screens, both sizes, all
+  eight languages, nothing to look at. Still owed before shipping:
+  Gemini's second opinion (FreeLLMAPI's Gemini routes out of credits
+  until about 2026-12-01; the web in Chrome is the other road).
   **Layman:** Pressless can be used in Portuguese, Italian and Dutch.
   Kind: feature.
   Source: user-request-2026-11-30.
@@ -10244,6 +10258,10 @@ A site can be published to a free host other than GitHub Pages.
   with more than two forms. Needs a spec decision first: CLDR's
   categories (one, few, many, other) and how a language file carries
   them. Then each language as PRESS-0241's four were.
+  2026-11-30: the machinery is built in cf3a08a, from PRESS-0241 § 4.7
+  (amended in d168a0a): words.PLURALS, forms objects on a counted many
+  key, and sayCount in the page scripts. Left: Russian, Polish and
+  Ukrainian themselves.
   **Layman:** Pressless can be used in Russian, Polish and Ukrainian, and counts things correctly in them.
   Kind: feature.
   Source: user-request-2026-11-30.
@@ -10259,6 +10277,10 @@ A site can be published to a free host other than GitHub Pages.
   Chinese. languages._code reads the language alone (zh_TW is zh), so
   Pressless must learn to tell them apart: zh_TW, zh_HK and zh_MO, or a
   Hant script tag, read as Traditional; any other zh as Simplified.
+  2026-11-30: § 4.8's machinery is built in cf3a08a: computer() tells
+  zh-hant from zh-hans on Linux and Windows, and the identity keeps the
+  script in its own field. Left: the four languages themselves, and
+  checking the characters show and fit.
   **Layman:** Pressless can be used in Chinese, Japanese and Korean.
   Kind: feature.
   Source: user-request-2026-11-30.

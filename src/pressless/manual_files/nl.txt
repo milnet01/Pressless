@@ -1,0 +1,492 @@
+Deze handleiding laat zien hoe je alles doet wat Pressless kan. Typ in
+het zoekvak om alleen de taken te tonen die die woorden bevatten.
+
+== finding-help | Hulp vinden
+Help staat in de balk bovenaan elk scherm van Pressless.
+
+1. Klik op Help in de balk bovenaan het scherm.
+picture help-link.png | De balk bovenaan een scherm van Pressless, met Help na Bestanden.
+2. Typ in het zoekvak wat je wilt doen.
+3. Lees de stappen onder de taak die erbij past.
+video searching.webm | Een woord typen in het zoekvak, en de taken die het niet bevatten die verdwijnen.
+
+== setting-up | Pressless de eerste keer instellen
+De eerste keer dat Pressless start, loopt het met je door de installatie,
+één scherm tegelijk. Je hebt een e-mailadres nodig. Je site staat op
+GitHub, dat hem gratis host.
+
+1. Lees elk scherm en doe wat er staat. Sommige stappen gebeuren op de eigen pagina's van GitHub, en het scherm zegt waarop je daar moet klikken.
+picture setup-welcome.png | Het eerste installatiescherm, met de kop Pressless instellen, en een knop Volgende.
+2. Klik op Volgende om verder te gaan, of op Terug om naar het vorige scherm te gaan.
+3. Klik op Wat er gebeurt op een scherm om te lezen wat die stap doet.
+4. Klik op het laatste scherm op Ga naar je site.
+
+Sluit je Pressless halverwege, dan begint het opnieuw waar je was gebleven.
+
+== your-writing | De weg vinden
+Je site is het eerste scherm. Het heeft een tegel voor elk onderdeel van
+je site, en de balk bovenaan noemt elk onderdeel ook.
+
+1. Klik op Je site in de balk.
+picture your-writing.png | Het scherm Je site, met een tegel voor elk onderdeel van de site.
+2. Klik op de link van een tegel, zoals Je pagina's openen, om dat onderdeel te openen.
+3. Of klik in de balk op een onderdeel: Pagina's, Dagboek, Uiterlijk, Bestanden of Bezoekers.
+
+Pagina's zijn pagina's zoals Start en Over. Het dagboek bevat je berichten:
+Concepten staan alleen op deze computer, en Op je site toont de berichten
+die je hebt gepubliceerd. Het menu, de kop en de voet zijn onderdelen van
+elke pagina.
+
+== finishing-setup | De installatie afronden
+Na de installatie toont het scherm Je site onder de tegels een lijst met
+de kop Installatie afronden. Een vinkje markeert wat al klaar is.
+
+1. Klik op een regel zonder vinkje. Pressless opent het scherm waar je het doet.
+picture finish-setting-up.png | De lijst Installatie afronden, met twee regels afgevinkt en drie nog te doen.
+2. Doe het daar en klik dan op Je site om de lijst weer te zien.
+
+== writing-an-entry | Een nieuw bericht schrijven
+Een bericht is een gedateerd stuk tekst, zoals een blogbericht. Je dagboek
+toont je berichten, de nieuwste eerst.
+
+1. Klik op Dagboek in de balk.
+2. Typ de naam van het bericht in het vak Titel.
+3. Klik op Nieuw bericht.
+picture new-entry.png | Het vak Titel met de woorden Eb, met ernaast de lijst Begin met en de knop Nieuw bericht.
+4. Klik op de pagina onder de titel en typ je tekst. De pagina toont het bericht zoals je site het gaat tonen.
+video writing-an-entry.webm | Een nieuw bericht een naam geven, op Nieuw bericht klikken en dan tekst op de pagina typen.
+
+Pressless slaat op terwijl je typt en meldt Opgeslagen bovenaan. Het bericht
+is een concept, alleen op deze computer, tot je het publiceert.
+
+== styling-words | Woorden vet, cursief of gekleurd maken, en een link toevoegen
+1. Open het bericht en klik op de alinea.
+2. Selecteer de woorden die je wilt wijzigen.
+3. Klik op Vet of Cursief.
+picture style-buttons.png | De knoppen Vet, Cursief en Link, met de kleurknoppen eronder.
+4. Klik voor een link op Link en typ het adres dat de woorden moeten openen.
+5. Klik voor een kleur op De accentkleur van je site of De rustigere letterkleur van je site. Kies voor elke andere kleur de kleur naast Elke kleur en klik dan op Deze kleur gebruiken.
+
+== adding-a-paragraph | Een alinea of een citaat aan een bericht toevoegen
+1. Open het bericht.
+2. Klik op het onderdeel waarop het nieuwe moet volgen. Als je niets aanklikt, komt het aan het eind.
+3. Kies naast Toevoegen Alinea of Citaat.
+4. Klik op Toevoegen en typ de tekst op de pagina.
+
+== adding-a-photograph | Een foto of afbeelding aan een bericht toevoegen
+1. Open het bericht.
+2. Klik op het onderdeel waarop de foto moet volgen.
+3. Kies naast Toevoegen Foto en klik dan op Toevoegen.
+4. Klik op Een foto toevoegen en kies het afbeeldingsbestand op je computer.
+picture photograph-part.png | Een bericht met een foto van een haven, en ernaast de lijst Foto en het vak Bijschrift (optioneel).
+5. Typ een bijschrift in het vak Bijschrift (optioneel), als je er een wilt.
+
+Een foto die je eerder hebt toegevoegd staat in de lijst Foto, dus je kunt
+hem opnieuw gebruiken zonder het bestand te kiezen.
+
+== moving-parts | Een deel van een bericht verplaatsen of verwijderen
+1. Open het bericht en klik op de alinea, foto of het citaat.
+2. Klik op Omhoog of Omlaag om het te verplaatsen.
+3. Klik op Verwijderen om het weg te halen.
+
+== writing-in-marks | Schrijven met opmaakcodes in plaats van knoppen
+Opmaakcodes zijn een paar tekens die je tussen je woorden typt. Twee
+sterretjes aan elke kant van een woord maken het vet.
+
+1. Open het bericht en klik op Laat me de opmaakcodes zien.
+picture marks.png | Het vak met de tekst van een bericht, met het spiekbriefje eronder geopend.
+2. Typ je tekst in het vak, met opmaakcodes waar je ze wilt.
+3. Klik onder het vak op Spiekbriefje: zo geef je je tekst een opmaak om elke opmaakcode te zien.
+4. Klik op Naar de editor om terug te gaan naar schrijven op de pagina.
+
+De link Een pagina om af te drukken van het spiekbriefje opent het als een
+eigen pagina.
+
+== categories-and-tags | Een bericht categorieën en tags geven
+1. Open het bericht.
+2. Typ de categorieën in het vak Categorieën, of de tags in het vak Tags.
+
+== entry-address | Het adres van een bericht wijzigen
+Het adres is het laatste deel van het webadres van het bericht. Pressless
+maakt het van de titel.
+
+1. Open het bericht.
+2. Typ het nieuwe adres in het vak Adres.
+3. Klik op Adres wijzigen.
+
+== publishing | Publiceren: je tekst op je site zetten
+Niets komt op je site tot je het publiceert. Elk bericht en elke pagina
+wordt vanuit zijn eigen editor gepubliceerd. Je site zegt hoeveel wijzigingen
+er nog niet op je site staan, en verwijst naar waar ze zijn. Publiceren op
+Je site publiceert de site zoals hij al is, bijvoorbeeld na een wijziging van
+het uiterlijk.
+
+1. Open het bericht of de pagina.
+2. Klik op Zet op de site.
+3. Pressless toont een venster met de kop Voordat je site verandert, met de pagina's die gaan veranderen.
+picture publish-plan.png | Het venster met de kop Voordat je site verandert, met de knoppen Nu publiceren en Nog niet.
+4. Klik op Nu publiceren. Klik op Nog niet om je site te laten zoals hij is.
+video publishing.webm | Klikken op Zet op de site, dan op Nu publiceren, en de regel Gepubliceerd die verschijnt.
+
+Pressless meldt Gepubliceerd als het klaar is. Je site laat de wijziging
+binnen een paar minuten zien. Je site bekijken opent je site in een nieuw
+tabblad.
+
+== changing-published | Een bericht wijzigen dat al op je site staat
+1. Klik op Dagboek in de balk en dan op het bericht onder Op je site.
+2. Wijzig het. Je wijzigingen blijven op deze computer, en je site toont het bericht nog zoals het was.
+3. Klik op Zet op de site om de wijzigingen te publiceren.
+4. Om de wijzigingen op te geven, klik je in plaats daarvan op Gooi deze proefversie in de prullenbak.
+
+== undoing | De laatste publicatie ongedaan maken
+Ongedaan maken zet je site terug zoals hij was vóór je laatste publicatie.
+Wat je schreef blijft als concept op deze computer.
+
+1. Klik op Je site in de balk.
+2. Klik op Maak de laatste plaatsing ongedaan.
+
+Pressless kan je allereerste publicatie niet ongedaan maken.
+
+== throwing-away | Een bericht weggooien
+1. Open het bericht.
+2. Klik onder het bericht op Gooi dit concept weg. Bij een bericht dat op je site staat, heet de knop Gooi dit bericht weg.
+3. Klik op OK als Pressless erom vraagt.
+
+Het bericht gaat naar de prullenbak in je map Pressless-data.
+
+== using-a-template | Een bericht beginnen vanuit een sjabloon
+Een sjabloon is een kant-en-klare start: een gedicht, een songtekst met
+coupletten, een bericht rond één foto, of een gewoon dagboekbericht.
+
+1. Klik op Dagboek in de balk.
+2. Typ de naam van het bericht in het vak Titel.
+3. Kies een sjabloon in de lijst Begin met.
+4. Klik op Nieuw bericht.
+
+== making-a-template | Je eigen sjabloon maken of wijzigen
+1. Klik op Dagboek in de balk.
+2. Typ onder Je sjablonen een naam in het vak Naam en klik op Nieuw sjabloon. Om er een te wijzigen, klik je op de naam.
+3. Typ de titel en de woorden waarmee elk bericht dat ermee begint moet beginnen.
+4. Klik op Opslaan.
+
+Dit sjabloon in de prullenbak gooien verwijdert het. Een sjabloon komt nooit
+op je site.
+
+== journal | Het dagboek aan- of uitzetten
+Het dagboek is het gedateerde deel van een site, zoals een blog. Staat het
+uit, dan bestaat je site alleen uit pagina's.
+
+1. Klik op Dagboek in de balk.
+2. Klik op Dagboek uitzetten of op Dagboek aanzetten.
+
+Zet je het uit, dan verdwijnen je gepubliceerde berichten bij je volgende
+publicatie van je site. Zet je het weer aan, dan komen ze terug.
+
+== changing-a-page | Een pagina wijzigen, zoals Start of Over
+1. Klik op Pagina's in de balk en dan op de pagina.
+2. Klik op een kop, alinea of een ander onderdeel van de pagina.
+picture page-editor.png | De pagina Start geopend om te wijzigen, met de pagina aan de ene kant en de lijst Toevoegen aan de andere.
+3. Typ op de pagina om woorden te wijzigen. De vakken naast de pagina wijzigen al het andere van dat onderdeel.
+4. Klik op Zet op de site om de pagina te publiceren.
+
+== adding-a-page | Een nieuwe pagina toevoegen
+1. Klik op Pagina's in de balk.
+2. Typ de naam van de pagina in het vak Paginanaam.
+3. Klik op Nieuwe pagina.
+picture new-page.png | De kaart Je pagina's op het scherm Pagina's, met het vak Paginanaam en de knop Nieuwe pagina.
+
+Pressless opent de nieuwe pagina en voegt een link ernaar toe aan je menu.
+
+Een site zonder pagina Start heeft boven het vak Paginanaam een knop Een
+startpagina toevoegen. Klik erop, wijzig de tekst en klik op Zet op de site.
+
+== renaming-a-page | Een pagina hernoemen of verwijderen
+1. Open de pagina.
+2. Klik op Deze pagina hernoemen en typ de nieuwe naam. Het oude adres bereikt de pagina nog steeds.
+3. Of klik op Deze pagina verwijderen. Ze gaat naar de prullenbak in je map Pressless-data en verdwijnt van je site en uit je menu.
+
+De pagina Start kan niet worden hernoemd of verwijderd.
+
+== adding-a-section | Een onderdeel aan een pagina toevoegen: een kop, afbeelding, knop, video, muziek of download
+1. Open de pagina.
+2. Klik op het onderdeel waarop het nieuwe moet volgen. Als je niets aanklikt, komt het aan het eind van de pagina.
+3. Kies in de lijst Toevoegen wat je wilt toevoegen.
+picture add-section.png | De lijst Toevoegen met elk soort onderdeel, van Alinea en Kop tot en met Je eigen CSS.
+4. Klik op Toevoegen.
+5. Vul de vakken in die ervoor verschijnen, zoals Woorden die het beschrijven bij een afbeelding.
+
+Een onderdeel voor video, muziek of download heeft een knop Een bestand
+uploaden voor een bestand op je computer. De lijst heeft ook kolommen, een
+rij afbeeldingen, een diavoorstelling, vragen die openklappen, een
+afbeelding die groter wordt, een link terug naar boven en een aftelklok.
+
+== moving-a-section | Een onderdeel van een pagina verplaatsen of verwijderen
+1. Open de pagina en klik op het onderdeel.
+2. Klik op Omhoog of Omlaag.
+3. Om het in een kolom te zetten, kies je de kolom in de lijst Verplaatsen naar en klik je op Verplaatsen.
+4. Klik op Verwijderen om het weg te halen.
+
+== changing-the-menu | Het menu wijzigen
+Het menu is de rij links op elke pagina van je site. Pressless noemt het
+Navigatie.
+
+1. Klik op Pagina's in de balk en dan op Navigatie onder Onderdelen van elke pagina.
+picture menu.png | De links van het menu, elk met een vak Tekst, een vak Gaat naar en de knoppen Omhoog, Omlaag en Verwijderen.
+2. Wijzig de tekst van een link in het vak Tekst.
+3. Klik op Omhoog of Omlaag om de volgorde te wijzigen, of op Verwijderen om een link weg te halen.
+4. Klik op Een link toevoegen voor een nieuwe.
+5. Klik op Zet op de site om het menu te publiceren.
+
+Geen Navigatie onder Onderdelen van elke pagina? Klik daar op Een menu
+toevoegen. Het verwijst naar de pagina's die al op je site staan.
+
+== header-and-footer | De kop of voet wijzigen
+De kop is de bovenkant van elke pagina van je site, en de voet is de
+onderkant.
+
+1. Klik op Pagina's in de balk en dan op Kop of Voet onder Onderdelen van elke pagina.
+2. Wijzig het zoals je een pagina wijzigt.
+3. Klik naast Toon het op op de naam van een pagina om de wijziging op die pagina te zien.
+4. Klik op Zet op de site om het te publiceren.
+
+== page-code | De code van een pagina bekijken of wijzigen
+Voor wie HTML kent.
+
+1. Open de pagina, de kop, de voet of Navigatie.
+2. Klik op Laat me de code zien.
+3. Klik op Naar de editor om terug te gaan.
+
+== site-look | Het uiterlijk van je site wijzigen: opzet, kleuren en lettertypen
+1. Klik op Uiterlijk in de balk.
+2. Kies een opzet, een kleurstijl, kleuren, lettertypen, de tekstgrootte, de paginabreedte of effecten. Het voorbeeld naast elke keuze laat het meteen zien.
+picture look.png | Het scherm Uiterlijk, met de opzetten en kleurstijlen om uit te kiezen en een voorbeeld van de site ernaast.
+3. Klik op Opslaan.
+video changing-the-look.webm | Een ander lettertype voor de koppen kiezen op het scherm Uiterlijk, het voorbeeld dat meeverandert, en klikken op Opslaan.
+
+Je site houdt zijn huidige uiterlijk tot je op het scherm Uiterlijk op Zet op
+de site klikt. Een pagina of een bericht publiceren stuurt het niet mee. Dit
+uiterlijk in de prullenbak gooien gooit een opgeslagen uiterlijk weg. Elke
+kleur heeft een lichte en een donkere keuze: een bezoeker wiens computer op
+donker staat, ziet de donkere.
+
+Elke opzet en elke kleurstijl zegt voor wat voor soort site hij geschikt is.
+Elke opzet kan elke kleurstijl dragen. Een kleurstijl kiezen vult de
+kleurvakken, en je kunt daarna nog steeds elke kleur wijzigen.
+
+Een andere opzet kiezen behoudt je kleuren. Klik op De eigen kleuren van deze
+opzet gebruiken om ze te wijzigen in die van die opzet, en dan op Opslaan om
+ze te bewaren.
+
+== files | De bestanden die je hebt geüpload bekijken of verwijderen
+Bestanden zijn de nummers, video's, pdf's, ZIP-bestanden en tekstbestanden
+die je voor je pagina's hebt geüpload.
+
+1. Klik op Bestanden in de balk.
+2. De lijst toont elk bestand, zijn grootte en de pagina's die het gebruiken.
+3. Klik op Verwijderen naast een bestand om het naar de prullenbak te verplaatsen.
+
+Je uploadt een bestand via een onderdeel voor video, muziek of download op een
+pagina.
+
+== site-name | De naam, beschrijving, het pictogram of de deelafbeelding van je site wijzigen
+1. Klik op Instellingen in de balk en dan op De naam en afbeeldingen van je site.
+picture settings.png | Het deel van Instellingen voor de naam en afbeeldingen van je site, met vakken voor de naam en de beschrijving.
+2. Typ in het vak voor de naam van je site of voor de korte beschrijving.
+3. Klik voor het pictogram of de deelafbeelding op Kies een afbeelding.
+4. Klik op het ? naast een vak om te lezen waar het voor is.
+5. Klik op Controleer de repository opnieuw en sla op.
+
+== own-domain | Je eigen domeinnaam gebruiken
+Heb je een webadres gekocht, zoals voorbeeld.nl, dan kan je site daarop
+verschijnen. Publiceer je site eerst één keer.
+
+1. Klik op Instellingen, dan op Het adres van je site en dan op Je eigen domeinnaam gebruiken.
+2. Typ de naam die je hebt gekocht en klik op Volgende.
+picture own-domain.png | De eerste stap van Je eigen domeinnaam, met een vak voor de naam en een knop Volgende.
+3. Volg elk scherm. Pressless toont wat je moet invoeren waar je de naam hebt gekocht.
+
+Je kunt Pressless tussen de stappen sluiten. Je eigen domeinnaam gebruiken
+opent de stap die je had bereikt.
+
+== visitor-numbers | Bezoekersaantallen aanzetten
+Pressless kan laten zien hoeveel mensen je site lezen, door de cijfers uit
+Google Analytics te lezen. Het is optioneel.
+
+1. Klik op Instellingen, dan op Bezoekers en Google en dan op de regel over zien hoeveel mensen je site lezen.
+2. Klik op Inloggen met Google en log in op de pagina van Google.
+3. Kies de site waarvoor Pressless cijfers moet tonen en klik op Deze site gebruiken.
+
+Bezoekersaantallen uitzetten, op hetzelfde scherm, stopt het.
+
+== who-is-reading | Zien wie je site leest
+1. Klik op Bezoekers in de balk.
+picture who-is-reading.png | Het scherm Wie er leest, met een aantal mensen, een grafiek van mensen per dag en een tabel met landen.
+2. Klik op Laatste 7 dagen, Laatste 4 weken of Laatste 12 maanden.
+
+Het scherm toont hoeveel mensen je site lezen, waar ze zijn, hoe ze je
+vonden en wat ze lazen.
+
+== like-buttons | Knoppen Vind ik leuk en Vind ik niet leuk onder je berichten zetten
+De tellingen staan in je eigen gratis Firebase-database van Google.
+
+1. Klik op Instellingen, dan op Dagboek en dan op Knoppen Vind ik leuk en Vind ik niet leuk onder je berichten, als je ze wilt.
+2. Volg de stappen op het scherm om de database te maken.
+3. Plak de tekst firebaseConfig in het vak en klik op Opslaan en controleren.
+
+== youtube | De cijfers van je YouTube-kanaal tonen
+1. Klik op Instellingen, dan op Bezoekers en Google en dan op De openbare cijfers van je YouTube-kanaal, als je ze wilt.
+2. Volg de stappen op het scherm om een sleutel te maken.
+3. Typ het adres van je kanaal, plak de sleutel en klik op Opslaan en controleren.
+
+== publishing-key | Opnieuw inloggen bij GitHub, of je publicatiesleutel wijzigen
+1. Klik op Instellingen in de balk en dan op GitHub.
+2. Klik op Opnieuw inloggen bij GitHub en volg het scherm. Of plak een nieuwe sleutel in het vak Je publicatiesleutel.
+3. Klik op Controleer de repository opnieuw en sla op.
+
+Laat het sleutelvak leeg om de sleutel te houden die Pressless al heeft.
+
+== more-sites | Meer dan één site beheren
+1. Klik op Sites in de balk.
+picture sites.png | Het scherm Sites, met één site die als nu open is gemarkeerd, en de knop Een nieuwe site beginnen.
+2. Klik op Een nieuwe site beginnen om er nog een te maken. Pressless opent opnieuw en loopt met je door de installatie ervoor.
+3. Klik op Openen naast een site om aan die te werken.
+4. Klik op Verwijderen naast een site om hem van deze computer te halen. Pressless slaat hem eerst op als één bestand, en zijn site blijft op het web.
+
+Een andere site openen start Pressless opnieuw in een nieuw tabblad, dus
+maak eerst af waaraan je schrijft.
+
+== saving-a-site | Een hele site in één bestand opslaan en weer openen
+Het bestand bevat de teksten, foto's en instellingen van de site. Het bevat
+nooit de publicatiesleutel.
+
+1. Klik op Sites in de balk.
+2. Klik op Deze site in een bestand opslaan. Je browser slaat het bestand op.
+3. Om een site terug te halen, klik je op Een sitebestand openen en kies je het bestand.
+4. Open Instellingen en dan GitHub voor die site en voer de publicatiesleutel één keer in.
+
+== moving-computer | Pressless naar een nieuwe computer verhuizen
+1. Klik op Sites in de balk.
+2. Klik op Pressless naar een nieuwe computer verhuizen.
+picture move-computer.png | Het venster Pressless naar een nieuwe computer verhuizen, bij de eerste stap, Sla elke site op in een bestand.
+3. Volg de stappen met Volgende: sla elke site op in een bestand, neem de bestanden mee naar de nieuwe computer en open daar elk bestand.
+
+== backups | Back-ups, en kiezen waar ze worden bewaard
+Elke dag slaat Pressless zelf elke site op in een bestand en bewaart de
+meest recente. Ze gaan naar de map Pressless-backups naast het programma.
+
+1. Klik op Sites in de balk.
+2. Plak onder Dagelijkse back-ups het hele adres van een andere map, zoals een map op een USB-stick of in een cloudmap.
+3. Klik op Deze map gebruiken.
+
+Een back-up opent met Een sitebestand openen, zoals elke opgeslagen site.
+
+== bringing-in-wordpress | Een WordPress-site binnenhalen
+Een site die nog niets bevat, biedt dit aan het eind van de installatie aan.
+
+1. Klik op Haal hem binnen in Pressless.
+2. Kies in WordPress Tools, dan Export, dan All content, en klik op Download Export File.
+3. Klik in Pressless op Kies het exportbestand en kies dat bestand.
+4. Volg elk scherm met Volgende. Pressless kopieert je foto's en bestanden van je oude site, en toont de lijst van wat het niet kon kopiëren.
+5. Kies een uiterlijk, want een WordPress-thema komt niet mee.
+
+Berichten, pagina's, het menu, reacties, foto's en bestanden komen mee.
+Niets staat op het web tot je publiceert.
+
+== bringing-in-a-folder | Een site binnenhalen die een map met webpagina's is
+Een site die nog niets bevat, biedt dit aan het eind van de installatie aan.
+
+1. Klik op Haal die dan binnen.
+2. Klik op Kies de map en kies de map van je site. Zit hij in een ZIP-bestand, klik dan op Kies een ZIP-bestand.
+3. Klik op Volgende. Pressless toont wat er meekomt en wat niet.
+
+De site behoudt zijn uiterlijk en zijn adressen.
+
+== theme | Het uiterlijk van Pressless zelf wijzigen: licht, donker of hoog contrast
+1. Klik op Meer in de balk.
+picture more.png | Meer geopend, met Een idee of probleem melden, Gebruiksrapporten, Over, en de lijsten Thema en Tekstgrootte.
+2. Kies een thema in de lijst Thema. Mijn computer volgen gebruikt licht of donker, zoals je computer is ingesteld.
+
+Dit wijzigt Pressless alleen op je scherm, nooit je site.
+
+== text-size | De tekst van Pressless groter maken
+1. Klik op Meer in de balk.
+2. Kies Groot, Groter of Grootst in de lijst Tekstgrootte.
+
+== updating | Pressless bijwerken
+Als er een nieuwe versie is, zegt het scherm Je site dat.
+Klik onder de knoppen op Wat er nieuw is sinds versie om te lezen wat er is veranderd.
+
+1. Klik op Nu bijwerken. Pressless installeert het en opent vanzelf opnieuw.
+2. Of klik op Later, of Deze versie overslaan.
+
+Je sites blijven waar ze zijn. Om Pressless te laten stoppen met zoeken naar
+nieuwe versies, klik je op Instellingen, dan op Deze computer en dan op Niet
+meer zoeken.
+
+== jpeg-xl | JPEG XL-foto's gebruiken
+JPEG XL is een soort fotobestand. Pressless heeft één download nodig
+voordat het ze kan gebruiken.
+
+1. Klik op Instellingen in de balk en dan op Deze computer.
+2. Klik op Ondersteuning voor JPEG XL toevoegen.
+
+== shortcuts | Pressless in het menu of op het bureaublad zetten
+1. Klik op Instellingen in de balk en dan op Deze computer.
+2. Vink het vakje voor het menu, het bureaublad of beide aan. Haal een vinkje weg om het te verwijderen.
+3. Klik op Deze opslaan.
+
+Dit werkt als Pressless draait vanuit het bestand dat je hebt gedownload.
+
+== ai-helper | Een AI-app laten helpen
+Een AI-app op je computer, zoals Claude, kan je site schrijven en bewerken
+via Pressless. Hij staat uit tot je hem aanzet.
+
+1. Klik op Je site in de balk en dan bovenaan op AI-assistent.
+2. Klik op Aanzetten.
+picture ai-helper.png | Bovenaan het scherm AI-assistent, met de tekst Uit: geen enkele AI-app kan verbinding maken, en de knop Aanzetten.
+3. Klik voor Claude Desktop op Claude Desktop verbinden, sluit Claude Desktop dan helemaal af en start het opnieuw. Volg voor een andere app de stappen op het scherm.
+
+Er wordt niets gepubliceerd, ongedaan gemaakt of in de prullenbak gezet tot je
+in Pressless op Ja klikt. De app kan niet bij je sleutels, je instellingen of
+de code van een pagina. Pressless moet open zijn terwijl de app werkt.
+
+== usage-reports | Gebruiksrapporten aan- of uitzetten
+Gebruiksrapporten zijn anoniem: welke schermen worden gebruikt, waar de
+installatie vastloopt en wat er misgaat. Ze bevatten nooit je teksten of het
+adres van je site.
+
+1. Klik op Meer in de balk en dan op Gebruiksrapporten.
+2. Klik op Gebruiksrapporten aanzetten, of zet ze daar uit.
+
+Hetzelfde scherm toont elk verstuurd rapport.
+
+== reporting-a-problem | Een idee melden of een probleem melden
+1. Klik op Meer in de balk en dan op Een idee of probleem melden.
+2. Klik op Open de melding op GitHub.
+3. Beantwoord de vragen op de pagina van GitHub en verzend de melding.
+
+Een melding is openbaar. Laat het adres van je site, je teksten en je
+publicatiesleutel weg.
+
+== restarting | Pressless opnieuw starten
+1. Klik op Instellingen in de balk en dan op Deze computer.
+2. Klik op Pressless opnieuw starten en dan op Opnieuw starten.
+
+Pressless-tabbladen die openstaan gaan verder zodra het terug is, en het
+tabblad waarvan je opnieuw startte gaat naar het scherm Je site. Alles wat is
+getypt en niet opgeslagen, gaat verloren. Een nieuw tabblad opent alleen waar
+er geen is teruggekomen.
+
+== tray-icon | Het Pressless-pictogram bij de klok gebruiken
+Zolang Pressless draait, staat zijn pictogram bij de klok: in het
+systeemvak op Windows, en in het systeemvak op Linux. Het werkt ook nadat je
+elk Pressless-tabblad hebt gesloten.
+
+1. Klik op het Pressless-pictogram om Pressless in je browser te openen.
+2. Klik er met de rechtermuisknop op voor Pressless openen, Opnieuw starten en Pressless stoppen.
+
+Pressless stoppen stopt het, zoals het sluiten van het venster. Sommige
+Linux-bureaubladen tonen geen pictogrammen bij de klok.
+
+== version | Zien welke versie je hebt
+1. Klik op Meer in de balk en dan op Over.
