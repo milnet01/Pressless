@@ -10308,6 +10308,11 @@ A site can be published to a free host other than GitHub Pages.
   mirrors; Arabic also has six plural forms, so this follows the
   counting item. Touches every screen and the published site's look,
   so it needs a spec first.
+  2026-11-30: the machinery is built in 3518bde, from PRESS-0241 § 4.9
+  (docs/specs/PRESS-0241-more-languages.md, amended in the same commit):
+  words.html_lang puts dir="rtl" on Arabic and Hebrew pages, the Face's
+  styles name no side, and Meadow and the voting block mirror on a
+  right-to-left site. Left: Arabic and Hebrew themselves.
   **Layman:** Pressless can be used in Arabic and Hebrew, with its screens laid out right to left.
   Kind: feature.
   Source: user-request-2026-11-30.
