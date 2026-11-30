@@ -353,6 +353,7 @@ NOT_SCREEN_WORDS: dict[str, dict[str, str]] = {
         "_ICON": "the app's name, in its icon",
         "Pressless": "the app's name", "Press less": "the app's name, in the bar",
         "Escape": "a key's name, as the browser reports it",
+        "a stop step": "a log line", "a step after a link was spent": "a log line",
         **dict.fromkeys(("Content-Type", "Content-Length", "Cache-Control",
                          "Content-Security-Policy", "X-Content-Type-Options", "Set-Cookie",
                          "Content-Disposition", "If-None-Match",

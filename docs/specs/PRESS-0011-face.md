@@ -291,7 +291,8 @@ starts raising one; it then moves inside `capture`.
   replaces the secret with a new one, never equal to the session, and marks
   it unspent. The link before it no longer admits, spent or not; the
   session stays. Only an in-process caller reaches it: no route serves a
-  fresh link.
+  fresh link. **`after_link_spent(action)`** runs `action` in the request
+  that spends a link, before its answer is sent (PRESS-0496).
   Every other request must carry the session cookie, or it is refused with
   403, except a GET to a path registered with `add_return_page`
   (PRESS-0122 §4.3). The secret itself is never accepted as a cookie.
@@ -481,7 +482,7 @@ starts raising one; it then moves inside `capture`.
 | The opening link is followed a second time | With the session cookie, a redirect to the page; without it, 403 saying to start Pressless again. A new launch makes a new link |
 | Pressless is launched twice on one folder | The second start says Pressless is already running and exits; the folder's lock is PRESS-0023 § 4.11's |
 | The port a caller named is already held | `serve` raises the bind's `OSError` and binds nothing; the caller says so (§ 4.5) |
-| The local web-server manager opens `http://localhost:<port>/` | 403: its `Host` is not `127.0.0.1:<port>`, and it carries no cookie and no link. Accepted by the user 2026-10-02; the practice copy is reached through the tab the launcher's start-up opens, and neither check is relaxed for the manager |
+| The local web-server manager opens `http://localhost:<port>/` | 403: its `Host` is not `127.0.0.1:<port>`, and it carries no cookie and no link. Neither check is relaxed for the manager: its Open opens the one-use link Pressless leaves in the file `LWSM_OPEN_URL_FILE` names, a fresh one after each is spent (PRESS-0496, `manager_link.py`) |
 
 ## 7. Tests
 

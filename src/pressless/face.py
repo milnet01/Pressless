@@ -1041,6 +1041,7 @@ class _Handler(http.server.BaseHTTPRequestHandler):
             honoured = not face._link_spent and is_secret(offered, face._secret)
             face._link_spent = face._link_spent or honoured
         if honoured:
+            face._run_each(face._after_spent, "a step after a link was spent")
             cookie = f"{face._cookie}={face._session}; HttpOnly; SameSite=Strict; Path=/"
             self._send(303, "", "text/plain", (("Set-Cookie", cookie), ("Location", path)))
         elif self._has_cookie(face):
@@ -1451,6 +1452,7 @@ class Face:
         self._doors: dict[str, tuple[Page, Callable[[str], bool]]] = {}
         self._every_page: list[Callable[[], str]] = []
         self._at_stop: list[Callable[[], None]] = []
+        self._after_spent: list[Callable[[], None]] = []
         self._reply = threading.local()
         try:
             self._server = _Server(("127.0.0.1", port), _Handler)
@@ -1514,6 +1516,20 @@ class Face:
     def at_stop(self, action: Callable[[], None]) -> None:
         """Run `action` when the Face stops, before its log closes."""
         self._at_stop.append(action)
+
+    def after_link_spent(self, action: Callable[[], None]) -> None:
+        """Run `action` in the request that spends a link, before its answer
+        is sent (PRESS-0496)."""
+        self._after_spent.append(action)
+
+    def _run_each(self, actions: list[Callable[[], None]], what: str) -> None:
+        """Run every action; one that fails is noted as `what` failing, and
+        the next still runs."""
+        for action in actions:
+            try:
+                action()
+            except Exception as exc:  # noqa: BLE001 -- the next one still runs
+                self._log.note(f"{what} failed: {type(exc).__name__}")
 
     @property
     def port(self) -> int:
@@ -1652,11 +1668,7 @@ class Face:
         self._server.shutdown()
         self._server.server_close()
         self._thread.join(timeout=5)
-        for action in self._at_stop:
-            try:
-                action()
-            except Exception as exc:  # noqa: BLE001 -- the next one still runs
-                self._log.note(f"a stop step failed: {type(exc).__name__}")
+        self._run_each(self._at_stop, "a stop step")
         self._log.close()
 
 

@@ -33,6 +33,13 @@ The `[Unreleased]` block stays at the top, always, even when empty.
   `pressless.log.gz` and `pressless.log.1.gz`. The relay still takes a
   send from Pressless 1.2.
 
+### Fixed
+
+- **The local web-server manager's Open button opens Pressless** (PRESS-0496)
+  When the manager starts Pressless, no page pops up; its Open button
+  gets in instead. Pressless leaves the manager a one-use link in a
+  file only this user can read, and a new one each time it is used.
+
 ## [1.2.2] - 2026-11-24
 
 **Theme:** the 2026-11-23 review's fixes

@@ -74,10 +74,12 @@ def _no_tray_on_the_desktop(monkeypatch):
     """Every launch a test runs gets a tray that shows nothing (PRESS-0204).
     The real one would put an icon on the desktop the suite runs on. The
     system halves' own tests make theirs directly, on a private bus. A suite
-    the local web-server manager started would hide every icon (PRESS-0205)."""
+    the local web-server manager started would hide every icon (PRESS-0205),
+    and write each launch's link into the manager's own file (PRESS-0496)."""
     QuietIcon.made = []
     monkeypatch.setattr(tray, "_Icon", QuietIcon)
     monkeypatch.delenv("LWSM_MANAGED", raising=False)
+    monkeypatch.delenv("LWSM_OPEN_URL_FILE", raising=False)
 
 
 @pytest.fixture(autouse=True)

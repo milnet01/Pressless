@@ -1129,3 +1129,29 @@ def test_a_start_by_the_manager_opens_no_tab(monkeypatch, tmp_path, capsys,
         link = urllib.parse.urlunsplit(
             urllib.parse.urlsplit(served.url)._replace(path="/setup"))
         assert f"Open this link in your browser: {link}" in out
+
+
+@pytest.mark.skipif(sys.platform == "win32", reason="the manager runs on Linux only")
+def test_a_start_by_the_manager_leaves_its_link_for_the_open_button(
+        monkeypatch, tmp_path):
+    """PRESS-0496, LWSM-1587: while Pressless runs, the file the manager
+    names holds the launch's own link, and the stop removes it. Breaks when
+    the launch writes no file, writes another link than the one it printed,
+    or leaves the file behind."""
+    opened = _launch(monkeypatch, tmp_path)
+    folder = tmp_path / "lwsm"
+    folder.mkdir()
+    folder.chmod(0o700)
+    target = folder / "open-url"
+    monkeypatch.setenv("LWSM_MANAGED", "1")
+    monkeypatch.setenv("LWSM_OPEN_URL_FILE", str(target))
+    monkeypatch.setattr(main_module.tray.sys, "platform", "linux")
+    seen = []
+    monkeypatch.setattr(main_module, "_wait",
+                        lambda restart: seen.append(target.read_text(encoding="utf-8")) or False)
+    assert main_module.main([]) == 0
+    [served] = opened.faces
+    link = urllib.parse.urlunsplit(
+        urllib.parse.urlsplit(served.url)._replace(path="/setup"))
+    assert seen == [link + "\n"]
+    assert not target.exists(), "the link outlived the stop"

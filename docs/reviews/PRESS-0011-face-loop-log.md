@@ -18,3 +18,4 @@
 | amend | 2026-11-18 | none — PRESS-0204; no reviewer dispatched | 0 | 0 | 0 | 0 | § 4.5: `fresh_link` replaces the secret and re-arms the link; the session stays. PRESS-0204 INV-1 and INV-2 test it. |
 | amend | 2026-11-22 | none — PRESS-0431; no reviewer dispatched | 0 | 0 | 0 | 0 | § 3 decision 2, § 8: the launcher serves the port `PRESSLESS_PORT` names, never a bare `PORT`; tests/test_main.py's port tests cover it. |
 | amend | 2026-11-22 | none — PRESS-0428; no reviewer dispatched | 0 | 0 | 0 | 0 | § 4.1: `serve` takes a restart's `session`; `Face` gains `id`, `returned` and `hand_over`; `GET /alive` is an own route. PRESS-0428 INV-6 and INV-7 test it. |
+| amend | 2026-11-30 | none — PRESS-0496; no reviewer dispatched | 0 | 0 | 0 | 0 | § 4.5, § 8: `after_link_spent` runs in the request that spends a link; the manager's Open opens the link Pressless leaves in its file. tests/test_manager_link.py tests it. |

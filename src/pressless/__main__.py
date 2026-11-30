@@ -69,6 +69,7 @@ from pressless import (  # noqa: E402 -- after the bridge's route, above
     jpegxl_screen,
     languages,
     look_screen,
+    manager_link,
     manual,
     os_reason,
     overview,
@@ -471,11 +472,13 @@ def _serve_once(own: Path, updates: updating.Updates, icon: tray.Tray,
         # fifth of a second (measured on Linux), and a moved shortcut starts
         # PowerShell on Windows. PRESS-0428 § 4.4: a tab that came back is
         # his, so none opens; the tray follows this Face before that wait.
+        link = _first_link(served, first)
+        manager_link.hand_over(served, link)                # PRESS-0496
         if taken is None:
-            _open_tab(served, first)
+            _open_tab(link)
         icon.serve(served, restart.set)                     # PRESS-0204
         if taken is not None and not _came_back(served):
-            _open_tab(served, first)
+            _open_tab(link)
         _refresh_shortcuts(served)
         print(say("main.running"))
         # PRESS-0225: today's backups, then a look every hour, behind this Face.
@@ -545,13 +548,17 @@ def _came_back(served: face.Face) -> bool:
     return True
 
 
-def _open_tab(served: face.Face, first: str) -> None:
-    """Open `first` through the Face's link, or print the link where no
-    browser opens (PRESS-0013 § 4.5 step 5). The local web-server manager
-    opens what it runs with its own button, so a start it makes only prints
-    the link, into the log it shows (user, 2026-11-28)."""
-    link = urllib.parse.urlunsplit(
+def _first_link(served: face.Face, first: str) -> str:
+    """The Face's one-use link, leading to `first`."""
+    return urllib.parse.urlunsplit(
         urllib.parse.urlsplit(served.url)._replace(path=first))
+
+
+def _open_tab(link: str) -> None:
+    """Open the launch's `link`, or print it where no browser opens
+    (PRESS-0013 § 4.5 step 5). The local web-server manager opens what it
+    runs with its own button, so a start it makes only prints the link, into
+    the log it shows (user, 2026-11-28)."""
     if tray.left_to_the_manager():
         print(say("main.open_link", link=link), flush=True)
     else:

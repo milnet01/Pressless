@@ -10205,7 +10205,7 @@ A site can be published to a free host other than GitHub Pages.
   Kind: test.
   Source: v1.2.1-release-failure-2026-11-24.
 
-- 📋 [PRESS-0496] **A start by the local web-server manager opens no tab, and its Open button gets in.**
+- ✅ [PRESS-0496] **A start by the local web-server manager opens no tab, and its Open button gets in.**
   The user, through LWSM's session, 2026-11-28: a start from LWSM
   opened Pressless's page, though LWSM has its own Open button.
   LWSM's Open button opens http://localhost:<port>/, which the Face
@@ -10225,6 +10225,11 @@ A site can be published to a free host other than GitHub Pages.
   rename. It rewrites the file in the request that spends a link,
   removes it on a clean stop, and writes nothing where the folder is not
   this user's 0700 folder. LWSM's Open reads the file at click time.
+  Part two shipped 2026-11-30: manager_link.py keeps the link in
+  LWSM_OPEN_URL_FILE and a fresh one after each is spent, through the
+  Face's new after_link_spent; PRESS-0011 § 4.5 and § 8 amended.
+  tests/test_manager_link.py and test_main.py's manager tests cover it.
+  Not yet tried against LWSM 0.7.0 itself.
   **Layman:** When your web-server manager starts Pressless, no page pops up; you open it with the manager's own Open button.
   Kind: fix.
   Source: localwebservermanager message 2026-11-28.
