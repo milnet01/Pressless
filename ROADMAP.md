@@ -10230,6 +10230,8 @@ A site can be published to a free host other than GitHub Pages.
   the fit and box checks. Latin script and two plural forms, so
   PRESS-0241's machinery takes them as it stands; its § 9 left
   languages beyond the four out of scope, which this item amends.
+  Decided by the user 2026-11-30: Portuguese is Brazilian Portuguese,
+  under the code pt, for Brazil and Portugal alike.
   **Layman:** Pressless can be used in Portuguese, Italian and Dutch.
   Kind: feature.
   Source: user-request-2026-11-30.
@@ -10253,6 +10255,10 @@ A site can be published to a free host other than GitHub Pages.
   characters on Linux and Windows, line breaking without spaces, and
   the fit and box checks. Which Chinese (Simplified, Traditional or
   both) is still to ask the user.
+  Decided by the user 2026-11-30: both Simplified and Traditional
+  Chinese. languages._code reads the language alone (zh_TW is zh), so
+  Pressless must learn to tell them apart: zh_TW, zh_HK and zh_MO, or a
+  Hant script tag, read as Traditional; any other zh as Simplified.
   **Layman:** Pressless can be used in Chinese, Japanese and Korean.
   Kind: feature.
   Source: user-request-2026-11-30.

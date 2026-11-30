@@ -1,5 +1,5 @@
 <!-- ants-spec-format: 1 -->
-# PRESS-0241 — Pressless speaks Spanish, Afrikaans, French and German
+# PRESS-0241 — Pressless speaks more languages than English
 
 **Status:** accepted (2026-11-18). One review round, the user's budget for a
 new spec; its fixes were read by no lane.
@@ -15,8 +15,8 @@ website you make speaks its own language to its readers.
 ## 1. Goal
 
 After this ships, Pressless shows its screens, its manual and its console
-lines in Spanish, Afrikaans, French or German when the computer is set to
-one of them, and in English otherwise. The writer can choose another
+lines in the computer's language where `words.LANGUAGES` holds it, and
+in English otherwise. The writer can choose another
 language from the top bar. Each site has a language of its own, which the
 words Pressless writes onto the published site follow: dates, "Archive",
 "Older →", the sample pages. A site made before this item reads, byte for
@@ -42,6 +42,11 @@ byte, as it does today.
    for the text file and for each video's captions.
 6. **`say_count` knows English plurals only.** It takes the *one* form for
    exactly one; French takes it for zero too.
+7. **Two forms are not enough everywhere.** Russian, Ukrainian and Polish
+   count in three forms, Arabic in six, Hebrew in three; Chinese, Japanese
+   and Korean in one. The page scripts pick a form by `=== 1` of their
+   own. And `languages._code` reads `zh_TW` as `zh`, so it cannot tell
+   Traditional Chinese from Simplified.
 
 ## 3. Scope decisions (agreed with the user)
 
@@ -72,6 +77,17 @@ byte, as it does today.
    self-check line and the command-line tools stay English** — PRESS-0242
    decision 4, unchanged.
 
+10. **More languages: Brazilian Portuguese, Italian, Dutch, Russian,
+    Polish, Ukrainian, Simplified and Traditional Chinese, Japanese,
+    Korean, Arabic and Hebrew.** Decided by the user 2026-11-30
+    (PRESS-0497 to PRESS-0500). Portuguese is Brazil's, under `pt`, for
+    Brazil and Portugal alike. Arabic and Hebrew wait for right-to-left
+    screens (PRESS-0500), which this spec does not design.
+11. **A count takes as many forms as its language has** (§ 4.7).
+    *(decided here)*
+12. **Both Chinese scripts, told by region** (§ 4.8). Decided by the user
+    2026-11-30.
+
 Every "(decided here)" is open to the maintainer to overturn.
 
 ## 4. Design
@@ -95,6 +111,8 @@ is `words.ENGLISH`, with `one` `[1]` and `,` for thousands.
 
 - `name` — the language in its own words, for the pickers.
 - `one` — the numbers that take a key's *one* form (`[0, 1]` for French).
+  A language § 4.7's table holds takes its rule from there, and its file
+  carries no `one`.
 - `thousands` — what separates thousands in a written number.
 - `made-from` — the first eight hexadecimal characters of the SHA-256 of
   the UTF-8 English the entry was translated from.
@@ -137,7 +155,7 @@ def number(value: int, code: str | None = None) -> str: ...
   `one`. Its `count` gap is `number(...)` in that language unless the
   caller passes its own. Every `:,` thousands format under `src/pressless` becomes
   `number(...)`. A one form writes `{count}`, never "1", because French's
-  one covers 0.
+  one covers 0. § 4.7 is how a language with more forms counts.
 - **The Builder's counts keep today's unmarked digits** in every language,
   passing their own `count`.
 - **A request speaks one language** (PRESS-0469). The Face answers each
@@ -168,7 +186,7 @@ def computer() -> str | None: ...
     # LC_MESSAGES, LANG; from LANGUAGE's list, the first language
     # Pressless has, else the first told. "C" and "POSIX", with or
     # without an encoding, cannot be told. Windows: kernel32's GetUserDefaultUILanguage,
-    # through locale.windows_locale.
+    # through locale.windows_locale. Chinese is § 4.8's.
 
 def read_choice(folder: Path) -> str: ...    # a code, or FOLLOW
 def write_choice(folder: Path, code: str) -> None: ...
@@ -199,8 +217,8 @@ def for_screens(folder: Path) -> tuple[str, bool]: ...
 `store.Identity` gains `language: str = ""`. `""` means English, and is
 left out of the file as an unchosen picture is, so an identity written
 without one keeps today's bytes. A non-empty value is two or three
-lowercase letters; anything else is refused as a malformed identity is
-today.
+lowercase letters, or § 4.8's Chinese codes; anything else is refused as
+a malformed identity is today.
 
 - **A new site** — the wizard's *site* step — records `words.in_use()`
   where the identity holds no language yet. Take-in keeps the language the
@@ -233,6 +251,59 @@ The machinery first, with no language file: every page reads as today.
 Then one commit per language: its code in `LANGUAGES`, its table, manual
 and captions together.
 The gate is green after every commit.
+
+### 4.7 Counting in more forms
+
+```python
+# src/pressless/words.py — additions
+PLURALS: dict[str, Callable[[int], str]]
+    # A language code to its rule: an amount of 0 or more to one of
+    # "zero", "one", "two", "few", "many", "other", as CLDR's integer
+    # rules give them. ru and uk share one rule; pl, ar and he have their
+    # own; zh-hans, zh-hant, ja and ko always answer "other".
+
+def form(amount: int, code: str | None = None) -> str: ...
+    # PLURALS[code](amount) where the table holds `code`; otherwise "one"
+    # where `amount` is in the file's `one`, else "other".
+
+def forms(code: str) -> frozenset[str]: ...
+    # Every form `code`'s rule gives for an amount, "one" included.
+```
+
+- **A counted pair keeps its two English keys.** The *one* key holds the
+  form `one`. The *many* key holds every other form: as plain words where
+  that is `other` alone, and as an object otherwise.
+  The object has one entry per form of `forms(code)` but `one`:
+  `["<made-from>", {"few": "…", "many": "…"}]`.
+- **`say_count`** takes the *one* key where `form` is `one`, and the
+  *many* key's entry for `form` otherwise.
+- **`say` on a *many* key with forms** gives the form the language uses
+  for 5.
+- **The page scripts count as `say_count` does.** `face_scripts.SAY`
+  gains `sayCount(amount, one, many, slots)`, and each `=== 1 ? … : …`
+  choice of words becomes a call to it. `for_scripts()` sends each
+  script entry's forms. It also sends the form of each amount from 0 to
+  199 in the language in use. The script reads an amount of 200 or more
+  as `100 + amount % 100`. Every rule in `PLURALS` repeats that way, so
+  no rule is written twice.
+- **A script one form writes `{count}`**, as § 4.2's do.
+
+### 4.8 Two Chinese scripts
+
+The codes are `zh-hans`, Simplified, and `zh-hant`, Traditional. They
+name the language files, the manual's files and the captions, and go in
+`lang` as they stand.
+
+- **`computer()` on Linux** reads `zh` as `zh-hant` where its region is
+  `TW`, `HK` or `MO`, or its script is `Hant` (`zh_TW.UTF-8`,
+  `zh-Hant`), and as `zh-hans` otherwise.
+- **On Windows** the language ids 0x0404, 0x0C04, 0x1404 and 0x7C04 are
+  `zh-hant`, and any other Chinese id is `zh-hans`.
+- **A site's identity file** writes `zh-hant` as `"language": "zh"`
+  and `"script": "hant"`, and `zh-hans` as `"language": "zh"` alone. An
+  older Pressless refuses an identity whose language it cannot read as
+  two or three letters, so the script goes in a field it never reads.
+  `store.read_identity` joins the two again.
 
 ## 5. Invariants
 
@@ -270,11 +341,14 @@ The gate is green after every commit.
 - **INV-5** — `computer()` reads the language as § 4.3 says.
   *Test:* `tests/test_languages.py::test_the_computers_language_is_read`
   — a table of environments (`LANG=es_MX.UTF-8` → `es`, `LANGUAGE=af:en`
-  → `af`, `LANGUAGE=pt_BR:fr` → `fr`, `LANG=C.UTF-8` → None, all unset → None) and of Windows
-  language ids (`0x0436` → `af`, an id `locale.windows_locale` lacks →
-  None), the Windows call replaced.
+  → `af`, `LANGUAGE=pt_BR:fr` → `fr`, `LANG=C.UTF-8` → None, all unset → None,
+  `LANG=zh_TW.UTF-8` → `zh-hant`, `LANG=zh_CN.UTF-8` → `zh-hans`) and of Windows
+  language ids (`0x0436` → `af`, `0x0404` → `zh-hant`, `0x0804` →
+  `zh-hans`, an id `locale.windows_locale` lacks → None), the Windows call
+  replaced.
   *Breaks when:* `LC_ALL` loses to `LANG`, `C.UTF-8` reads as a
-  language, or `LANGUAGE`'s later entries are ignored.
+  language, `LANGUAGE`'s later entries are ignored, or `zh_TW` reads as
+  Simplified.
 
 - **INV-6** — Where the language cannot be told and none is chosen,
   every screen offers the list; once one is chosen, the screens use it and
@@ -309,6 +383,40 @@ The gate is green after every commit.
   *Breaks when:* the folder is left out of `freeze_flags.DATA`, or a file
   is not JSON.
 
+- **INV-10** — A count takes the form its language's rule gives.
+  *Test:* `tests/test_words.py::test_a_count_takes_its_languages_form` —
+  in a test table with forms, `ru` gives `one` for 1 and 21, `few` for 2
+  and 24, `many` for 5, 11 and 112; `pl` gives `few` for 22 and `many`
+  for 25; `ar` gives `zero`, `two`, `few` for
+  103 and `many` for 111; `ja` gives `other` for 1.
+  *Breaks when:* `say_count` keeps two forms, or a rule takes 11 as
+  Russian `one`.
+
+- **INV-11** — Every *many* entry carries exactly the forms its
+  language's rule gives but `one`, each keeping its English's gaps and
+  tags.
+  *Test:* `tests/test_languages.py::test_forms_match_the_rule` — every
+  counted pair `tests/test_words.py`'s finder finds, in every file, and a
+  planted file missing `few`.
+  *Breaks when:* a Russian entry lacks `few`, or a form drops `{count}`.
+
+- **INV-12** — The page scripts pick the form `say_count` picks.
+  *Test:* `tests/test_words.py::test_every_rule_repeats_past_199` — for
+  every rule, each amount up to 10,000 has the form of `100 + amount %
+  100` once past 199; and
+  `tests/test_words.py::test_page_scripts_count_as_say_count` — `node`
+  runs `sayCount` against `say_count` for amounts 0 to 300 in each
+  language, skipped where `node` is absent; and no `=== 1 ?` chooses a
+  script entry under `src/pressless`.
+  *Breaks when:* a script keeps `=== 1`, or a rule reads `amount % 1000`.
+
+- **INV-13** — A Traditional Chinese site's identity file keeps
+  `language` to two or three letters, and reads back as `zh-hant`.
+  *Test:* `tests/test_languages.py::test_traditional_chinese_identity_round_trips`
+  — the file written holds `"language": "zh"` and `"script": "hant"`,
+  and `read_identity` gives `zh-hant`.
+  *Breaks when:* the identity writes `zh-hant` in `language`.
+
 ## 6. Failure modes
 
 - **A language file that will not load** in a built app gives English and
@@ -317,6 +425,11 @@ The gate is green after every commit.
   builds in English and is kept as written.
 - **An older Pressless saving the identity** drops `language`, so the
   site builds in English until it is chosen again.
+- **An older Pressless** reads a `zh-hant` site as `zh`, which it has no
+  table for, so it builds in English; saving the identity drops `script`.
+- **A rule's form for a million** (CLDR's `many` in French, Spanish,
+  Italian and Portuguese) is not kept: those languages count with `one`
+  and `other`.
 - **A longer translation** wraps where English fitted. Nothing checks
   this; § 4.6's by-hand look at each language does.
 - **The tray menu** takes the language at startup; a choice in the
@@ -326,6 +439,7 @@ The gate is green after every commit.
 
 `tests/test_languages.py` is new and holds INV-1's second half, INV-2 to
 INV-6 and INV-9. `tests/test_words.py` gains INV-7's widening and INV-8.
+§ 4.7 and § 4.8 add INV-10 to INV-13, and widen INV-5's table.
 Each is seen failing against the code before this item.
 
 ## 8. Alternatives considered (and rejected)
@@ -340,13 +454,19 @@ Each is seen failing against the code before this item.
   language is the site's, and must travel with it, as the name does.
 - **Failing the gate on an out-of-date translation.** Every English
   rewording would then need four translations before it could land.
+- **Babel or ICU for the plural rules.** A new dependency, and the
+  bundle grows, for a table of five rules.
+- **The rules again in JavaScript.** Two copies of each rule would drift;
+  the form of 0 to 199 is all a script needs.
+- **`zh-hant` in the identity's `language`.** Every Pressless since
+  PRESS-0241 refuses it as a malformed identity (§ 4.8).
 - **Python modules rather than JSON** for a language. A translation is
   data, and JSON is what a translation tool reads.
 
 ## 9. Out of scope
 
-- Languages beyond the four, and plural rules with more than two forms —
-  deferred; not yet queued.
+- Right-to-left screens and sites — PRESS-0500.
+- Decimal amounts and the forms they take.
 - The manual's pictures and videos taken in each language — deferred; not
   yet queued.
 - The AI assistant's replies, and the usage reports — deferred; not yet
@@ -366,6 +486,10 @@ Each is seen failing against the code before this item.
 | INV-7 | Partial: `tests/test_words.py::test_no_screen_writes_english`; a name built another way passes it |
 | INV-8 | `tests/test_words.py::test_say_count_follows_the_language` |
 | INV-9 | `tests/test_languages.py::test_every_language_loads` |
+| INV-10 | `tests/test_words.py::test_a_count_takes_its_languages_form` |
+| INV-11 | `tests/test_languages.py::test_forms_match_the_rule` |
+| INV-12 | Partial: `tests/test_words.py::test_every_rule_repeats_past_199`; `tests/test_words.py::test_page_scripts_count_as_say_count`, **skipped without `node`** |
+| INV-13 | `tests/test_languages.py::test_traditional_chinese_identity_round_trips` |
 | That a translation says the right thing | **nothing** — Gemini's second opinion and the user's look (decision 5) |
 | That a translation fits its screen | **nothing** — by hand in the browser, per language |
 
@@ -374,8 +498,8 @@ Each is seen failing against the code before this item.
 - `docs/specs/PRESS-0242-screen-words.md` § 4.1 — `choose`, `say_in`,
   `number`, the date functions, and `say_count`'s language rule; decision
   3's Builder words are now this item's.
-- `docs/specs/PRESS-0213-site-identity.md` § 4.1 — `Identity.language`;
-  § 4.6 — the Settings row.
+- `docs/specs/PRESS-0213-site-identity.md` § 4.1 — `Identity.language`,
+  and § 4.8's `script` field; § 4.6 — the Settings row.
 - `docs/specs/PRESS-0008-builder.md` INV-12 — a date reads the same on
   every system *for a site's language*; `builder._MONTHS` goes.
 - `docs/specs/PRESS-0219-in-app-manual.md` § 4.1 — the language in use

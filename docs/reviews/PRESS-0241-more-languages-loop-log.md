@@ -12,3 +12,4 @@
 | amend | 2026-11-23 | none — no reviewer dispatched | 0 | 0 | 0 | 0 | PRESS-0456: § 4.2 and INV-8 — a one form writes `{count}`, never "1"; INV-8 gains the test that holds it. |
 | amend | 2026-11-23 | none — no reviewer dispatched | 0 | 0 | 0 | 0 | PRESS-0456: § 4.3 and INV-5 — `computer` takes LANGUAGE's first language Pressless has, and a code may have three letters. |
 | amend | 2026-11-24 | none — no reviewer dispatched | 0 | 0 | 0 | 0 | PRESS-0469: § 4.2 — a request speaks one language; `held` and `carried` added. |
+| amend | 2026-11-30 | none — no reviewer dispatched | 0 | 0 | 0 | 0 | PRESS-0497 to PRESS-0499: decisions 10-12; § 4.7 counts in more forms; § 4.8 two Chinese scripts; INV-5 widened; INV-10 to INV-13 added. |
