@@ -10291,6 +10291,12 @@ A site can be published to a free host other than GitHub Pages.
   zh-hant from zh-hans on Linux and Windows, and the identity keeps the
   script in its own field. Left: the four languages themselves, and
   checking the characters show and fit.
+  2026-11-30: zh-hans, zh-hant, ja and ko written and registered
+  (a1194b3): one counting form each, dates as 2026年3月5日. Fonts: Noto
+  CJK on Linux, Windows' own. Layout check clean (ko's two findings are
+  a folded table's headings); box check flags the same 18 send-log boxes
+  as English; gate green. zh-hans names TW, HK and MO plainly (user,
+  2026-11-30). Owed before shipping: Gemini's second opinion.
   **Layman:** Pressless can be used in Chinese, Japanese and Korean.
   Kind: feature.
   Source: user-request-2026-11-30.
