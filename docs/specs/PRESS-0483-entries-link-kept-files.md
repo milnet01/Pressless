@@ -73,6 +73,13 @@ Every *(decided here)* is open to the user to overturn.
   either side is stripped, and `|` is refused as it is there. It is spelled
   once in `marks.py` and shared by both rows, never copied.
 - `example` is `{file: report.pdf}the report{/}`.
+- `Mark` gains `needs_file_src: bool`, False by default and True on this
+  row. § 4.6 reads it.
+
+**A file mark's name is its `arg` stripped.** `marks.file_names(doc)`
+returns the name of every file mark in a parsed body: in each paragraph, in
+each quotation's paragraphs, and in every `Span`'s children. The Builder
+(§ 4.3) and `files_named` (§ 4.5) both take names from it.
 
 The name may not hold `}`, because the argument ends at the first one
 (PRESS-0004 § 4.5). The Store accepts such a name (`a}b.pdf`), and § 4.4
@@ -97,8 +104,9 @@ Renderer = Callable[[Span | Photo | Quote | Value, str, PhotoSrc, FileSrc | None
 - **With `file_src` None, a file mark raises `ValueError` naming the
   file.** It never renders the words alone, and never guesses an address.
   The Builder's entry page and Import's self-check pass one (§ 4.3). Every
-  other caller renders text that holds no file mark, so its call stays
-  unchanged.
+  other caller of `to_html` or `render` renders text that holds no file
+  mark, so its call stays unchanged. A direct `row.render` call passes
+  `None` as the fourth argument.
 - Marks still builds no path (PRESS-0004 INV-7).
 
 ### 4.3 The Builder
@@ -108,9 +116,9 @@ Renderer = Callable[[Span | Photo | Quote | Value, str, PhotoSrc, FileSrc | None
   A preview page sits under `/preview/`, and `/preview/files/` serves the
   kept files (`files_screen.register`), so the same relative address works
   in both.
-- **When publishing**, `entry_page` walks the parsed body, including every
-  `Span`'s children, and calls `file_copy` once for each file mark's name,
-  beside its existing `web_copy` call for each `Photo`.
+- **When publishing**, `entry_page` calls `file_copy` once for each name
+  `marks.file_names` gives, beside its existing `web_copy` call for each
+  `Photo`.
 - **A missing file** stops the build with `BuildStopped`: "the file
   `<name>` is not in the files folder". `_Build.original` says the same
   for a photograph. `file_copy` checks this before its `stat`, so the
@@ -156,7 +164,7 @@ Renderer = Callable[[Span | Photo | Quote | Value, str, PhotoSrc, FileSrc | None
   (`store.list_slugs(draft=False)`) and draft (`draft=True`). A draft
   still being edited keeps its files, as a waiting page does. A body
   without the text `{file:` is skipped unparsed. The others are parsed, and
-  each file mark naming a held file adds
+  each name `marks.file_names` gives that is a held file adds
   `FileUser(store.PUBLISHED_FOLDER, slug)` or
   `FileUser(store.DRAFTS_FOLDER, slug)`.
 - `files_screen._page_words` says an entry user as the words
@@ -166,12 +174,15 @@ Renderer = Callable[[Span | Photo | Quote | Value, str, PhotoSrc, FileSrc | None
 
 ### 4.6 The visual view
 
-The `file` row is never typed on (scope decision 3).
-`editor._typed` treats a `Span` of the `file` row as not typed, so
-`outline` marks its block `typed=False`. `marks._TYPED_MARKS` leaves the
-row out, so `from_inline` never makes a file mark. Both sets come from one
-rule: a wrap row whose renderer needs `file_src` is not typed on. That
-rule is written once in `marks` and read by `editor`.
+The `file` row is never typed on (scope decision 3). Each place that picks
+the wrap rows whose content is marks also leaves out a row whose
+`needs_file_src` is True. Today those are:
+
+- `editor._TYPED`, so `editor._typed` treats a file `Span` as not typed
+  and `outline` marks its block `typed=False`.
+- `marks._TYPED_MARKS`, so `from_inline` never makes a file mark.
+- `editor._colours`, whose probe renders each such row with no
+  `file_src`, which a file row would refuse (INV-3).
 
 ## 5. Invariants
 
@@ -207,8 +218,9 @@ rule is written once in `marks` and read by `editor`.
   entry four folders deep names `My Song.mp3`. The page holds
   `href="../../../../files/My%20Song.mp3"`, and the site folder holds
   `files/My Song.mp3` byte for byte. Two entries naming it write it once.
-  *Breaks when:* `entry_page` does not walk spans for file marks, so the
-  link answers 404. It also breaks when the address is unquoted or not
+  A file named only inside a `>` quotation is copied too.
+  *Breaks when:* `entry_page` misses a file mark inside a span or a
+  quotation, so the link answers 404. It also breaks when the address is unquoted or not
   relative.
 
 - **INV-5** — A publish whose published entry names a file the folder
@@ -341,8 +353,9 @@ change, through `write-spec`'s `references/amending.md`, and labels each
 loop-log row as an amendment from PRESS-0483:
 
 - **PRESS-0004** — § 4.1's surface gains `FileSrc` and the keyword
-  `file_src`. `Renderer` gains its fourth parameter. § 4.2's table gains
-  the `file` row, and § 5's trust-boundary paragraph names this spec.
+  `file_src` and `file_names`. `Renderer` gains its fourth parameter.
+  § 4.2's table gains the `file` row, `Mark` gains `needs_file_src`, and
+  § 5's trust-boundary paragraph names this spec.
   INV-11 is unchanged.
 - **PRESS-0125** — § 4.5's sentence "The lookups return `None` too for a
   held file `builder.photograph_format` refuses" gains a clause: the file
