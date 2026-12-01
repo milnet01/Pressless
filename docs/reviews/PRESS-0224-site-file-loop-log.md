@@ -6,3 +6,4 @@
 | amend | 2026-11-17 | none: PRESS-0383 review fixes; no reviewer dispatched | 0 | 0 | 0 | 0 | 0 | 0 | § 4.1 name cut to 60; § 4.3 checks every part, devices, members, manifest size, packing; § 4.4 step 6 is no refusal; § 4.2 save_part and save_as; INV-3 gains three names. |
 | amend | 2026-11-17 | none: PRESS-0371 review fixes; no reviewer dispatched | 0 | 0 | 0 | 0 | 0 | 0 | § 4.5: `largest` and `too_large` checked before writing; a room refusal carries `NoRoom`'s sentence; the upload is owner-only. |
 | amend | 2026-11-17 | none: PRESS-0409; no reviewer dispatched | 0 | 0 | 0 | 0 | 0 | 0 | § 4.3: `stays_inside` moved to `zip_member`, which imports nothing. |
+| amend | 2026-12-01 | none — no reviewer dispatched | 0 | 0 | 0 | 0 | PRESS-0354: INV-5 note — `netlify_account` is re-pointed too (PRESS-0354 INV-18). |

@@ -12,6 +12,8 @@ demoted draft and its working copy (§ 3 decision 9, § 4.6, INV-15).
 **Amended 2026-11-17 by the user's decision** (PRESS-0399): a fixed page the
 fetched state lacks comes off the site as its waiting copy (§ 4.4, INV-7,
 INV-16).
+**Amended 2026-12-01** (PRESS-0354 § 4.2): what this spec says of GitHub is the
+`github` host's; a site on Netlify follows PRESS-0354.
 **Kind:** implement.
 **Source:** ROADMAP PRESS-0015 (`docs/design.md` § What undo actually does;
 discovery S9).

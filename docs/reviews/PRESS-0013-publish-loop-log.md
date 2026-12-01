@@ -18,3 +18,4 @@
 | impl | 2026-11-18 | none — amendment for PRESS-0204; no reviewer dispatched | 0 | 0 | 0 | 0 | § 4.5: the tray icon is made before the first Face, served each Face and closed last; one that cannot start changes no step. |
 | impl | 2026-11-23 | none — amendment for PRESS-0446; no reviewer dispatched | 0 | 0 | 0 | 0 | § 4.3 and INV-6: a site folder never built into passes where the repository holds no entry page. |
 | impl | 2026-11-23 | none — amendment for PRESS-0446; no reviewer dispatched | 0 | 0 | 0 | 0 | § 4.2: `replace_link` is named `way_on`; § 4.3's signature names its Settings `saved`. |
+| amend | 2026-12-01 | none — no reviewer dispatched | 0 | 0 | 0 | 0 | PRESS-0354: header line — this spec's GitHub mechanism is the `github` host's; Netlify's is PRESS-0354's. |

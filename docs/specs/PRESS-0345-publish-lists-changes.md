@@ -2,6 +2,8 @@
 # PRESS-0345 — Publish lists what will change before it goes live
 
 **Status:** accepted (2026-11-06), implemented. No review: owed on the three-subsystems trigger alone (`CLAUDE.md` rule 14).
+**Amended 2026-12-01** (PRESS-0354 § 4.2): what this spec says of GitHub is the
+`github` host's; a site on Netlify follows PRESS-0354.
 **Kind:** ux.
 **Source:** ROADMAP PRESS-0345 (the 2026-11-03 usability study).
 

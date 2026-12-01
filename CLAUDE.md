@@ -70,6 +70,7 @@ one of these means that file now:
 - *Registering the Google client* — `google_signin.CLIENT_ID` or its setup.
 - *Registering the GitHub App* — `github_signin.CLIENT_ID`, `APP_SLUG`.
 - *Registering the Netlify app* — `netlify_signin.CLIENT_ID` or its setup.
+- *Registering the Netlify app* — `netlify_signin.CLIENT_ID` or its setup.
 - *Registering the usage-report property* — the usage key or property.
 - *The log relay* — `relay/`, `sendlog.RELAY` or the relay's GitHub App.
 - *Windows and browser checks* — the Windows box or a browser.

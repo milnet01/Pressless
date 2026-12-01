@@ -404,6 +404,8 @@ push gate's secret scanner does not mistake them.
   *Test:* `test_the_steps_follow_the_registration`.
   *Breaks when:* a development copy offers a sign-in GitHub will refuse, or a
   registered one still asks for a key.
+  *PRESS-0354 INV-16: with a registered Netlify app, `host` follows
+  `welcome` (and `reports`) in both lists.*
 
 - **INV-11** — A lapsed sign-in is told plainly. A refresh GitHub refuses
   makes a publish fail with `SignedOut`'s sentence and a link to

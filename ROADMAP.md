@@ -10095,7 +10095,7 @@ Every valid finding of the review of the code changed since 1.0.0-4: review-code
 
 A site can be published to a free host other than GitHub Pages.
 
-- 📋 [PRESS-0354] **A site can be published to another free host, such as Netlify.**
+- 🚧 [PRESS-0354] **A site can be published to another free host, such as Netlify.**
   The user, 2026-11-13: later, add other free website hosts, Netlify
   named as the example. After 1.0.0.
   Open, for the design step: which hosts, how sign-in and the
@@ -10112,6 +10112,12 @@ A site can be published to a free host other than GitHub Pages.
   fixed in ca5965f; none deferred). Before building, settle the spec's §
   15 questions 1 (does Netlify accept the 127.0.0.1 return address) and
   4 (does a restore set published_at).
+  Built 2026-12-01 from the spec: INV-1 to INV-19 each have their test, each
+  seen failing first (against stubs, or by a mutation). Owed before it
+  ships: § 7's by-hand run against a real Netlify account (sign in,
+  publish, publish unchanged, Undo twice, move a GitHub test site, add a
+  custom address on a test subdomain); the new words in every language;
+  the manual's pages for it; a CHANGELOG entry.
   **Layman:** You could put your site on a free host other than GitHub, such as Netlify.
   Kind: feature.
   Source: user-request-2026-11-13.

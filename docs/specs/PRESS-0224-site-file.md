@@ -239,6 +239,8 @@ reads *Opening…* and is disabled.
   target's own account names, and `settings.load` accepts them. *Test:*
   `tests/test_sitefile.py::test_an_opened_site_is_set_up_for_this_computer`.
   *Breaks when:* the opened site reads or writes another site's key.
+  *PRESS-0354 INV-18: `netlify_account`, where it is not null, is re-pointed
+  too.*
 - **INV-6** — Opening over a fresh install's unused `site-1`, its
   templates seeded, makes the file's site `site-1`; opening while
   `site-1` holds writing makes `site-2` and leaves `site-1` unchanged.

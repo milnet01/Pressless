@@ -1,6 +1,8 @@
 # PRESS-0009 — Publisher: making GitHub match the folder it was handed
 
 **Status:** accepted (2026-08-26). Implemented, §4.1's five own-type failures included and each asserted by name (PRESS-0116, 2026-09-08). Amended 2026-09-27: on Windows a fetch refuses a path the disk cannot hold, as `UnfetchablePath` (§4.5, INV-11; PRESS-0160). Gated for one loop: five verified, five fixed, not converged. **Amended 2026-09-27, before implementation**: an unexpected success or an unreadable answer to a write that can change the site is `OutcomeUnknown` (PRESS-0166), and a write answered with a redirect is `RepositoryMoved` (PRESS-0167). That changes direction, so the gate re-armed. Amended 2026-11-06: files are hashed, then read again to be sent (§4.2, INV-13; PRESS-0088). Every gate this document has taken, and how each ended, is §12 — kept there so this line does not carry a count that goes stale on the next loop.
+**Amended 2026-12-01** (PRESS-0354 § 4.2): what this spec says of GitHub is the
+`github` host's; a site on Netlify follows PRESS-0354.
 **Kind:** implement.
 **Source:** ROADMAP PRESS-0009 and PRESS-0010 (`docs/design.md` § The
 parts, § What may depend on what rules 5, 7 and 10; ADR-0002).

@@ -35,3 +35,4 @@
 | amend | 2026-11-23 | none — no reviewer dispatched | 0 | 0 | 0 | 0 | PRESS-0490: § 4.3 `fetch_previous` and `fetch_state` wait out the hourly reset as a publish does; § 10 row. |
 | amend | 2026-11-23 | none — no reviewer dispatched | 0 | 0 | 0 | 0 | PRESS-0490: § 4.3 a fetch made while a page loads waits only within `PAGE_RESET_WAIT_SECONDS`; § 10 row. |
 | amend | 2026-11-23 | none — no reviewer dispatched | 0 | 0 | 0 | 0 | PRESS-0472: § 4.3 and INV-9 space blob starts 80 a minute, reply time included; a new INV-9 test. |
+| amend | 2026-12-01 | none — no reviewer dispatched | 0 | 0 | 0 | 0 | PRESS-0354: header line — this spec's GitHub mechanism is the `github` host's; Netlify's is PRESS-0354's. |

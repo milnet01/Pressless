@@ -166,6 +166,8 @@ not create it, search for it, or fall back to another one.
 
 *PRESS-0081 § 4.1: Settings gains an optional `youtube_channel`, and Credentials an optional `youtube_account`.*
 
+*PRESS-0354 § 4.1: Settings gains `host` (absent reads as `"github"`) and an optional `netlify_site`, and Credentials an optional `netlify_account`; INV-6's set carries all three.*
+
 ```json
 {
   "version": 1,

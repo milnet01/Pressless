@@ -10,3 +10,4 @@
 | impl | 2026-11-08 | none — fold-back after a screenshot showed it; no reviewer dispatched | 0 | 0 | 0 | 0 | § 4.3: the source copy under content/ is not pages. |
 | impl | 2026-11-13 | none — amendment for PRESS-0358; no reviewer dispatched | 0 | 0 | 0 | 0 | § 4.2: `preview` runs the no-entries guard where no entry is pressed. |
 | impl | 2026-11-23 | none — amendment for PRESS-0446; no reviewer dispatched | 0 | 0 | 0 | 0 | § 4.1: `plan` refuses `SiteWouldBeEmptied` as `publish` does. |
+| amend | 2026-12-01 | none — no reviewer dispatched | 0 | 0 | 0 | 0 | PRESS-0354: header line — this spec's GitHub mechanism is the `github` host's; Netlify's is PRESS-0354's. |

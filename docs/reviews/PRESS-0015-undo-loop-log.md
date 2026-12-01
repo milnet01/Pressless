@@ -21,3 +21,4 @@
 | amend | 2026-11-17 | none — no reviewer dispatched | 0 | 0 | 0 | 0 | PRESS-0416: § 4.1 `Undone` gains `waiting`, the pages undo took off the site; § 4.2's summary says them in a clause. |
 | amend | 2026-11-23 | none — no reviewer dispatched | 0 | 0 | 0 | 0 | PRESS-0445: § 4.4 a demotion is marked while published, then moved, so one cut short is settled by the next press; § 4.3's reversal follows; INV-6: a published entry's kept version carries no `Replaces`. |
 | amend | 2026-11-23 | none — no reviewer dispatched | 0 | 0 | 0 | 0 | PRESS-0474: § 4.3 step 1 the fetch area is held from every other sequence until step 7; § 10 row. |
+| amend | 2026-12-01 | none — no reviewer dispatched | 0 | 0 | 0 | 0 | PRESS-0354: header line — this spec's GitHub mechanism is the `github` host's; Netlify's Undo restores a deploy (PRESS-0354 § 4.6). |
