@@ -232,31 +232,20 @@ permission pages on 2026-10-05.
 
 ## Registering the Netlify app
 
-Netlify sign-in (PRESS-0354 § 4.3) needs one Netlify OAuth application,
-registered once by the maintainer. Until `netlify_signin.CLIENT_ID` holds
-its client id, Pressless offers no Netlify choice, and behaves as before.
-
-1. Register it at `https://app.netlify.com/applications`, with the redirect
-   address `http://127.0.0.1:47613/netlify/back`. That port is
-   `netlify_signin.RETURN_PORT`; change both together, or Netlify refuses
-   the return.
-2. Put its client id in `netlify_signin.CLIENT_ID`. It is not a secret.
-3. Netlify also shows a client secret. Store it nowhere: the implicit flow
-   needs none, and anything in the repository is public.
-4. Before a release, PRESS-0354 § 7's by-hand run against a real account.
-
-## Registering the Netlify app
-
-Publishing to Netlify (PRESS-0354) needs one OAuth app, registered once by
-the maintainer under their own Netlify account. Its id is
-`netlify_signin.CLIENT_ID`.
+Netlify sign-in (PRESS-0354 § 4.3) needs one Netlify OAuth app, registered
+once by the maintainer under their own Netlify account. While
+`netlify_signin.CLIENT_ID` is empty, Pressless offers no Netlify choice.
 
 1. On Netlify: your picture, **Account settings**, **Applications**
    (`https://app.netlify.com/user/applications`), **New OAuth app**.
 2. Name it **Pressless**. The redirect address is
-   `http://127.0.0.1:47613/netlify/back`.
-3. Save. Its **Client ID** goes into `CLIENT_ID`; it is not a secret. The
-   sign-in needs no client secret: never copy or store it.
+   `http://127.0.0.1:47613/netlify/back`. That port is
+   `netlify_signin.RETURN_PORT`; change both together, or Netlify refuses
+   the return.
+3. Save. Its **Client ID** goes into `netlify_signin.CLIENT_ID`; it is not
+   a secret. The sign-in needs no client secret: never copy or store it,
+   since anything in the repository is public.
+4. Before a release, PRESS-0354 § 7's by-hand run against a real account.
 
 ## Registering the usage-report property
 
