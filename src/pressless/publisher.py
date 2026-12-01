@@ -1261,14 +1261,15 @@ def _unreadable(relative: str, exc: OSError) -> PublishError:
         f"{relative} is in the site folder but could not be read: {os_reason.of(exc)}")
 
 
-def _hash_file(relative: str, path: Path) -> tuple[str, int]:
-    """`path`'s git blob hash, as blob_hash gives it, read a mebibyte at a
-    time, and its length. A file whose length moved during the read has
-    changed."""
+def _hash_file(relative: str, path: Path, *, blob: bool = True) -> tuple[str, int]:
+    """`path`'s git blob hash, as blob_hash gives it, or its plain SHA1 where
+    not `blob` (Netlify's, PRESS-0354 § 4.4), read a mebibyte at a time, and
+    its length. A file whose length moved during the read has changed."""
     try:
         with path.open("rb") as handle:
             size = os.fstat(handle.fileno()).st_size
-            digest = hashlib.sha1(b"blob %d\0" % size, usedforsecurity=False)
+            digest = hashlib.sha1(b"blob %d\0" % size if blob else b"",
+                                  usedforsecurity=False)
             read = 0
             while chunk := handle.read(1024 * 1024):
                 digest.update(chunk)
@@ -1300,8 +1301,10 @@ def _read_again(relative: str, local: _Local) -> bytes:
     return data
 
 
-def _local_files(folder: Path, untouchable: tuple[str, ...]) -> dict[str, _Local]:
-    """Every file under `folder`, keyed by repository-relative path.
+def _local_files(folder: Path, untouchable: tuple[str, ...], *,
+                 blob: bool = True) -> dict[str, _Local]:
+    """Every file under `folder`, keyed by repository-relative path, hashed
+    as `_hash_file` is told by `blob`.
 
     A stray refuses the publish rather than being skipped or sent (§4.4,
     INV-10). Nothing on the untouchable list is judged or read: an entry there
@@ -1323,7 +1326,7 @@ def _local_files(folder: Path, untouchable: tuple[str, ...]) -> dict[str, _Local
                 continue    # a directory carries no bytes of its own
         except OSError as exc:
             raise _unreadable(relative, exc) from exc
-        files[relative] = _Local(path, *_hash_file(relative, path))
+        files[relative] = _Local(path, *_hash_file(relative, path, blob=blob))
         progress.count("progress.checking", len(files), total)
     return files
 

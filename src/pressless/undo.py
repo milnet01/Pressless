@@ -23,6 +23,7 @@ from typing import NamedTuple
 from pressless import (
     builder,
     editor,
+    hosts,
     look,
     pressing,
     publisher,
@@ -94,8 +95,9 @@ def undo(folder: Path, saved: settings.Settings, key: str, *,
 
     captured = gatherer(capture, gathered)
 
+    host = hosts.for_site(saved)
     with fetch_area(folder) as fetch:                                    # steps 1 and 7
-        fetched = publisher.fetch_previous(saved, key, fetch, CONTENT, transport)  # step 2
+        fetched = host.fetch_previous(saved, key, fetch, CONTENT, transport)  # step 2
         if not fetched.paths:                                            # step 3
             raise NothingToUndo("the state before this commit holds no site")
 
@@ -105,9 +107,13 @@ def undo(folder: Path, saved: settings.Settings, key: str, *,
         try:
             changed = captured(lambda: reconcile(folder, state, reversals))   # step 5
             uploading = True
-            published = publishing.publish(                              # step 6
-                folder, saved, key, entry=None, emptying=True,
-                capture=capture, notices=gathered, transport=transport)
+            # A host that keeps earlier versions puts one back; GitHub has the
+            # reconciled Store published (PRESS-0354 § 4.2, § 4.6).
+            outcome = host.step_back(saved, key, fetched, transport)    # step 6
+            if outcome is None:
+                outcome = publishing.publish(
+                    folder, saved, key, entry=None, emptying=True,
+                    capture=capture, notices=gathered, transport=transport).outcome
         except publisher.OutcomeUnknown:
             # The Store stays as undo made it: GitHub may have taken the change,
             # and his files must not disagree with a site that may already show
@@ -125,7 +131,7 @@ def undo(folder: Path, saved: settings.Settings, key: str, *,
             captured(lambda: reverse(reversals))
             raise
 
-    return Undone(published.outcome, tuple(changed.restored),
+    return Undone(outcome, tuple(changed.restored),
                   tuple(changed.demoted), tuple(changed.kept), tuple(changed.waiting))
 
 

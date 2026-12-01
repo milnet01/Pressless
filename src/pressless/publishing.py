@@ -26,6 +26,7 @@ from pressless import (
     builder,
     editor,
     github_setup,
+    hosts,
     pressing,
     progress,
     publisher,
@@ -233,7 +234,8 @@ def publish(folder: Path, saved: settings.Settings, key: str, *, entry: str | No
         captured(guard_and_build)
         message = MESSAGE.format(slug=moved.published if moved else "site")
         try:
-            outcome = publisher.publish(saved, saved.site_folder, key, message, transport)
+            outcome = hosts.for_site(saved).publish(saved, saved.site_folder, key, message,
+                                                    transport)
         except publisher.PublishError:
             raise
         except Exception as exc:  # noqa: BLE001 -- GitHub may have taken it (§ 4.3)
@@ -280,7 +282,11 @@ class _Moved:
 
 def _refuse(folder: Path, saved: settings.Settings, key: str,
             transport: publisher.Transport | None, *, taking_over: bool = False) -> None:
-    """The refusals a press makes before it builds, which write nothing."""
+    """The refusals a press makes before it builds, which write nothing. Both
+    are about a GitHub repository, so a site on another host skips them
+    (PRESS-0354 § 4.2)."""
+    if saved.host != "github":
+        return
     if takeover.owed(folder) and not taking_over:    # PRESS-0333 § 4.5
         raise TakeoverOwed("the site is still built by GitHub Actions")
     # PRESS-0126 § 4.5: the starter's first publish, whether or not
@@ -318,7 +324,7 @@ def _guard(folder: Path, saved: settings.Settings, key: str,
         return
     if not builder.built_into(saved.site_folder) and not any(
             builder.is_entry_page(path)
-            for path in publisher.remote_paths(saved, key, transport)):
+            for path in hosts.for_site(saved).remote_paths(saved, key, transport)):
         return
     raise NothingToPublish("no published entry would remain")
 
@@ -352,8 +358,8 @@ def preview(folder: Path, saved: settings.Settings, key: str, *,
         into = scratch / "site"
         built = builder.build(folder, saved, into, change=change, photographs=False)
         _refuse_kept(folder, saved, into)
-        planned = publisher.plan(saved, into, key, transport,
-                                 named=frozenset(built.named))
+        planned = hosts.for_site(saved).plan(saved, into, key, transport,
+                                             named=frozenset(built.named))
         # The source copy holds HTML too, but no page a reader opens.
         pages = {path: _title(into / path, path) for path in planned.uploaded
                  if path.endswith(".html") and not path.startswith(builder.SOURCE_COPY)}
