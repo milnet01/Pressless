@@ -10101,6 +10101,12 @@ A site can be published to a free host other than GitHub Pages.
   Open, for the design step: which hosts, how sign-in and the
   publishing key work on each, and what undo and a custom address mean
   there. Needs a spec: it touches setup, publishing and the keyring.
+  User decisions 2026-12-01: Netlify only in 1.3.0, built so
+  another host can be added later. Sign-in through the browser, as
+  GitHub's is; the user registers Pressless with Netlify once. A site
+  already on GitHub can move to Netlify from Settings; Pressless never
+  deletes the old copy. 1.3.0 also waits for every language's second
+  opinion.
   **Layman:** You could put your site on a free host other than GitHub, such as Netlify.
   Kind: feature.
   Source: user-request-2026-11-13.
