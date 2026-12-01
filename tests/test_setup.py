@@ -2174,3 +2174,23 @@ def test_wizard_steps_with_and_without_netlify(tmp_path, monkeypatch):
     assert saved.credentials.netlify_account == sites.account("netlify", folder)
     assert saved.site_address == "https://sea-notes.netlify.app"
     assert all(url.startswith(netlify.API) for _, url, _ in fake.requests)
+
+
+def test_a_netlify_sites_settings_name_netlify_not_github(tmp_path, monkeypatch):
+    """PRESS-0354: a Netlify site's Settings name its host Netlify, and ask
+    for no GitHub repository or key, which it has none of. Breaks when the
+    connection section is GitHub's whatever the host."""
+    monkeypatch.setattr(netlify_signin, "CLIENT_ID", "a-made-up-client")
+    _saved(tmp_path, host="netlify", repository="", netlify_site=NETLIFY_SITE,
+           credentials=settings.Credentials(store="keyring", github_account="github",
+                                            google_account=None, netlify_account="netlify"))
+    store.write_identity(tmp_path, store.Identity("A Journal"))
+    with _setup_page(tmp_path, _GitHub()) as browser:
+        overview = browser.get("/setup")[1]
+        section = browser.get("/setup/connection")[1]
+    netlify_name = words.say("setup.section.connection.netlify")
+    assert f">{netlify_name}</a></h2>" in overview
+    assert f">{words.say('setup.section.connection')}</a></h2>" not in overview
+    assert f"<h1>{netlify_name}</h1>" in section
+    assert 'name="repository"' not in section and 'name="key"' not in section
+    assert words.say("setup.netlify_again") in section

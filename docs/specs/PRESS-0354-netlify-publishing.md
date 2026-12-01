@@ -284,7 +284,9 @@ written last, at `site` (PRESS-0212 INV-7).
 ### 4.8 Moving a GitHub site, `/move/netlify`
 
 Offered in Settings' `connection` section on a GitHub site, where
-`netlify_signin.available()`.
+`netlify_signin.available()`. On a Netlify site that section is named
+Netlify and holds only the link to sign in again; it asks for no
+repository or key (`test_a_netlify_sites_settings_name_netlify_not_github`).
 
 1. **Explain.** The free plan's limit; that the GitHub copy stays live and
    unchanged until the person removes it; the files Pressless did not make,

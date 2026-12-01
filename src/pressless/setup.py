@@ -239,7 +239,7 @@ def _setup(face: Face, folder: Path, request: Request,
     if saved is None:
         return render_notices(notices) + first_run.page(face, request)
     if request.method != "POST":
-        return render_notices(notices) + _sections()
+        return render_notices(notices) + _sections(saved.host)
     return render_notices(notices) + _submit(face, folder, saved,
                                              _read_answers(request), transport, offer)
 
@@ -722,7 +722,8 @@ def _form(values: dict[str, str], hints: dict[str, str], *,
     # box added here goes in its section's _SECTION_FIELDS too, or a section
     # save drops its answer.
     held = ""
-    if shown("connection"):
+    github = host == "github"   # a Netlify site has no repository or key to ask for
+    if shown("connection") and github:
         held += field("repository", say("setup.field.repository"))
     if shown("site"):
         held += (field("site_name", say("setup.field.site_name"))
@@ -738,7 +739,7 @@ def _form(values: dict[str, str], hints: dict[str, str], *,
         held += field("measurement_id", say("setup.field.measurement_id"))
     if shown("site"):
         held += _starter_box(start, look)
-    if shown("connection"):
+    if shown("connection") and github:
         held += ((f'<p id="signed-in">{say("setup.signed_in")}</p>' if signed_in else "")
                  + f"<p>{say('setup.key_kept')}</p>"
                  + field("key", say("setup.field.key"), "password"))
@@ -751,14 +752,15 @@ def _form(values: dict[str, str], hints: dict[str, str], *,
            if shown("journal") else "")
         + (f'<p><a href="{settings.YOUTUBE_ADDRESS}/setup">{say("youtube.settings_link")}</a></p>'
            if shown("visitors") else ""))
-    heading = say("face.settings") if section is None else say(_SECTIONS[section][0])
+    heading = say("face.settings") if section is None else say(_titled(section, host)[0])
     back = ("" if section is None else
             f'<p class="nav"><a href="/setup">{say("face.settings")}</a></p>')
     action = "/setup" if section is None else f"/setup/{section}"
+    form = (f'<form method="post" action="{action}">' + held
+            + f'<p><button type="submit">{say("setup.save")}</button></p></form>'
+            if held else "")
     return (
-        back + f"<h1>{heading}</h1>"
-        f'<form method="post" action="{action}">' + held
-        + f'<p><button type="submit">{say("setup.save")}</button></p></form>'
+        back + f"<h1>{heading}</h1>" + form
         + links + (f"<script>{_PICTURE_SCRIPT}</script>" if shown("site") else "")
     )
 
@@ -787,13 +789,20 @@ _SECTIONS = {
 }
 
 
-def _sections() -> str:
+def _titled(name: str, host: str) -> tuple[str, str]:
+    """A section's name and holds-line keys; a Netlify site's connection is Netlify's."""
+    if name == "connection" and host == "netlify":
+        return "setup.section.connection.netlify", "setup.section.connection.holds.netlify"
+    return _SECTIONS[name]
+
+
+def _sections(host: str) -> str:
     """Settings, once setup is done: a line for each section, saying what it holds."""
     cards = "".join(
         f'<section class="card tile"><h2><a href="'
         f'{assistant.SETUP if name == "assistant" else "/setup/" + name}">{say(title)}</a>'
         f"</h2><p>{say(holds)}</p></section>"
-        for name, (title, holds) in _SECTIONS.items())
+        for name in _SECTIONS for title, holds in [_titled(name, host)])
     return f'<h1>{say("face.settings")}</h1><div class="tiles sections">{cards}</div>'
 
 
