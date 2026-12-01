@@ -10128,6 +10128,11 @@ A site can be published to a free host other than GitHub Pages.
   entries get addresses in their own alphabet; Latin still folds as the
   live rule does (archive tests pass). Specs amended: PRESS-0005
   decision 4, §4.2, INV-15, INV-17; PRESS-0007 §4.4; PRESS-0012 §4.1.
+  Reviewed 2026-12-01, one round by user request (PRESS-0005 loop-log row 15).
+  Fixed in a9bce7d: 22 Greek letters (the ΰ in Ταΰγετος) got an address
+  the Store refused, and U+2183 counted as another alphabet's letter.
+  Fixed in 94f7916: four spec passages the amendment left behind.
+  No cold read has seen these fixes; implementation is their reader.
   **Layman:** For a blog written in a non-Latin alphabet, importing would change every post's web address.
   Kind: enhancement.
   Source: review-code 2026-09-26 PRESS-0135 lane Import, Low (PRESS-0162 L10.8).
