@@ -10107,6 +10107,11 @@ A site can be published to a free host other than GitHub Pages.
   already on GitHub can move to Netlify from Settings; Pressless never
   deletes the old copy. 1.3.0 also waits for every language's second
   opinion.
+  Spec docs/specs/PRESS-0354-netlify-publishing.md accepted 2026-12-01
+  after one review-contract round (2 lanes; 14 verified findings, all
+  fixed in ca5965f; none deferred). Before building, settle the spec's §
+  15 questions 1 (does Netlify accept the 127.0.0.1 return address) and
+  4 (does a restore set published_at).
   **Layman:** You could put your site on a free host other than GitHub, such as Netlify.
   Kind: feature.
   Source: user-request-2026-11-13.
