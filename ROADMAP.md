@@ -1,6 +1,6 @@
 <!-- ants-roadmap-format: 1 -->
 <!-- Generated from the Ants Terminal roadmap store. Edit it with roadmap_log; hand edits are discarded by the next write. -->
-<!-- ants-roadmap-id-high-water: PRESS=501 -->
+<!-- ants-roadmap-id-high-water: PRESS=502 -->
 # Pressless — Roadmap
 
 > What is planned, in progress and shipped. [CHANGELOG.md](CHANGELOG.md)
@@ -10350,6 +10350,17 @@ A site can be published to a free host other than GitHub Pages.
   Kind: fix.
   Source: gate-hang-2026-11-30.
   Lanes: Main.
+
+- 📋 [PRESS-0502] **The editor flags a linked file Pressless does not hold, as it flags a missing photograph.**
+  Follows PRESS-0483 (its spec § 15's open question). User decision
+  2026-12-01: yes, as its own item in the same version. Publishing
+  already stops on a missing named file; this moves the warning to
+  the editor, the way a missing photograph is shown. Build after
+  PRESS-0483.
+  **Layman:** While you write, Pressless warns you when a post links to a file it does not have, before you publish.
+  Kind: feature.
+  Source: user-request-2026-12-01.
+  Lanes: Editor.
 
 ## 1.4.0 — music figures
 
