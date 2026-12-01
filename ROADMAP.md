@@ -10138,7 +10138,7 @@ A site can be published to a free host other than GitHub Pages.
   Source: review-code 2026-09-26 PRESS-0135 lane Import, Low (PRESS-0162 L10.8).
   Lanes: import.
 
-- 📋 [PRESS-0483] **Imported entries link a held non-picture file to its kept copy, not the old site.**
+- ✅ [PRESS-0483] **Imported entries link a held non-picture file to its kept copy, not the old site.**
   Review type: Codebase. Queued by PRESS-0453 from a review-readability
   lead (_html.py: a link to a held non-picture file is misreported and
   points at the old site). PRESS-0125 § 4.5 says the lookups answer
@@ -10153,6 +10153,10 @@ A site can be published to a free host other than GitHub Pages.
   2026-12-01: spec docs/specs/PRESS-0483-entries-link-kept-files.md
   drafted (ecb05a4) and reviewed one round (4383e18): 4 findings
   fixed, 1 dismissed; ready to build.
+  2026-12-01: built (8e2f963, 706ca03) from the spec; gate green on
+  Linux and the Windows box. Adding the file mark is breaking under
+  versioning-overrides.md; the user allowed it in a milestone release
+  the same day, and that standard now says so.
   **Layman:** A brought-in post's links to its own files point at the copies Pressless kept.
   Kind: review-fix.
   Source: review-2026-11-23.

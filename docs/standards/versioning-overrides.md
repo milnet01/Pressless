@@ -56,7 +56,10 @@ the test that fails when one changes.
   on disk never changed. **Adding** a mark is the same breach by the
   other route — ADR-0001 preserves anything the parser does not
   recognise byte-for-byte, so a new mark restyles text that has been
-  rendering literally for years.
+  rendering literally for years. **Except: adding a mark ships in a
+  milestone release, not a MAJOR**, with a changelog line naming the
+  text it now reads (user, 2026-12-01). Text that already spells a new
+  mark's opening is so rare that a MAJOR would overstate it.
 - **Where the Store keeps things**, inside each site's folder in
   Pressless's own folder. `docs/design.md` § Where everything sits on
   disk keeps drafts outside the site folder, and S7 rests on it. Each

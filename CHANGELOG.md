@@ -14,6 +14,15 @@ The `[Unreleased]` block stays at the top, always, even when empty.
 
 ### Added
 
+- **Entries link the files Pressless keeps** (PRESS-0483)
+  A new mark, `{file: song.mp3}listen here{/}`, links an entry to a
+  file in your Files. Publishing sends the file with the entry, and
+  the Files screen will not remove a file an entry links to. Bringing
+  in a WordPress blog now points each post's links to its PDFs, songs
+  and other files at the copies Pressless kept, not the old site.
+  Text in an existing entry that already reads `{file: …}…{/}` now
+  shows as a link.
+
 - **Pressless in Arabic and Hebrew, laid out right to left** (PRESS-0500)
   The screens, the manual and its video captions, in Arabic and Hebrew.
   Every screen mirrors, reading from the right, and a site written in
