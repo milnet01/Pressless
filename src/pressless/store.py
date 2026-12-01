@@ -600,8 +600,8 @@ def _report_a_stranded_twin(target: Path, slug: str) -> None:
     renamed himself block a publish, with nothing to do about it but rename
     the file back.
 
-    The comparison is §4.3's A-Z fold over the destination folder's file
-    names, the one `exists` uses, so a look-alike is not called a twin.
+    The comparison is §4.3's fold (A-Z and own letters) over the destination
+    folder's file names, the one `exists` uses, so a look-alike is not called a twin.
     `_slugs_in` is not the mechanism: it returns slugs rather than names, so it
     can say a twin exists and cannot say what it is called -- and the notice
     has to name it.

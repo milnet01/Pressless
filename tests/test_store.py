@@ -1713,8 +1713,8 @@ _KELVIN_SIGN = "\u212a"
 
 def test_exists_folds_the_whole_name(tmp_path):
     """INV-15: exists() reports an address taken where either folder holds a
-    file whose name, with A-Z folded, is <slug>.txt -- and not where the only
-    near match differs by a character outside A-Z.
+    file whose name, with A-Z and own letters folded, is <slug>.txt -- and
+    not where the only near match differs by a look-alike outside both.
 
     Windows keeps a name as typed and matches it ignoring case, so a file the
     writer renamed to Seaside.txt is the file a write of `seaside` replaces
@@ -1767,8 +1767,8 @@ def test_a_byte_order_mark_is_not_part_of_the_header(tmp_path):
 
 
 def test_a_look_alike_is_not_a_stranded_twin(tmp_path):
-    """INV-13 with section 4.3's fold: the twin check folds A-Z only, so a
-    move beside a file whose name differs by a look-alike outside A-Z emits no
+    """INV-13 with section 4.3's fold: the twin check folds A-Z and own
+    letters, so a move beside a file differing by a look-alike outside A-Z emits no
     notice -- that file is not the entry, which is what exists() says too.
 
     Breaks when the twin check folds with str.lower or str.casefold, which

@@ -211,7 +211,7 @@ def publish(folder: Path, slug: str) -> Path: ...
 def unpublish(folder: Path, slug: str) -> Path: ...
 def move_to_bin(folder: Path, path: Path) -> Path: ...
 def own_letter(ch: str) -> bool: ...   # § 4.2
-def fold_name(text: str) -> str: ...   # decision 4's rule; "" where nothing survives
+def fold_name(text: str) -> str: ...   # decision 4's rule after its percent-decoding; "" where nothing survives
 
 class StoreError(Exception): ...
 class EntryNotFound(StoreError): ...
@@ -484,8 +484,8 @@ a file hand-renamed to `Seaside.txt` is the file a write of `seaside`
 replaces there. Measured on the Windows box: the renamed file's text
 was replaced. So `exists` answers `True` for a file in either folder
 whose name, folded, is `<slug>.txt`, and a caller asking before it
-writes is told the address is taken. **Only `A`–`Z` fold.** A slug is
-all `a`–`z`, `0`–`9` and `-`, and Windows does not fold a look-alike
+writes is told the address is taken. **Only `A`–`Z` and own letters
+fold** (INV-15). Windows does not fold a look-alike
 such as the Kelvin sign, `U+212A`, into `k` (measured), so folding it would
 report an address taken that no write could reach. **The same answer
 on every system**: on Linux the two files could coexist, but one rule
@@ -500,7 +500,7 @@ the safe way round: the listing never offers a name `path_for`
 refuses, and `exists` never offers an address a write would destroy.
 
 **`publish` and `unpublish` compose both paths with `path_for`, so a
-destination differing only in `A`–`Z` case, stem or suffix, is not a
+destination differing only in case under this fold, stem or suffix, is not a
 collision they can see.** The move goes ahead, and **emits a
 `StoreNotice` naming both files** (INV-13). §6's `SlugInUse` and INV-10 are about a
 destination `path_for` can see; this is the case they cannot.
@@ -794,8 +794,8 @@ is true of a template is PRESS-0006's (§9).
 - **INV-10** — Neither `publish` nor `unpublish` overwrites a file at
   its destination: given a file at the destination that `path_for`
   composes exactly, each raises `SlugInUse`, moves nothing, and leaves
-  both files byte-identical. A destination differing only in `A`–`Z`
-  case is INV-13's case, never this one — §4.3 owns the split. A
+  both files byte-identical. A destination differing only in case
+  under §4.3's fold is INV-13's case, never this one — §4.3 owns the split. A
   destination that is the source's own file is a cut-short move, which
   the move finishes (§4.1).
   *Test:* `tests/test_store.py::test_a_move_never_overwrites` — write
@@ -929,7 +929,7 @@ is true of a template is PRESS-0006's (§9).
   *Breaks when:* the check is written against `path_for`'s exact
   composition, which is what cannot see the case difference to begin
   with. Comparing the destination folder's file names with §4.3's fold,
-  `A`–`Z` only, is what finds it. **`_slugs_in` is not that mechanism:** it returns
+  `A`–`Z` and own letters, is what finds it. **`_slugs_in` is not that mechanism:** it returns
   slugs rather than file names, so it can say a twin exists and cannot
   say what it is called — and the notice has to name it.
   **Reachable on Linux only** and never produced by the Store: it needs
@@ -1076,8 +1076,8 @@ is true of a template is PRESS-0006's (§9).
   does not. `exists` answers `False`, and the write lands on the other
   entry's file. No such pair is known; nothing checks for one.
 - **A name longer than its system allows** — 255 bytes on Linux, where
-  an own letter takes two to four. The write raises `OSError`, as an
-  over-long Latin name does. The editor's cut to `LONGEST_ADDRESS`
+  an own letter takes two to four. The write raises `StoreError` with
+  the system's reason, as an over-long Latin name does (§4.4). The editor's cut to `LONGEST_ADDRESS`
   characters keeps its own names short enough.
 
 ## 7. Tests
@@ -1108,7 +1108,11 @@ one, and §10 says why no round trip can fail on it. **It reports an
 entry whose slug resolves to a reserved device name the same way**,
 rather than failing on the `StoreError` `write` raises — §4.2 requires
 it reported rather than renamed, and PRESS-0007 is where it is
-resolved. It resolves slugs by decision 4's rule and no other. It also prints the
+resolved. It resolves slugs with the sibling generator's `safe_slug`,
+decision 4's rule for a name with no own letter.
+`tests/test_importer_archive.py::test_slugs_match_the_live_rule`
+asserts Import's `resolve_slug` gives the same slug on every item of
+the export. It also prints the
 archive's measurements this spec relies on rather than stating them
 here: how many entries carry no title, how many carry no slug, how
 many share a day, the longest slug, and whether any two resolve to
@@ -1207,7 +1211,7 @@ imports.
 | INV-11 | `tests/test_store.py::test_a_written_entry_is_owner_only`, plus `::test_a_wider_grant_is_reported`, `::test_an_ordinary_write_emits_no_notice` and `::test_no_notice_where_the_platform_is_windows` for the notice half. None of the three skips — each patches what it needs. The second is what stops an inverted or over-broad condition passing; the third exercises §4.5's platform discriminator, and `::test_a_grant_wider_only_for_the_owner_is_not_reported` pins the predicate as any group or other bit. `::test_the_notice_names_no_path` holds the naming clause |
 | INV-11's owner-only outcome on Windows, and that `mkstemp` never grants `0600` there | **nothing** — neither can be observed from Linux, and PRESS-0022's Windows run is the only place they could be. The suppression BRANCH is checked by the row above; its premise is not |
 | INV-12 | `tests/test_store.py::test_a_listing_returns_only_usable_names` |
-| INV-13 | `tests/test_store.py::test_a_stranded_file_is_reported`, plus `::test_a_stem_case_twin_is_reported` for a `Moved.txt` twin and `::test_a_look_alike_is_not_a_stranded_twin` for the A–Z-only fold |
+| INV-13 | `tests/test_store.py::test_a_stranded_file_is_reported`, plus `::test_a_stem_case_twin_is_reported` for a `Moved.txt` twin and `::test_a_look_alike_is_not_a_stranded_twin` for a look-alike the fold leaves alone |
 | INV-14 | `tests/test_store.py::test_binning_keeps_the_bytes` and `::test_binning_refuses_a_path_outside_the_store` |
 | INV-15 | `tests/test_store.py::test_exists_folds_the_whole_name` |
 | INV-16 | `tests/test_store.py::test_a_byte_order_mark_is_not_part_of_the_header` |
