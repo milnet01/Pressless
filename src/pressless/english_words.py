@@ -2752,6 +2752,7 @@ _WORDS: dict[str, str] = {
     "files_screen.footer": "the footer",
     "files_screen.navigation": "the menu",
     "files_screen.look": "the look",
+    "files_screen.entry": "the entry {slug}",
     "files_screen.bytes": "{n} bytes",
     "files_screen.kb": "{n} KB",
     "files_screen.mb": "{n} MB",

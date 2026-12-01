@@ -952,17 +952,20 @@ def _held_files(folder: Path, relative: str, text: str,
 
 @dataclass(frozen=True)
 class FileUser:
-    """What names a kept file: a fixed page, a part of every page, or the look,
-    by its Store folder, so a fixed page called `footer` is not the footer."""
-    kind: str   # store.PAGES_FOLDER, store.FURNITURE_FOLDER or store.LOOK_FOLDER
-    name: str   # the page's or part's name; the look's is store.LOOK_FOLDER
+    """What names a kept file: a fixed page, a part of every page, the look or
+    an entry, by its Store folder, so a fixed page called `footer` is not the
+    footer."""
+    # store.PAGES_FOLDER, FURNITURE_FOLDER, LOOK_FOLDER, PUBLISHED_FOLDER or
+    # DRAFTS_FOLDER
+    kind: str
+    name: str   # the page's or part's name, or an entry's slug; the look's is LOOK_FOLDER
 
 
 def files_named(folder: Path) -> dict[str, tuple[FileUser, ...]]:
     """Each kept file a page names, and what names it (PRESS-0197 § 4.6): the
     header, the footer, the menu, every fixed page, published and waiting, so
-    a page still being edited keeps its files, and the look, live and
-    waiting."""
+    a page still being edited keeps its files, the look, live and waiting,
+    and every entry, published and draft (PRESS-0483 § 4.5)."""
     folder = Path(folder)
     named: dict[str, list[FileUser]] = {}
     texts: list[tuple[FileUser, str, str]] = []
@@ -984,12 +987,30 @@ def files_named(folder: Path) -> dict[str, tuple[FileUser, ...]]:
         extra = _extra_css(folder, waiting=waiting)
         if extra is not None:
             texts.append((look, EXTRA_CSS, extra))          # PRESS-0276 § 4.2
-    for user, relative, text in texts:
-        for held in _held_files(folder, relative, text):
-            users = named.setdefault(held, [])
-            if user not in users:
-                users.append(user)
+    found = [(user, held) for user, relative, text in texts
+             for held in _held_files(folder, relative, text)]
+    found += _entries_naming(folder, frozenset(store.list_files(folder)))
+    for user, held in found:
+        users = named.setdefault(held, [])
+        if user not in users:
+            users.append(user)
     return {held: tuple(users) for held, users in named.items()}
+
+
+def _entries_naming(folder: Path, held: frozenset[str]) -> list[tuple[FileUser, str]]:
+    """Each entry, published and draft, with each held file its file marks
+    name (PRESS-0483 § 4.5). A body without a file mark's opener is not
+    parsed."""
+    opens = tuple(row.opens for row in marks.MARKS if row.needs_file_src)
+    found = []
+    for draft, kind in ((False, store.PUBLISHED_FOLDER), (True, store.DRAFTS_FOLDER)):
+        for slug in store.list_slugs(folder, draft=draft):
+            body = store.read(store.path_for(folder, slug, draft=draft)).body
+            if not any(opener in body for opener in opens):
+                continue
+            found += [(FileUser(kind, slug), name)
+                      for name in marks.file_names(marks.parse(body)) if name in held]
+    return found
 
 
 class _Build:
@@ -1351,6 +1372,8 @@ class _Build:
             for block in doc:
                 if isinstance(block, marks.Photo):
                     self.web_copy(block.name)
+            for name in marks.file_names(doc):   # PRESS-0483 § 4.3
+                self.file_copy(name)
 
             def src(name: str) -> str:
                 return up + web_photograph(name)
@@ -1374,7 +1397,7 @@ class _Build:
       <p class="post-meta">{self.meta(entry, up)}</p>
       <h1>{html.escape(heading)}</h1>
       <div class="{BODY_CLASS}">
-{marks.render(entry.body, src, self.today)}
+{marks.render(entry.body, src, self.today, file_src=lambda name: up + web_file(name))}
       </div>
       <p class="post-tags">{tags}</p>{buttons}
     </article>
@@ -1468,6 +1491,9 @@ class _Build:
             raise BuildStopped(
                 f"the file {name} begins with a dot, and a publish refuses such a name")
         original = store.file_path_for(self.folder, name)
+        # An entry names a file by hand, so it may be missing (PRESS-0483 § 4.3).
+        if not original.is_file():
+            raise BuildStopped(f"the file {name} is not in the files folder")
         try:
             if original.stat().st_size > FILE_LARGEST:
                 raise BuildStopped(f"the file {name} is larger than "

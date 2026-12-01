@@ -16,7 +16,7 @@ from collections.abc import Iterator
 from pathlib import Path
 
 import pytest
-from test_editor import _binned, _Browser, _folder
+from test_editor import _binned, _Browser, _entry, _folder
 from test_face import FILES_POLICY_WORDS
 from test_photographs import _post
 
@@ -103,6 +103,32 @@ def test_removal_is_refused_while_a_page_names_the_file(tmp_path):
         assert status == 303, headers
         assert _kept(folder) == ["used.pdf"]
         assert _binned(folder) == ["spare.pdf"]
+
+
+@pytest.mark.parametrize("draft", [False, True])
+def test_an_entry_naming_a_file_keeps_it(tmp_path, draft):
+    """PRESS-0483 INV-6: files_named counts an entry naming a file, published
+    or draft, and its removal is refused with a sentence naming the entry; a
+    file nothing names still goes to the bin. Breaks when entries are not
+    read, only published ones are, or _page_words has no words for one."""
+    folder = _folder(tmp_path)
+    _keep(folder, "used.pdf", PDF)
+    _keep(folder, "spare.pdf", PDF)
+    store.write(folder, _entry("song-notes", body="Read **{file: used.pdf}the notes{/}**."),
+                draft=draft)
+    user = builder.FileUser(store.DRAFTS_FOLDER if draft else store.PUBLISHED_FOLDER,
+                            "song-notes")
+
+    assert builder.files_named(folder) == {"used.pdf": (user,)}
+    with pytest.raises(files_screen.FileInUse) as refused:
+        files_screen.remove(folder, "used.pdf")
+    assert refused.value.slots == {
+        "pages": words.say("files_screen.entry", slug="song-notes")}, refused.value.slots
+    assert "song-notes" in refused.value.slots["pages"]
+    assert _kept(folder) == ["spare.pdf", "used.pdf"]
+
+    files_screen.remove(folder, "spare.pdf")
+    assert _kept(folder) == ["used.pdf"] and _binned(folder) == ["spare.pdf"]
 
 
 def test_a_refusal_shows_its_notices(tmp_path, monkeypatch):

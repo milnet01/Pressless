@@ -67,9 +67,17 @@ def register(face: Face, folder: Path) -> None:
 
 
 def _page_words(users: tuple[builder.FileUser, ...]) -> str:
-    """The pages and parts builder.files_named gives, as the screen says them."""
-    return ", ".join(user.name if user.kind == store.PAGES_FOLDER else say(_PART_WORDS[user])
-                     for user in users)
+    """The pages, parts and entries builder.files_named gives, as the screen
+    says them."""
+    return ", ".join(_user_words(user) for user in users)
+
+
+def _user_words(user: builder.FileUser) -> str:
+    if user.kind == store.PAGES_FOLDER:
+        return user.name
+    if user.kind in (store.PUBLISHED_FOLDER, store.DRAFTS_FOLDER):   # PRESS-0483 § 4.5
+        return say("files_screen.entry", slug=user.name)
+    return say(_PART_WORDS[user])
 
 
 def _size(size: int) -> str:

@@ -26,6 +26,7 @@ __all__ = [
     "MARKS",
     "Block",
     "Document",
+    "FileSrc",
     "Line",
     "Mark",
     "Node",
@@ -38,6 +39,7 @@ __all__ = [
     "Text",
     "Unwritable",
     "Value",
+    "file_names",
     "from_inline",
     "normal",
     "parse",
@@ -120,9 +122,13 @@ Document = tuple[Block, ...]
 #: passes its web-copy naming rule; the Face passes a preview address.
 PhotoSrc = Callable[[str], str]
 
-#: A mark's own HTML: its node, its already-rendered children, `photo_src`.
-#: A Quote's children are its rendered paragraphs, joined by '\n'.
-Renderer = Callable[[Span | Photo | Quote | Value, str, PhotoSrc], str]
+#: Given a kept file's name, the address to put in `href` (PRESS-0483 § 4.2).
+#: The Builder passes the file's address from the entry's page.
+FileSrc = Callable[[str], str]
+
+#: A mark's own HTML: its node, its already-rendered children, `photo_src`,
+#: `file_src`. A Quote's children are its rendered paragraphs, joined by '\n'.
+Renderer = Callable[[Span | Photo | Quote | Value, str, PhotoSrc, FileSrc | None], str]
 
 
 # ----------------------------------------------------------------- escaping --
@@ -177,7 +183,7 @@ def _escape_attr_as_text(value: str) -> str:
 
 def _wrap_in(tag: str) -> Renderer:
     def render_wrapped(node: Span | Photo | Quote | Value, children: str,
-                       photo_src: PhotoSrc) -> str:
+                       photo_src: PhotoSrc, file_src: FileSrc | None) -> str:
         return f"<{tag}>{children}</{tag}>"
 
     return render_wrapped
@@ -187,19 +193,22 @@ def _named_colour(css: str) -> Renderer:
     """§3.2: a named colour renders as the CSS variable, never as a hex
     value, so repainting the site repaints twelve years of entries."""
 
-    def render_named(node: Span | Photo | Quote | Value, children: str, photo_src: PhotoSrc) -> str:
+    def render_named(node: Span | Photo | Quote | Value, children: str, photo_src: PhotoSrc,
+                     file_src: FileSrc | None) -> str:
         return f'<span style="color:{_escape_attr(css)}">{children}</span>'
 
     return render_named
 
 
-def _picked_colour(node: Span | Photo | Quote | Value, children: str, photo_src: PhotoSrc) -> str:
+def _picked_colour(node: Span | Photo | Quote | Value, children: str, photo_src: PhotoSrc,
+                   file_src: FileSrc | None) -> str:
     # INV-8: this argument reached here only by matching the hex pattern in
     # full. Escaped as well, because the style attribute is a trust boundary.
     return f'<span style="color:{_escape_attr(node.arg or "")}">{children}</span>'
 
 
-def _rainbow(node: Span | Photo | Quote | Value, children: str, photo_src: PhotoSrc) -> str:
+def _rainbow(node: Span | Photo | Quote | Value, children: str, photo_src: PhotoSrc,
+             file_src: FileSrc | None) -> str:
     """One span per unit carrying an index, so the site's stylesheet owns the
     palette and Marks owns no colour decision (§4.2). A unit is a whole
     character reference where the text carries one, and a single character
@@ -225,7 +234,8 @@ def _rainbow(node: Span | Photo | Quote | Value, children: str, photo_src: Photo
     return "".join(out)
 
 
-def _figure(node: Span | Photo | Quote | Value, children: str, photo_src: PhotoSrc) -> str:
+def _figure(node: Span | Photo | Quote | Value, children: str, photo_src: PhotoSrc,
+            file_src: FileSrc | None) -> str:
     """The caller owns the file world: if `photo_src` raises, Marks does not
     catch it (§6)."""
     src = _escape_attr(photo_src(node.name))
@@ -243,7 +253,8 @@ def _figure(node: Span | Photo | Quote | Value, children: str, photo_src: PhotoS
     return f'<figure><img src="{src}" alt="{alt}">{caption}</figure>'
 
 
-def _link(node: Span | Photo | Quote | Value, children: str, photo_src: PhotoSrc) -> str:
+def _link(node: Span | Photo | Quote | Value, children: str, photo_src: PhotoSrc,
+          file_src: FileSrc | None) -> str:
     # INV-11: this argument reached here only by matching the address grammar
     # in full, so once the whitespace it allows either side is stripped it is
     # one http or https address. Escaped as well, because href is a trust
@@ -251,7 +262,18 @@ def _link(node: Span | Photo | Quote | Value, children: str, photo_src: PhotoSrc
     return f'<a href="{_escape_attr_as_text((node.arg or "").strip())}">{children}</a>'
 
 
-def _as_given(node: Span | Photo | Quote | Value, children: str, photo_src: PhotoSrc) -> str:
+def _file_link(node: Span | Photo | Quote | Value, children: str, photo_src: PhotoSrc,
+               file_src: FileSrc | None) -> str:
+    """PRESS-0483 § 4.2: the address is file_src's, escaped as `_link` escapes
+    its own (INV-2). With no file_src it raises rather than guess (INV-3)."""
+    name = (node.arg or "").strip()
+    if file_src is None:
+        raise ValueError(f"the file mark naming {name} was rendered with no file_src")
+    return f'<a href="{_escape_attr_as_text(file_src(name))}">{children}</a>'
+
+
+def _as_given(node: Span | Photo | Quote | Value, children: str, photo_src: PhotoSrc,
+              file_src: FileSrc | None) -> str:
     """A value row's HTML: `to_html` has already worked the value out and
     escaped it, so the row adds nothing (PRESS-0123 §4.1)."""
     return children
@@ -289,6 +311,8 @@ class Mark:
     # A value row's sum: the argument and `today` in, the text to show out,
     # or None where it cannot be worked out (PRESS-0123 §4.1).
     value: Callable[[str, date], str | None] | None = None
+    # PRESS-0483 § 4.6: its renderer needs `file_src`, so it is never typed on.
+    needs_file_src: bool = False
 
 
 _HEX_COLOUR = r"^#(?:[0-9A-Fa-f]{3}|[0-9A-Fa-f]{6})$"
@@ -314,10 +338,15 @@ _HEX_COLOUR = r"^#(?:[0-9A-Fa-f]{3}|[0-9A-Fa-f]{6})$"
 # trailing-dot refusal: '{photo: a. }' formed a mark named 'a. '.
 _PHOTO_DEVICE = (r"(?i:con|prn|aux|nul|conin\$|conout\$"
                  r"|com[1-9\u00b9\u00b2\u00b3]|lpt[1-9\u00b9\u00b2\u00b3])")
-_PHOTO_ARG = (
-    r"^\s*(?P<name>(?!\.{1,2}(?:\s|\||$))"
+# The name alone, shared with the file row (PRESS-0483 § 4.1), which takes
+# no caption: so `|` stays refused there as it is here.
+_FILE_NAME = (
+    r"(?P<name>(?!\.{1,2}(?:\s|\||$))"
     rf"(?!{_PHOTO_DEVICE} *(?:\.|\s*(?:\||$)))"
     r'[^\s|/\\:<>"?*\x00-\x1f\x7f][^|/\\:<>"?*\x00-\x1f\x7f]*?(?<![.\s]))'
+)
+_PHOTO_ARG = (
+    rf"^\s*{_FILE_NAME}"
     # The caption is its first to its last non-space character, or one space
     # where it holds nothing else; spelled so, not `.+?`, it does not
     # backtrack over a long run of spaces inside it.
@@ -329,6 +358,10 @@ _PHOTO_ARG = (
 # refuses javascript: and every other scheme, which is what defends the href
 # (INV-11) -- compared with re.fullmatch, like every row's `arg`.
 _LINK_ADDRESS = r"^\s*https?://[^\s\"'<>{}\\]+\s*$"
+
+# PRESS-0483 § 4.1: one kept file's name, whitespace either side. INV-1: the
+# name reaches file_src only after matching this in full.
+_FILE_ARG = rf"^\s*{_FILE_NAME}\s*$"
 
 # PRESS-0123 §4.1: a date as ASCII digits, whitespace either side. [0-9],
 # never \d, which also takes another script's digits.
@@ -423,6 +456,19 @@ MARKS: tuple[Mark, ...] = (
         render=_link,
         example="{link: https://example.org}the words{/}",
         explains="A link: the address, then the words a reader clicks.",
+    ),
+    Mark(
+        name="file",
+        kind="wrap",
+        opens="{file:",
+        closes="{/}",
+        arg=_FILE_ARG,
+        content="marks",
+        render=_file_link,
+        example="{file: report.pdf}the report{/}",
+        explains="A link to a file you keep in Pressless: its name, then the words a "
+                 "reader clicks.",
+        needs_file_src=True,
     ),
     Mark(
         name="quote",
@@ -784,7 +830,8 @@ def value_text(node: Value, today: date | None) -> str:
     return node.written if worked_out is None else worked_out
 
 
-def to_html(doc: Document, photo_src: PhotoSrc, today: date | None = None) -> str:
+def to_html(doc: Document, photo_src: PhotoSrc, today: date | None = None,
+            *, file_src: FileSrc | None = None) -> str:
     """Structure to HTML (§4.4).
 
     INV-6: this function holds no delimiter literal and branches on no mark
@@ -810,7 +857,7 @@ def to_html(doc: Document, photo_src: PhotoSrc, today: date | None = None) -> st
             children = _escape_text(value_text(node, today))
         else:
             children = ""
-        return row.render(node, children, photo_src)
+        return row.render(node, children, photo_src, file_src)
 
     def block_html(block: Block) -> str:
         if isinstance(block, Paragraph):
@@ -820,9 +867,31 @@ def to_html(doc: Document, photo_src: PhotoSrc, today: date | None = None) -> st
     return "\n".join(block_html(block) for block in doc)
 
 
-def render(body: str, photo_src: PhotoSrc, today: date | None = None) -> str:
+def render(body: str, photo_src: PhotoSrc, today: date | None = None,
+           *, file_src: FileSrc | None = None) -> str:
     """parse + to_html."""
-    return to_html(parse(body), photo_src, today)
+    return to_html(parse(body), photo_src, today, file_src=file_src)
+
+
+def file_names(doc: Document) -> tuple[str, ...]:
+    """The name of every file mark in `doc`, in order, each its `arg`
+    stripped (PRESS-0483 § 4.1): in paragraphs, quotations and spans."""
+    found: list[str] = []
+
+    def walk(nodes: tuple[Node, ...]) -> None:
+        for node in nodes:
+            if isinstance(node, Span):
+                if _ROW_BY_NAME[node.mark].needs_file_src:
+                    found.append((node.arg or "").strip())
+                walk(node.children)
+
+    for block in doc:
+        paragraphs = (block,) if isinstance(block, Paragraph) else (
+            block.paragraphs if isinstance(block, Quote) else ())
+        for paragraph in paragraphs:
+            for line in paragraph.lines:
+                walk(line.children)
+    return tuple(found)
 
 
 # ------------------------------------------------------------ writing back --
@@ -1048,15 +1117,17 @@ def _opening(row: Mark) -> re.Pattern[str]:
     to a mark (INV-6)."""
     held, inside = "\x00", "\x01"
     probe = row.render(Span(row.name, held if row.arg is not None else None, ()),
-                       inside, lambda name: name)
+                       inside, lambda name: name, None)
     return re.compile(re.escape(probe.split(inside)[0]).replace(held, "(.*?)"))
 
 
 # No-argument rows first, so the site's accent is never taken for a picked
-# colour; a row whose content is text alone (rainbow) is never typed.
+# colour; a row whose content is text alone (rainbow) is never typed, nor is
+# one needing file_src (PRESS-0483 § 4.6).
 _TYPED_MARKS: tuple[tuple[Mark, re.Pattern[str]], ...] = tuple(
     (row, _opening(row)) for row in sorted(
-        (row for row in MARKS if row.kind == "wrap" and row.content == "marks"),
+        (row for row in MARKS if row.kind == "wrap" and row.content == "marks"
+         and not row.needs_file_src),
         key=lambda row: row.arg is not None))
 _BREAK = object()
 

@@ -104,10 +104,17 @@ Nothing else.
 visual view. INV-6 reaches `from_inline` and `write`: each takes its
 delimiters and tags from `MARKS`.
 
+*Amended by PRESS-0483 § 4.2:* `FileSrc` (`Callable[[str], str]`, a
+kept file's name to its address) and `file_names` join the surface, and
+`to_html` and `render` take a keyword-only `file_src`, for the `file`
+row alone.
+
 ```python
 def parse(body: str) -> Document              # text in, structure out
-def to_html(doc: Document, photo_src: PhotoSrc, today: date | None = None) -> str
-def render(body: str, photo_src: PhotoSrc, today: date | None = None) -> str   # parse + to_html
+def to_html(doc: Document, photo_src: PhotoSrc, today: date | None = None,
+            *, file_src: FileSrc | None = None) -> str
+def render(body: str, photo_src: PhotoSrc, today: date | None = None,
+           *, file_src: FileSrc | None = None) -> str   # parse + to_html
 ```
 
 `today` is what a `value` mark is worked out against; PRESS-0123 §4.1
@@ -139,13 +146,15 @@ class Mark:
     example: str             # what the cheat sheet shows, and a fixture
     explains: str            # one plain-English line, his words not ours
     value: Callable[[str, date], str | None] | None = None   # a value row's sum (PRESS-0123 §4.1)
+    needs_file_src: bool = False   # True on the `file` row alone (PRESS-0483 § 4.1)
 
-Renderer = Callable[[Span | Photo | Quote | Value, str, PhotoSrc], str]
+Renderer = Callable[[Span | Photo | Quote | Value, str, PhotoSrc, FileSrc | None], str]
 ```
 
-A `Renderer` receives its node, its already-rendered children, and
-`photo_src`. A `Quote`'s children are its rendered paragraphs, joined by
-`\n`. Only the `photo` row uses `photo_src`; only `{rainbow}`
+A `Renderer` receives its node, its already-rendered children,
+`photo_src` and `file_src`. A `Quote`'s children are its rendered paragraphs, joined by
+`\n`. Only the `photo` row uses `photo_src`, and only the `file` row
+`file_src`; only `{rainbow}`
 ignores the rendered children and walks its own text itself.
 
 **`MARKS` is the only route to a mark.** `to_html` holds no delimiter
@@ -168,11 +177,13 @@ The rows:
 | `rainbow` | `{rainbow}word{/}` | wrap | one `<span class="mk-rainbow" style="--mk-i:N">` per unit, below |
 | `photo` | `{photo: seaside.jpg}`, or `{photo: seaside.jpg \| Late light}` | block | `<figure><img src="…" alt=""></figure>`; with a caption, `alt` carries it and a `<figcaption>` follows |
 | `link` | `{link: https://example.org}the words{/}` | wrap | `<a href="https://example.org">the words</a>` |
+| `file` | `{file: report.pdf}the words{/}` | wrap | `<a href="…">the words</a>`, the address from `file_src` (PRESS-0483 § 4.1) |
 | `quote` | lines beginning `>` | prefix | `<blockquote>` holding its paragraphs, below |
 | `years_since` | `{years_since: 2010-01-01}` | value | the whole years since that date, as text (PRESS-0123 §4.1) |
 
 `arg` is `^#(?:[0-9A-Fa-f]{3}|[0-9A-Fa-f]{6})$` on the `colour` row, the
-name-and-caption grammar below on the `photo` row, the address grammar
+name-and-caption grammar below on the `photo` row, its name part alone,
+spelled once and shared, on the `file` row, the address grammar
 below on the `link` row, and `None` on the rest. `content` is `"marks"` everywhere except `rainbow`, which is
 `"text"`.
 
@@ -506,11 +517,13 @@ a caption or address carrying a quote can break out of the tag.
   text, or the quotation runs on past a blank line.
 
 **Trust boundary.** An entry body is writer-supplied text rendered into
-HTML that is then published, and it leaves Marks by two routes. The HTML
+HTML that is then published, and it leaves Marks by three routes. The HTML
 is defended by INV-4, INV-8 and INV-11, with no other sanitiser downstream: the
 Builder writes what Marks returns and the Publisher uploads what the
 Builder wrote. The photograph's name is defended by INV-9, because it
-leaves through `photo_src` before any escaping runs.
+leaves through `photo_src` before any escaping runs. A kept file's name
+leaves through `file_src` the same way, defended by PRESS-0483's INV-1
+and INV-2.
 
 ## 6. Failure modes
 

@@ -153,7 +153,8 @@ inline  := the words as PRESS-0260 § 4.4 reads them, plus § 4.4's colour spans
   Whitespace at a mark's edges moves outside it, an empty mark is
   dropped, and an empty line is dropped. It recognises a mark by the
   tags that row's renderer writes, so the table stays the only route
-  (PRESS-0004 INV-6).
+  (PRESS-0004 INV-6). It never makes a `file` mark, whose `href` is the
+  page's address, not the file's name (PRESS-0483 § 4.6).
 - `write(block) -> str`: the block as marks, escaping with a character
   reference (`&#42;` for `*`, and so on) only where the words would
   otherwise form a mark, begin a quotation, or be read as a character
@@ -257,7 +258,10 @@ and the next save rebuilds the frame
   never typed on.
   *Test:* `tests/test_editor.py::test_a_value_mark_is_not_typed_on`:
   the outline of a body with `{years_since: 2010-01-01}` and one with
-  `{rainbow}x{/}` marks both blocks not typed on.
+  `{rainbow}x{/}` marks both blocks not typed on. A block holding a
+  `file` mark is not typed on either
+  (`tests/test_editor.py::test_a_file_mark_is_not_typed_on`, PRESS-0483
+  INV-9).
   *Breaks when:* the outline marks them typed, so a save writes the
   worked-out years as words.
 

@@ -721,7 +721,8 @@ def test_writing_renders_through_marks(tmp_path, monkeypatch):
     store.write(folder, entry, draft=False)
     store.write_comments(folder, entry.slug, (_comment(body="*one* <b>\nline two\n\nnext"),))
 
-    monkeypatch.setattr(marks, "render", lambda body, photo_src, today=None: SENTINEL)
+    monkeypatch.setattr(marks, "render",
+                        lambda body, photo_src, today=None, *, file_src=None: SENTINEL)
     into = tmp_path / "site"
     build(folder, _settings(), into)
     page = _entry_page(into, entry).read_text(encoding="utf-8")
@@ -2710,3 +2711,58 @@ def test_a_sitemap_address_in_another_alphabet_is_percent_encoded(tmp_path):
     assert f"https://example.org{entry}" in sitemap
     assert "https://example.org/pages/%D0%BE-%D0%BD%D0%B0%D1%81.html" in sitemap
     assert sitemap.isascii()
+
+
+# ------------------------------------------- PRESS-0483: kept-file links ----
+
+
+def _kept_file(folder: Path, name: str, data: bytes) -> None:
+    target = store.file_path_for(folder, name)
+    target.parent.mkdir(exist_ok=True)
+    target.write_bytes(data)
+
+
+def test_an_entry_links_a_kept_file(tmp_path):
+    """PRESS-0483 INV-4: a published entry naming a kept file links it from
+    its own page, and the build copies the file once. A file named only
+    inside a quotation is copied too.
+
+    Breaks when entry_page misses a file mark in a span or a quotation, or
+    the address is unquoted or not relative."""
+    song = b"ID3 a made-up song"
+    folder = _store(tmp_path)
+    _kept_file(folder, "My Song.mp3", song)
+    _kept_file(folder, "quoted.pdf", b"%PDF- made up")
+    first = _entry("first", body="Hear **{file: My Song.mp3}the song{/}** now.")
+    store.write(folder, first, draft=False)
+    store.write(folder, _entry("second", "2020-02-03 03:04:05",
+                               body="Again {file: My Song.mp3}here{/}.\n\n"
+                                    "> as {file: quoted.pdf}they said{/}"), draft=False)
+    into = tmp_path / "site"
+
+    built = build(folder, _settings(), into)
+
+    page = _entry_page(into, first).read_text(encoding="utf-8")
+    assert '<a href="../../../../../files/My%20Song.mp3">the song</a>' in page, page
+    assert _files(into / "files") == ["My Song.mp3", "quoted.pdf"]
+    assert (into / "files" / "My Song.mp3").read_bytes() == song
+    assert (into / "files" / "quoted.pdf").read_bytes() == b"%PDF- made up"
+    assert built.files.count("files/My Song.mp3") == 1, built.files
+
+
+def test_a_missing_kept_file_stops_a_publish(tmp_path):
+    """PRESS-0483 INV-5: a published entry naming a file the folder lacks
+    stops the publish with a sentence naming the file, and the site folder
+    is unchanged. Breaks when the page is written with a dead link, or the
+    stop carries the operating system's reason."""
+    folder = _store(tmp_path)
+    store.write(folder, _entry("first"), draft=False)
+    into = tmp_path / "site"
+    build(folder, _settings(), into)
+    before = _digest(into)
+
+    store.write(folder, _entry("second", body="See {file: gone.pdf}this{/}."), draft=False)
+    with pytest.raises(BuildStopped) as stopped:
+        build(folder, _settings(), into)
+    assert str(stopped.value) == "the file gone.pdf is not in the files folder", stopped.value
+    assert _digest(into) == before

@@ -60,7 +60,8 @@ names.
 6. **The Files screen lists only `files/`, not photographs.** *(decided
    here)* A photograph original is deliberately not binnable
    (`store._BINNABLE` leaves it out), and changing that is its own item.
-7. **Removal is refused while a page names the file.** *(decided here)* A
+7. **Removal is refused while a page names the file.** *(decided here)*
+   An entry naming it counts as a page here (PRESS-0483 § 4.5). A
    removed file would leave a section pointing at nothing, and the Builder
    skips an address it does not hold, so nothing else would say so.
 
@@ -193,7 +194,8 @@ def files_named(folder: Path) -> dict[str, tuple[FileUser, ...]]: ...  # name ->
   edited keeps its files. `/files` and its removal use it; the build reads
   the published copies alone. Each user carries its kind, so `/files` says
   a part of every page or the look in words and a fixed page by its name,
-  even a page called `footer`.
+  even a page called `footer`. It reads every entry too, published and
+  draft, by its file marks (PRESS-0483 § 4.5).
 
 ### 4.7 A repository's own `files` folder
 

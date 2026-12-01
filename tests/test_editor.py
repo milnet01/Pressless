@@ -1843,3 +1843,14 @@ def test_an_address_keeps_its_own_alphabet():
     assert editor_module.address_for("Привет мир") == "привет-мир"
     assert editor_module.name_address("Ελληνικά") == "ελληνικά"
     assert editor_module.address_for("Café Olé!") == "cafe-ole"
+
+
+def test_a_file_mark_is_not_typed_on():
+    """PRESS-0483 INV-9: a block holding a file mark is never typed on, and
+    from_inline never makes one. Breaks when the file row joins _TYPED or
+    _TYPED_MARKS because it is a wrap row whose content is marks."""
+    from pressless import editor as editor_module
+    from pressless import marks
+    shown = editor_module.outline("see {file: a.pdf}this{/}")
+    assert [(item["kind"], item["typed"]) for item in shown] == [("paragraph", False)], shown
+    assert marks.from_inline('<a href="a.pdf">x</a>') is None

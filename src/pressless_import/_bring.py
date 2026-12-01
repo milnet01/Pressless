@@ -522,11 +522,18 @@ def bring_in(export: Path, media: Path, into: Path, layout: str, *,
     pages = _pages(channel, ns)
     renamed += _name_pages(pages, site_title)
     old_site = _old_site(channel, ns)
-    kept, by_address, by_id, unheld = _held(channel, ns, media)
+    kept, by_address, by_id, file_by_address, unheld = _held(channel, ns, media, old_site)
     web = {place: builder.web_photograph(name) if folder == store.PHOTOGRAPHS_FOLDER
            else builder.web_file(name) for place, (folder, name) in kept.items()}
+    # PRESS-0483 § 4.4: only a file kept in files/ is linked.
+    kept_files = {name for folder, name in kept.values() if folder == store.FILES_FOLDER}
 
-    bodies = {item.post_id: _convert(item, wordpress_markup, by_address, by_id, old_site)
+    def kept_file(address: str) -> str | None:
+        name = file_by_address(address)
+        return name if name in kept_files else None
+
+    bodies = {item.post_id: _convert(item, wordpress_markup, by_address, by_id, old_site,
+                                     file_by_address=kept_file)
               for item in items}
     for item in items:
         if item.page:
@@ -598,11 +605,11 @@ def bring_in(export: Path, media: Path, into: Path, layout: str, *,
     return made[0]
 
 
-def _held(channel, ns, media: Path):
+def _held(channel, ns, media: Path, old_site: str):
     """Each held file Import keeps, by its upload place, as (folder, Store
     name): a photograph where the Builder can show it, else a file where the
-    Builder allows it. With the photograph lookups, and every place not
-    kept, with why."""
+    Builder allows it. With the photograph lookups, the file lookup, and
+    every place not kept, with why."""
     photo: dict[Path, bool] = {}
 
     def is_photo(path: Path) -> bool:
@@ -610,8 +617,8 @@ def _held(channel, ns, media: Path):
             photo[path] = builder.is_photograph(path)
         return photo[path]
 
-    names, by_address, by_id, unheld = _attachments(channel, ns, media, strict=False,
-                                                    is_photograph=is_photo)
+    names, by_address, by_id, file_by_address, unheld = _attachments(
+        channel, ns, media, strict=False, is_photograph=is_photo, old_site=old_site)
     kept: dict[str, tuple[str, str]] = {}
     for place, name in names.items():
         if is_photo(media / place):
@@ -627,7 +634,7 @@ def _held(channel, ns, media: Path):
             kept[place] = (store.FILES_FOLDER, name)
         else:
             unheld.append((place, "it is not a kind of file Pressless keeps"))
-    return kept, by_address, by_id, unheld
+    return kept, by_address, by_id, file_by_address, unheld
 
 
 def _targets(channel, ns, pages: list[_Page], items: list[_Item],

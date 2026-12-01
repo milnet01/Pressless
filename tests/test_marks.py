@@ -14,6 +14,8 @@ import inspect
 import time
 from datetime import date
 
+import pytest
+
 import pressless.marks as marks_module
 from pressless.marks import (
     MARKS,
@@ -1204,3 +1206,50 @@ def test_a_long_run_of_spaces_in_a_caption_parses_in_linear_time():
 
     assert elapsed < 3.0, f"a caption of 50,000 spaces took {elapsed:.1f}s"
     assert doc[0].caption == "x" + " " * 50_000 + "y"
+
+
+# ------------------------------------------- PRESS-0483: the file mark ------
+# docs/specs/PRESS-0483-entries-link-kept-files.md § 5, INV-1 to INV-3.
+
+
+def _no_files(name: str) -> str:
+    raise AssertionError(f"file_src should not have been called for {name!r}")
+
+
+def test_a_file_name_cannot_escape_its_folder():
+    """PRESS-0483 INV-1: a name reaches file_src only after matching the
+    photo row's name grammar in full. The scanner forms the mark for each
+    refused fixture, so only the argument rule keeps them literal.
+
+    Breaks when the link grammar is reused, or the argument is searched
+    rather than matched in full."""
+    for body in ("{file: ../x.pdf}y{/}", "{file: a/b.pdf}y{/}", "{file: a\\b.pdf}y{/}",
+                 "{file: con.pdf}y{/}", "{file: https://e.org/a.pdf}y{/}"):
+        out = render(body, _no_photos, file_src=_no_files)
+        assert out == f"<p>{body}</p>", (body, out)
+
+    asked: list[str] = []
+
+    def file_src(name: str) -> str:
+        asked.append(name)
+        return "files/" + name
+
+    out = render("{file: report.pdf}y{/}", _no_photos, file_src=file_src)
+    assert asked == ["report.pdf"], asked
+    assert out == '<p><a href="files/report.pdf">y</a></p>', out
+
+
+def test_a_file_address_is_escaped():
+    """PRESS-0483 INV-2: the href is what file_src returned, escaped by the
+    address rule, and nothing else. Breaks when it is inserted unescaped, or
+    the name is written in place of the address."""
+    out = render("{file: a.pdf}y{/}", _no_photos, file_src=lambda name: 'a"b&c')
+    assert out == '<p><a href="a&quot;b&amp;c">y</a></p>', out
+
+
+def test_a_file_mark_needs_a_file_src():
+    """PRESS-0483 INV-3: with no file_src a file mark raises ValueError naming
+    the file. Breaks when the renderer falls back to the words alone, or to
+    a guessed files/ address."""
+    with pytest.raises(ValueError, match="report.pdf"):
+        render("see {file: report.pdf}the report{/}", _no_photos)

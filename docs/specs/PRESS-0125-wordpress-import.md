@@ -275,7 +275,8 @@ unpacked from the ZIP — is not written as a `{photo: …}` mark, because the B
 on a photograph the folder lacks. The lookups return `None` for it, so it
 takes the converter's existing "no attachment" path and is listed. They
 return `None` too for a held file `builder.photograph_format` refuses,
-which goes to `files/`; a held file `builder.file_allowed` refuses as
+which goes to `files/`. The file lookup answers for it instead, and an
+entry's link to it becomes a file mark (PRESS-0483 § 4.4). A held file `builder.file_allowed` refuses as
 well is listed and not carried.
 
 **A dangling reply** — one whose parent is not among the comments Import

@@ -16,7 +16,7 @@ from dataclasses import dataclass
 from html.parser import HTMLParser
 from urllib.parse import urlparse
 
-from pressless.marks import MARKS, unix_line_ends
+from pressless.marks import MARKS, Paragraph, Span, parse, unix_line_ends
 
 Lookup = Callable[[str], str | None]
 
@@ -323,6 +323,7 @@ class _Style:
     italic: bool = False
     colour: str | None = None
     link: str | None = None
+    file: str | None = None   # a kept file's Store name (PRESS-0483 § 4.4)
 
 
 _PLAIN = _Style()
@@ -353,9 +354,11 @@ class _Blocks:
 
 
 class _Converter:
-    def __init__(self, by_address: Lookup, by_id: Lookup, old_site: str):
+    def __init__(self, by_address: Lookup, by_id: Lookup, old_site: str,
+                 file_by_address: Lookup | None = None):
         self._by_address = by_address
         self._by_id = by_id
+        self._file_by_address = file_by_address
         self._old_site = bare_host(old_site)
         self._caption: str | None = None
         self._preformatted = 0
@@ -498,11 +501,20 @@ class _Converter:
                 self.dropped.append(f"a link on a picture, left out, the picture kept: {href}")
             self._children(node, style, blocks)
             return
+        kept = self._file_by_address(href) if href and self._file_by_address else None
         if not href:
             self._children(node, style, blocks)
+        elif kept is not None:
+            # PRESS-0483 § 4.4: a file mark, where it reads back as this name.
+            if _file_mark_holds(kept):
+                self._children(node, _replace(style, file=kept, link=None), blocks)
+            else:
+                self.dropped.append(f"a link to one of the site's own files, "
+                                    f"kept as plain words: {href}")
+                self._children(node, style, blocks)
         elif self._by_address(href) is not None:
-            # An entry cannot link into photographs/ or files/ (PRESS-0483),
-            # and the lookup answers for a picture as well as a file.
+            # An entry cannot link into photographs/ (PRESS-0483 § 4.4). The
+            # maintainer's lookup answers for a file as well.
             self.dropped.append(f"a link to one of the site's own pictures or files, "
                                 f"kept as plain words: {href}")
             self._children(node, style, blocks)
@@ -510,7 +522,7 @@ class _Converter:
             self.dropped.append(f"a link to the old site, kept as plain words: {href}")
             self._children(node, style, blocks)
         elif re.fullmatch(_LINK, href):
-            self._children(node, _replace(style, link=href), blocks)
+            self._children(node, _replace(style, link=href, file=None), blocks)
         else:
             self.dropped.append(f"a link Pressless cannot keep, kept as plain words: {href}")
             self._children(node, style, blocks)
@@ -622,8 +634,20 @@ def _host(address: str) -> str:
 # ------------------------------------------------------------ the marks ----
 
 
+def _file_mark_holds(name: str) -> bool:
+    """Whether a file mark naming `name` reads back as one naming it
+    (PRESS-0483 § 4.4): a `}` in the name ends the argument early."""
+    doc = parse(f"{{file: {name}}}x{{/}}")
+    nodes = (doc[0].lines[0].children
+             if len(doc) == 1 and isinstance(doc[0], Paragraph) and len(doc[0].lines) == 1
+             else ())
+    return (len(nodes) == 1 and isinstance(nodes[0], Span) and nodes[0].mark == "file"
+            and (nodes[0].arg or "").strip() == name)
+
+
 def _wrapped(text: str, style: _Style) -> str:
-    """One run in its marks: link outermost, then colour, bold, italic."""
+    """One run in its marks: a link or a file link outermost, then colour,
+    bold, italic."""
     if style.italic:
         text = f"*{text}*"
     if style.bold:
@@ -632,6 +656,8 @@ def _wrapped(text: str, style: _Style) -> str:
         text = f"{{{style.colour}}}{text}{{/}}"
     if style.link:
         text = f"{{link: {style.link}}}{text}{{/}}"
+    if style.file:
+        text = f"{{file: {style.file}}}{text}{{/}}"
     return text
 
 
@@ -699,17 +725,19 @@ def _marks(blocks: list[tuple], dropped: list[str]) -> str:
 
 def convert(body: str, picture_by_address: Lookup, picture_by_id: Lookup, *,
             old_site: str = "", markup: Callable[[str], bool] | None = None,
+            file_by_address: Lookup | None = None,
             ) -> tuple[str, tuple[str, ...]]:
     """One markup body in marks, and what it could not carry (§4.3).
 
     `old_site` is the WordPress site's host: a link to one of its pages is
     not a link to another site, and keeps only its words. A body `markup`
     rejects is passed through `autop` first (PRESS-0125 § 4.5); with no
-    `markup`, the body converts as it is.
+    `markup`, the body converts as it is. `file_by_address` gives a kept
+    file's Store name, and a link to it becomes a file mark (PRESS-0483).
     """
     if markup is not None:
         body = prepared(body, markup)
-    converter = _Converter(picture_by_address, picture_by_id, old_site)
+    converter = _Converter(picture_by_address, picture_by_id, old_site, file_by_address)
     blocks = _Blocks()
     converter.walk(_tree(body), _PLAIN, blocks)
     blocks.end_paragraph()

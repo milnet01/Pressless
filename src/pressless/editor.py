@@ -827,9 +827,10 @@ def _colours() -> dict:
     named, stand_in = {}, "\x00"
     picked = None
     for row in marks.MARKS:
-        if row.kind != "wrap" or row.content != "marks":
+        if row.kind != "wrap" or row.content != "marks" or row.needs_file_src:
             continue
-        opening = row.render(marks.Span(row.name, stand_in if row.arg else None, ()), "", str)
+        opening = row.render(marks.Span(row.name, stand_in if row.arg else None, ()), "", str,
+                             None)
         found = re.fullmatch(r'<span style="([^"]*)">', opening.partition("</")[0])
         if found is None:
             continue
@@ -944,7 +945,9 @@ _KIND_WORDS = {"paragraph": "script.entry.kind.paragraph", "photo": "script.entr
 _COLOUR_WORDS = {"accent": "editor.panel.colour.accent", "muted": "editor.panel.colour.muted"}
 # The marks.MARKS rows a quotation and a photograph built anew are written with.
 _QUOTE_MARK, _PHOTO_MARK = "quote", "photo"
-_TYPED = {row.name for row in marks.MARKS if row.kind == "wrap" and row.content == "marks"}
+# A row needing file_src is never typed on (PRESS-0483 § 4.6).
+_TYPED = {row.name for row in marks.MARKS
+          if row.kind == "wrap" and row.content == "marks" and not row.needs_file_src}
 
 
 def _typed(nodes: tuple) -> bool:

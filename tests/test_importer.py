@@ -2236,3 +2236,47 @@ def test_a_featured_image_opens_the_body(tmp_path):
     assert body("three") == "Plain.", body("three")
     assert any(d.slug == "three" and "featured image" in d.what for d in report.dropped), (
         report.dropped)
+
+
+# ------------------------------------- PRESS-0483: links to kept files ----
+
+
+def test_a_link_to_a_kept_file_becomes_a_file_mark(tmp_path):
+    """PRESS-0483 INV-7: a post's link to a held non-picture file Import kept
+    becomes a file mark naming its Store name, and is no longer listed. The
+    same upload path on another host is not the site's file.
+
+    Breaks when the lookup ignores the host, or answers for pictures."""
+    elsewhere = "https://elsewhere.example/wp-content/uploads/2019/05/notes.pdf"
+    site, report = _bring(tmp_path, _export(
+        _item(21, kind="attachment", status="inherit", attachment="2019/05/notes.pdf"),
+        _item(1, slug="one", body=(
+            f'<p><a href="{UPLOADS}/2019/05/notes.pdf">the notes</a> and '
+            '<a href="/wp-content/uploads/2019/05/notes.pdf">again</a> and '
+            f'<a href="{elsewhere}">elsewhere</a></p>'))),
+        {"2019/05/notes.pdf": b"%PDF- notes"})
+
+    body = store.read(store.path_for(site, "one", draft=False)).body
+    assert body == ("{file: notes.pdf}the notes{/} and {file: notes.pdf}again{/} and "
+                    f"{{link: {elsewhere}}}elsewhere{{/}}"), body
+    assert store.list_files(site) == ("notes.pdf",)
+    assert not [what for what in _whats(report, "one") if "notes.pdf" in what
+                and elsewhere not in what], _whats(report, "one")
+
+
+def test_a_file_name_marks_cannot_hold_stays_words(tmp_path):
+    """PRESS-0483 INV-8: Import writes a file mark only where it reads back as
+    that name; otherwise the words stay plain and are listed. Breaks when the
+    mark is written by string formatting alone, so `{file: a}b.pdf}` names a
+    file Pressless does not hold."""
+    address = f"{UPLOADS}/2019/05/a}}b.pdf"
+    site, report = _bring(tmp_path, _export(
+        _item(21, kind="attachment", status="inherit", attachment="2019/05/a}b.pdf"),
+        _item(1, slug="one", body=f'<p>See <a href="{address}">the notes</a>.</p>')),
+        {"2019/05/a}b.pdf": b"%PDF- notes"})
+
+    assert store.list_files(site) == ("a}b.pdf",)
+    body = store.read(store.path_for(site, "one", draft=False)).body
+    assert body == "See the notes.", body
+    assert ("a link to one of the site's own files, kept as plain words: "
+            f"{address}") in _whats(report, "one"), _whats(report, "one")

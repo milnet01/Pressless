@@ -215,8 +215,8 @@ the wrap rows whose content is marks also leaves out a row whose
 - **INV-4** — A published entry naming a kept file links it relative to
   its own page, and the build copies the file once.
   *Test:* `tests/test_builder.py::test_an_entry_links_a_kept_file`. An
-  entry four folders deep names `My Song.mp3`. The page holds
-  `href="../../../../files/My%20Song.mp3"`, and the site folder holds
+  entry five folders deep names `My Song.mp3`. The page holds
+  `href="../../../../../files/My%20Song.mp3"`, and the site folder holds
   `files/My Song.mp3` byte for byte. Two entries naming it write it once.
   A file named only inside a `>` quotation is copied too.
   *Breaks when:* `entry_page` misses a file mark inside a span or a

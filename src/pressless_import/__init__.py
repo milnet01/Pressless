@@ -40,7 +40,17 @@ from pressless.marks import render
 from pressless.paths import PREVIEW_ASSETS
 from pressless.progress import count as count_progress
 
-from ._html import Lookup, autop, convert, is_markup, prepared, visible_lines, wordpress_markup
+from ._html import (
+    Lookup,
+    _host,
+    autop,
+    bare_host,
+    convert,
+    is_markup,
+    prepared,
+    visible_lines,
+    wordpress_markup,
+)
 
 __all__ = [
     "FOLDER",
@@ -479,11 +489,15 @@ def _folded(name: str) -> str:
 
 def _attachments(channel: ET.Element, ns: dict[str, str], originals: Path, *,
                  strict: bool = True, is_photograph: Callable[[Path], bool] | None = None,
-                 ) -> tuple[dict[str, str], Lookup, Lookup, list[tuple[str, str]]]:
+                 old_site: str = "",
+                 ) -> tuple[dict[str, str], Lookup, Lookup, Lookup, list[tuple[str, str]]]:
     """Every attachment, a file as well as a photograph, whose original is
     in `originals`, by its upload path, with its Store name; the two
-    lookups, answering only for a photograph where `is_photograph` is given
-    (for every attachment held, where it is not);
+    picture lookups, answering only for a photograph where `is_photograph`
+    is given (for every attachment held, where it is not); the file lookup,
+    answering for an attachment that is not a photograph, by an address on
+    no host or on `old_site`, and never where `is_photograph` is not given
+    (PRESS-0483 § 4.4);
     and each attachment not held, with why. A
     name two attachments share, compared without regard to case, takes its
     upload month in front (decision 6). Where not `strict`, an attachment
@@ -534,17 +548,27 @@ def _attachments(channel: ET.Element, ns: dict[str, str], originals: Path, *,
         by_id_path[post_id] = upload_path
     pictures = {upload_path: name for upload_path, name in names.items()
                 if is_photograph is None or is_photograph(originals / upload_path)}
+    others = ({} if is_photograph is None else
+              {upload_path: name for upload_path, name in names.items()
+               if upload_path not in pictures})
+    old = bare_host(old_site)
 
-    def by_address(address: str) -> str | None:
+    def held_at(held: dict[str, str], address: str) -> str | None:
         upload_path = _upload_path(address)
         if upload_path is None:
             return None
-        return pictures.get(upload_path) or pictures.get(_RESIZED.sub("", upload_path))
+        return held.get(upload_path) or held.get(_RESIZED.sub("", upload_path))
+
+    def by_address(address: str) -> str | None:
+        return held_at(pictures, address)
 
     def by_id(post_id: str) -> str | None:
         return pictures.get(by_id_path.get(post_id, ""))
 
-    return names, by_address, by_id, unheld
+    def file_by_address(address: str) -> str | None:
+        return held_at(others, address) if _host(address) in ("", old) else None
+
+    return names, by_address, by_id, file_by_address, unheld
 
 
 # ------------------------------------------------------- the self-check ----
@@ -564,7 +588,7 @@ def _differences(body: str, text: str) -> list[str]:
     """§4.3: the lines a reader sees, before and after, and every difference
     listed -- the three the check allows named as such."""
     before = visible_lines(body)
-    after = visible_lines(render(text, lambda name: name))
+    after = visible_lines(render(text, lambda name: name, file_src=lambda name: name))
     addresses = html.unescape(body)
     found = []
     matcher = difflib.SequenceMatcher(a=before, b=after, autojunk=False)
@@ -591,13 +615,14 @@ def _differences(body: str, text: str) -> list[str]:
 
 
 def _convert(item: _Item, markup: Callable[[str], bool], by_address: Lookup,
-             by_id: Lookup, old_site: str) -> str:
+             by_id: Lookup, old_site: str, *, file_by_address: Lookup | None = None) -> str:
     """One body in marks, what it dropped and every difference the self-check
     found listed on the item. A body `markup` rejects is compared as `autop`
     gives it, since that is what a reader saw (PRESS-0125 § 4.5)."""
     source = prepared(item.body, markup)
     try:
-        text, whats = convert(source, by_address, by_id, old_site=old_site)
+        text, whats = convert(source, by_address, by_id, old_site=old_site,
+                              file_by_address=file_by_address)
         differences = _differences(source, text)
     except RecursionError:
         # Every unclosed tag nests the next, and the tree is walked
@@ -777,7 +802,7 @@ def run(export: Path, originals: Path, live_site: Path, templates: Path,
     channel, ns = read_in.channel, read_in.ns
     items = _items(channel, ns)
     renamed_slugs = _resolve(items)
-    names, by_address, by_id, unfetched = _attachments(channel, ns, originals)
+    names, by_address, by_id, _files, unfetched = _attachments(channel, ns, originals)
     old_site = _old_site(channel, ns)
     pages = _fixed_pages(live_site)
     furniture = _furniture(templates)
