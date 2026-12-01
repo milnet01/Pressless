@@ -331,15 +331,20 @@ Every single newline is a line break.
   any of them costs the site its categories, its tags or its by-year
   archive.
 - **A slug is one or more of `a-z`, `0-9`, `-` and own letters; it is
-  in NFC and is its own `casefold()`; and it is none of
+  in NFC, and each own letter in it, case-folded and composed (NFC),
+  is itself; and it is none of
   `con`, `prn`, `aux`, `nul`, `com1`–`com9` or `lpt1`–`lpt9`.**
   **An own letter** (`own_letter`) is a letter, mark or decimal digit
-  (Unicode categories `L*`, `M*`, `Nd`) whose Unicode name does not
-  hold `LATIN` and whose NFKD form holds no ASCII character: `п`, `λ`,
+  (Unicode categories `L*`, `M*`, `Nd`) whose Unicode name, and the
+  names in its `casefold()`, do not hold `LATIN`, and whose NFKD form
+  holds no ASCII character: `п`, `λ`,
   `你`, `ع`, `א`, but not `é`, `ａ` (fullwidth) or `K` (U+212A,
-  Kelvin sign). So no own letter is one a Latin name folds to, and none
-  is `/`, `\` or `.`. Within `a-z`, `0-9` and `-` the set is what
-  `safe_slug` already yields. The device names
+  Kelvin sign), nor `Ↄ` (U+2183), which case-folds to a Latin letter.
+  So no own letter is one a Latin name folds to, and none
+  is `/`, `\` or `.`. Composed, because `ΐ` (U+0390) case-folds to
+  three characters: plain `casefold()` would admit no spelling of it.
+  Within `a-z`, `0-9` and `-` the set is what `safe_slug` already
+  yields. The device names
   are a narrowing it does not make — decision 4's rule excludes
   nothing — so a resolved slug is not automatically an acceptable one.
   PRESS-0007 owns what happens next; §7's archive test, which may use
@@ -950,27 +955,34 @@ is true of a template is PRESS-0006's (§9).
 
 - **INV-15** — `exists(folder, slug)` answers `True` where either
   folder holds a file whose name, with `A`–`Z` folded to `a`–`z` and
-  each own letter case-folded, is `<slug>.txt`, and `False` where the
+  each own letter case-folded and composed (§ 4.2), is `<slug>.txt`,
+  and `False` where the
   only near match differs by a character that is neither.
   *Test:* `tests/test_store.py::test_exists_folds_the_whole_name` —
   create `drafts/Seaside.txt` by hand and assert `exists` reports
   `seaside` taken; the same for `published/SEASIDE.TXT`; then create
   `drafts/` + `"Kelvin.txt"` and assert `kelvin` is not taken; and
-  `drafts/Привет.txt` makes `привет` taken (PRESS-0175).
+  `drafts/Привет.txt` makes `привет` taken and `drafts/Ταΰγετος.txt`
+  makes `ταΰγετοσ` taken (PRESS-0175).
   *Breaks when:* `exists` compares the stem exactly, which is the
   shipped code and the Windows overwrite; or folds with `str.lower`
   or `str.casefold`, both of which turn `U+212A` into `k`.
 
 - **INV-17** — `fold_name` keeps another alphabet's letters and folds
-  a Latin name as `safe_slug` does, and every name it returns is a
-  legal slug.
+  a Latin name as `safe_slug` does, and every non-empty name it
+  returns meets § 4.2's rule but its device names: `fold_name` gives
+  `con` for `CON`, and `path_for` refuses it.
   *Test:* `tests/test_store.py::test_a_name_keeps_its_own_alphabet` —
   `fold_name` gives `привет-мир` for `Привет, мир!`, `λόγοσ` for
-  `Λόγος`, `你好-世界` for `你好，世界` and `cafe-ole` for `Café Olé!`,
-  and `""` for `—`; `path_for` accepts each result and refuses
-  `Привет`, `й` written as `и` and a combining breve, `é` and `a/b`.
+  `Λόγος`, `ταΰγετοσ` for `Ταΰγετος`, `你好-世界` for `你好，世界` and
+  `cafe-ole` for `Café Olé!`, and `""` for `—`; `path_for` accepts each
+  result and refuses `Привет`, `й` written as `и` and a combining breve,
+  `é` and `a/b`. `::test_every_name_fold_name_gives_is_one_path_for_takes`
+  folds every code point alone and asserts `path_for` accepts each
+  non-empty result.
   *Breaks when:* a Cyrillic letter is dropped, a final sigma is kept,
-  or `path_for` admits an upper-case or NFD name.
+  `path_for` admits an upper-case or NFD name, or the legal-name test
+  asks for plain `casefold()`.
 
 - **INV-16** — A file that begins with one UTF-8 byte-order mark
   reads as the same entry as the file without it, and `read` leaves
@@ -1199,7 +1211,7 @@ imports.
 | INV-14 | `tests/test_store.py::test_binning_keeps_the_bytes` and `::test_binning_refuses_a_path_outside_the_store` |
 | INV-15 | `tests/test_store.py::test_exists_folds_the_whole_name` |
 | INV-16 | `tests/test_store.py::test_a_byte_order_mark_is_not_part_of_the_header` |
-| INV-17 | `tests/test_store.py::test_a_name_keeps_its_own_alphabet` |
+| INV-17 | `tests/test_store.py::test_a_name_keeps_its_own_alphabet` and `::test_every_name_fold_name_gives_is_one_path_for_takes` |
 | That the file INV-15 reports taken is the one Windows would overwrite | **nothing** — this suite runs on Linux, where the two names are two files. Measured by hand on the Windows box for PRESS-0159; PRESS-0022's Windows run is where it could be observed |
 | §4.4's rule that no message or notice names a full path | `tests/test_failure_messages.py::test_no_store_failure_names_a_path`, which triggers each raising route and each notice under a temporary folder and asserts none names it |
 | The whole archive surviving a round trip (§7) | `tests/test_store_archive.py` — **but it skips wherever the export is absent OR no sibling generator is found at all (§7), so neither a green CI run nor a green push says anything about it. A generator that is present and will not serve — unloadable, renamed, or one of several candidates — FAILS rather than skipping (PRESS-0108)** |

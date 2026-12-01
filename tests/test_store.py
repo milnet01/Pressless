@@ -1736,6 +1736,8 @@ def test_exists_folds_the_whole_name(tmp_path):
     assert not exists(tmp_path, "kelvin"), "a look-alike outside A-Z took the address"
     (drafts / f"Привет{_SUFFIX}").write_text("another alphabet's own file")
     assert exists(tmp_path, "привет"), "a renamed Cyrillic draft left its address free"
+    (drafts / f"Ταΰγετος{_SUFFIX}").write_text("a letter whose case-fold decomposes")
+    assert exists(tmp_path, "ταΰγετοσ"), "a renamed Greek draft left its address free"
 
 
 def test_a_byte_order_mark_is_not_part_of_the_header(tmp_path):
@@ -2203,7 +2205,8 @@ def test_a_name_keeps_its_own_alphabet(tmp_path):
     returns is a legal slug. Breaks when a Cyrillic letter is dropped, a
     final sigma is kept, or path_for admits an upper-case or NFD name."""
     folded = {"Привет, мир!": "привет-мир", "Λόγος": "λόγοσ", "你好，世界": "你好-世界",
-              "Café Olé!": "cafe-ole", "—": "", "a" + chr(9) + "b": "ab", "Ｓｅａ ２": "sea-2"}
+              "Café Olé!": "cafe-ole", "—": "", "a" + chr(9) + "b": "ab", "Ｓｅａ ２": "sea-2",
+              "Ταΰγετος": "ταΰγετοσ"}
     assert {text: store_module.fold_name(text) for text in folded} == folded
     for name in (name for name in folded.values() if name):
         store_module.path_for(tmp_path, name, draft=True)
@@ -2212,4 +2215,22 @@ def test_a_name_keeps_its_own_alphabet(tmp_path):
         with pytest.raises(StoreError):
             store_module.path_for(tmp_path, refused, draft=True)
     assert store_module.own_letter("п") and store_module.own_letter("你")
-    assert not any(map(store_module.own_letter, ("é", "ａ", kelvin, "/", ".", "-")))
+    # U+2183 case-folds to a Latin letter, so it is not an own letter either.
+    assert not any(map(store_module.own_letter, ("é", "ａ", kelvin, "/", ".", "-", chr(0x2183))))
+
+
+def test_every_name_fold_name_gives_is_one_path_for_takes(tmp_path):
+    """PRESS-0005 INV-17, over every code point: a letter whose case-folded
+    form is no longer in NFC (Greek U+0390, U+03B0 and the polytonic
+    letters) or is Latin (U+2183) must not yield a name path_for refuses.
+    Breaks when the legal-name test asks for the plain casefold."""
+    names = {store_module.fold_name(chr(point)) for point in range(0x110000)
+             if not 0xD800 <= point <= 0xDFFF}
+    names.discard("")
+    refused = []
+    for name in sorted(names):
+        try:
+            store_module.path_for(tmp_path, name, draft=True)
+        except StoreError:
+            refused.append(name)
+    assert refused == []

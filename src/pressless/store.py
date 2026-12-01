@@ -148,8 +148,9 @@ def exists(folder: Path, slug: str) -> bool:
 
     Answered from the folder's own names rather than by composing the name
     and asking the platform, which resolves `<slug>.TXT` on Windows and not
-    on Linux (§4.3, PRESS-0067). The WHOLE name is folded, A-Z only: Windows
-    matches a hand-renamed `Seaside.txt` to `seaside` and a write of that slug
+    on Linux (§4.3, PRESS-0067). The WHOLE name is folded, as `_folded` says
+    -- A-Z and own letters (PRESS-0175), nothing else: Windows matches a
+    hand-renamed `Seaside.txt` to `seaside` and a write of that slug
     replaces it, while a look-alike such as the Kelvin sign stays a separate
     file there (measured, PRESS-0159). The slug is still refused here where
     it is illegal, so a caller handed a name the writer typed gets a
@@ -176,7 +177,7 @@ def list_slugs(folder: Path, *, draft: bool) -> tuple[str, ...]:
 
 
 def _slugs_in(handed: Path, *, draft: bool) -> set[str]:
-    """Every address one folder's files take, folded A-Z (§4.3, INV-15).
+    """Every address one folder's files take, `_folded` (§4.3, INV-15).
 
     `exists`'s alone. `list_slugs` does not fold the stem -- `Seaside.txt` is
     a name `path_for` refuses, so the listing passes it over and names it
@@ -211,19 +212,22 @@ _A_TO_Z = str.maketrans("ABCDEFGHIJKLMNOPQRSTUVWXYZ", "abcdefghijklmnopqrstuvwxy
 
 
 def _folded(name: str) -> str:
-    """`name` with A-Z folded to a-z and each own letter case-folded, as
-    Windows compares a file name (INV-15). Not `casefold` throughout: it
-    turns the Kelvin sign into k."""
-    return "".join(ch.casefold() if own_letter(ch) else ch for ch in name.translate(_A_TO_Z))
+    """`name` with A-Z folded to a-z and each own letter case-folded and
+    composed (NFC), as Windows compares a file name (INV-15). Not `casefold`
+    throughout: it turns the Kelvin sign into k. Composed, because the Greek
+    `ΐ` case-folds to three characters and a slug is in NFC."""
+    return "".join(unicodedata.normalize("NFC", ch.casefold()) if own_letter(ch) else ch
+                   for ch in name.translate(_A_TO_Z))
 
 
 def own_letter(ch: str) -> bool:
     """§ 4.2 (PRESS-0175): a letter, mark or decimal digit of an alphabet
     other than Latin. None is one a Latin name folds to, so none is a
-    look-alike of a-z or 0-9, and none is a separator."""
+    look-alike of a-z or 0-9, and none is a separator. Its case-fold is
+    checked too: U+2183, a Roman numeral, folds to a Latin letter."""
     category = unicodedata.category(ch)
     return ((category[0] in "LM" or category == "Nd")
-            and "LATIN" not in unicodedata.name(ch, "")
+            and not any("LATIN" in unicodedata.name(part, "") for part in ch + ch.casefold())
             and not any(part.isascii() for part in unicodedata.normalize("NFKD", ch)))
 
 
@@ -253,8 +257,8 @@ def fold_name(text: str) -> str:
 def _legal(name: str) -> bool:
     """§ 4.2's name rule but the device names."""
     return (bool(name) and unicodedata.normalize("NFC", name) == name
-            and name.casefold() == name
-            and all(ch in _ASCII_SLUG or own_letter(ch) for ch in name))
+            and all(ch in _ASCII_SLUG or own_letter(ch) for ch in name)
+            and _folded(name) == name)
 
 
 def read(path: Path) -> Entry:
