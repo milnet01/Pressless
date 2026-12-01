@@ -32,6 +32,7 @@ _MARKS = (
     ("rainbow", "wrap", "{rainbow}", "{/}"),
     ("photo", "block", "{photo:", None),
     ("link", "wrap", "{link:", "{/}"),
+    ("file", "wrap", "{file:", "{/}"),     # PRESS-0483
     ("quote", "prefix", ">", None),
     ("years_since", "value", "{years_since:", None),
 )
