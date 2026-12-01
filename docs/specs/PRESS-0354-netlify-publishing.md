@@ -1,7 +1,9 @@
 <!-- ants-spec-format: 1 -->
 # PRESS-0354 — Publish a site to Netlify, and move a GitHub site there
 
-**Status:** spec draft (2026-12-01).
+**Status:** accepted (2026-12-01). Gated for one round, the user's budget for
+a new spec; every verified finding fixed. § 15's questions 1 and 4 are
+settled before building.
 **Kind:** feature.
 **Source:** ROADMAP PRESS-0354 (user request 2026-11-13; host, sign-in and
 moving decided by the user 2026-12-01).
@@ -22,7 +24,8 @@ how many have been used.
 After this ships, a copy of Pressless that carries a registered Netlify app
 offers Netlify as a home for a site, both in first-run setup and as a move
 from Settings. Publish, the publish preview, Undo and the custom-address
-wizard work on a Netlify site with the same results a person sees on GitHub.
+wizard work on a Netlify site with the same results a person sees on GitHub,
+except where § 4.6 says Undo differs.
 The publish preview says how many times the site was published to Netlify in
 the last 30 days. A copy without a registered Netlify app behaves exactly as
 today. Publishing goes through one host seam, so a third host is a new module
@@ -126,22 +129,29 @@ class Host(Protocol):
     def publish(self, saved, folder, key, message, transport) -> publisher.Outcome: ...
     def remote_paths(self, saved, key, transport) -> tuple[str, ...]: ...
     def fetch_previous(self, saved, key, into, prefix, transport) -> publisher.Fetched: ...
-    def step_back(self, saved, folder, key, transport) -> publisher.Outcome: ...
+    def step_back(self, saved, key, fetched, transport) -> publisher.Outcome | None: ...
     def recent_publishes(self, saved, key, transport) -> int | None: ...
 
 def for_site(saved: Settings) -> Host: ...
 ```
 
-- `GitHub` wraps today's `publisher` functions unchanged. Its `step_back` is
-  today's `publishing.publish(emptying=True)`; its `recent_publishes` returns
-  `None` (no limit to show).
+- `GitHub` wraps today's `publisher` functions unchanged. Its `step_back`
+  sends nothing and returns `None`, and `undo.undo` then publishes the
+  reconciled Store as today (`publishing.publish(emptying=True)`), so `hosts`
+  never imports `publishing`. Its `recent_publishes` returns `None` (no limit
+  to show).
 - `Netlify` is `src/pressless/netlify.py` (§ 4.4).
 - `publishing.publish`, `publishing.preview`, `publishing._guard` and
   `undo.undo` call `hosts.for_site(saved)` in place of `publisher`.
   `publishing._refuse`'s take-over and starter checks run on GitHub sites only.
 - Both hosts raise `publisher`'s exception classes, so PRESS-0013's split
-  between a definite failure and an unknown outcome holds unchanged. Their
-  sentences come from the words table (PRESS-0242) and name the site's host.
+  between a definite failure and an unknown outcome holds unchanged. Netlify
+  adds `UnsendablePath(Refused)`, naming the file (§ 4.4 step 3);
+  `DeployFailed(Refused)`, carrying Netlify's `error_message`; and
+  `PreviousGone(NoPreviousState)` (§ 4.6 step 3). A 401 is `SignInRefused`.
+  The Face's sentence for each class comes from the words table (PRESS-0242);
+  on a Netlify site it takes the key's `.netlify` variant where one exists,
+  and `SignInRefused` links `/setup/netlify`.
 
 ### 4.3 Signing in, `src/pressless/netlify_signin.py` and `netlify_setup.py`
 
@@ -193,13 +203,14 @@ retry and wait rules for 429 and `X-RateLimit-Reset`.
    `required` once, `PUT /deploys/{id}/files/{path}` with
    `application/octet-stream`, using the first path carrying that SHA. Each
    file is hashed again before it is sent; a change refuses the publish.
-7. Poll until `ready` (success) or `error` (definite failure), up to 5
-   minutes.
+7. Poll until `ready` (success) or `error` (`DeployFailed`, definite), up
+   to 5 minutes.
 
 Nothing goes live until every required file is uploaded, then the deploy goes
-live at once. So a failure before the last upload is definite, and the live
-site is unchanged. A failure or timeout after the last upload, before `ready`
-is seen, is `OutcomeUnknown`.
+live at once. So a failure before the last required upload is definite, and
+the live site is unchanged. Where `required` is empty, the `POST` is the last
+write. A `POST` sent and not answered, and any failure or timeout after the
+last write before `ready` or `error` is seen, is `OutcomeUnknown`.
 Source: https://docs.netlify.com/deploy/deploy-overview/
 
 `pressless-files.json` is `{"format": 1, "files": {"<path>": "<sha1>"}}`,
@@ -207,7 +218,12 @@ covering every other file in the map, keys sorted, written with
 `separators=(",", ":")`. Its bytes depend only on the map, so an unchanged
 site gives an unchanged list.
 
-`plan` makes steps 1 to 5's reads and comparison, and no write.
+`plan` makes steps 1 to 5's reads and comparison, and no write. A `named`
+path (PRESS-0345) counts by presence alone, as on GitHub. In `plan` and in
+`publish`'s `Outcome`, `uploaded` is every map path whose SHA1 differs from
+the live one or that the live site lacks, and `removed` every live path not in
+the map. Neither lists `pressless-files.json`, and neither depends on
+`required`.
 
 `create_site(name, key)` sends `POST /sites` with
 `{"name": name, "processing_settings": {"html": {"pretty_urls": false}}}`, so
@@ -222,25 +238,37 @@ plan allows about 20 publishes a month across your whole account, fewer when
 your site is busy." From N ≥ 15 the line takes the warning style and adds "If
 the allowance runs out, Netlify takes every site on the account offline until
 next month." Publish and its button are unchanged (fixed layout). A failed
-count shows "Pressless could not ask Netlify how many publishes are left" and
-the preview carries on.
+count raises a `PublishError`; the preview catches it, shows "Pressless
+could not ask Netlify how many publishes are left", and carries on. `None`
+means only that the host has no limit.
 
 ### 4.6 Undo on Netlify
 
 1. `GET /sites/{id}` gives the live deploy, D.
 2. List ready production deploys. The previous deploy P is the one, other than
-   D, with the latest `published_at`. None means `NothingToUndo`.
+   D, with the latest `published_at`. None means `NoPreviousState`.
 3. Fetch `P.deploy_ssl_url + "/pressless-files.json"`, then each `content/`
    path it lists, into the fetch area. Downloads go only to the host named by
-   `deploy_ssl_url`, which must end `.netlify.app`. A missing list (P was not
-   made by Pressless) or a 404 (Netlify has deleted P) is `NothingToUndo`,
-   with a sentence saying which.
+   `deploy_ssl_url`, which must end `.netlify.app`. A 404 for the list is
+   `PreviousGone` where `GET /deploys/{P}` also answers 404 (Netlify has
+   deleted P), and `NoPreviousState` where it does not (P was not made by
+   Pressless). `Fetched.commit` is P's id.
 4. Reconcile the Store as today (PRESS-0015 § 4).
-5. `step_back`: `POST /sites/{id}/deploys/{P}/restore`. A 201 is success.
+5. `step_back`: `POST /sites/{id}/deploys/{P}/restore`, P being
+   `fetched.commit`. A 201 is success. A refusal is definite, and the Store is
+   put back as on GitHub. A request sent and not answered is `OutcomeUnknown`,
+   and the Store stays as Undo made it.
 
-Because P is chosen by publish time, a second Undo restores D again. That keeps
-PRESS-0015 § 3 decision 6's toggle whether or not a restore updates
-`published_at`. Netlify keeps a deploy for 30 days on the free plan, and
+A restore puts back P's published files, not a build of the Store as Undo
+leaves it. What the Store keeps that P lacks (PRESS-0015 § 4.4's files kept
+untouched, such as a newer template) reaches the site with the next publish,
+and the Undo page says so.
+
+Because P is chosen by publish time, a second Undo restores D again, whether
+or not a restore updates `published_at` (PRESS-0015 § 3 decision 6). After an
+Undo and a later publish, the next Undo reaches the deploy live before that
+publish only where a restore updates `published_at`; § 15 asks whether it
+does. Netlify keeps a deploy for 30 days on the free plan, and
 always keeps the published one and the latest one.
 Source: https://docs.netlify.com/deploy/manage-deploys/manage-deploys-overview/
 
@@ -270,7 +298,8 @@ Offered in Settings' `connection` section on a GitHub site, where
 4. **Switch.** Only after `ready`: save Settings with `host = "netlify"`,
    `netlify_site`, `credentials.netlify_account`, and `site_address` set to
    the Netlify site's `ssl_url`, unless `site_address` is a custom address,
-   which is kept.
+   which is kept. A kept custom address is then set on the Netlify site by
+   § 4.9's `PATCH`, and the last page shows § 4.9's records.
 
 The move sends no write to GitHub. Undo cannot step back past the move: the
 first Netlify deploy has no earlier one.
@@ -283,10 +312,14 @@ first Netlify deploy has no earlier one.
 |---|---|---|
 | apex | A | `75.2.60.5` |
 | `www` or another subdomain | CNAME | `<name>.netlify.app` |
+| `netlify-challenge`, for a subdomain only | TXT | a random value Pressless makes |
 
-Next sends `PATCH /sites/{id}` with `{"custom_domain": domain, "force_ssl": true}`.
-The DNS check compares against those values. HTTPS is Netlify's: the wizard
-checks that `https://<domain>/` answers, and writes no `CNAME` file.
+Next sends `PATCH /sites/{id}` with `{"custom_domain": domain}`, adding
+`txt_record_value` (that random value) for a subdomain. The DNS check passes
+an apex whose only address is `75.2.60.5`, and a subdomain whose addresses
+equal those `<name>.netlify.app` resolves to. HTTPS is Netlify's: the wizard
+checks that `https://<domain>/` answers, then sends `{"force_ssl": true}`, and
+writes no `CNAME` file.
 Source: https://docs.netlify.com/domains-https/custom-domains/
 Source: https://developers.netlify.com/guides/adding-your-domain-using-netlify-api
 
@@ -326,7 +359,8 @@ carries an arrow.
   exception's text or a published file.
   *Test:* `tests/test_netlify_signin.py::test_the_pass_is_never_written`,
   with a sentinel pass, scanning every page served, the log, the progress
-  file and every request body sent to `/deploys`.
+  file, every request body sent to `/deploys`, and the text of every
+  exception raised.
   *Breaks when:* any of those holds the sentinel.
 
 - **INV-5** — A publish whose map equals the live files sends no write.
@@ -343,11 +377,14 @@ carries an arrow.
   *Breaks when:* the untouchable file is dropped or uploaded, the stale file
   stays, or the shared SHA is sent twice.
 
-- **INV-7** — A failure before the last required upload is a definite failure;
-  a failure after it, before `ready` is seen, is `OutcomeUnknown`.
+- **INV-7** — A deploy ending `error`, or a failure before the last required
+  upload, is a definite failure. An unanswered `POST`, or a failure after the
+  last write (the `POST` where `required` is empty) before `ready` or `error`
+  is seen, is `OutcomeUnknown`.
   *Test:* `tests/test_netlify.py::test_failure_before_last_upload_is_definite`,
-  `::test_failure_after_last_upload_is_unknown`.
-  *Breaks when:* the two are classified the same way.
+  `::test_failure_after_last_upload_is_unknown`,
+  `::test_failure_with_nothing_required_is_unknown`.
+  *Breaks when:* any of those cases is classified the other way.
 
 - **INV-8** — A file that changes between hashing and upload refuses the
   publish, and no later upload is sent.
@@ -359,8 +396,8 @@ carries an arrow.
   *Test:* `tests/test_netlify.py::test_unsendable_paths_are_refused`.
   *Breaks when:* a request is sent first, or the sentence omits the path.
 
-- **INV-10** — `plan` sends only GETs, and its uploaded and removed paths equal
-  what `publish` would send for the same folder.
+- **INV-10** — `plan` sends only GETs, and its `uploaded` and `removed` equal
+  `publish`'s `Outcome` for the same folder (§ 4.4).
   *Test:* `tests/test_netlify.py::test_plan_writes_nothing_and_agrees`.
   *Breaks when:* plan sends any non-GET, or the two disagree on the fixture.
 
@@ -377,7 +414,8 @@ carries an arrow.
   first press replaced.
   *Test:* `tests/test_undo.py::test_netlify_undo_restores_and_toggles`, run
   once with a fake that updates `published_at` on restore and once with one
-  that does not.
+  that does not. With the first it also runs publish, publish, Undo, publish,
+  Undo, and the last Undo restores the deploy live before the third publish.
   *Breaks when:* the second press restores a third deploy, or a new deploy is
   created.
 
@@ -388,7 +426,8 @@ carries an arrow.
   *Breaks when:* any download goes to another host.
 
 - **INV-14** — With no earlier deploy, no `pressless-files.json`, or a 404 for
-  it, Undo raises `NothingToUndo` and changes no Store file.
+  P itself, Undo raises `NoPreviousState` or `PreviousGone` and changes no
+  Store file.
   *Test:* `tests/test_undo.py::test_netlify_nothing_to_undo`, three cases.
   *Breaks when:* any case writes the Store or restores a deploy.
 
@@ -418,6 +457,12 @@ carries an arrow.
   *Breaks when:* the sentinel pass is in the file, or the account is not
   re-pointed.
 
+- **INV-19** — `create_site` sends `POST /sites` with `pretty_urls: false`, and
+  a 422 naming `subdomain` is a taken name.
+  *Test:* `tests/test_netlify.py::test_create_site`.
+  *Breaks when:* the body lacks `pretty_urls: false`, or the 422 shows as any
+  other failure.
+
 ## 6. Failure modes
 
 | What breaks | What the person sees | State after |
@@ -439,7 +484,7 @@ carries an arrow.
 |---|---|
 | `tests/test_settings.py` | INV-1 |
 | `tests/test_netlify_signin.py` | INV-2, INV-3, INV-4 |
-| `tests/test_netlify.py` | INV-5, INV-6, INV-7, INV-8, INV-9, INV-10, INV-11 |
+| `tests/test_netlify.py` | INV-5, INV-6, INV-7, INV-8, INV-9, INV-10, INV-11, INV-19 |
 | `tests/test_publishing.py` | INV-11 (the warning) |
 | `tests/test_undo.py` | INV-12, INV-13, INV-14 |
 | `tests/test_netlify_setup.py` | INV-15 |
@@ -489,9 +534,9 @@ move a GitHub test site, add a custom address on a test subdomain.
 
 | Rule | What catches a breach |
 |------|----------------------|
-| INV-1 to INV-18 | the tests § 5 names |
+| INV-1 to INV-19 | the tests § 5 names |
 | § 4.3 step 2: the fragment is cleared | **nothing** — a browser behaviour no unit test drives; the by-hand run in § 7 looks at the address bar |
-| § 4.4: Netlify serves files as built | Partial: `create_site` sends `pretty_urls: false` (INV-6's fixture records it); that Netlify honours it, only the by-hand run |
+| § 4.4: Netlify serves files as built | Partial: `create_site` sends `pretty_urls: false` (INV-19); that Netlify honours it, only the by-hand run |
 | § 4.6: a restore costs no credit | **nothing** — Netlify's statement, which Pressless cannot observe |
 | § 4.9: HTTPS comes up | Partial: the wizard's check that `https://<domain>/` answers; how long it takes, nothing |
 | the move page lists the files left on GitHub | **nothing** — the page is read by the person |
@@ -546,3 +591,7 @@ that needs a guard.
    pages do not say; § 4.5 assumes it does, which only over-warns.
 3. **Should an older Pressless refuse a Netlify site?** An older copy ignores
    `host`. A site file is the only way one would meet it.
+4. **Does a restore set the restored deploy's `published_at`?** The API
+   description does not say. The maintainer's first by-hand restore settles
+   it, before building § 4.6. If it does not, P must be chosen another way
+   (§ 4.6).
