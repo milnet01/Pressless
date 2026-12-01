@@ -10150,6 +10150,9 @@ A site can be published to a free host other than GitHub Pages.
   2026-11-24: the import report's wording is fixed in de7e998 (a kept
   picture is no longer called a file that is not a picture). The entry
   links to files/ stay open, moved to 1.3.0 by the user's decision.
+  2026-12-01: spec docs/specs/PRESS-0483-entries-link-kept-files.md
+  drafted (ecb05a4) and reviewed one round (4383e18): 4 findings
+  fixed, 1 dismissed; ready to build.
   **Layman:** A brought-in post's links to its own files point at the copies Pressless kept.
   Kind: review-fix.
   Source: review-2026-11-23.
