@@ -12,16 +12,18 @@
 from __future__ import annotations
 
 import base64
+import dataclasses
 import json
 import warnings
 from datetime import datetime
 from pathlib import Path
 
 import pytest
+import test_netlify as netlify_fake
 from test_publisher import _blob_hash, _listing, _reads, _Transport, _writes
 from test_publishing import _binned, _entry, _folder, _settings, _state
 
-from pressless import builder, face, log, publisher, store, undo
+from pressless import builder, face, log, netlify, publisher, publishing, settings, store, undo
 from pressless import look as starter_look
 
 KEY = "ghp_SENTINELundoKEY0123456789abcd"
@@ -1073,3 +1075,111 @@ def test_a_demotion_cut_short_is_settled_by_the_next_press(tmp_path, monkeypatch
         "the cut-short demotion left a draft without the mark, which no press "
         "settles")
     assert left.body == "Newer words."
+
+
+# ------------------------------------------- PRESS-0354 § 4.6: Undo on Netlify ---
+
+
+def _on_netlify(folder: Path) -> settings.Settings:
+    saved = dataclasses.replace(
+        _settings(folder), host="netlify", netlify_site=netlify_fake.SITE, repository="",
+        credentials=settings.Credentials(store="keyring", github_account="github",
+                                         google_account=None, netlify_account="netlify"))
+    settings.save(folder, saved)
+    return saved
+
+
+def _publish_netlify(folder: Path, fake: netlify_fake.FakeNetlify, *slugs: str) -> str:
+    """Publish the site with `slugs` added as published entries; the live deploy."""
+    for slug in slugs:
+        store.write(folder, _entry(slug, body=f"About {slug}."), draft=False)
+    publishing.publish(folder, settings.load(folder), KEY, entry=None, transport=fake)
+    return fake.live
+
+
+@pytest.mark.parametrize("restore_updates", [True, False])
+def test_netlify_undo_restores_and_toggles(tmp_path, restore_updates):
+    """PRESS-0354 INV-12: Undo restores the deploy with the latest
+    `published_at` other than the live one, its only write is the restore,
+    and a second press restores the deploy the first replaced. Breaks when
+    the second press restores a third deploy, or a new deploy is made."""
+    folder = _folder(tmp_path)
+    _on_netlify(folder)
+    fake = netlify_fake.FakeNetlify(restore_updates=restore_updates)
+    first = _publish_netlify(folder, fake, "seaside")
+    second = _publish_netlify(folder, fake, "harbour")
+    assert first != second
+    made = len(fake.deploys)
+
+    fake.requests.clear()
+    result = undo.undo(folder, settings.load(folder), KEY, transport=fake)
+    assert fake.live == first
+    assert [(method, url.rsplit("/", 1)[-1]) for method, url, _ in fake.writes()] == [
+        ("POST", "restore")]
+    assert len(fake.deploys) == made
+    assert result.demoted == ("harbour",)
+    assert "harbour" in store.list_slugs(folder, draft=True)
+
+    undo.undo(folder, settings.load(folder), KEY, transport=fake)
+    assert fake.live == second
+    assert "harbour" in store.list_slugs(folder, draft=False)
+
+    if restore_updates:
+        # publish, publish, Undo, publish, Undo: the last Undo reaches the
+        # deploy live before the third publish, which the first Undo restored.
+        undo.undo(folder, settings.load(folder), KEY, transport=fake)
+        assert fake.live == first
+        third = _publish_netlify(folder, fake, "lighthouse")
+        assert third not in (first, second)
+        undo.undo(folder, settings.load(folder), KEY, transport=fake)
+        assert fake.live == first
+
+
+def test_netlify_undo_downloads_only_from_the_deploy(tmp_path):
+    """PRESS-0354 INV-13: Undo downloads only from the earlier deploy's own
+    address, and only where it is Netlify's. Breaks when any download goes to
+    another host."""
+    folder = _folder(tmp_path)
+    _on_netlify(folder)
+    fake = netlify_fake.FakeNetlify()
+    first = _publish_netlify(folder, fake, "seaside")
+    _publish_netlify(folder, fake, "harbour")
+    before = _files_under(folder)
+    fake.deploys[first]["deploy_ssl_url"] = "https://d1--sea.example.org"
+    fake.requests.clear()
+
+    with pytest.raises(publisher.PublishError):
+        undo.undo(folder, settings.load(folder), KEY, transport=fake)
+    assert all(url.startswith(netlify_fake.API) for _, url, _ in fake.requests)
+    assert fake.writes() == []
+    assert _files_under(folder) == before
+
+
+@pytest.mark.parametrize("case", ["no earlier deploy", "not made by Pressless",
+                                  "deleted by Netlify"])
+def test_netlify_nothing_to_undo(tmp_path, case):
+    """PRESS-0354 INV-14: with no earlier deploy, no `pressless-files.json`,
+    or a 404 for the earlier deploy itself, Undo raises NoPreviousState or
+    PreviousGone and changes no Store file. Breaks when any case writes the
+    Store or restores a deploy."""
+    folder = _folder(tmp_path)
+    _on_netlify(folder)
+    fake = netlify_fake.FakeNetlify()
+    if case == "not made by Pressless":
+        fake.seed({"index.html": b"<p>someone else's</p>"})
+    first = _publish_netlify(folder, fake, "seaside")
+    if case == "deleted by Netlify":
+        _publish_netlify(folder, fake, "harbour")
+        fake.fail = lambda method, url, _: ((404, {"message": "Not Found"})
+                                            if first in url else None)
+    before = _files_under(folder)
+    fake.requests.clear()
+
+    expected = (netlify.PreviousGone if case == "deleted by Netlify"
+                else publisher.NoPreviousState)
+    with pytest.raises(expected) as refused:
+        undo.undo(folder, settings.load(folder), KEY, transport=fake)
+    if case != "deleted by Netlify":
+        assert not isinstance(refused.value, netlify.PreviousGone)
+    assert fake.writes() == []
+    assert _files_under(folder) == before
