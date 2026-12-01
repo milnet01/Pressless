@@ -2419,7 +2419,7 @@
   ],
   "failure.github_signin.Pending.next": [
    "9e9fd091",
-   "Typ de code op de pagina van GitHub, klik op Authorize en probeer het dan opnieuw."
+   "Typ de code op de pagina van GitHub, klik op Autoriseren (Authorize) en probeer het dan opnieuw."
   ],
   "failure.github_signin.Pending.what": [
    "56f5cf02",
@@ -3103,7 +3103,7 @@
   ],
   "github_setup.not_heard": [
    "4348ebc1",
-   "GitHub heeft nog niets van je gehoord. Typ de code op de pagina van GitHub, klik op Authorize en klik dan hier op Volgende."
+   "GitHub heeft nog niets van je gehoord. Typ de code op de pagina van GitHub, klik op Autoriseren (Authorize) en klik dan hier op Volgende."
   ],
   "github_setup.title": [
    "47e9895d",
@@ -3115,7 +3115,7 @@
   ],
   "github_setup.type_it": [
    "832b672d",
-   "Typ deze code op de pagina van GitHub, klik op Authorize en klik dan hier op Volgende."
+   "Typ deze code op de pagina van GitHub, klik op Autoriseren (Authorize) en klik dan hier op Volgende."
   ],
   "github_setup.unavailable": [
    "f1e70b95",
@@ -4875,7 +4875,7 @@
   ],
   "publishing.takeover.steps": [
    "022b8a72",
-   "Verwijder eerst zelf het buildbestand, want Pressless mag het niet wijzigen. Klik op elke link hieronder. Die opent GitHub in een nieuw tabblad. Klik daar op Commit changes en kom dan hier terug."
+   "Verwijder eerst zelf het buildbestand, want Pressless mag het niet wijzigen. Klik op elke link hieronder. Die opent GitHub in een nieuw tabblad. Klik daar op Wijzigingen committen (Commit changes) en kom dan hier terug."
   ],
   "publishing.takeover.still_there": [
    "385d298e",
@@ -5827,11 +5827,11 @@
   ],
   "setup.new_repository.3": [
    "fa131e81",
-   "Kies <b>Public</b>. GitHub host sites alleen gratis vanuit publieke repositories."
+   "Kies <b>Openbaar (Public)</b>. GitHub host sites alleen gratis vanuit publieke repositories."
   ],
   "setup.new_repository.4": [
    "bad217a0",
-   "Klik op <b>Create repository</b>. Laat al het andere zoals het is."
+   "Klik op <b>Repository maken (Create repository)</b>. Laat al het andere zoals het is."
   ],
   "setup.new_repository.happening": [
    "cc93ef31",

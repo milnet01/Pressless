@@ -5519,15 +5519,15 @@
   ],
   "setup.help.measurement_id.2": [
    "79104a28",
-   "按一下左下角的齒輪<b>管理</b>。"
+   "按一下左下角的齒輪<b>管理（Admin）</b>。"
   ],
   "setup.help.measurement_id.3": [
    "34eb63d7",
-   "在<b>資料收集和修改</b>下方，按一下<b>資料串流</b>，再按你網站的串流。如果沒有，請按一下<b>新增串流</b>，再按<b>網站</b>，然後輸入你網站的網址。"
+   "在<b>資料收集和修改（Data collection and modification）</b>下方，按一下<b>資料串流（Data streams）</b>，再按你網站的串流。如果沒有，請按一下<b>新增串流（Add stream）</b>，再按<b>網站（Web）</b>，然後輸入你網站的網址。"
   ],
   "setup.help.measurement_id.4": [
    "e70ce3b9",
-   "複製<b>評估 ID</b>。它以 G- 開頭。"
+   "複製<b>評估 ID（Measurement ID）</b>。它以 G- 開頭。"
   ],
   "setup.help.repository": [
    "79cec522",
@@ -5543,7 +5543,7 @@
   ],
   "setup.help.site_address.named": [
    "0ff3494b",
-   "名為 <b>your-name.github.io</b> 的存放庫，網址是 https://your-name.github.io。其他名稱的網址則是 https://your-name.github.io/<i>名稱</i>/。如果你在那個頁面的 <b>Custom domain</b> 下方為網站設定了自己的網域，請改為輸入那個網域。"
+   "名為 <b>your-name.github.io</b> 的存放庫，網址是 https://your-name.github.io。其他名稱的網址則是 https://your-name.github.io/<i>名稱</i>/。如果你在那個頁面的 <b>自訂網域（Custom domain）</b> 下方為網站設定了自己的網域，請改為輸入那個網域。"
   ],
   "setup.help.site_description": [
    "50d940f5",
@@ -5687,11 +5687,11 @@
   ],
   "setup.install.3": [
    "ac4ea87e",
-   "在 <b>for these repositories</b> 下方，保持選擇 <b>All repositories</b>。Pressless 最後會縮小範圍。"
+   "在 <b>這些存放庫（for these repositories）</b> 下方，保持選擇 <b>所有存放庫（All repositories）</b>。Pressless 最後會縮小範圍。"
   ],
   "setup.install.4": [
    "4d18a292",
-   "按一下 <b>Install</b>，然後回到這裡按<b>下一步</b>。"
+   "按一下 <b>安裝（Install）</b>，然後回到這裡按<b>下一步</b>。"
   ],
   "setup.install.already": [
    "758303b8",
@@ -7091,7 +7091,7 @@
   ],
   "votes_setup.step.4": [
    "5bb19f18",
-   "在 <b>Authentication</b> 中按<b>開始使用（Get started）</b>，然後開啟<b>匿名（Anonymous）</b>登入方式。"
+   "在 <b>驗證（Authentication）</b> 中按<b>開始使用（Get started）</b>，然後開啟<b>匿名（Anonymous）</b>登入方式。"
   ],
   "votes_setup.step.5": [
    "df6ca418",

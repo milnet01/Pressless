@@ -2425,7 +2425,7 @@
   ],
   "failure.github_signin.Pending.next": [
    "9e9fd091",
-   "יש להקליד את הקוד בדף של GitHub, ללחוץ על Authorize, ואז לנסות שוב."
+   "יש להקליד את הקוד בדף של GitHub, ללחוץ על \"הרשאה (Authorize)\", ואז לנסות שוב."
   ],
   "failure.github_signin.Pending.what": [
    "56f5cf02",
@@ -4941,7 +4941,7 @@
   ],
   "publishing.takeover.steps": [
    "022b8a72",
-   "קודם יש להסיר בעצמך את קובץ הבנייה, כי ל-Pressless אסור לשנות אותו. יש ללחוץ על כל קישור למטה. הוא פותח את GitHub בכרטיסייה חדשה. שם יש ללחוץ על Commit changes, ואז לחזור לכאן."
+   "קודם יש להסיר בעצמך את קובץ הבנייה, כי ל-Pressless אסור לשנות אותו. יש ללחוץ על כל קישור למטה. הוא פותח את GitHub בכרטיסייה חדשה. שם יש ללחוץ על \"אישור השינויים (Commit changes)\", ואז לחזור לכאן."
   ],
   "publishing.takeover.still_there": [
    "385d298e",
@@ -5618,7 +5618,7 @@
   ],
   "setup.help.site_address.named": [
    "0ff3494b",
-   "מאגר בשם <b>your-name.github.io</b> נמצא בכתובת https://your-name.github.io. כל שם אחר נמצא בכתובת https://your-name.github.io/<i>the-name</i>/. אם נתת לאתר דומיין משלך תחת <b>Custom domain</b> בדף הזה, יש להקליד אותו במקום."
+   "מאגר בשם <b>your-name.github.io</b> נמצא בכתובת https://your-name.github.io. כל שם אחר נמצא בכתובת https://your-name.github.io/<i>the-name</i>/. אם נתת לאתר דומיין משלך תחת <b>דומיין מותאם אישית (Custom domain)</b> בדף הזה, יש להקליד אותו במקום."
   ],
   "setup.help.site_description": [
    "50d940f5",

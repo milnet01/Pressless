@@ -2431,7 +2431,7 @@
   ],
   "failure.github_signin.Pending.next": [
    "9e9fd091",
-   "اكتب الرمز في صفحة GitHub، وانقر Authorize، ثم حاول مرة أخرى."
+   "اكتب الرمز في صفحة GitHub، وانقر «تفويض» (Authorize)، ثم حاول مرة أخرى."
   ],
   "failure.github_signin.Pending.what": [
    "56f5cf02",
@@ -3107,7 +3107,7 @@
   ],
   "github_setup.how.3": [
    "53fb70b5",
-   "انقر <b>Authorize</b> في صفحة GitHub."
+   "انقر <b>تفويض (Authorize)</b> في صفحة GitHub."
   ],
   "github_setup.how.4": [
    "ab21827c",
@@ -3115,7 +3115,7 @@
   ],
   "github_setup.not_heard": [
    "4348ebc1",
-   "لم يتلقَّ GitHub ردك بعد. اكتب الرمز في صفحة GitHub، وانقر Authorize، ثم انقر «التالي» هنا."
+   "لم يتلقَّ GitHub ردك بعد. اكتب الرمز في صفحة GitHub، وانقر «تفويض» (Authorize)، ثم انقر «التالي» هنا."
   ],
   "github_setup.title": [
    "47e9895d",
@@ -3127,7 +3127,7 @@
   ],
   "github_setup.type_it": [
    "832b672d",
-   "اكتب هذا الرمز في صفحة GitHub، وانقر Authorize، ثم انقر «التالي» هنا."
+   "اكتب هذا الرمز في صفحة GitHub، وانقر «تفويض» (Authorize)، ثم انقر «التالي» هنا."
   ],
   "github_setup.unavailable": [
    "f1e70b95",
@@ -5007,7 +5007,7 @@
   ],
   "publishing.takeover.steps": [
    "022b8a72",
-   "أولًا، احذف ملف البناء بنفسك، لأن Pressless غير مسموح له بتغييره. انقر كل رابط أدناه. يفتح GitHub في علامة تبويب جديدة. انقر Commit changes هناك، ثم عُد إلى هنا."
+   "أولًا، احذف ملف البناء بنفسك، لأن Pressless غير مسموح له بتغييره. انقر كل رابط أدناه. يفتح GitHub في علامة تبويب جديدة. انقر «حفظ التغييرات» (Commit changes) هناك، ثم عُد إلى هنا."
   ],
   "publishing.takeover.still_there": [
    "385d298e",
@@ -5689,11 +5689,11 @@
   ],
   "setup.help.site_address": [
    "1a26d74f",
-   "العنوان الذي يكتبه الناس للوصول إلى موقعك، بدءًا بـ https://. على GitHub، افتح مستودع موقعك وانقر <b>Settings</b>، ثم <b>Pages</b>: عندما يصبح الموقع متاحًا، يظهر عنوانه هناك."
+   "العنوان الذي يكتبه الناس للوصول إلى موقعك، بدءًا بـ https://. على GitHub، افتح مستودع موقعك وانقر <b>الإعدادات (Settings)</b>، ثم <b>Pages</b>: عندما يصبح الموقع متاحًا، يظهر عنوانه هناك."
   ],
   "setup.help.site_address.named": [
    "0ff3494b",
-   "المستودع المسمّى <b>your-name.github.io</b> يكون على https://your-name.github.io. وأي اسم آخر يكون على https://your-name.github.io/<i>the-name</i>/. إن أعطيت موقعك نطاقًا خاصًا بك تحت <b>Custom domain</b> في تلك الصفحة، فاكتبه بدلًا من ذلك."
+   "المستودع المسمّى <b>your-name.github.io</b> يكون على https://your-name.github.io. وأي اسم آخر يكون على https://your-name.github.io/<i>the-name</i>/. إن أعطيت موقعك نطاقًا خاصًا بك تحت <b>نطاق مخصص (Custom domain)</b> في تلك الصفحة، فاكتبه بدلًا من ذلك."
   ],
   "setup.help.site_description": [
    "50d940f5",
@@ -5833,19 +5833,19 @@
   ],
   "setup.install.2": [
    "83eadfbb",
-   "إن طلب منك GitHub اختيار مستخدم، فانقر <b>Continue</b> بجانب <b>{account}</b>."
+   "إن طلب منك GitHub اختيار مستخدم، فانقر <b>متابعة (Continue)</b> بجانب <b>{account}</b>."
   ],
   "setup.install.3": [
    "ac4ea87e",
-   "تحت <b>for these repositories</b>، أبقِ <b>All repositories</b> مختارًا. يضيّق Pressless ذلك في النهاية."
+   "تحت <b>لهذه المستودعات (for these repositories)</b>، أبقِ <b>كل المستودعات (All repositories)</b> مختارًا. يضيّق Pressless ذلك في النهاية."
   ],
   "setup.install.4": [
    "4d18a292",
-   "انقر <b>Install</b>، ثم عُد إلى هنا وانقر <b>التالي</b>."
+   "انقر <b>تثبيت (Install)</b>، ثم عُد إلى هنا وانقر <b>التالي</b>."
   ],
   "setup.install.already": [
    "758303b8",
-   "إن عرض GitHub إعدادات بدلًا من ذلك، من دون زر <b>Install</b>، فلدى Pressless الإذن بالفعل. عُد إلى هنا وانقر <b>التالي</b>."
+   "إن عرض GitHub إعدادات بدلًا من ذلك، من دون زر <b>تثبيت (Install)</b>، فلدى Pressless الإذن بالفعل. عُد إلى هنا وانقر <b>التالي</b>."
   ],
   "setup.install.happening": [
    "a77c1b3c",
@@ -5937,31 +5937,31 @@
   ],
   "setup.narrow": [
    "22dac239",
-   "يستطيع تطبيق Pressless الوصول إلى كل مستودع في حسابك. لجعله لا يصل إلا إلى مستودع موقعك: على GitHub، انقر صورتك، ثم <b>Settings</b>، ثم <b>Applications</b>. انقر <b>Configure</b> بجانب <b>Pressless App</b>، واختر <b>Only select repositories</b>، واختر <b>{repository}</b>، وانقر <b>Save</b>."
+   "يستطيع تطبيق Pressless الوصول إلى كل مستودع في حسابك. لجعله لا يصل إلا إلى مستودع موقعك: على GitHub، انقر صورتك، ثم <b>الإعدادات (Settings)</b>، ثم <b>التطبيقات (Applications)</b>. انقر <b>تهيئة (Configure)</b> بجانب <b>Pressless App</b>، واختر <b>المستودعات المحددة فقط (Only select repositories)</b>، واختر <b>{repository}</b>، وانقر <b>حفظ (Save)</b>."
   ],
   "setup.new_key.1": [
    "e7612ac1",
-   "على GitHub، انقر صورتك في أعلى اليمين، ثم <b>Settings</b>."
+   "على GitHub، انقر صورتك في أعلى اليمين، ثم <b>الإعدادات (Settings)</b>."
   ],
   "setup.new_key.2": [
    "1ff5c047",
-   "في أسفل القائمة اليسرى، انقر <b>Developer settings</b>، ثم <b>Personal access tokens</b>، ثم <b>Fine-grained tokens</b>."
+   "في أسفل القائمة اليسرى، انقر <b>إعدادات المطوّر (Developer settings)</b>، ثم <b>رموز الوصول الشخصية (Personal access tokens)</b>، ثم <b>رموز دقيقة التحكم (Fine-grained tokens)</b>."
   ],
   "setup.new_key.3": [
    "0e2c490e",
-   "انقر <b>Generate new token</b>. سمّه <b>Pressless</b>، واختر مدة صلاحيته. عندما تنتهي، أنشئ مفتاحًا جديدًا بالطريقة نفسها والصقه في الإعدادات."
+   "انقر <b>إنشاء رمز جديد (Generate new token)</b>. سمّه <b>Pressless</b>، واختر مدة صلاحيته. عندما تنتهي، أنشئ مفتاحًا جديدًا بالطريقة نفسها والصقه في الإعدادات."
   ],
   "setup.new_key.4": [
    "0cc91817",
-   "تحت <b>Repository access</b>، اختر <b>Only select repositories</b>، ثم مستودع موقعك."
+   "تحت <b>الوصول إلى المستودع (Repository access)</b>، اختر <b>المستودعات المحددة فقط (Only select repositories)</b>، ثم مستودع موقعك."
   ],
   "setup.new_key.5": [
    "a2b102d9",
-   "تحت <b>Repository permissions</b>، اضبط كلًّا من <b>Contents</b> و<b>Pages</b> و<b>Administration</b> على <b>Read and write</b>. يحتاج Pressless إلى Administration لتشغيل موقعك."
+   "تحت <b>أذونات المستودع (Repository permissions)</b>، اضبط كلًّا من <b>المحتويات (Contents)</b> و<b>Pages</b> و<b>الإدارة (Administration)</b> على <b>قراءة وكتابة (Read and write)</b>. يحتاج Pressless إلى Administration لتشغيل موقعك."
   ],
   "setup.new_key.6": [
    "a2d8db20",
-   "انقر <b>Generate token</b>، ثم انسخه. يعرضه GitHub مرة واحدة فقط."
+   "انقر <b>إنشاء الرمز (Generate token)</b>، ثم انسخه. يعرضه GitHub مرة واحدة فقط."
   ],
   "setup.new_repository": [
    "5a37d17f",
@@ -5969,19 +5969,19 @@
   ],
   "setup.new_repository.1": [
    "696c612a",
-   "افتح <a href=\"https://github.com/new\" target=\"_blank\" rel=\"noopener\">github.com/new</a>. أو، على GitHub، انقر <b>+</b> في أعلى اليمين، ثم <b>New repository</b>."
+   "افتح <a href=\"https://github.com/new\" target=\"_blank\" rel=\"noopener\">github.com/new</a>. أو، على GitHub، انقر <b>+</b> في أعلى اليمين، ثم <b>مستودع جديد (New repository)</b>."
   ],
   "setup.new_repository.2": [
    "9c107e11",
-   "تحت <b>Repository name</b>، اكتب <b>{account}.github.io</b>. يكون عنوان موقعك حينها https://{account}.github.io. ويصلح أي اسم آخر أيضًا، ويعطي https://{account}.github.io/<i>the-name</i>/."
+   "تحت <b>اسم المستودع (Repository name)</b>، اكتب <b>{account}.github.io</b>. يكون عنوان موقعك حينها https://{account}.github.io. ويصلح أي اسم آخر أيضًا، ويعطي https://{account}.github.io/<i>the-name</i>/."
   ],
   "setup.new_repository.3": [
    "fa131e81",
-   "اختر <b>Public</b>. لا يستضيف GitHub المواقع مجانًا إلا من المستودعات العامة."
+   "اختر <b>عام (Public)</b>. لا يستضيف GitHub المواقع مجانًا إلا من المستودعات العامة."
   ],
   "setup.new_repository.4": [
    "bad217a0",
-   "انقر <b>Create repository</b>. اترك كل شيء آخر كما هو."
+   "انقر <b>إنشاء مستودع (Create repository)</b>. اترك كل شيء آخر كما هو."
   ],
   "setup.new_repository.happening": [
    "cc93ef31",
@@ -7273,11 +7273,11 @@
   ],
   "votes_setup.step.3": [
    "2f4220a7",
-   "في <b>Rules</b> الخاصة بقاعدة البيانات، استبدل النص بالنص أدناه، وانشر."
+   "في <b>القواعد (Rules)</b> الخاصة بقاعدة البيانات، استبدل النص بالنص أدناه، وانشر."
   ],
   "votes_setup.step.4": [
    "5bb19f18",
-   "في <b>Authentication</b>، انقر <b>Get started</b>، ثم شغّل طريقة تسجيل الدخول <b>Anonymous</b>."
+   "في <b>المصادقة (Authentication)</b>، انقر <b>البدء (Get started)</b>، ثم شغّل طريقة تسجيل الدخول <b>مجهول (Anonymous)</b>."
   ],
   "votes_setup.step.5": [
    "df6ca418",
@@ -7425,15 +7425,15 @@
   ],
   "youtube.step.1": [
    "323eb62c",
-   "انتقل إلى <b>console.cloud.google.com</b> وسجّل الدخول بحسابك على Google. انقر زر المشروع في أعلى اليمين، بجانب \"Google Cloud\"، ثم <b>New project</b>. أعطه أي اسم وانقر <b>Create</b>. عندما يجهز، اختره بالزر نفسه. يصلح أيضًا مشروع لديك بالفعل: اختره بدلًا من ذلك."
+   "انتقل إلى <b>console.cloud.google.com</b> وسجّل الدخول بحسابك على Google. انقر زر المشروع في أعلى اليمين، بجانب \"Google Cloud\"، ثم <b>مشروع جديد (New project)</b>. أعطه أي اسم وانقر <b>إنشاء (Create)</b>. عندما يجهز، اختره بالزر نفسه. يصلح أيضًا مشروع لديك بالفعل: اختره بدلًا من ذلك."
   ],
   "youtube.step.2": [
    "6186ff5d",
-   "في مربع البحث في الأعلى، اكتب <b>YouTube Data API v3</b>، وافتحه، وانقر <b>Enable</b>."
+   "في مربع البحث في الأعلى، اكتب <b>YouTube Data API v3</b>، وافتحه، وانقر <b>تفعيل (Enable)</b>."
   ],
   "youtube.step.3": [
    "ee7bd5a4",
-   "في تلك الصفحة، افتح علامة التبويب <b>Credentials</b> وانقر <b>Create credentials</b>، ثم <b>API key</b>، مفتاحًا جديدًا حتى لو كانت لديك مفاتيح أخرى. تحت \"Select API restrictions\"، حدّد <b>YouTube Data API v3</b> فقط. اترك \"Application restrictions\" على <b>None</b>: يعمل Pressless على كمبيوترك، لا على موقع ويب. انقر <b>Create</b>، ثم انسخ المفتاح."
+   "في تلك الصفحة، افتح علامة التبويب <b>بيانات الاعتماد (Credentials)</b> وانقر <b>إنشاء بيانات اعتماد (Create credentials)</b>، ثم <b>مفتاح API (API key)</b>، مفتاحًا جديدًا حتى لو كانت لديك مفاتيح أخرى. تحت \"تحديد قيود API\" (Select API restrictions)، حدّد <b>YouTube Data API v3</b> فقط. اترك \"قيود التطبيق\" (Application restrictions) على <b>بلا (None)</b>: يعمل Pressless على كمبيوترك، لا على موقع ويب. انقر <b>إنشاء (Create)</b>، ثم انسخ المفتاح."
   ],
   "youtube.step.4": [
    "14df0c94",

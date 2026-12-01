@@ -5543,7 +5543,7 @@
   ],
   "setup.help.site_address.named": [
    "0ff3494b",
-   "이름이 <b>your-name.github.io</b>인 저장소의 주소는 https://your-name.github.io예요. 다른 이름이면 https://your-name.github.io/<i>그-이름</i>/이에요. 그 페이지의 <b>Custom domain</b>에서 사이트에 내 도메인을 정했다면 그 주소를 입력하세요."
+   "이름이 <b>your-name.github.io</b>인 저장소의 주소는 https://your-name.github.io예요. 다른 이름이면 https://your-name.github.io/<i>그-이름</i>/이에요. 그 페이지의 <b>사용자 지정 도메인(Custom domain)</b>에서 사이트에 내 도메인을 정했다면 그 주소를 입력하세요."
   ],
   "setup.help.site_description": [
    "50d940f5",
@@ -7091,7 +7091,7 @@
   ],
   "votes_setup.step.4": [
    "5bb19f18",
-   "<b>Authentication</b>에서 <b>시작하기(Get started)</b>를 누른 다음 <b>익명(Anonymous)</b> 로그인 방법을 켜세요."
+   "<b>인증(Authentication)</b>에서 <b>시작하기(Get started)</b>를 누른 다음 <b>익명(Anonymous)</b> 로그인 방법을 켜세요."
   ],
   "votes_setup.step.5": [
    "df6ca418",

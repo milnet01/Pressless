@@ -2420,7 +2420,7 @@
   ],
   "failure.github_signin.Pending.next": [
    "9e9fd091",
-   "Digite o código na página do GitHub, clique em Authorize e tente de novo."
+   "Digite o código na página do GitHub, clique em Autorizar (Authorize) e tente de novo."
   ],
   "failure.github_signin.Pending.what": [
    "56f5cf02",
@@ -3104,7 +3104,7 @@
   ],
   "github_setup.not_heard": [
    "4348ebc1",
-   "O GitHub ainda não recebeu uma resposta sua. Digite o código na página do GitHub, clique em Authorize e depois clique em Avançar aqui."
+   "O GitHub ainda não recebeu uma resposta sua. Digite o código na página do GitHub, clique em Autorizar (Authorize) e depois clique em Avançar aqui."
   ],
   "github_setup.title": [
    "47e9895d",
@@ -3116,7 +3116,7 @@
   ],
   "github_setup.type_it": [
    "832b672d",
-   "Digite este código na página do GitHub, clique em Authorize e depois clique em Avançar aqui."
+   "Digite este código na página do GitHub, clique em Autorizar (Authorize) e depois clique em Avançar aqui."
   ],
   "github_setup.unavailable": [
    "f1e70b95",
@@ -4876,7 +4876,7 @@
   ],
   "publishing.takeover.steps": [
    "022b8a72",
-   "Primeiro, remova você mesmo o arquivo de montagem, porque o Pressless não tem permissão para alterá-lo. Clique em cada link abaixo. Ele abre o GitHub em uma nova aba. Clique em Commit changes lá e volte para cá."
+   "Primeiro, remova você mesmo o arquivo de montagem, porque o Pressless não tem permissão para alterá-lo. Clique em cada link abaixo. Ele abre o GitHub em uma nova aba. Clique em Fazer commit das alterações (Commit changes) lá e volte para cá."
   ],
   "publishing.takeover.still_there": [
    "385d298e",

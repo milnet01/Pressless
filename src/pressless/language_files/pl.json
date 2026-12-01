@@ -7180,11 +7180,11 @@
   ],
   "votes_setup.step.3": [
    "2f4220a7",
-   "W części <b>Rules</b> bazy danych zastąp tekst poniższym tekstem i opublikuj."
+   "W części <b>Reguły</b> (Rules) bazy danych zastąp tekst poniższym tekstem i opublikuj."
   ],
   "votes_setup.step.4": [
    "5bb19f18",
-   "W części <b>Authentication</b> kliknij <b>Get started</b>, a potem włącz metodę logowania <b>Anonymous</b>."
+   "W części <b>Uwierzytelnianie</b> (Authentication) kliknij <b>Rozpocznij</b> (Get started), a potem włącz metodę logowania <b>Anonimowe</b> (Anonymous)."
   ],
   "votes_setup.step.5": [
    "df6ca418",
