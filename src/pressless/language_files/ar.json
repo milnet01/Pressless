@@ -153,6 +153,10 @@
    "09842849",
    "حاول مرة أخرى، ويستطيع الكاتب إرسال {log} إلى من يساعده."
   ],
+  "assistant.next.unsendable": [
+   "92dfb32b",
+   "يذكر {log} الملف. يغيّر الكاتب اسمه في الموقع وينشر مرة أخرى."
+  ],
   "assistant.next.would_replace": [
    "992dcafe",
    "إن كان الكاتب يقصد استبداله، فإنه ينقر «نشر» في Pressless ويختار «استبدال الموقع على GitHub»؛ ثم اطلب النشر مرة أخرى."
@@ -1781,9 +1785,21 @@
    "3b037137",
    "يضيف Pressless ملفًا، CNAME، يحتوي على {domain}. ويبقى في سجل المستودع."
   ],
+  "domain.change.file.netlify": [
+   "b8049c86",
+   "يحتفظ Netlify بالاسم. لا يُضاف شيء إلى ملفات موقعك."
+  ],
   "domain.change.gap": [
    "4ff78d25",
    "سيُحوَّل عنوانك القديم إلى {domain}. إلى أن يحصل بائع نطاقك على السجلات أدناه، لا يمكن الوصول إلى موقعك، لذا جهّزها لإدخالها فورًا."
+  ],
+  "domain.change.gap.netlify": [
+   "d6dedb0e",
+   "يستمر عمل عنوان موقعك .netlify.app. إلى أن يحصل بائع نطاقك على السجلات أدناه، لن يفتح {domain} موقعك."
+  ],
+  "domain.change.netlify": [
+   "cccf9834",
+   "النقر على «التالي» يغيّر هذه على Netlify:"
   ],
   "domain.change.next": [
    "9cedfcec",
@@ -1796,6 +1812,10 @@
   "domain.change.verify": [
    "5cbbe037",
    "ينصح GitHub بالتحقق من الاسم لدى GitHub أولًا، حتى لا يستطيع أي حساب آخر المطالبة به. هذا اختياري، ويتم في إعدادات Pages لحسابك على GitHub."
+  ],
+  "domain.change.verify.netlify": [
+   "e13ae43d",
+   "يتحقق Netlify من أن الاسم لك عبر السجلات أدناه."
   ],
   "domain.done": [
    "f788fa26",
@@ -1813,6 +1833,10 @@
    "feae9791",
    "للتوقف عن استخدام هذا الاسم، أزِله من إعدادات Pages لمستودعك على GitHub، ثم غيّر عنوان موقعك في الإعدادات."
   ],
+  "domain.done.remove.netlify": [
+   "0a9c6aa4",
+   "للتوقف عن استخدام هذا الاسم، أزِله من إعدادات النطاق لموقعك على Netlify، ثم غيّر عنوان موقعك في الإعدادات."
+  ],
   "domain.field": [
    "4cbcc019",
    "اسم نطاقك"
@@ -1828,6 +1852,10 @@
   "domain.hint.certificate_wait": [
    "10f9fd83",
    "الشهادة ليست جاهزة بعد. لا يوجد خطأ، ويمكنك المغادرة والعودة. يقول GitHub إن ذلك قد يستغرق حتى 24 ساعة."
+  ],
+  "domain.hint.certificate_wait.netlify": [
+   "49878d83",
+   "العنوان الآمن لا يستجيب بعد. لا يوجد خطأ، ويمكنك المغادرة والعودة. قد يستغرق ذلك حتى 24 ساعة."
   ],
   "domain.hint.name": [
    "6689b686",
@@ -1848,6 +1876,10 @@
   "domain.leave": [
    "b1c80427",
    "يمكنك إغلاق هذا والعودة. الإعدادات، ثم «استخدام اسم نطاقك الخاص»، يفتح هذه الخطوة مجددًا. انقر «التالي» عندما يقود الاسم إلى GitHub."
+  ],
+  "domain.leave.netlify": [
+   "d0cdfba1",
+   "يمكنك إغلاق هذا والعودة. الإعدادات، ثم «استخدام اسم نطاقك الخاص»، يفتح هذه الخطوة مجددًا. انقر «التالي» عندما يقود الاسم إلى Netlify."
   ],
   "domain.records.name": [
    "c7e114e7",
@@ -1877,9 +1909,17 @@
    "d79b33df",
    "ينشئ GitHub الآن شهادة أمان لـ {domain}، تتيح فتحه عبر https. قد يستغرق ذلك بعض الوقت بعد أن يقود الاسم إلى GitHub. انقر «التالي» للتحقق. إن كانت جاهزة، يشغّل Pressless العنوان الآمن."
   ],
+  "domain.secure.netlify": [
+   "4ffa253b",
+   "ينشئ Netlify الآن شهادة أمان لـ {domain}، تتيح فتحه عبر https. قد يستغرق ذلك بعض الوقت بعد أن يقود الاسم إلى Netlify. انقر «التالي» للتحقق. إن كانت جاهزة، يشغّل Pressless العنوان الآمن."
+  ],
   "domain.set": [
    "a2ed1d0a",
    "يعرف GitHub الآن أن موقعك ينتمي إلى {domain}. أدخل هذه لدى بائع نطاقك الآن:"
+  ],
+  "domain.set.netlify": [
+   "37cfd6c3",
+   "يعرف Netlify الآن أن موقعك ينتمي إلى {domain}. أدخل هذه لدى بائع نطاقك الآن:"
   ],
   "domain.settings_link": [
    "9d3805b8",
@@ -1889,6 +1929,10 @@
    "229832ad",
    "يقود الاسم إلى مكان غير GitHub. ابحث عن سجل آخر، إلا إن كنت تستخدم خدمة مثل Cloudflare أمام موقعك."
   ],
+  "domain.state.elsewhere.netlify": [
+   "db595093",
+   "يقود الاسم إلى جهة أخرى غير Netlify. تحقق من وجود سجل آخر، إلا إذا كنت تستخدم خدمة مثل Cloudflare أمام موقعك."
+  ],
   "domain.state.not_yet": [
    "ca5b2e5d",
    "لا يستطيع هذا الكمبيوتر العثور على الاسم بعد. بعد إدخال السجلات، قد يستغرق وصوله إلى كل مكان حتى 24 ساعة."
@@ -1896,6 +1940,10 @@
   "domain.state.ready": [
    "ecd13fe9",
    "يقود الاسم الآن إلى GitHub، كما يراه هذا الكمبيوتر."
+  ],
+  "domain.state.ready.netlify": [
+   "0008034b",
+   "يقود الاسم الآن إلى Netlify، كما يراه هذا الكمبيوتر."
   ],
   "domain.step.change": [
    "6eb4bc42",
@@ -2589,6 +2637,94 @@
    "af84b27c",
    "لا يحرّر Pressless قائمة مرتبة مثل قائمتك."
   ],
+  "failure.netlify.DeployFailed.what": [
+   "c696ac4b",
+   "رفض Netlify النشر."
+  ],
+  "failure.netlify.Missing.what": [
+   "da8357d2",
+   "كان هناك شيء يحتاج إليه Pressless من Netlify غير موجود."
+  ],
+  "failure.netlify.NameTaken.next": [
+   "5608b66b",
+   "اختر اسمًا آخر."
+  ],
+  "failure.netlify.NameTaken.what": [
+   "261fb746",
+   "هذا الاسم مأخوذ على Netlify."
+  ],
+  "failure.netlify.NoEarlier.what": [
+   "2718c864",
+   "لا يحتفظ Netlify بنسخة أقدم من موقعك يستطيع Pressless الرجوع إليها."
+  ],
+  "failure.netlify.NotAllowed.next": [
+   "704caacb",
+   "سجّل الدخول إلى Netlify مجددًا في الإعدادات بالحساب الذي يملك الموقع، ثم حاول مرة أخرى."
+  ],
+  "failure.netlify.NotAllowed.what": [
+   "a307a360",
+   "لم يسمح Netlify لـ Pressless بفعل ذلك."
+  ],
+  "failure.netlify.OutcomeUnknown.what": [
+   "1e4e5c6c",
+   "لم يقل ردّ Netlify إن كان موقعك قد تحدّث."
+  ],
+  "failure.netlify.PreviousGone.next": [
+   "ed56d7e6",
+   "لم يتغير شيء. يحتفظ Netlify بالنسخ الأقدم لمدة 30 يومًا."
+  ],
+  "failure.netlify.PreviousGone.what": [
+   "e60bbaa3",
+   "لم يعد Netlify يحتفظ بالنسخة الأقدم."
+  ],
+  "failure.netlify.RateLimited.what": [
+   "e72c0175",
+   "طلب Netlify من Pressless أن يبطئ."
+  ],
+  "failure.netlify.SignInAgain.link": [
+   "df1709b0",
+   "سجّل الدخول إلى Netlify مجددًا"
+  ],
+  "failure.netlify.SignInAgain.next": [
+   "c48d0d4c",
+   "سجّل الدخول إلى Netlify مجددًا، ثم حاول مرة أخرى."
+  ],
+  "failure.netlify.SignInAgain.what": [
+   "a427ea13",
+   "لم يقبل Netlify تسجيل دخول Pressless."
+  ],
+  "failure.netlify.Unexpected.what": [
+   "ae5e08d1",
+   "ردّ Netlify بطريقة لم يتوقعها Pressless."
+  ],
+  "failure.netlify.Unreachable.what": [
+   "d119408a",
+   "لم يستطع Pressless الوصول إلى Netlify."
+  ],
+  "failure.netlify.UnsendablePath.next": [
+   "05e82923",
+   "غيّر اسم الملف المذكور في التفاصيل أدناه، ثم انقر «إرسال إلى الموقع» مرة أخرى."
+  ],
+  "failure.netlify.UnsendablePath.what": [
+   "20eb2824",
+   "في اسم أحد ملفات موقعك علامة # أو ؟ أو حرف غير معتاد، ولا يستطيع Netlify استقباله."
+  ],
+  "failure.netlify_signin.NotFinished.next": [
+   "4828c110",
+   "انقر «التالي» للمحاولة مرة أخرى."
+  ],
+  "failure.netlify_signin.NotFinished.what": [
+   "426cfc53",
+   "لم يكتمل تسجيل الدخول."
+  ],
+  "failure.netlify_signin.PortTaken.next": [
+   "46c6a475",
+   "أغلق ذلك البرنامج، أو انتظر دقيقة، ثم انقر «التالي» للمحاولة مرة أخرى."
+  ],
+  "failure.netlify_signin.PortTaken.what": [
+   "02692daa",
+   "برنامج آخر يستخدم المنفذ الذي يعود إليه Netlify."
+  ],
   "failure.open_folder": [
    "6a908402",
    "فتح المجلد"
@@ -2825,6 +2961,10 @@
    "31e7ed82",
    "تسجيل دخولك إلى Google"
   ],
+  "failure.secret.netlify_sign_in": [
+   "63247e07",
+   "تسجيل دخولك إلى Netlify"
+  ],
   "failure.secret.publishing_key": [
    "fb417fb1",
    "مفتاح النشر الخاص بك"
@@ -3024,6 +3164,10 @@
   "files_screen.bytes": [
    "0d2a0d3c",
    "{n} بايت"
+  ],
+  "files_screen.entry": [
+   "e3619731",
+   "التدوينة {slug}"
   ],
   "files_screen.footer": [
    "5bd1ea30",
@@ -4291,6 +4435,14 @@
    "8e1e21d0",
    "{{#c0453a}}the red line{{/}}"
   ],
+  "mark.file": [
+   "eb570fc3",
+   "رابط إلى ملف تحتفظ به في Pressless: اسمه، ثم الكلمات التي ينقرها القارئ."
+  ],
+  "mark.file.example": [
+   "1b5bca88",
+   "{{file: report.pdf}}the report{{/}}"
+  ],
   "mark.italic": [
    "f27a25b6",
    "مائل، لكلمة تميل بعيدًا عن البقية."
@@ -4346,6 +4498,114 @@
   "mark.years_since.example": [
    "0388bfb8",
    "{{years_since: 2010-01-01}}"
+  ],
+  "move.already": [
+   "e21d9dbf",
+   "هذا الموقع منشور بالفعل على Netlify."
+  ],
+  "move.dns_changes": [
+   "b831fb97",
+   "لموقعك عنوانه الخاص. بعد النقل، يجب تغيير سجلات DNS الخاصة به لتشير إلى Netlify؛ ويعرض لك Pressless أيّها."
+  ],
+  "move.done": [
+   "a8b706b0",
+   "موقعك الآن على Netlify."
+  ],
+  "move.done.address": [
+   "8e955116",
+   "عنوانه {link}."
+  ],
+  "move.done.dns": [
+   "1b902b7d",
+   "غيّر سجلات DNS الخاصة بعنوانك إلى السجلات أدناه."
+  ],
+  "move.done.github": [
+   "dd76b2a7",
+   "موقعك على GitHub لا يزال موجودًا، دون تغيير."
+  ],
+  "move.explain": [
+   "18ea9ccd",
+   "يستطيع Pressless نشر هذا الموقع على Netlify بدلًا من GitHub. تسجّل الدخول إلى Netlify، وتسمّي الموقع هناك، ثم ينشره Pressless."
+  ],
+  "move.github_stays": [
+   "e0f8fe70",
+   "يبقى موقعك على GitHub على الويب دون تغيير حتى تزيله بنفسك. لا يزيله Pressless أبدًا."
+  ],
+  "move.left": [
+   "b4aea468",
+   "هذه الملفات على GitHub لم يصنعها Pressless، وتبقى على GitHub:"
+  ],
+  "move.limit": [
+   "95594640",
+   "تتيح الخطة المجانية في Netlify نحو 20 عملية نشر في الشهر لحسابك كله. إن نفدت الحصة، يوقف Netlify كل مواقع الحساب عن العمل حتى الشهر القادم."
+  ],
+  "move.ready": [
+   "42750278",
+   "انقر «التالي» لنشر موقعك على Netlify. لا يتحول Pressless إلى Netlify إلا بعد أن يقول Netlify إن الموقع يعمل."
+  ],
+  "move.step.move": [
+   "6ecc3df6",
+   "النقل"
+  ],
+  "move.title": [
+   "4d4cb320",
+   "انقل هذا الموقع إلى Netlify"
+  ],
+  "netlify_setup.back.done": [
+   "4d816440",
+   "تم تسجيل الدخول. ارجع إلى Pressless وانقر «التالي»."
+  ],
+  "netlify_setup.back.not_done": [
+   "fe614a65",
+   "لم يكتمل تسجيل الدخول. ارجع إلى Pressless وحاول مرة أخرى."
+  ],
+  "netlify_setup.back.working": [
+   "3bf21a3a",
+   "جارٍ إكمال تسجيل دخولك…"
+  ],
+  "netlify_setup.how": [
+   "2d905377",
+   "يسجّل Pressless الدخول إلى Netlify في متصفحك. ولا يرى كلمة مرورك أبدًا."
+  ],
+  "netlify_setup.how.1": [
+   "b7ddd164",
+   "انقر <b>التالي</b>. يعرض Pressless رابطًا إلى Netlify."
+  ],
+  "netlify_setup.how.2": [
+   "d008a969",
+   "افتح الرابط، وسجّل الدخول إلى Netlify إن طلب ذلك، وانقر <b>Authorize</b>."
+  ],
+  "netlify_setup.how.3": [
+   "7e0aab95",
+   "ارجع إلى هنا وانقر <b>التالي</b>."
+  ],
+  "netlify_setup.not_finished": [
+   "3eab9c75",
+   "لم يكتمل تسجيل الدخول. انقر «التالي» للمحاولة مرة أخرى."
+  ],
+  "netlify_setup.not_heard": [
+   "90240f2d",
+   "لم يرسل Netlify تسجيل دخولك إلى Pressless بعد. أكمل تسجيل الدخول في صفحة Netlify، ثم انقر «التالي»."
+  ],
+  "netlify_setup.open_it": [
+   "ee7bdc59",
+   "افتح الرابط أدناه، ثم ارجع إلى هنا وانقر «التالي»."
+  ],
+  "netlify_setup.open_link": [
+   "37067b7d",
+   "افتح صفحة تسجيل الدخول في Netlify"
+  ],
+  "netlify_setup.signed_in": [
+   "21b99b2c",
+   "سُجّل الدخول إلى Netlify باسم {name}."
+  ],
+  "netlify_setup.title": [
+   "4fc4e9b8",
+   "تسجيل الدخول إلى Netlify"
+  ],
+  "netlify_setup.unavailable": [
+   "bac2e134",
+   "لا تستطيع هذه النسخة من Pressless تسجيل الدخول إلى Netlify."
   ],
   "notice.editor.left_out.categories": [
    "316ba6c1",
@@ -4849,6 +5109,28 @@
    "090cb4fd",
    "استُنفدت حصة GitHub لهذه الساعة؛ سيُستأنف العمل بعد {left}."
   ],
+  "publishing.allowance": [
+   "03991155",
+   {
+    "zero": "نُشر على Netlify {count} مرات في آخر 30 يومًا. تتيح الخطة المجانية نحو 20 عملية نشر في الشهر لحسابك كله، وأقل عندما يكون موقعك نشطًا.",
+    "two": "نُشر على Netlify {count} مرتين في آخر 30 يومًا. تتيح الخطة المجانية نحو 20 عملية نشر في الشهر لحسابك كله، وأقل عندما يكون موقعك نشطًا.",
+    "few": "نُشر على Netlify {count} مرات في آخر 30 يومًا. تتيح الخطة المجانية نحو 20 عملية نشر في الشهر لحسابك كله، وأقل عندما يكون موقعك نشطًا.",
+    "many": "نُشر على Netlify {count} مرة في آخر 30 يومًا. تتيح الخطة المجانية نحو 20 عملية نشر في الشهر لحسابك كله، وأقل عندما يكون موقعك نشطًا.",
+    "other": "نُشر على Netlify {count} مرة في آخر 30 يومًا. تتيح الخطة المجانية نحو 20 عملية نشر في الشهر لحسابك كله، وأقل عندما يكون موقعك نشطًا."
+   }
+  ],
+  "publishing.allowance.unknown": [
+   "dabf8e2c",
+   "لم يستطع Pressless أن يسأل Netlify كم عملية نشر بقيت."
+  ],
+  "publishing.allowance.warning": [
+   "b81cdea6",
+   "إن نفدت الحصة، يوقف Netlify كل مواقع الحساب عن العمل حتى الشهر القادم."
+  ],
+  "publishing.allowance_one": [
+   "6ab69315",
+   "نُشر على Netlify مرة واحدة ({count}) في آخر 30 يومًا. تتيح الخطة المجانية نحو 20 عملية نشر في الشهر لحسابك كله، وأقل عندما يكون موقعك نشطًا."
+  ],
   "publishing.hint": [
    "9567d670",
    "اكتب اسم المستودع تمامًا كما يظهر أعلاه."
@@ -5092,6 +5374,14 @@
   "script.editor.confirm_throw_entry": [
    "ad76485e",
    "هل تريد التخلص من هذه التدوينة؟ تنتقل الآن إلى سلة المهملات في مجلد Pressless-data، وتغادر موقعك في المرة القادمة التي ترسل فيها إلى الموقع. يمكن لـ«التراجع عن آخر إرسال» إعادتها بعد ذلك."
+  ],
+  "script.editor.missing_file_many": [
+   "77c5614f",
+   "ملفات مفقودة: {names}. ارفع كلًّا منها في قسم الفيديو أو الموسيقى أو التنزيل في إحدى الصفحات، أو صحّح الأسماء، قبل الإرسال."
+  ],
+  "script.editor.missing_file_one": [
+   "404010f9",
+   "ملف مفقود: {names}. ارفعه في قسم الفيديو أو الموسيقى أو التنزيل في إحدى الصفحات، أو صحّح اسمه، قبل الإرسال."
   ],
   "script.editor.missing_many": [
    "fc2de995",
@@ -5723,6 +6013,10 @@
    "ed150a81",
    "لا يستطيع تطبيق Pressless الوصول إلى هذا المستودع. على GitHub، انقر صورتك، ثم Settings، ثم Applications، وتأكد من أن تثبيت Pressless App يشمله. ثم انقر «التالي» مرة أخرى."
   ],
+  "setup.hint.choose_host": [
+   "c492c471",
+   "اختر GitHub أو Netlify."
+  ],
   "setup.hint.elsewhere": [
    "6ce5b053",
    "يضع هذا المستودع بالفعل موقعًا على الويب بطريقة أخرى، لذا لا يستطيع Pressless النشر إليه. انقر «رجوع» واختر مستودعًا آخر جديدًا. اترك إعدادات GitHub Pages لهذا المستودع كما هي: تغييرها سيوقف الموقع الموجود هناك."
@@ -5750,6 +6044,14 @@
   "setup.hint.name_alone": [
    "dc6f333b",
    "اكتب اسم المستودع وحده، كما يعرضه GitHub بعد اسم حسابك."
+  ],
+  "setup.hint.netlify_name": [
+   "d82e9bc1",
+   "استخدم أحرفًا إنجليزية صغيرة وأرقامًا وشرطات فقط، دون أن تبدأ أو تنتهي بشرطة، وبحد أقصى 63 حرفًا."
+  ],
+  "setup.hint.netlify_taken": [
+   "4ef18c18",
+   "هذا الاسم مأخوذ على Netlify. اختر اسمًا آخر."
   ],
   "setup.hint.no_account": [
    "4d954191",
@@ -5822,6 +6124,26 @@
   "setup.hint.type_account": [
    "a7a0a5f3",
    "اكتب اسم حسابك على GitHub، كما يعرضه GitHub."
+  ],
+  "setup.host.explain": [
+   "7f3237c2",
+   "ينشر Pressless موقعك على مضيف مجاني. يمكنك لاحقًا نقل موقع GitHub إلى Netlify من الإعدادات."
+  ],
+  "setup.host.github": [
+   "f911e414",
+   "GitHub"
+  ],
+  "setup.host.github.cost": [
+   "407daf8b",
+   "لا حد لعدد مرات النشر."
+  ],
+  "setup.host.netlify": [
+   "55c13c73",
+   "Netlify"
+  ],
+  "setup.host.netlify.cost": [
+   "68a9f6cc",
+   "نحو 20 عملية نشر في الشهر على الخطة المجانية."
   ],
   "setup.install": [
    "2bccb307",
@@ -5931,6 +6253,10 @@
    "6829eb08",
    "موقع شخصي أو يوميات"
   ],
+  "setup.move_netlify": [
+   "4d4cb320",
+   "انقل هذا الموقع إلى Netlify"
+  ],
   "setup.name_not_moved": [
    "4c459c5c",
    "تعذّر على Pressless نقل اسم موقعك إلى ملفات موقعك، وسيحاول مجددًا في المرة القادمة التي يبدأ فيها: {reason}"
@@ -5938,6 +6264,18 @@
   "setup.narrow": [
    "22dac239",
    "يستطيع تطبيق Pressless الوصول إلى كل مستودع في حسابك. لجعله لا يصل إلا إلى مستودع موقعك: على GitHub، انقر صورتك، ثم <b>الإعدادات (Settings)</b>، ثم <b>التطبيقات (Applications)</b>. انقر <b>تهيئة (Configure)</b> بجانب <b>Pressless App</b>، واختر <b>المستودعات المحددة فقط (Only select repositories)</b>، واختر <b>{repository}</b>، وانقر <b>حفظ (Save)</b>."
+  ],
+  "setup.netlify_again": [
+   "df1709b0",
+   "سجّل الدخول إلى Netlify مجددًا"
+  ],
+  "setup.netlify_name.explain": [
+   "3ab1c821",
+   "سيكون عنوان موقعك هذا الاسم متبوعًا بـ .netlify.app. استخدم أحرفًا إنجليزية صغيرة وأرقامًا وشرطات."
+  ],
+  "setup.netlify_name.label": [
+   "dcd1d522",
+   "الاسم"
   ],
   "setup.new_key.1": [
    "e7612ac1",
@@ -6078,6 +6416,14 @@
   "setup.section.connection.holds": [
    "23384fff",
    "المستودع الذي يُنشر إليه موقعك، ومفتاحه."
+  ],
+  "setup.section.connection.holds.netlify": [
+   "bb873d3d",
+   "تسجيل الدخول إلى Netlify مجددًا."
+  ],
+  "setup.section.connection.netlify": [
+   "55c13c73",
+   "Netlify"
   ],
   "setup.section.elsewhere": [
    "f9ae5003",
@@ -6235,6 +6581,10 @@
    "d9246f26",
    "حساب على GitHub"
   ],
+  "setup.step.host": [
+   "38151d90",
+   "أين يوجد موقعك"
+  ],
   "setup.step.install": [
    "5878fcbd",
    "اسمح لـ Pressless بالوصول إلى موقعك"
@@ -6242,6 +6592,10 @@
   "setup.step.key": [
    "ba46cbad",
    "مفتاح لـ Pressless"
+  ],
+  "setup.step.netlify_name": [
+   "511d7936",
+   "اسم موقعك على Netlify"
   ],
   "setup.step.pages": [
    "38162e61",
@@ -7004,6 +7358,10 @@
   "undo.kept_one": [
    "fa733e32",
    "احتُفظ بنسختك الخاصة من {count} كمسودة"
+  ],
+  "undo.next_publish": [
+   "1c1f5c60",
+   "أعاد Netlify النسخة الأقدم. أي شيء أحدث لا تزال ملفاتك تحتفظ به، مثل قالب، يصل إلى موقعك مع النشر التالي."
   ],
   "undo.one_entry": [
    "c2448afb",

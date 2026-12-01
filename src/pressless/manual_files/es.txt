@@ -14,9 +14,11 @@ video searching.webm | Escribir una palabra en la casilla de búsqueda, y las ta
 == setting-up | Configurar Pressless la primera vez
 La primera vez que se inicia, Pressless te guía por la configuración,
 una pantalla cada vez. Necesitas una dirección de correo electrónico. Tu
-sitio vive en GitHub, que lo aloja gratis.
+sitio vive en un alojamiento gratuito: GitHub o Netlify. En la pantalla
+Dónde vive tu sitio, GitHub no tiene límite de veces que puedes publicar;
+el plan gratuito de Netlify permite unas 20 publicaciones al mes.
 
-1. Lee cada pantalla y haz lo que dice. Algunos pasos ocurren en las propias páginas de GitHub, y la pantalla dice dónde hacer clic allí.
+1. Lee cada pantalla y haz lo que dice. Algunos pasos ocurren en las propias páginas de GitHub o de Netlify, y la pantalla dice dónde hacer clic allí.
 picture setup-welcome.png | La primera pantalla de configuración, con el título Configurar Pressless y un botón Siguiente.
 2. Haz clic en Siguiente para continuar, o en Atrás para volver a la pantalla anterior.
 3. Haz clic en Qué está pasando en una pantalla para leer qué hace ese paso.
@@ -145,7 +147,9 @@ Lo que escribiste se queda en este ordenador como borrador.
 1. Haz clic en Tu sitio en la barra.
 2. Haz clic en Deshacer el último envío.
 
-Pressless no puede deshacer tu primera publicación.
+Pressless no puede deshacer tu primera publicación. En Netlify, Deshacer no
+puede volver más atrás de un traslado a Netlify, ni a una versión de hace
+más de 30 días.
 
 == throwing-away | Tirar una entrada
 1. Abre la entrada.
@@ -341,13 +345,32 @@ Google.
 2. Sigue los pasos de la pantalla para crear una clave.
 3. Escribe la dirección de tu canal, pega la clave y haz clic en Guardar y comprobar.
 
-== publishing-key | Volver a iniciar sesión en GitHub, o cambiar tu clave de publicación
+== publishing-key | Volver a iniciar sesión en GitHub o Netlify, o cambiar tu clave de publicación
 1. Haz clic en Ajustes en la barra y luego en GitHub.
 2. Haz clic en Volver a iniciar sesión en GitHub y sigue la pantalla. O pega una clave nueva en la casilla Tu clave de publicación.
 3. Haz clic en Comprobar el repositorio otra vez y guardar.
 
 Deja vacía la casilla de la clave para conservar la clave que Pressless ya
 tiene.
+
+En un sitio de Netlify, haz clic en Ajustes en la barra, luego en Netlify,
+luego en Volver a iniciar sesión en Netlify y sigue la pantalla.
+
+== netlify | Mover un sitio a Netlify
+Un sitio de GitHub puede moverse a Netlify, otro alojamiento gratuito. El
+plan gratuito de Netlify permite unas 20 publicaciones al mes en toda tu
+cuenta, menos cuando tu sitio tiene mucha actividad. Si se agota, Netlify
+desconecta todos los sitios de la cuenta hasta el mes siguiente. En
+Netlify, la casilla con el título Antes de que cambie tu sitio dice
+cuántas veces has publicado en los últimos 30 días.
+
+1. Haz clic en Ajustes en la barra y luego en GitHub.
+2. Haz clic en Mover este sitio a Netlify.
+3. Sigue sus pasos con Siguiente: inicia sesión en Netlify, elige allí el nombre de tu sitio, y Pressless publica tu sitio en Netlify.
+
+Tu sitio en GitHub sigue en línea, sin cambios, hasta que lo quites tú. Si
+tu sitio usa tu propio nombre de dominio, el último paso muestra qué
+cambiar donde lo compraste.
 
 == more-sites | Cuidar más de un sitio
 1. Haz clic en Sitios en la barra.
@@ -366,7 +389,7 @@ Nunca contiene la clave de publicación.
 1. Haz clic en Sitios en la barra.
 2. Haz clic en Guardar este sitio en un archivo. Tu navegador guarda el archivo.
 3. Para recuperar un sitio, haz clic en Abrir un archivo de sitio y elige el archivo.
-4. Abre Ajustes y luego GitHub, para ese sitio, y escribe la clave de publicación una vez.
+4. Abre Ajustes y luego GitHub, para ese sitio, y escribe la clave de publicación una vez. Para un sitio de Netlify, abre Ajustes, luego Netlify, y haz clic en Volver a iniciar sesión en Netlify.
 
 == moving-computer | Mover Pressless a un ordenador nuevo
 1. Haz clic en Sitios en la barra.

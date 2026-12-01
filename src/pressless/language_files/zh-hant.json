@@ -153,6 +153,10 @@
    "09842849",
    "請再試一次，作者可以把{log}傳給協助他們的人。"
   ],
+  "assistant.next.unsendable": [
+   "92dfb32b",
+   "{log}中有提到那個檔案。請作者在網站上把它重新命名並再次發佈。"
+  ],
   "assistant.next.would_replace": [
    "992dcafe",
    "如果作者確定要取代它，請作者在 Pressless 中按「發佈」，並選擇「取代 GitHub 上的網站」；然後再要求發佈一次。"
@@ -1769,9 +1773,21 @@
    "3b037137",
    "Pressless 會加入一個 CNAME 檔案，內容是 {domain}。它會保留在存放庫的歷史記錄中。"
   ],
+  "domain.change.file.netlify": [
+   "b8049c86",
+   "Netlify 會保留這個名稱。不會在你網站的檔案中加入任何東西。"
+  ],
   "domain.change.gap": [
    "4ff78d25",
    "你的舊網址會轉址到 {domain}。在你的網域商設定好下面的記錄之前，你的網站會無法連線，所以請準備好立刻輸入。"
+  ],
+  "domain.change.gap.netlify": [
+   "d6dedb0e",
+   "你網站的 .netlify.app 網址仍然可用。在你的網域商設定好下面的記錄之前，{domain} 無法開啟你的網站。"
+  ],
+  "domain.change.netlify": [
+   "cccf9834",
+   "按「下一步」會在 Netlify 上變更這些："
   ],
   "domain.change.next": [
    "9cedfcec",
@@ -1784,6 +1800,10 @@
   "domain.change.verify": [
    "5cbbe037",
    "GitHub 建議先向 GitHub 驗證這個名稱，這樣其他帳戶就無法宣告擁有它。這是選用的，可以在你 GitHub 帳戶的 Pages 設定中完成。"
+  ],
+  "domain.change.verify.netlify": [
+   "e13ae43d",
+   "Netlify 會透過下面的記錄確認這個名稱是你的。"
   ],
   "domain.done": [
    "f788fa26",
@@ -1801,6 +1821,10 @@
    "feae9791",
    "如果不想再使用這個名稱，請在 GitHub 上你存放庫的 Pages 設定中移除它，然後在「設定」中變更你網站的網址。"
   ],
+  "domain.done.remove.netlify": [
+   "0a9c6aa4",
+   "如果不想再使用這個名稱，請在 Netlify 上你網站的網域設定中移除它，然後在「設定」中變更你網站的網址。"
+  ],
   "domain.field": [
    "4cbcc019",
    "你的網域名稱"
@@ -1816,6 +1840,10 @@
   "domain.hint.certificate_wait": [
    "10f9fd83",
    "憑證還沒準備好。沒有出錯，你可以先離開再回來。GitHub 表示最多可能需要 24 小時。"
+  ],
+  "domain.hint.certificate_wait.netlify": [
+   "49878d83",
+   "安全網址還沒有回應。沒有出錯，你可以先離開再回來。最多可能需要 24 小時。"
   ],
   "domain.hint.name": [
    "6689b686",
@@ -1836,6 +1864,10 @@
   "domain.leave": [
    "b1c80427",
    "你可以先關閉這裡，之後再回來。從「設定」按「使用你自己的網域名稱」就能再次開啟這一步。名稱指向 GitHub 後，請按「下一步」。"
+  ],
+  "domain.leave.netlify": [
+   "d0cdfba1",
+   "你可以先關閉這裡，之後再回來。從「設定」按「使用你自己的網域名稱」就能再次開啟這一步。名稱指向 Netlify 後，請按「下一步」。"
   ],
   "domain.records.name": [
    "c7e114e7",
@@ -1865,9 +1897,17 @@
    "d79b33df",
    "GitHub 現在會為 {domain} 建立安全性憑證，讓網站可以用 https 開啟。名稱指向 GitHub 後可能還要等一段時間。按「下一步」來檢查。如果已經準備好，Pressless 就會開啟安全網址。"
   ],
+  "domain.secure.netlify": [
+   "4ffa253b",
+   "Netlify 現在會為 {domain} 建立安全性憑證，讓網站可以用 https 開啟。名稱指向 Netlify 後可能還要等一段時間。按「下一步」來檢查。如果已經準備好，Pressless 就會開啟安全網址。"
+  ],
   "domain.set": [
    "a2ed1d0a",
    "GitHub 現在知道你的網站應該在 {domain}。請現在就在你的網域商那裡輸入這些："
+  ],
+  "domain.set.netlify": [
+   "37cfd6c3",
+   "Netlify 現在知道你的網站應該在 {domain}。請現在就在你的網域商那裡輸入這些："
   ],
   "domain.settings_link": [
    "9d3805b8",
@@ -1877,6 +1917,10 @@
    "229832ad",
    "這個名稱指向 GitHub 以外的地方。請檢查是否有其他記錄，除非你在網站前面使用了 Cloudflare 之類的服務。"
   ],
+  "domain.state.elsewhere.netlify": [
+   "db595093",
+   "這個名稱指向 Netlify 以外的地方。請檢查是否有其他記錄，除非你在網站前面使用了 Cloudflare 之類的服務。"
+  ],
   "domain.state.not_yet": [
    "ca5b2e5d",
    "這台電腦還找不到這個名稱。輸入記錄後，最多可能需要 24 小時才會傳遍各地。"
@@ -1884,6 +1928,10 @@
   "domain.state.ready": [
    "ecd13fe9",
    "就這台電腦看來，這個名稱現在已經指向 GitHub。"
+  ],
+  "domain.state.ready.netlify": [
+   "0008034b",
+   "就這台電腦看來，這個名稱現在已經指向 Netlify。"
   ],
   "domain.step.change": [
    "6eb4bc42",
@@ -2577,6 +2625,94 @@
    "af84b27c",
    "Pressless 無法編輯排列方式和你的選單一樣的選單。"
   ],
+  "failure.netlify.DeployFailed.what": [
+   "c696ac4b",
+   "Netlify 拒絕了這次發佈。"
+  ],
+  "failure.netlify.Missing.what": [
+   "da8357d2",
+   "Pressless 需要的某樣東西在 Netlify 上找不到。"
+  ],
+  "failure.netlify.NameTaken.next": [
+   "5608b66b",
+   "請選擇其他名稱。"
+  ],
+  "failure.netlify.NameTaken.what": [
+   "261fb746",
+   "這個名稱在 Netlify 上已被使用。"
+  ],
+  "failure.netlify.NoEarlier.what": [
+   "2718c864",
+   "Netlify 上沒有 Pressless 可以回復的先前版本。"
+  ],
+  "failure.netlify.NotAllowed.next": [
+   "704caacb",
+   "請在「設定」中用擁有這個網站的帳戶重新登入 Netlify，然後再試一次。"
+  ],
+  "failure.netlify.NotAllowed.what": [
+   "a307a360",
+   "Netlify 不允許 Pressless 這麼做。"
+  ],
+  "failure.netlify.OutcomeUnknown.what": [
+   "1e4e5c6c",
+   "Netlify 的回應沒有說明你的網站是否已更新。"
+  ],
+  "failure.netlify.PreviousGone.next": [
+   "ed56d7e6",
+   "沒有變更任何東西。Netlify 會把先前的版本保留 30 天。"
+  ],
+  "failure.netlify.PreviousGone.what": [
+   "e60bbaa3",
+   "Netlify 已不再保留先前的版本。"
+  ],
+  "failure.netlify.RateLimited.what": [
+   "e72c0175",
+   "Netlify 要求 Pressless 放慢速度。"
+  ],
+  "failure.netlify.SignInAgain.link": [
+   "df1709b0",
+   "重新登入 Netlify"
+  ],
+  "failure.netlify.SignInAgain.next": [
+   "c48d0d4c",
+   "請重新登入 Netlify，然後再試一次。"
+  ],
+  "failure.netlify.SignInAgain.what": [
+   "a427ea13",
+   "Netlify 不接受 Pressless 的登入。"
+  ],
+  "failure.netlify.Unexpected.what": [
+   "ae5e08d1",
+   "Netlify 的回應出乎 Pressless 的預期。"
+  ],
+  "failure.netlify.Unreachable.what": [
+   "d119408a",
+   "Pressless 無法連線到 Netlify。"
+  ],
+  "failure.netlify.UnsendablePath.next": [
+   "05e82923",
+   "請把下面詳細資料中提到的檔案重新命名，然後再按一次「發佈到網站」。"
+  ],
+  "failure.netlify.UnsendablePath.what": [
+   "20eb2824",
+   "你網站中有一個檔案的名稱含有 #、? 或不常見的字元，無法傳送給 Netlify。"
+  ],
+  "failure.netlify_signin.NotFinished.next": [
+   "4828c110",
+   "按「下一步」再試一次。"
+  ],
+  "failure.netlify_signin.NotFinished.what": [
+   "426cfc53",
+   "登入尚未完成。"
+  ],
+  "failure.netlify_signin.PortTaken.next": [
+   "46c6a475",
+   "請關閉那個程式，或等一分鐘，然後按「下一步」再試一次。"
+  ],
+  "failure.netlify_signin.PortTaken.what": [
+   "02692daa",
+   "另一個程式正在使用 Netlify 回傳時用到的連接埠。"
+  ],
   "failure.open_folder": [
    "6a908402",
    "開啟資料夾"
@@ -2813,6 +2949,10 @@
    "31e7ed82",
    "你的 Google 登入資訊"
   ],
+  "failure.secret.netlify_sign_in": [
+   "63247e07",
+   "你的 Netlify 登入資訊"
+  ],
   "failure.secret.publishing_key": [
    "fb417fb1",
    "你的發佈金鑰"
@@ -3012,6 +3152,10 @@
   "files_screen.bytes": [
    "0d2a0d3c",
    "{n} 位元組"
+  ],
+  "files_screen.entry": [
+   "e3619731",
+   "文章 {slug}"
   ],
   "files_screen.footer": [
    "5bd1ea30",
@@ -4213,6 +4357,14 @@
    "8e1e21d0",
    "{{#c0453a}}the red line{{/}}"
   ],
+  "mark.file": [
+   "eb570fc3",
+   "連結到你保存在 Pressless 中的檔案：先寫檔案名稱，再寫讀者要點選的文字。"
+  ],
+  "mark.file.example": [
+   "1b5bca88",
+   "{{file: report.pdf}}the report{{/}}"
+  ],
   "mark.italic": [
    "f27a25b6",
    "斜體，讓字詞和其他文字有所區別。"
@@ -4268,6 +4420,114 @@
   "mark.years_since.example": [
    "0388bfb8",
    "{{years_since: 2010-01-01}}"
+  ],
+  "move.already": [
+   "e21d9dbf",
+   "這個網站已經發佈到 Netlify。"
+  ],
+  "move.dns_changes": [
+   "b831fb97",
+   "你的網站有自己的網址。移動之後，它的 DNS 記錄必須改成指向 Netlify；Pressless 會告訴你要改成什麼。"
+  ],
+  "move.done": [
+   "a8b706b0",
+   "你的網站已在 Netlify 上。"
+  ],
+  "move.done.address": [
+   "8e955116",
+   "它的網址是 {link}。"
+  ],
+  "move.done.dns": [
+   "1b902b7d",
+   "請把你網址的 DNS 記錄改成下面這些。"
+  ],
+  "move.done.github": [
+   "dd76b2a7",
+   "你在 GitHub 上的網站仍然在那裡，沒有變更。"
+  ],
+  "move.explain": [
+   "18ea9ccd",
+   "Pressless 可以把這個網站發佈到 Netlify，而不是 GitHub。你登入 Netlify，在那裡為網站命名，Pressless 就會發佈它。"
+  ],
+  "move.github_stays": [
+   "e0f8fe70",
+   "你在 GitHub 上的網站會維持上線、不做變更，直到你自己移除它。Pressless 絕不會移除它。"
+  ],
+  "move.left": [
+   "b4aea468",
+   "GitHub 上這些檔案不是 Pressless 建立的，會留在 GitHub 上："
+  ],
+  "move.limit": [
+   "95594640",
+   "Netlify 的免費方案在你的整個帳戶下每月大約允許發佈 20 次。如果額度用完，Netlify 會讓帳戶下的所有網站下線，直到下個月。"
+  ],
+  "move.ready": [
+   "42750278",
+   "按「下一步」把你的網站發佈到 Netlify。只有在 Netlify 確認網站已上線後，Pressless 才會改用 Netlify。"
+  ],
+  "move.step.move": [
+   "6ecc3df6",
+   "移動"
+  ],
+  "move.title": [
+   "4d4cb320",
+   "把這個網站移到 Netlify"
+  ],
+  "netlify_setup.back.done": [
+   "4d816440",
+   "已登入。請回到 Pressless，按「下一步」。"
+  ],
+  "netlify_setup.back.not_done": [
+   "fe614a65",
+   "登入尚未完成。請回到 Pressless 再試一次。"
+  ],
+  "netlify_setup.back.working": [
+   "3bf21a3a",
+   "正在完成你的登入…"
+  ],
+  "netlify_setup.how": [
+   "2d905377",
+   "Pressless 會在你的瀏覽器中登入 Netlify，它不會看到你的密碼。"
+  ],
+  "netlify_setup.how.1": [
+   "b7ddd164",
+   "按<b>下一步</b>。Pressless 會顯示一個 Netlify 的連結。"
+  ],
+  "netlify_setup.how.2": [
+   "d008a969",
+   "開啟連結，如果 Netlify 要求就先登入，然後按一下 <b>授權（Authorize）</b>。"
+  ],
+  "netlify_setup.how.3": [
+   "7e0aab95",
+   "回到這裡，按<b>下一步</b>。"
+  ],
+  "netlify_setup.not_finished": [
+   "3eab9c75",
+   "登入尚未完成。按「下一步」再試一次。"
+  ],
+  "netlify_setup.not_heard": [
+   "90240f2d",
+   "Netlify 還沒有把你的登入資訊傳給 Pressless。請在 Netlify 的頁面上完成登入，然後按「下一步」。"
+  ],
+  "netlify_setup.open_it": [
+   "ee7bdc59",
+   "開啟下面的連結，然後回到這裡按「下一步」。"
+  ],
+  "netlify_setup.open_link": [
+   "37067b7d",
+   "開啟 Netlify 的登入頁面"
+  ],
+  "netlify_setup.signed_in": [
+   "21b99b2c",
+   "已以 {name} 的身分登入 Netlify。"
+  ],
+  "netlify_setup.title": [
+   "4fc4e9b8",
+   "登入 Netlify"
+  ],
+  "netlify_setup.unavailable": [
+   "bac2e134",
+   "這份 Pressless 無法登入 Netlify。"
   ],
   "notice.editor.left_out.categories": [
    "316ba6c1",
@@ -4729,6 +4989,22 @@
    "090cb4fd",
    "GitHub 每小時的用量已經用完；{left}後繼續。"
   ],
+  "publishing.allowance": [
+   "03991155",
+   "最近 30 天內已發佈到 Netlify {count} 次。免費方案在你的整個帳戶下每月大約允許發佈 20 次，網站流量大時更少。"
+  ],
+  "publishing.allowance.unknown": [
+   "dabf8e2c",
+   "Pressless 無法向 Netlify 詢問還剩幾次發佈。"
+  ],
+  "publishing.allowance.warning": [
+   "b81cdea6",
+   "如果額度用完，Netlify 會讓帳戶下的所有網站下線，直到下個月。"
+  ],
+  "publishing.allowance_one": [
+   "6ab69315",
+   "最近 30 天內已發佈到 Netlify {count} 次。免費方案在你的整個帳戶下每月大約允許發佈 20 次，網站流量大時更少。"
+  ],
   "publishing.hint": [
    "9567d670",
    "請完全照上面顯示的樣子輸入存放庫的名稱。"
@@ -4960,6 +5236,14 @@
   "script.editor.confirm_throw_entry": [
    "ad76485e",
    "要丟掉這篇文章嗎？它會立即移到 Pressless-data 資料夾中的回收筒，並在你下次發佈到網站時從網站上移除。之後還可以用「復原上一次發佈」把它找回來。"
+  ],
+  "script.editor.missing_file_many": [
+   "77c5614f",
+   "缺少檔案：{names}。發佈之前，請在頁面的影片、音樂或下載區段逐一上傳它們，或修正它們的名稱。"
+  ],
+  "script.editor.missing_file_one": [
+   "404010f9",
+   "缺少檔案：{names}。發佈之前，請在頁面的影片、音樂或下載區段上傳它，或修正它的名稱。"
   ],
   "script.editor.missing_many": [
    "fc2de995",
@@ -5573,6 +5857,10 @@
    "ed150a81",
    "Pressless 應用程式無法存取這個存放庫。請在 GitHub 上按一下你的頭像，接著按「設定（Settings）」，再按「應用程式（Applications）」，確認 Pressless App 的安裝範圍包含這個存放庫。然後再按一次「下一步」。"
   ],
+  "setup.hint.choose_host": [
+   "c492c471",
+   "請選擇 GitHub 或 Netlify。"
+  ],
   "setup.hint.elsewhere": [
    "6ce5b053",
    "這個存放庫已經用其他方式把網站放上網路，所以 Pressless 無法發佈到這裡。請按「上一步」選擇另一個新的存放庫。請不要變更這個存放庫的 GitHub Pages 設定：變更的話，原本的網站會下線。"
@@ -5600,6 +5888,14 @@
   "setup.hint.name_alone": [
    "dc6f333b",
    "請只輸入存放庫的名稱，也就是 GitHub 上顯示在你帳戶名稱後面的部分。"
+  ],
+  "setup.hint.netlify_name": [
+   "d82e9bc1",
+   "只能使用小寫字母、數字和連字號，不能以連字號開頭或結尾，最多 63 個字元。"
+  ],
+  "setup.hint.netlify_taken": [
+   "4ef18c18",
+   "這個名稱在 Netlify 上已被使用。請選擇其他名稱。"
   ],
   "setup.hint.no_account": [
    "4d954191",
@@ -5672,6 +5968,26 @@
   "setup.hint.type_account": [
    "a7a0a5f3",
    "請照 GitHub 顯示的樣子輸入你的 GitHub 帳戶名稱。"
+  ],
+  "setup.host.explain": [
+   "7f3237c2",
+   "Pressless 會把你的網站發佈到免費的代管服務。之後你可以在「設定」中把 GitHub 上的網站移到 Netlify。"
+  ],
+  "setup.host.github": [
+   "f911e414",
+   "GitHub"
+  ],
+  "setup.host.github.cost": [
+   "407daf8b",
+   "發佈次數沒有限制。"
+  ],
+  "setup.host.netlify": [
+   "55c13c73",
+   "Netlify"
+  ],
+  "setup.host.netlify.cost": [
+   "68a9f6cc",
+   "免費方案每月大約可發佈 20 次。"
   ],
   "setup.install": [
    "2bccb307",
@@ -5781,6 +6097,10 @@
    "6829eb08",
    "個人網站或日誌"
   ],
+  "setup.move_netlify": [
+   "4d4cb320",
+   "把這個網站移到 Netlify"
+  ],
   "setup.name_not_moved": [
    "4c459c5c",
    "Pressless 無法把你網站的名稱移到網站自己的檔案中，下次啟動時會再試一次：{reason}"
@@ -5788,6 +6108,18 @@
   "setup.narrow": [
    "22dac239",
    "Pressless 應用程式可以存取你帳戶中的每個存放庫。如果只想讓它存取你網站的存放庫：在 GitHub 上按一下你的頭像，接著按 <b>設定（Settings）</b>，再按<b>應用程式（Applications）</b>。按一下 <b>Pressless App</b> 旁邊的 <b>設定（Configure）</b>，選擇 <b>僅限選取的存放庫（Only select repositories）</b>，選取 <b>{repository}</b>，然後按一下 <b>儲存（Save）</b>。"
+  ],
+  "setup.netlify_again": [
+   "df1709b0",
+   "重新登入 Netlify"
+  ],
+  "setup.netlify_name.explain": [
+   "3ab1c821",
+   "你的網站網址會是這個名稱後面加上 .netlify.app。請使用小寫字母、數字和連字號。"
+  ],
+  "setup.netlify_name.label": [
+   "dcd1d522",
+   "名稱"
   ],
   "setup.new_key.1": [
    "e7612ac1",
@@ -5928,6 +6260,14 @@
   "setup.section.connection.holds": [
    "23384fff",
    "網站發佈到的存放庫，以及它的金鑰。"
+  ],
+  "setup.section.connection.holds.netlify": [
+   "bb873d3d",
+   "重新登入 Netlify。"
+  ],
+  "setup.section.connection.netlify": [
+   "55c13c73",
+   "Netlify"
   ],
   "setup.section.elsewhere": [
    "f9ae5003",
@@ -6085,6 +6425,10 @@
    "d9246f26",
    "GitHub 帳戶"
   ],
+  "setup.step.host": [
+   "38151d90",
+   "你的網站放在哪裡"
+  ],
   "setup.step.install": [
    "5878fcbd",
    "讓 Pressless 存取你的網站"
@@ -6092,6 +6436,10 @@
   "setup.step.key": [
    "ba46cbad",
    "給 Pressless 的金鑰"
+  ],
+  "setup.step.netlify_name": [
+   "511d7936",
+   "你的網站在 Netlify 上的名稱"
   ],
   "setup.step.pages": [
    "38162e61",
@@ -6824,6 +7172,10 @@
   "undo.kept_one": [
    "fa733e32",
    "你自己版本的 {count}已保留為草稿"
+  ],
+  "undo.next_publish": [
+   "1c1f5c60",
+   "Netlify 已放回先前的版本。你的檔案中仍有的較新內容，例如範本，會在你下次發佈時送到網站。"
   ],
   "undo.one_entry": [
    "c2448afb",

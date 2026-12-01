@@ -14,6 +14,14 @@ The `[Unreleased]` block stays at the top, always, even when empty.
 
 ### Added
 
+- **Publish your site to Netlify** (PRESS-0354)
+  Netlify is a second free host, beside GitHub. Setup asks where your
+  site lives, and a site already on GitHub can move to Netlify from
+  Settings; its GitHub copy stays online until you remove it. Undo
+  and your own domain name work on Netlify too. Netlify's free plan
+  allows about 20 publishes a month, so before each publish Pressless
+  says how many you have made in the last 30 days.
+
 - **Entries link the files Pressless keeps** (PRESS-0483)
   A new mark, `{file: song.mp3}listen here{/}`, links an entry to a
   file in your Files. Publishing sends the file with the entry, and

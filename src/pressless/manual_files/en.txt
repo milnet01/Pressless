@@ -12,10 +12,12 @@ video searching.webm | Typing a word in the search box, and the tasks that do no
 
 == setting-up | Setting up Pressless the first time
 The first time Pressless starts, it takes you through setup one screen
-at a time. You need an email address. Your site lives on GitHub, which
-hosts it for free.
+at a time. You need an email address. Your site lives on a free host:
+GitHub, or Netlify. On the screen Where your site lives, GitHub has no
+limit on how often you publish; Netlify's free plan allows about 20
+publishes a month.
 
-1. Read each screen and do what it says. Some steps happen on GitHub's own pages, and the screen says what to click there.
+1. Read each screen and do what it says. Some steps happen on GitHub's or Netlify's own pages, and the screen says what to click there.
 picture setup-welcome.png | The first setup screen, headed Set up Pressless, with a Next button.
 2. Click Next to go on, or Back to return to the screen before.
 3. Click What's happening on a screen to read what that step does.
@@ -141,7 +143,8 @@ wrote stays on this computer as a draft.
 1. Click Your site in the bar.
 2. Click Undo the last press.
 
-Pressless cannot undo your very first publish.
+Pressless cannot undo your very first publish. On Netlify, Undo cannot
+go back past a move to Netlify, nor to a version more than 30 days old.
 
 == throwing-away | Throwing an entry away
 1. Open the entry.
@@ -330,12 +333,31 @@ The counts live in your own free Firebase database, from Google.
 2. Follow the steps on the screen to make a key.
 3. Type your channel's address, paste the key and click Save and check.
 
-== publishing-key | Signing in to GitHub again, or changing your publishing key
+== publishing-key | Signing in to GitHub or Netlify again, or changing your publishing key
 1. Click Settings in the bar, then GitHub.
 2. Click Sign in to GitHub again, and follow the screen. Or paste a new key in the Your publishing key box.
 3. Click Check the repository again and save.
 
 Leave the key box empty to keep the key Pressless already has.
+
+On a Netlify site, click Settings in the bar, then Netlify, then Sign in
+to Netlify again, and follow the screen.
+
+== netlify | Moving a site to Netlify
+A site on GitHub can move to Netlify, another free host. Netlify's free
+plan allows about 20 publishes a month across your whole account, fewer
+when your site is busy. If that runs out, Netlify takes every site on
+the account offline until next month. On Netlify, the box headed Before
+your site changes says how many times you have published in the last
+30 days.
+
+1. Click Settings in the bar, then GitHub.
+2. Click Move this site to Netlify.
+3. Follow its steps with Next: sign in to Netlify, choose your site's name there, and Pressless publishes your site to Netlify.
+
+Your site on GitHub stays online, unchanged, until you remove it
+yourself. If your site uses your own domain name, the last step shows
+what to change where you bought it.
 
 == more-sites | Looking after more than one site
 1. Click Sites in the bar.
@@ -354,7 +376,7 @@ holds the publishing key.
 1. Click Sites in the bar.
 2. Click Save this site to a file. Your browser saves the file.
 3. To bring a site back, click Open a site file and choose the file.
-4. Open Settings, then GitHub, for that site and enter the publishing key once.
+4. Open Settings, then GitHub, for that site and enter the publishing key once. For a site on Netlify, open Settings, then Netlify, and click Sign in to Netlify again.
 
 == moving-computer | Moving Pressless to a new computer
 1. Click Sites in the bar.

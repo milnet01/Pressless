@@ -14,9 +14,11 @@ video searching.webm | Un mot tapé dans la zone de recherche, et les tâches qu
 == setting-up | Configurer Pressless la première fois
 La première fois que Pressless démarre, il vous guide dans la
 configuration, un écran à la fois. Il vous faut une adresse e-mail.
-Votre site vit sur GitHub, qui l'héberge gratuitement.
+Votre site vit chez un hébergeur gratuit : GitHub ou Netlify. Sur l'écran Où
+vit votre site, GitHub n'a pas de limite au nombre de publications ; la
+formule gratuite de Netlify permet environ 20 publications par mois.
 
-1. Lisez chaque écran et faites ce qu'il dit. Certaines étapes se passent sur les propres pages de GitHub, et l'écran dit sur quoi cliquer là-bas.
+1. Lisez chaque écran et faites ce qu'il dit. Certaines étapes se passent sur les propres pages de GitHub ou de Netlify, et l'écran dit sur quoi cliquer là-bas.
 picture setup-welcome.png | Le premier écran de configuration, intitulé Configurer Pressless, avec un bouton Suivant.
 2. Cliquez sur Suivant pour continuer, ou sur Retour pour revenir à l'écran précédent.
 3. Cliquez sur Ce qui se passe sur un écran pour lire ce que fait cette étape.
@@ -150,7 +152,9 @@ brouillon.
 1. Cliquez sur Votre site dans la barre.
 2. Cliquez sur Annuler le dernier envoi.
 
-Pressless ne peut pas annuler votre toute première publication.
+Pressless ne peut pas annuler votre toute première publication. Sur
+Netlify, Annuler ne peut pas revenir avant un déplacement vers Netlify,
+ni à une version vieille de plus de 30 jours.
 
 == throwing-away | Jeter une entrée
 1. Ouvrez l'entrée.
@@ -348,12 +352,32 @@ de Google.
 2. Suivez les étapes à l'écran pour créer une clé.
 3. Tapez l'adresse de votre chaîne, collez la clé et cliquez sur Enregistrer et vérifier.
 
-== publishing-key | Se reconnecter à GitHub, ou changer votre clé de publication
+== publishing-key | Se reconnecter à GitHub ou à Netlify, ou changer votre clé de publication
 1. Cliquez sur Réglages dans la barre, puis sur GitHub.
 2. Cliquez sur Se reconnecter à GitHub, et suivez l'écran. Ou collez une nouvelle clé dans la zone Votre clé de publication.
 3. Cliquez sur Revérifier le dépôt et enregistrer.
 
 Laissez la zone de la clé vide pour garder la clé que Pressless a déjà.
+
+Sur un site Netlify, cliquez sur Réglages dans la barre, puis sur Netlify,
+puis sur Se reconnecter à Netlify, et suivez l'écran.
+
+== netlify | Déplacer un site vers Netlify
+Un site sur GitHub peut être déplacé vers Netlify, un autre hébergeur
+gratuit. La formule gratuite de Netlify permet environ 20 publications par
+mois pour l'ensemble de votre compte, moins quand votre site est très
+fréquenté. Si le quota est épuisé, Netlify met hors ligne tous les sites
+du compte jusqu'au mois suivant. Sur Netlify, la zone intitulée Avant que
+votre site change indique combien de fois vous avez publié au cours des 30
+derniers jours.
+
+1. Cliquez sur Réglages dans la barre, puis sur GitHub.
+2. Cliquez sur Déplacer ce site vers Netlify.
+3. Suivez ses étapes avec Suivant : connectez-vous à Netlify, choisissez-y le nom de votre site, et Pressless publie votre site sur Netlify.
+
+Votre site sur GitHub reste en ligne, inchangé, jusqu'à ce que vous le
+supprimiez vous-même. Si votre site utilise votre propre nom de domaine,
+la dernière étape montre ce qu'il faut changer là où vous l'avez acheté.
 
 == more-sites | S'occuper de plus d'un site
 1. Cliquez sur Sites dans la barre.
@@ -372,7 +396,7 @@ ne contient jamais la clé de publication.
 1. Cliquez sur Sites dans la barre.
 2. Cliquez sur Enregistrer ce site dans un fichier. Votre navigateur enregistre le fichier.
 3. Pour récupérer un site, cliquez sur Ouvrir un fichier de site et choisissez le fichier.
-4. Ouvrez Réglages, puis GitHub, pour ce site et saisissez la clé de publication une fois.
+4. Ouvrez Réglages, puis GitHub, pour ce site et saisissez la clé de publication une fois. Pour un site sur Netlify, ouvrez Réglages, puis Netlify, et cliquez sur Se reconnecter à Netlify.
 
 == moving-computer | Déplacer Pressless vers un nouvel ordinateur
 1. Cliquez sur Sites dans la barre.

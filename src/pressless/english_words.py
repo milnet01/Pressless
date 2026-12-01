@@ -1818,6 +1818,8 @@ _WORDS: dict[str, str] = {
     "setup.section.address.holds": "Where your site is on the web, and your own domain name.",
     "setup.section.connection": "GitHub",
     "setup.section.connection.holds": "The repository your site is published to, and its key.",
+    "setup.section.connection.netlify": "Netlify",
+    "setup.section.connection.holds.netlify": "Signing in to Netlify again.",
     "setup.section.visitors": "Visitors and Google",
     "setup.section.visitors.holds": "Counting your visitors with Google, and your YouTube videos.",
     "setup.section.journal": "Journal",

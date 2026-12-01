@@ -10,9 +10,9 @@ picture help-link.png | Pasek u góry ekranu Pressless, z Pomocą za Plikami.
 video searching.webm | Wpisywanie słowa w polu wyszukiwania i znikanie zadań, które go nie zawierają.
 
 == setting-up | Pierwsza konfiguracja Pressless
-Przy pierwszym uruchomieniu Pressless przeprowadza Cię przez konfigurację, ekran po ekranie. Potrzebujesz adresu e-mail. Twoja witryna jest w serwisie GitHub, który udostępnia ją za darmo.
+Przy pierwszym uruchomieniu Pressless przeprowadza Cię przez konfigurację, ekran po ekranie. Potrzebujesz adresu e-mail. Twoja witryna jest na bezpłatnym hostingu: w serwisie GitHub albo Netlify. Na ekranie Gdzie jest Twoja witryna GitHub nie ogranicza, jak często publikujesz; plan bezpłatny serwisu Netlify pozwala na około 20 publikacji miesięcznie.
 
-1. Przeczytaj każdy ekran i zrób to, co mówi. Niektóre kroki odbywają się na stronach serwisu GitHub, a ekran mówi, co tam kliknąć.
+1. Przeczytaj każdy ekran i zrób to, co mówi. Niektóre kroki odbywają się na stronach serwisu GitHub lub Netlify, a ekran mówi, co tam kliknąć.
 picture setup-welcome.png | Pierwszy ekran konfiguracji, z nagłówkiem Skonfiguruj Pressless i przyciskiem Dalej.
 2. Kliknij Dalej, aby przejść dalej, albo Wstecz, aby wrócić do poprzedniego ekranu.
 3. Kliknij Co się dzieje na ekranie, aby przeczytać, co robi ten krok.
@@ -124,7 +124,8 @@ Cofnij przywraca witrynę do stanu sprzed ostatniej publikacji. To, co napisano,
 1. Kliknij Twoja witryna na pasku.
 2. Kliknij Cofnij ostatnie wysłanie.
 
-Pressless nie może cofnąć Twojej pierwszej publikacji.
+Pressless nie może cofnąć Twojej pierwszej publikacji. W serwisie Netlify Cofnij nie
+sięga wstecz poza przeniesienie do serwisu Netlify ani do wersji starszej niż 30 dni.
 
 == throwing-away | Wyrzucanie wpisu
 1. Otwórz wpis.
@@ -292,12 +293,23 @@ Liczby są przechowywane w Twojej własnej, darmowej bazie danych Firebase od Go
 2. Wykonaj kroki na ekranie, aby utworzyć klucz.
 3. Wpisz adres swojego kanału, wklej klucz i kliknij Zapisz i sprawdź.
 
-== publishing-key | Ponowne logowanie do serwisu GitHub lub zmiana klucza publikowania
+== publishing-key | Ponowne logowanie do serwisu GitHub lub Netlify albo zmiana klucza publikowania
 1. Kliknij Ustawienia na pasku, a potem GitHub.
 2. Kliknij Zaloguj się ponownie do serwisu GitHub i postępuj zgodnie z ekranem. Albo wklej nowy klucz w polu Twój klucz publikowania.
 3. Kliknij Sprawdź repozytorium ponownie i zapisz.
 
 Zostaw pole klucza puste, aby zachować klucz, który Pressless już ma.
+
+W witrynie w serwisie Netlify kliknij Ustawienia na pasku, potem Netlify, potem Zaloguj się ponownie do serwisu Netlify i postępuj zgodnie z ekranem.
+
+== netlify | Przenoszenie witryny do serwisu Netlify
+Witrynę z serwisu GitHub można przenieść do serwisu Netlify, innego bezpłatnego hostingu. Plan bezpłatny serwisu Netlify pozwala na około 20 publikacji miesięcznie na całym Twoim koncie, mniej, gdy Twoja witryna ma duży ruch. Jeśli limit się wyczerpie, Netlify wyłączy wszystkie witryny na koncie aż do następnego miesiąca. W serwisie Netlify ramka z nagłówkiem Zanim Twoja witryna się zmieni mówi, ile razy publikowano w ciągu ostatnich 30 dni.
+
+1. Kliknij Ustawienia na pasku, a potem GitHub.
+2. Kliknij Przenieś tę witrynę do serwisu Netlify.
+3. Przejdź jej kroki, klikając Dalej: zaloguj się do serwisu Netlify, wybierz tam nazwę swojej witryny, a Pressless opublikuje witrynę w serwisie Netlify.
+
+Twoja witryna w serwisie GitHub pozostaje w sieci bez zmian, dopóki sam jej nie usuniesz. Jeśli Twoja witryna ma własną nazwę domeny, ostatni krok pokaże, co zmienić u sprzedawcy domeny.
 
 == more-sites | Zajmowanie się więcej niż jedną witryną
 1. Kliknij Witryny na pasku.
@@ -314,7 +326,7 @@ Plik zawiera teksty, zdjęcia i ustawienia witryny. Nigdy nie zawiera klucza pub
 1. Kliknij Witryny na pasku.
 2. Kliknij Zapisz tę witrynę do pliku. Przeglądarka zapisze plik.
 3. Aby przywrócić witrynę, kliknij Otwórz plik witryny i wybierz plik.
-4. Otwórz Ustawienia, potem GitHub, dla tej witryny i raz wpisz klucz publikowania.
+4. Otwórz Ustawienia, potem GitHub, dla tej witryny i raz wpisz klucz publikowania. Dla witryny w serwisie Netlify otwórz Ustawienia, potem Netlify i kliknij Zaloguj się ponownie do serwisu Netlify.
 
 == moving-computer | Przenoszenie Pressless na nowy komputer
 1. Kliknij Witryny na pasku.

@@ -153,6 +153,10 @@
    "09842849",
    "Probeer het opnieuw, en de schrijver kan {log} sturen naar wie hem of haar helpt."
   ],
+  "assistant.next.unsendable": [
+   "92dfb32b",
+   "{log} noemt het bestand. De schrijver geeft het in de site een andere naam en publiceert opnieuw."
+  ],
   "assistant.next.would_replace": [
    "992dcafe",
    "Wil de schrijver hem echt vervangen, dan klikt die in Pressless op Publiceren en kiest Vervang de site op GitHub; vraag daarna opnieuw om te publiceren."
@@ -1769,9 +1773,21 @@
    "3b037137",
    "Pressless voegt een bestand toe, CNAME, met {domain}. Het blijft in de geschiedenis van de repository."
   ],
+  "domain.change.file.netlify": [
+   "b8049c86",
+   "Netlify bewaart de naam. Er wordt niets aan de bestanden van je site toegevoegd."
+  ],
   "domain.change.gap": [
    "4ff78d25",
    "Je oude adres verwijst door naar {domain}. Tot je domeinverkoper de records hieronder heeft, is je site niet te bereiken, dus houd ze klaar om meteen in te voeren."
+  ],
+  "domain.change.gap.netlify": [
+   "d6dedb0e",
+   "Het .netlify.app-adres van je site blijft werken. Tot je domeinverkoper de records hieronder heeft, opent {domain} je site niet."
+  ],
+  "domain.change.netlify": [
+   "cccf9834",
+   "Als je op Volgende klikt, verandert dit op Netlify:"
   ],
   "domain.change.next": [
    "9cedfcec",
@@ -1784,6 +1800,10 @@
   "domain.change.verify": [
    "5cbbe037",
    "GitHub raadt aan de naam eerst bij GitHub te verifiëren, zodat geen ander account hem kan claimen. Het is optioneel en gebeurt in de Pages-instellingen van je GitHub-account."
+  ],
+  "domain.change.verify.netlify": [
+   "e13ae43d",
+   "Netlify controleert via de records hieronder of de naam van jou is."
   ],
   "domain.done": [
    "f788fa26",
@@ -1801,6 +1821,10 @@
    "feae9791",
    "Wil je deze naam niet meer gebruiken, verwijder hem dan in de Pages-instellingen van je repository op GitHub en wijzig daarna het adres van je site in Instellingen."
   ],
+  "domain.done.remove.netlify": [
+   "0a9c6aa4",
+   "Wil je deze naam niet meer gebruiken, verwijder hem dan in de domeininstellingen van je site op Netlify en wijzig daarna het adres van je site in Instellingen."
+  ],
   "domain.field": [
    "4cbcc019",
    "Je domeinnaam"
@@ -1816,6 +1840,10 @@
   "domain.hint.certificate_wait": [
    "10f9fd83",
    "Het certificaat is nog niet klaar. Er is niets mis en je kunt weggaan en later terugkomen. GitHub zegt dat het tot 24 uur kan duren."
+  ],
+  "domain.hint.certificate_wait.netlify": [
+   "49878d83",
+   "Het beveiligde adres reageert nog niet. Er is niets mis en je kunt weggaan en later terugkomen. Het kan tot 24 uur duren."
   ],
   "domain.hint.name": [
    "6689b686",
@@ -1836,6 +1864,10 @@
   "domain.leave": [
    "b1c80427",
    "Je kunt dit sluiten en later terugkomen. Instellingen, dan Je eigen domeinnaam gebruiken, opent deze stap opnieuw. Klik op Volgende als de naam naar GitHub leidt."
+  ],
+  "domain.leave.netlify": [
+   "d0cdfba1",
+   "Je kunt dit sluiten en later terugkomen. Instellingen, dan Je eigen domeinnaam gebruiken, opent deze stap opnieuw. Klik op Volgende als de naam naar Netlify leidt."
   ],
   "domain.records.name": [
    "c7e114e7",
@@ -1865,9 +1897,17 @@
    "d79b33df",
    "GitHub maakt nu een beveiligingscertificaat voor {domain}, waarmee het via https kan openen. Het kan even duren nadat de naam naar GitHub leidt. Klik op Volgende om te controleren. Is het klaar, dan zet Pressless het beveiligde adres aan."
   ],
+  "domain.secure.netlify": [
+   "4ffa253b",
+   "Netlify maakt nu een beveiligingscertificaat voor {domain}, waarmee het via https kan openen. Het kan even duren nadat de naam naar Netlify leidt. Klik op Volgende om te controleren. Is het klaar, dan zet Pressless het beveiligde adres aan."
+  ],
   "domain.set": [
    "a2ed1d0a",
    "GitHub weet nu dat je site op {domain} hoort. Voer deze nu in bij je domeinverkoper:"
+  ],
+  "domain.set.netlify": [
+   "37cfd6c3",
+   "Netlify weet nu dat je site op {domain} hoort. Voer deze nu in bij je domeinverkoper:"
   ],
   "domain.settings_link": [
    "9d3805b8",
@@ -1877,6 +1917,10 @@
    "229832ad",
    "De naam leidt ergens anders heen dan naar GitHub. Zoek naar een ander record, tenzij je een dienst zoals Cloudflare voor je site gebruikt."
   ],
+  "domain.state.elsewhere.netlify": [
+   "db595093",
+   "De naam leidt ergens anders naartoe dan naar Netlify. Controleer of er een ander record is, tenzij je een dienst als Cloudflare voor je site gebruikt."
+  ],
   "domain.state.not_yet": [
    "ca5b2e5d",
    "Deze computer kan de naam nog niet vinden. Nadat je de records hebt ingevoerd, kan het tot 24 uur duren voordat ze overal bekend zijn."
@@ -1884,6 +1928,10 @@
   "domain.state.ready": [
    "ecd13fe9",
    "De naam leidt nu naar GitHub, voor zover deze computer kan zien."
+  ],
+  "domain.state.ready.netlify": [
+   "0008034b",
+   "De naam leidt nu naar Netlify, voor zover deze computer kan zien."
   ],
   "domain.step.change": [
    "6eb4bc42",
@@ -2577,6 +2625,94 @@
    "af84b27c",
    "Pressless bewerkt geen menu dat zo is opgebouwd als het jouwe."
   ],
+  "failure.netlify.DeployFailed.what": [
+   "c696ac4b",
+   "Netlify weigerde de publicatie."
+  ],
+  "failure.netlify.Missing.what": [
+   "da8357d2",
+   "Iets wat Pressless van Netlify nodig had, was er niet."
+  ],
+  "failure.netlify.NameTaken.next": [
+   "5608b66b",
+   "Kies een andere naam."
+  ],
+  "failure.netlify.NameTaken.what": [
+   "261fb746",
+   "Die naam is al in gebruik op Netlify."
+  ],
+  "failure.netlify.NoEarlier.what": [
+   "2718c864",
+   "Netlify bewaart geen eerdere versie van je site waar Pressless naar kan teruggaan."
+  ],
+  "failure.netlify.NotAllowed.next": [
+   "704caacb",
+   "Log in Instellingen opnieuw in bij Netlify met het account dat de site beheert en probeer het dan opnieuw."
+  ],
+  "failure.netlify.NotAllowed.what": [
+   "a307a360",
+   "Netlify liet Pressless dat niet doen."
+  ],
+  "failure.netlify.OutcomeUnknown.what": [
+   "1e4e5c6c",
+   "Uit het antwoord van Netlify bleek niet of je site is bijgewerkt."
+  ],
+  "failure.netlify.PreviousGone.next": [
+   "ed56d7e6",
+   "Er is niets gewijzigd. Netlify bewaart eerdere versies 30 dagen."
+  ],
+  "failure.netlify.PreviousGone.what": [
+   "e60bbaa3",
+   "Netlify bewaart de eerdere versie niet meer."
+  ],
+  "failure.netlify.RateLimited.what": [
+   "e72c0175",
+   "Netlify vroeg Pressless om het rustiger aan te doen."
+  ],
+  "failure.netlify.SignInAgain.link": [
+   "df1709b0",
+   "Opnieuw inloggen bij Netlify"
+  ],
+  "failure.netlify.SignInAgain.next": [
+   "c48d0d4c",
+   "Log opnieuw in bij Netlify en probeer het dan opnieuw."
+  ],
+  "failure.netlify.SignInAgain.what": [
+   "a427ea13",
+   "Netlify accepteerde de login van Pressless niet."
+  ],
+  "failure.netlify.Unexpected.what": [
+   "ae5e08d1",
+   "Netlify gaf een antwoord dat Pressless niet verwachtte."
+  ],
+  "failure.netlify.Unreachable.what": [
+   "d119408a",
+   "Pressless kon Netlify niet bereiken."
+  ],
+  "failure.netlify.UnsendablePath.next": [
+   "05e82923",
+   "Geef het bestand uit de details hieronder een andere naam en klik dan opnieuw op Zet op de site."
+  ],
+  "failure.netlify.UnsendablePath.what": [
+   "20eb2824",
+   "Een bestand in je site heeft een #, een ? of een ongebruikelijk teken in de naam, en Netlify kan dat niet ontvangen."
+  ],
+  "failure.netlify_signin.NotFinished.next": [
+   "4828c110",
+   "Klik op Volgende om het opnieuw te proberen."
+  ],
+  "failure.netlify_signin.NotFinished.what": [
+   "426cfc53",
+   "Het inloggen is niet voltooid."
+  ],
+  "failure.netlify_signin.PortTaken.next": [
+   "46c6a475",
+   "Sluit dat programma, of wacht een minuut, en klik dan op Volgende om het opnieuw te proberen."
+  ],
+  "failure.netlify_signin.PortTaken.what": [
+   "02692daa",
+   "Een ander programma gebruikt de poort waar Netlify naar terugkeert."
+  ],
   "failure.open_folder": [
    "6a908402",
    "Map openen"
@@ -2813,6 +2949,10 @@
    "31e7ed82",
    "je login bij Google"
   ],
+  "failure.secret.netlify_sign_in": [
+   "63247e07",
+   "je login bij Netlify"
+  ],
   "failure.secret.publishing_key": [
    "fb417fb1",
    "je publicatiesleutel"
@@ -3012,6 +3152,10 @@
   "files_screen.bytes": [
    "0d2a0d3c",
    "{n} bytes"
+  ],
+  "files_screen.entry": [
+   "e3619731",
+   "het bericht {slug}"
   ],
   "files_screen.footer": [
    "5bd1ea30",
@@ -4213,6 +4357,14 @@
    "8e1e21d0",
    "{{#c0453a}}the red line{{/}}"
   ],
+  "mark.file": [
+   "eb570fc3",
+   "Een link naar een bestand dat je in Pressless bewaart: de naam, dan de woorden waarop een lezer klikt."
+  ],
+  "mark.file.example": [
+   "1b5bca88",
+   "{{file: report.pdf}}the report{{/}}"
+  ],
   "mark.italic": [
    "f27a25b6",
    "Cursief, voor een woord dat afwijkt van de rest."
@@ -4268,6 +4420,114 @@
   "mark.years_since.example": [
    "0388bfb8",
    "{{years_since: 2010-01-01}}"
+  ],
+  "move.already": [
+   "e21d9dbf",
+   "Deze site is al op Netlify gepubliceerd."
+  ],
+  "move.dns_changes": [
+   "b831fb97",
+   "Je site heeft een eigen adres. Na de verhuizing moeten de DNS-records van dat adres veranderen, zodat ze naar Netlify wijzen; Pressless laat zien welke."
+  ],
+  "move.done": [
+   "a8b706b0",
+   "Je site staat op Netlify."
+  ],
+  "move.done.address": [
+   "8e955116",
+   "Het adres is {link}."
+  ],
+  "move.done.dns": [
+   "1b902b7d",
+   "Wijzig de DNS-records van je adres in de records hieronder."
+  ],
+  "move.done.github": [
+   "dd76b2a7",
+   "Je site op GitHub staat er nog, ongewijzigd."
+  ],
+  "move.explain": [
+   "18ea9ccd",
+   "Pressless kan deze site op Netlify publiceren in plaats van op GitHub. Je logt in bij Netlify, geeft de site daar een naam en Pressless publiceert hem."
+  ],
+  "move.github_stays": [
+   "e0f8fe70",
+   "Je site op GitHub blijft online en ongewijzigd staan tot je hem zelf verwijdert. Pressless verwijdert hem nooit."
+  ],
+  "move.left": [
+   "b4aea468",
+   "Deze bestanden op GitHub zijn niet door Pressless gemaakt en blijven op GitHub staan:"
+  ],
+  "move.limit": [
+   "95594640",
+   "Het gratis abonnement van Netlify staat ongeveer 20 publicaties per maand toe voor je hele account. Als de ruimte op is, zet Netlify elke site van het account offline tot volgende maand."
+  ],
+  "move.ready": [
+   "42750278",
+   "Klik op Volgende om je site op Netlify te publiceren. Pressless schakelt pas over naar Netlify als Netlify zegt dat de site online is."
+  ],
+  "move.step.move": [
+   "6ecc3df6",
+   "Verhuizen"
+  ],
+  "move.title": [
+   "4d4cb320",
+   "Deze site naar Netlify verhuizen"
+  ],
+  "netlify_setup.back.done": [
+   "4d816440",
+   "Ingelogd. Ga terug naar Pressless en klik op Volgende."
+  ],
+  "netlify_setup.back.not_done": [
+   "fe614a65",
+   "Het inloggen is niet voltooid. Ga terug naar Pressless en probeer het opnieuw."
+  ],
+  "netlify_setup.back.working": [
+   "3bf21a3a",
+   "Je login wordt afgerond…"
+  ],
+  "netlify_setup.how": [
+   "2d905377",
+   "Pressless logt in bij Netlify in je browser. Het ziet je wachtwoord nooit."
+  ],
+  "netlify_setup.how.1": [
+   "b7ddd164",
+   "Klik op <b>Volgende</b>. Pressless toont een link naar Netlify."
+  ],
+  "netlify_setup.how.2": [
+   "d008a969",
+   "Open de link, log in bij Netlify als daarom wordt gevraagd en klik op <b>Authorize</b>."
+  ],
+  "netlify_setup.how.3": [
+   "7e0aab95",
+   "Kom hier terug en klik op <b>Volgende</b>."
+  ],
+  "netlify_setup.not_finished": [
+   "3eab9c75",
+   "Het inloggen is niet voltooid. Klik op Volgende om het opnieuw te proberen."
+  ],
+  "netlify_setup.not_heard": [
+   "90240f2d",
+   "Netlify heeft je login nog niet aan Pressless doorgegeven. Rond het inloggen af op de pagina van Netlify en klik dan op Volgende."
+  ],
+  "netlify_setup.open_it": [
+   "ee7bdc59",
+   "Open de link hieronder, kom dan hier terug en klik op Volgende."
+  ],
+  "netlify_setup.open_link": [
+   "37067b7d",
+   "De inlogpagina van Netlify openen"
+  ],
+  "netlify_setup.signed_in": [
+   "21b99b2c",
+   "Ingelogd bij Netlify als {name}."
+  ],
+  "netlify_setup.title": [
+   "4fc4e9b8",
+   "Inloggen bij Netlify"
+  ],
+  "netlify_setup.unavailable": [
+   "bac2e134",
+   "Deze kopie van Pressless kan niet inloggen bij Netlify."
   ],
   "notice.editor.left_out.categories": [
    "316ba6c1",
@@ -4729,6 +4989,22 @@
    "090cb4fd",
    "Het uurlijkse tegoed van GitHub is op; verder over {left}."
   ],
+  "publishing.allowance": [
+   "03991155",
+   "{count} keer op Netlify gepubliceerd in de afgelopen 30 dagen. Het gratis abonnement staat ongeveer 20 publicaties per maand toe voor je hele account, minder als je site druk bezocht wordt."
+  ],
+  "publishing.allowance.unknown": [
+   "dabf8e2c",
+   "Pressless kon Netlify niet vragen hoeveel publicaties er nog over zijn."
+  ],
+  "publishing.allowance.warning": [
+   "b81cdea6",
+   "Als de ruimte op is, zet Netlify elke site van het account offline tot volgende maand."
+  ],
+  "publishing.allowance_one": [
+   "6ab69315",
+   "{count} keer op Netlify gepubliceerd in de afgelopen 30 dagen. Het gratis abonnement staat ongeveer 20 publicaties per maand toe voor je hele account, minder als je site druk bezocht wordt."
+  ],
   "publishing.hint": [
    "9567d670",
    "Typ de naam van de repository precies zoals hierboven staat."
@@ -4960,6 +5236,14 @@
   "script.editor.confirm_throw_entry": [
    "ad76485e",
    "Dit bericht weggooien? Het gaat nu naar de prullenbak in je map Pressless-data en verdwijnt van je site de volgende keer dat je iets op de site zet. Met Maak de laatste plaatsing ongedaan kun je het daarna terughalen."
+  ],
+  "script.editor.missing_file_many": [
+   "77c5614f",
+   "Ontbrekende bestanden: {names}. Upload ze elk in het video-, muziek- of downloadgedeelte van een pagina, of corrigeer de namen, voordat je het op de site zet."
+  ],
+  "script.editor.missing_file_one": [
+   "404010f9",
+   "Ontbrekend bestand: {names}. Upload het in het video-, muziek- of downloadgedeelte van een pagina, of corrigeer de naam, voordat je het op de site zet."
   ],
   "script.editor.missing_many": [
    "fc2de995",
@@ -5573,6 +5857,10 @@
    "ed150a81",
    "De Pressless-app kan niet bij deze repository. Klik op GitHub op je afbeelding, dan op Instellingen (Settings) en dan op Toepassingen (Applications), en controleer of de installatie van Pressless App hem omvat. Klik daarna opnieuw op Volgende."
   ],
+  "setup.hint.choose_host": [
+   "c492c471",
+   "Kies GitHub of Netlify."
+  ],
   "setup.hint.elsewhere": [
    "6ce5b053",
    "Deze repository zet al op een andere manier een site op het web, dus Pressless kan er niet naar publiceren. Klik op Terug en kies een andere, nieuwe repository. Laat de GitHub Pages-instellingen van deze repository zoals ze zijn: als je ze wijzigt, gaat de site die er al staat offline."
@@ -5600,6 +5888,14 @@
   "setup.hint.name_alone": [
    "dc6f333b",
    "Typ alleen de naam van de repository, zoals GitHub hem toont na je accountnaam."
+  ],
+  "setup.hint.netlify_name": [
+   "d82e9bc1",
+   "Gebruik alleen kleine letters, cijfers en koppeltekens, niet beginnend of eindigend met een koppelteken, en hooguit 63 tekens."
+  ],
+  "setup.hint.netlify_taken": [
+   "4ef18c18",
+   "Die naam is al in gebruik op Netlify. Kies een andere naam."
   ],
   "setup.hint.no_account": [
    "4d954191",
@@ -5672,6 +5968,26 @@
   "setup.hint.type_account": [
    "a7a0a5f3",
    "Typ de naam van je GitHub-account, zoals GitHub hem toont."
+  ],
+  "setup.host.explain": [
+   "7f3237c2",
+   "Pressless publiceert je site op een gratis host. Een GitHub-site kun je later in Instellingen naar Netlify verhuizen."
+  ],
+  "setup.host.github": [
+   "f911e414",
+   "GitHub"
+  ],
+  "setup.host.github.cost": [
+   "407daf8b",
+   "Geen limiet op hoe vaak je publiceert."
+  ],
+  "setup.host.netlify": [
+   "55c13c73",
+   "Netlify"
+  ],
+  "setup.host.netlify.cost": [
+   "68a9f6cc",
+   "Ongeveer 20 publicaties per maand met het gratis abonnement."
   ],
   "setup.install": [
    "2bccb307",
@@ -5781,6 +6097,10 @@
    "6829eb08",
    "een persoonlijke site of dagboek"
   ],
+  "setup.move_netlify": [
+   "4d4cb320",
+   "Deze site naar Netlify verhuizen"
+  ],
   "setup.name_not_moved": [
    "4c459c5c",
    "Pressless kon de naam van je site niet verplaatsen naar de eigen bestanden van je site, en probeert het de volgende keer dat het start opnieuw: {reason}"
@@ -5788,6 +6108,18 @@
   "setup.narrow": [
    "22dac239",
    "De Pressless-app kan bij elke repository in je account. Zo laat je hem alleen bij die van je site: klik op GitHub op je afbeelding, dan op <b>Instellingen (Settings)</b> en dan op <b>Toepassingen (Applications)</b>. Klik op <b>Configureren (Configure)</b> naast <b>Pressless App</b>, kies <b>Alleen geselecteerde repository's (Only select repositories)</b>, kies <b>{repository}</b> en klik op <b>Opslaan (Save)</b>."
+  ],
+  "setup.netlify_again": [
+   "df1709b0",
+   "Opnieuw inloggen bij Netlify"
+  ],
+  "setup.netlify_name.explain": [
+   "3ab1c821",
+   "Het adres van je site wordt deze naam gevolgd door .netlify.app. Gebruik kleine letters, cijfers en koppeltekens."
+  ],
+  "setup.netlify_name.label": [
+   "dcd1d522",
+   "Naam"
   ],
   "setup.new_key.1": [
    "e7612ac1",
@@ -5928,6 +6260,14 @@
   "setup.section.connection.holds": [
    "23384fff",
    "De repository waarnaar je site wordt gepubliceerd, en de sleutel ervan."
+  ],
+  "setup.section.connection.holds.netlify": [
+   "bb873d3d",
+   "Opnieuw inloggen bij Netlify."
+  ],
+  "setup.section.connection.netlify": [
+   "55c13c73",
+   "Netlify"
   ],
   "setup.section.elsewhere": [
    "f9ae5003",
@@ -6085,6 +6425,10 @@
    "d9246f26",
    "Een GitHub-account"
   ],
+  "setup.step.host": [
+   "38151d90",
+   "Waar je site staat"
+  ],
   "setup.step.install": [
    "5878fcbd",
    "Laat Pressless bij je site"
@@ -6092,6 +6436,10 @@
   "setup.step.key": [
    "ba46cbad",
    "Een sleutel voor Pressless"
+  ],
+  "setup.step.netlify_name": [
+   "511d7936",
+   "De naam van je site op Netlify"
   ],
   "setup.step.pages": [
    "38162e61",
@@ -6824,6 +7172,10 @@
   "undo.kept_one": [
    "fa733e32",
    "je eigen versie van {count} bewaard als concept"
+  ],
+  "undo.next_publish": [
+   "1c1f5c60",
+   "Netlify heeft de eerdere versie teruggezet. Alles wat nieuwer is en wat je bestanden nog bevatten, zoals een sjabloon, komt bij je volgende publicatie op je site."
   ],
   "undo.one_entry": [
    "c2448afb",

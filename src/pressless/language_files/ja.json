@@ -153,6 +153,10 @@
    "09842849",
    "もう一度試してください。また、書き手が {log} をサポートしてくれる人に送れます。"
   ],
+  "assistant.next.unsendable": [
+   "92dfb32b",
+   "{log} にファイル名が書かれています。書き手がサイト上でその名前を変えて、もう一度公開します。"
+  ],
   "assistant.next.would_replace": [
    "992dcafe",
    "書き手が置き換えるつもりなら、Pressless で「公開」を押して「GitHub のサイトを置き換える」を選びます。その後、もう一度公開を依頼してください。"
@@ -1769,9 +1773,21 @@
    "3b037137",
    "Pressless は {domain} を書いた CNAME ファイルを追加します。これはリポジトリの履歴に残ります。"
   ],
+  "domain.change.file.netlify": [
+   "b8049c86",
+   "Netlify が名前を保持します。サイトのファイルには何も追加されません。"
+  ],
   "domain.change.gap": [
    "4ff78d25",
    "古いアドレスは {domain} に転送されます。ドメインの販売元に下のレコードが設定されるまではサイトにたどり着けないため、すぐに入力できるよう準備しておいてください。"
+  ],
+  "domain.change.gap.netlify": [
+   "d6dedb0e",
+   "サイトの .netlify.app のアドレスは引き続き使えます。ドメインの販売元に下のレコードが設定されるまでは、{domain} ではサイトが開きません。"
+  ],
+  "domain.change.netlify": [
+   "cccf9834",
+   "「次へ」を押すと、Netlify 上の次のものが変わります："
   ],
   "domain.change.next": [
    "9cedfcec",
@@ -1784,6 +1800,10 @@
   "domain.change.verify": [
    "5cbbe037",
    "GitHub は、ほかのアカウントがその名前を使えないよう、先に GitHub で名前を確認することを勧めています。これは任意で、GitHub アカウントの Pages の設定で行います。"
+  ],
+  "domain.change.verify.netlify": [
+   "e13ae43d",
+   "Netlify は、下のレコードでその名前があなたのものであることを確認します。"
   ],
   "domain.done": [
    "f788fa26",
@@ -1801,6 +1821,10 @@
    "feae9791",
    "この名前の使用をやめるには、GitHub のリポジトリの Pages の設定で削除してから、設定でサイトのアドレスを変更してください。"
   ],
+  "domain.done.remove.netlify": [
+   "0a9c6aa4",
+   "この名前の使用をやめるには、Netlify のサイトのドメイン設定で削除してから、設定でサイトのアドレスを変更してください。"
+  ],
   "domain.field": [
    "4cbcc019",
    "ドメイン名"
@@ -1816,6 +1840,10 @@
   "domain.hint.certificate_wait": [
    "10f9fd83",
    "証明書はまだ準備できていません。問題はないので、いったん離れて後で戻ってきてもかまいません。GitHub によると、最大 24 時間かかることがあります。"
+  ],
+  "domain.hint.certificate_wait.netlify": [
+   "49878d83",
+   "安全なアドレスはまだ応答しません。問題はないので、いったん離れて後で戻ってきてもかまいません。最大 24 時間かかることがあります。"
   ],
   "domain.hint.name": [
    "6689b686",
@@ -1836,6 +1864,10 @@
   "domain.leave": [
    "b1c80427",
    "ここで閉じて、後で戻ってきてもかまいません。設定の「独自ドメインを使う」から、このステップをもう一度開けます。名前が GitHub につながったら「次へ」を押してください。"
+  ],
+  "domain.leave.netlify": [
+   "d0cdfba1",
+   "ここで閉じて、後で戻ってきてもかまいません。設定の「独自ドメインを使う」から、このステップをもう一度開けます。名前が Netlify につながったら「次へ」を押してください。"
   ],
   "domain.records.name": [
    "c7e114e7",
@@ -1865,9 +1897,17 @@
    "d79b33df",
    "GitHub が {domain} のセキュリティ証明書を作成しています。これにより https で開けるようになります。名前が GitHub につながってから、しばらくかかることがあります。「次へ」を押して確認してください。準備ができていれば、Pressless が安全なアドレスをオンにします。"
   ],
+  "domain.secure.netlify": [
+   "4ffa253b",
+   "Netlify が {domain} のセキュリティ証明書を作成しています。これにより https で開けるようになります。名前が Netlify につながってから、しばらくかかることがあります。「次へ」を押して確認してください。準備ができていれば、Pressless が安全なアドレスをオンにします。"
+  ],
   "domain.set": [
    "a2ed1d0a",
    "GitHub は、サイトが {domain} にあることを認識しました。今すぐドメインの販売元で次のものを入力してください："
+  ],
+  "domain.set.netlify": [
+   "37cfd6c3",
+   "Netlify は、サイトが {domain} にあることを認識しました。今すぐドメインの販売元で次のものを入力してください："
   ],
   "domain.settings_link": [
    "9d3805b8",
@@ -1877,6 +1917,10 @@
    "229832ad",
    "その名前は GitHub 以外の場所につながっています。Cloudflare のようなサービスをサイトの前に置いている場合を除き、ほかのレコードがないか確認してください。"
   ],
+  "domain.state.elsewhere.netlify": [
+   "db595093",
+   "その名前は Netlify 以外の場所につながっています。Cloudflare のようなサービスをサイトの前に置いている場合を除き、ほかのレコードがないか確認してください。"
+  ],
   "domain.state.not_yet": [
    "ca5b2e5d",
    "このコンピューターからはまだその名前が見つかりません。レコードを入力してから世界中に行き渡るまで、最大 24 時間かかることがあります。"
@@ -1884,6 +1928,10 @@
   "domain.state.ready": [
    "ecd13fe9",
    "このコンピューターから見る限り、その名前は GitHub につながっています。"
+  ],
+  "domain.state.ready.netlify": [
+   "0008034b",
+   "このコンピューターから見る限り、その名前は Netlify につながっています。"
   ],
   "domain.step.change": [
    "6eb4bc42",
@@ -2577,6 +2625,94 @@
    "af84b27c",
    "Pressless は、このような構成のメニューは編集できません。"
   ],
+  "failure.netlify.DeployFailed.what": [
+   "c696ac4b",
+   "Netlify が公開を受け付けませんでした。"
+  ],
+  "failure.netlify.Missing.what": [
+   "da8357d2",
+   "Pressless が Netlify から受け取るはずだったものが見つかりませんでした。"
+  ],
+  "failure.netlify.NameTaken.next": [
+   "5608b66b",
+   "別の名前を選んでください。"
+  ],
+  "failure.netlify.NameTaken.what": [
+   "261fb746",
+   "その名前は Netlify ではすでに使われています。"
+  ],
+  "failure.netlify.NoEarlier.what": [
+   "2718c864",
+   "Netlify には、Pressless が戻せる以前のバージョンのサイトがありません。"
+  ],
+  "failure.netlify.NotAllowed.next": [
+   "704caacb",
+   "設定で、サイトの持ち主のアカウントで Netlify にもう一度サインインしてから、もう一度お試しください。"
+  ],
+  "failure.netlify.NotAllowed.what": [
+   "a307a360",
+   "Netlify が Pressless にその操作を許可しませんでした。"
+  ],
+  "failure.netlify.OutcomeUnknown.what": [
+   "1e4e5c6c",
+   "Netlify の応答からは、サイトが更新されたかどうかがわかりませんでした。"
+  ],
+  "failure.netlify.PreviousGone.next": [
+   "ed56d7e6",
+   "何も変更していません。Netlify は以前のバージョンを 30 日間保管します。"
+  ],
+  "failure.netlify.PreviousGone.what": [
+   "e60bbaa3",
+   "Netlify には以前のバージョンがもう残っていません。"
+  ],
+  "failure.netlify.RateLimited.what": [
+   "e72c0175",
+   "Netlify から、ペースを落とすよう求められました。"
+  ],
+  "failure.netlify.SignInAgain.link": [
+   "df1709b0",
+   "Netlify にもう一度サインイン"
+  ],
+  "failure.netlify.SignInAgain.next": [
+   "c48d0d4c",
+   "Netlify にもう一度サインインしてから、もう一度お試しください。"
+  ],
+  "failure.netlify.SignInAgain.what": [
+   "a427ea13",
+   "Netlify が Pressless のサインインを受け付けませんでした。"
+  ],
+  "failure.netlify.Unexpected.what": [
+   "ae5e08d1",
+   "Netlify から Pressless が想定していない応答が返ってきました。"
+  ],
+  "failure.netlify.Unreachable.what": [
+   "d119408a",
+   "Pressless は Netlify に接続できませんでした。"
+  ],
+  "failure.netlify.UnsendablePath.next": [
+   "05e82923",
+   "下の詳細に示したファイルの名前を変えてから、もう一度「サイトに反映」をクリックしてください。"
+  ],
+  "failure.netlify.UnsendablePath.what": [
+   "20eb2824",
+   "サイトの中に、名前に # や ? や変わった文字を含むファイルがあり、Netlify に送れません。"
+  ],
+  "failure.netlify_signin.NotFinished.next": [
+   "4828c110",
+   "「次へ」を押してもう一度お試しください。"
+  ],
+  "failure.netlify_signin.NotFinished.what": [
+   "426cfc53",
+   "サインインが完了しませんでした。"
+  ],
+  "failure.netlify_signin.PortTaken.next": [
+   "46c6a475",
+   "そのプログラムを閉じるか、1分待ってから、「次へ」を押してもう一度お試しください。"
+  ],
+  "failure.netlify_signin.PortTaken.what": [
+   "02692daa",
+   "Netlify から戻ってくるときに使うポートを、別のプログラムが使っています。"
+  ],
   "failure.open_folder": [
    "6a908402",
    "フォルダーを開く"
@@ -2813,6 +2949,10 @@
    "31e7ed82",
    "Google のサインイン情報"
   ],
+  "failure.secret.netlify_sign_in": [
+   "63247e07",
+   "Netlify のサインイン情報"
+  ],
   "failure.secret.publishing_key": [
    "fb417fb1",
    "公開キー"
@@ -3012,6 +3152,10 @@
   "files_screen.bytes": [
    "0d2a0d3c",
    "{n} バイト"
+  ],
+  "files_screen.entry": [
+   "e3619731",
+   "記事 {slug}"
   ],
   "files_screen.footer": [
    "5bd1ea30",
@@ -4213,6 +4357,14 @@
    "8e1e21d0",
    "{{#c0453a}}the red line{{/}}"
   ],
+  "mark.file": [
+   "eb570fc3",
+   "Pressless に保存したファイルへのリンク：ファイル名の後に、読む人がクリックする言葉を書きます。"
+  ],
+  "mark.file.example": [
+   "1b5bca88",
+   "{{file: report.pdf}}the report{{/}}"
+  ],
   "mark.italic": [
    "f27a25b6",
    "斜体。ほかと少し違う調子の言葉に。"
@@ -4268,6 +4420,114 @@
   "mark.years_since.example": [
    "0388bfb8",
    "{{years_since: 2010-01-01}}"
+  ],
+  "move.already": [
+   "e21d9dbf",
+   "このサイトはすでに Netlify に公開されています。"
+  ],
+  "move.dns_changes": [
+   "b831fb97",
+   "このサイトには独自のアドレスがあります。移した後は、DNS レコードを Netlify を指すように変更する必要があります。何を変えるかは Pressless が表示します。"
+  ],
+  "move.done": [
+   "a8b706b0",
+   "サイトは Netlify にあります。"
+  ],
+  "move.done.address": [
+   "8e955116",
+   "アドレスは {link} です。"
+  ],
+  "move.done.dns": [
+   "1b902b7d",
+   "アドレスの DNS レコードを、下のものに変更してください。"
+  ],
+  "move.done.github": [
+   "dd76b2a7",
+   "GitHub にあるサイトは、変更されずにそのまま残っています。"
+  ],
+  "move.explain": [
+   "18ea9ccd",
+   "Pressless は、このサイトを GitHub の代わりに Netlify に公開できます。Netlify にサインインし、そこでサイトの名前を決めると、Pressless がサイトを公開します。"
+  ],
+  "move.github_stays": [
+   "e0f8fe70",
+   "GitHub にあるサイトは、ご自分で削除するまでオンラインのまま、変更されずに残ります。Pressless が削除することは決してありません。"
+  ],
+  "move.left": [
+   "b4aea468",
+   "GitHub にある次のファイルは Pressless が作ったものではないため、GitHub に残ります："
+  ],
+  "move.limit": [
+   "95594640",
+   "Netlify の無料プランで公開できるのは、アカウント全体で月に約20回までです。上限に達すると、Netlify は来月までアカウント内のすべてのサイトをオフラインにします。"
+  ],
+  "move.ready": [
+   "42750278",
+   "「次へ」を押すと、サイトが Netlify に公開されます。Pressless は、Netlify がサイトの公開を確認してから、はじめて Netlify に切り替えます。"
+  ],
+  "move.step.move": [
+   "6ecc3df6",
+   "移す"
+  ],
+  "move.title": [
+   "4d4cb320",
+   "このサイトを Netlify に移す"
+  ],
+  "netlify_setup.back.done": [
+   "4d816440",
+   "サインインしました。Pressless に戻って「次へ」を押してください。"
+  ],
+  "netlify_setup.back.not_done": [
+   "fe614a65",
+   "サインインが完了しませんでした。Pressless に戻ってもう一度お試しください。"
+  ],
+  "netlify_setup.back.working": [
+   "3bf21a3a",
+   "サインインを完了しています…"
+  ],
+  "netlify_setup.how": [
+   "2d905377",
+   "Pressless はブラウザーで Netlify にサインインします。パスワードは見えません。"
+  ],
+  "netlify_setup.how.1": [
+   "b7ddd164",
+   "<b>次へ</b>を押します。Pressless が Netlify へのリンクを表示します。"
+  ],
+  "netlify_setup.how.2": [
+   "d008a969",
+   "リンクを開き、求められたら Netlify にサインインして、<b>承認（Authorize）</b>をクリックします。"
+  ],
+  "netlify_setup.how.3": [
+   "7e0aab95",
+   "ここに戻って、<b>次へ</b>を押します。"
+  ],
+  "netlify_setup.not_finished": [
+   "3eab9c75",
+   "サインインが完了しませんでした。「次へ」を押してもう一度お試しください。"
+  ],
+  "netlify_setup.not_heard": [
+   "90240f2d",
+   "Netlify ではまだ操作が完了していません。Netlify のページでサインインを済ませてから、「次へ」を押してください。"
+  ],
+  "netlify_setup.open_it": [
+   "ee7bdc59",
+   "下のリンクを開いてから、ここに戻って「次へ」を押してください。"
+  ],
+  "netlify_setup.open_link": [
+   "37067b7d",
+   "Netlify のサインインページを開く"
+  ],
+  "netlify_setup.signed_in": [
+   "21b99b2c",
+   "{name} として Netlify にサインインしました。"
+  ],
+  "netlify_setup.title": [
+   "4fc4e9b8",
+   "Netlify にサインイン"
+  ],
+  "netlify_setup.unavailable": [
+   "bac2e134",
+   "この Pressless は Netlify にサインインできません。"
   ],
   "notice.editor.left_out.categories": [
    "316ba6c1",
@@ -4729,6 +4989,22 @@
    "090cb4fd",
    "GitHub の1時間あたりの上限に達しました。{left}後に再開します。"
   ],
+  "publishing.allowance": [
+   "03991155",
+   "過去30日間に Netlify へ {count} 回公開しました。無料プランで公開できるのは、アカウント全体で月に約20回までで、サイトのアクセスが多いときはそれより少なくなります。"
+  ],
+  "publishing.allowance.unknown": [
+   "dabf8e2c",
+   "Pressless は Netlify に、あと何回公開できるかを問い合わせられませんでした。"
+  ],
+  "publishing.allowance.warning": [
+   "b81cdea6",
+   "上限に達すると、Netlify は来月までアカウント内のすべてのサイトをオフラインにします。"
+  ],
+  "publishing.allowance_one": [
+   "6ab69315",
+   "過去30日間に Netlify へ {count} 回公開しました。無料プランで公開できるのは、アカウント全体で月に約20回までで、サイトのアクセスが多いときはそれより少なくなります。"
+  ],
   "publishing.hint": [
    "9567d670",
    "リポジトリ名を上に表示されているとおり正確に入力してください。"
@@ -4960,6 +5236,14 @@
   "script.editor.confirm_throw_entry": [
    "ad76485e",
    "この記事を破棄しますか？今すぐ Pressless-data フォルダーのごみ箱に移動し、次に「サイトに反映」したときにサイトから外れます。その後でも「前回の反映を元に戻す」で戻せます。"
+  ],
+  "script.editor.missing_file_many": [
+   "77c5614f",
+   "ファイルが見つかりません：{names}。反映する前に、ページの動画、音楽、ダウンロードの欄でそれぞれアップロードするか、名前を直してください。"
+  ],
+  "script.editor.missing_file_one": [
+   "404010f9",
+   "ファイルが見つかりません：{names}。反映する前に、ページの動画、音楽、ダウンロードの欄でアップロードするか、名前を直してください。"
   ],
   "script.editor.missing_many": [
    "fc2de995",
@@ -5573,6 +5857,10 @@
    "ed150a81",
    "Pressless App はこのリポジトリにアクセスできません。GitHub で自分の画像をクリックし、「設定」（Settings）、「アプリケーション」（Applications）の順に開いて、Pressless App のインストール先にこのリポジトリが含まれているか確認してください。それから、もう一度「次へ」を押してください。"
   ],
+  "setup.hint.choose_host": [
+   "c492c471",
+   "GitHub か Netlify を選んでください。"
+  ],
   "setup.hint.elsewhere": [
    "6ce5b053",
    "このリポジトリはすでに別の方法でサイトをウェブに公開しているため、Pressless はここに公開できません。「戻る」を押して、別の新しいリポジトリを選んでください。このリポジトリの GitHub Pages の設定はそのままにしてください。変更すると、今あるサイトが公開されなくなります。"
@@ -5600,6 +5888,14 @@
   "setup.hint.name_alone": [
    "dc6f333b",
    "GitHub でアカウント名の後に表示されている、リポジトリ名だけを入力してください。"
+  ],
+  "setup.hint.netlify_name": [
+   "d82e9bc1",
+   "小文字の英字、数字、ハイフンだけを使ってください。ハイフンで始めたり終えたりはできず、63文字までです。"
+  ],
+  "setup.hint.netlify_taken": [
+   "4ef18c18",
+   "その名前は Netlify ではすでに使われています。別の名前を選んでください。"
   ],
   "setup.hint.no_account": [
    "4d954191",
@@ -5672,6 +5968,26 @@
   "setup.hint.type_account": [
    "a7a0a5f3",
    "GitHub アカウント名を GitHub の表示どおりに入力してください。"
+  ],
+  "setup.host.explain": [
+   "7f3237c2",
+   "Pressless は、サイトを無料のホスティング先に公開します。GitHub のサイトは、あとで設定から Netlify に移せます。"
+  ],
+  "setup.host.github": [
+   "f911e414",
+   "GitHub"
+  ],
+  "setup.host.github.cost": [
+   "407daf8b",
+   "公開する回数に制限はありません。"
+  ],
+  "setup.host.netlify": [
+   "55c13c73",
+   "Netlify"
+  ],
+  "setup.host.netlify.cost": [
+   "68a9f6cc",
+   "無料プランでは月に約20回公開できます。"
   ],
   "setup.install": [
    "2bccb307",
@@ -5781,6 +6097,10 @@
    "6829eb08",
    "個人サイトや日記に"
   ],
+  "setup.move_netlify": [
+   "4d4cb320",
+   "このサイトを Netlify に移す"
+  ],
   "setup.name_not_moved": [
    "4c459c5c",
    "Pressless はサイト名をサイト自身のファイルに移せませんでした。次回起動時にもう一度試します：{reason}"
@@ -5788,6 +6108,18 @@
   "setup.narrow": [
    "22dac239",
    "Pressless App はアカウントのすべてのリポジトリにアクセスできます。サイトのリポジトリだけに絞るには、GitHub で自分の画像をクリックし、<b>設定（Settings）</b>、<b>アプリケーション（Applications）</b>の順に開きます。<b>構成（Configure）</b>（<b>Pressless App</b> の横）をクリックし、<b>選択したリポジトリのみ（Only select repositories）</b>を選んで <b>{repository}</b> を選択し、<b>保存（Save）</b>をクリックします。"
+  ],
+  "setup.netlify_again": [
+   "df1709b0",
+   "Netlify にもう一度サインイン"
+  ],
+  "setup.netlify_name.explain": [
+   "3ab1c821",
+   "サイトのアドレスは、この名前の後ろに .netlify.app が付いたものになります。小文字の英字、数字、ハイフンを使ってください。"
+  ],
+  "setup.netlify_name.label": [
+   "dcd1d522",
+   "名前"
   ],
   "setup.new_key.1": [
    "e7612ac1",
@@ -5928,6 +6260,14 @@
   "setup.section.connection.holds": [
    "23384fff",
    "サイトの公開先のリポジトリとそのキー。"
+  ],
+  "setup.section.connection.holds.netlify": [
+   "bb873d3d",
+   "Netlify にもう一度サインインします。"
+  ],
+  "setup.section.connection.netlify": [
+   "55c13c73",
+   "Netlify"
   ],
   "setup.section.elsewhere": [
    "f9ae5003",
@@ -6085,6 +6425,10 @@
    "d9246f26",
    "GitHub アカウント"
   ],
+  "setup.step.host": [
+   "38151d90",
+   "サイトの置き場所"
+  ],
   "setup.step.install": [
    "5878fcbd",
    "Pressless がサイトにアクセスできるようにする"
@@ -6092,6 +6436,10 @@
   "setup.step.key": [
    "ba46cbad",
    "Pressless 用のキー"
+  ],
+  "setup.step.netlify_name": [
+   "511d7936",
+   "Netlify でのサイトの名前"
   ],
   "setup.step.pages": [
    "38162e61",
@@ -6824,6 +7172,10 @@
   "undo.kept_one": [
    "fa733e32",
    "{count}についてはご自分の版を下書きとして保持"
+  ],
+  "undo.next_publish": [
+   "1c1f5c60",
+   "Netlify が以前のバージョンに戻しました。ファイルにまだ残っている新しい内容（テンプレートなど）は、次に公開したときにサイトに反映されます。"
   ],
   "undo.one_entry": [
    "c2448afb",

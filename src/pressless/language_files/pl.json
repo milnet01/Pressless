@@ -153,6 +153,10 @@
    "09842849",
    "Spróbuj ponownie, a osoba pisząca może wysłać {log} osobie, która jej pomaga."
   ],
+  "assistant.next.unsendable": [
+   "92dfb32b",
+   "{log} wymienia ten plik. Osoba pisząca zmienia jego nazwę w witrynie i publikuje ponownie."
+  ],
   "assistant.next.would_replace": [
    "992dcafe",
    "Jeśli osoba pisząca chce ją zastąpić, klika Opublikuj w Pressless i wybiera Zastąp witrynę w serwisie GitHub; potem poproś o publikację ponownie."
@@ -1775,9 +1779,21 @@
    "3b037137",
    "Pressless doda plik CNAME zawierający {domain}. Pozostanie on w historii repozytorium."
   ],
+  "domain.change.file.netlify": [
+   "b8049c86",
+   "Netlify zapamiętuje nazwę. Do plików Twojej witryny nic nie jest dodawane."
+  ],
   "domain.change.gap": [
    "4ff78d25",
    "Twój stary adres będzie przekierowywał na {domain}. Dopóki sprzedawca domeny nie ma poniższych rekordów, Twoja witryna będzie niedostępna, więc przygotuj je, by od razu je wpisać."
+  ],
+  "domain.change.gap.netlify": [
+   "d6dedb0e",
+   "Adres .netlify.app Twojej witryny nadal działa. Dopóki sprzedawca domeny nie ma poniższych rekordów, {domain} nie otwiera Twojej witryny."
+  ],
+  "domain.change.netlify": [
+   "cccf9834",
+   "Kliknięcie Dalej zmienia w serwisie Netlify:"
   ],
   "domain.change.next": [
    "9cedfcec",
@@ -1790,6 +1806,10 @@
   "domain.change.verify": [
    "5cbbe037",
    "GitHub zaleca najpierw zweryfikować nazwę w serwisie GitHub, aby żadne inne konto nie mogło jej przejąć. To opcjonalne i robi się to w ustawieniach Pages Twojego konta GitHub."
+  ],
+  "domain.change.verify.netlify": [
+   "e13ae43d",
+   "Netlify sprawdza, że nazwa należy do Ciebie, za pomocą poniższych rekordów."
   ],
   "domain.done": [
    "f788fa26",
@@ -1807,6 +1827,10 @@
    "feae9791",
    "Aby przestać używać tej nazwy, usuń ją w ustawieniach Pages swojego repozytorium w serwisie GitHub, a potem zmień adres witryny w Ustawieniach."
   ],
+  "domain.done.remove.netlify": [
+   "0a9c6aa4",
+   "Aby przestać używać tej nazwy, usuń ją w ustawieniach domen swojej witryny w serwisie Netlify, a potem zmień adres witryny w Ustawieniach."
+  ],
   "domain.field": [
    "4cbcc019",
    "Twoja nazwa domeny"
@@ -1822,6 +1846,10 @@
   "domain.hint.certificate_wait": [
    "10f9fd83",
    "Certyfikat nie jest jeszcze gotowy. Wszystko w porządku – możesz wyjść i wrócić później. GitHub podaje, że może to potrwać do 24 godzin."
+  ],
+  "domain.hint.certificate_wait.netlify": [
+   "49878d83",
+   "Bezpieczny adres jeszcze nie odpowiada. Nic złego się nie dzieje i możesz wyjść, a potem wrócić. Może to potrwać do 24 godzin."
   ],
   "domain.hint.name": [
    "6689b686",
@@ -1842,6 +1870,10 @@
   "domain.leave": [
    "b1c80427",
    "Możesz to zamknąć i wrócić później. Ustawienia, a potem Użyj własnej nazwy domeny, ponownie otwierają ten krok. Kliknij Dalej, gdy nazwa będzie prowadzić do serwisu GitHub."
+  ],
+  "domain.leave.netlify": [
+   "d0cdfba1",
+   "Możesz to zamknąć i wrócić później. Ustawienia, a potem Użyj własnej nazwy domeny, ponownie otwierają ten krok. Kliknij Dalej, gdy nazwa będzie prowadzić do serwisu Netlify."
   ],
   "domain.records.name": [
    "c7e114e7",
@@ -1871,9 +1903,17 @@
    "d79b33df",
    "GitHub tworzy teraz certyfikat bezpieczeństwa dla {domain}, dzięki któremu witryna otwiera się przez https. Może to chwilę potrwać, gdy nazwa zacznie prowadzić do serwisu GitHub. Kliknij Dalej, aby sprawdzić. Jeśli certyfikat jest gotowy, Pressless włączy bezpieczny adres."
   ],
+  "domain.secure.netlify": [
+   "4ffa253b",
+   "Netlify tworzy teraz certyfikat bezpieczeństwa dla {domain}, dzięki któremu witryna otwiera się przez https. Może to chwilę potrwać, gdy nazwa zacznie prowadzić do serwisu Netlify. Kliknij Dalej, aby sprawdzić. Jeśli certyfikat jest gotowy, Pressless włączy bezpieczny adres."
+  ],
   "domain.set": [
    "a2ed1d0a",
    "GitHub wie już, że Twoja witryna ma być pod {domain}. Wpisz teraz te dane u sprzedawcy domeny:"
+  ],
+  "domain.set.netlify": [
+   "37cfd6c3",
+   "Netlify wie już, że Twoja witryna ma być pod {domain}. Wpisz teraz te dane u sprzedawcy domeny:"
   ],
   "domain.settings_link": [
    "9d3805b8",
@@ -1883,6 +1923,10 @@
    "229832ad",
    "Nazwa prowadzi gdzieś poza serwisem GitHub. Poszukaj innego rekordu, chyba że przed witryną używasz usługi takiej jak Cloudflare."
   ],
+  "domain.state.elsewhere.netlify": [
+   "db595093",
+   "Nazwa prowadzi gdzie indziej niż do serwisu Netlify. Poszukaj innego rekordu, chyba że przed witryną działa usługa taka jak Cloudflare."
+  ],
   "domain.state.not_yet": [
    "ca5b2e5d",
    "Ten komputer nie może jeszcze znaleźć tej nazwy. Po wpisaniu rekordów dotarcie wszędzie może potrwać do 24 godzin."
@@ -1890,6 +1934,10 @@
   "domain.state.ready": [
    "ecd13fe9",
    "Nazwa prowadzi już do serwisu GitHub, o ile widzi to ten komputer."
+  ],
+  "domain.state.ready.netlify": [
+   "0008034b",
+   "Nazwa prowadzi teraz do serwisu Netlify, o ile widać to z tego komputera."
   ],
   "domain.step.change": [
    "6eb4bc42",
@@ -2583,6 +2631,94 @@
    "af84b27c",
    "Pressless nie edytuje menu ułożonego tak jak Twoje."
   ],
+  "failure.netlify.DeployFailed.what": [
+   "c696ac4b",
+   "Netlify odrzucił publikację."
+  ],
+  "failure.netlify.Missing.what": [
+   "da8357d2",
+   "Czegoś, czego Pressless potrzebował od serwisu Netlify, tam nie było."
+  ],
+  "failure.netlify.NameTaken.next": [
+   "5608b66b",
+   "Wybierz inną nazwę."
+  ],
+  "failure.netlify.NameTaken.what": [
+   "261fb746",
+   "Ta nazwa jest już zajęta w serwisie Netlify."
+  ],
+  "failure.netlify.NoEarlier.what": [
+   "2718c864",
+   "Netlify nie przechowuje wcześniejszej wersji Twojej witryny, do której Pressless mógłby wrócić."
+  ],
+  "failure.netlify.NotAllowed.next": [
+   "704caacb",
+   "Zaloguj się ponownie do serwisu Netlify w Ustawieniach na konto, do którego należy witryna, i spróbuj jeszcze raz."
+  ],
+  "failure.netlify.NotAllowed.what": [
+   "a307a360",
+   "Netlify nie pozwolił Pressless tego zrobić."
+  ],
+  "failure.netlify.OutcomeUnknown.what": [
+   "1e4e5c6c",
+   "Odpowiedź serwisu Netlify nie mówiła, czy Twoja witryna została zaktualizowana."
+  ],
+  "failure.netlify.PreviousGone.next": [
+   "ed56d7e6",
+   "Nic nie zostało zmienione. Netlify przechowuje wcześniejsze wersje przez 30 dni."
+  ],
+  "failure.netlify.PreviousGone.what": [
+   "e60bbaa3",
+   "Netlify nie przechowuje już wcześniejszej wersji."
+  ],
+  "failure.netlify.RateLimited.what": [
+   "e72c0175",
+   "Netlify poprosił Pressless, by zwolnił."
+  ],
+  "failure.netlify.SignInAgain.link": [
+   "df1709b0",
+   "Zaloguj się ponownie do serwisu Netlify"
+  ],
+  "failure.netlify.SignInAgain.next": [
+   "c48d0d4c",
+   "Zaloguj się ponownie do serwisu Netlify i spróbuj jeszcze raz."
+  ],
+  "failure.netlify.SignInAgain.what": [
+   "a427ea13",
+   "Netlify nie przyjął logowania Pressless."
+  ],
+  "failure.netlify.Unexpected.what": [
+   "ae5e08d1",
+   "Netlify odpowiedział w sposób, którego Pressless się nie spodziewał."
+  ],
+  "failure.netlify.Unreachable.what": [
+   "d119408a",
+   "Pressless nie mógł połączyć się z serwisem Netlify."
+  ],
+  "failure.netlify.UnsendablePath.next": [
+   "05e82923",
+   "Zmień nazwę pliku podanego w szczegółach poniżej, a potem kliknij Wyślij do witryny jeszcze raz."
+  ],
+  "failure.netlify.UnsendablePath.what": [
+   "20eb2824",
+   "Nazwa jednego z plików Twojej witryny zawiera #, ? albo nietypowy znak, więc nie można go wysłać do serwisu Netlify."
+  ],
+  "failure.netlify_signin.NotFinished.next": [
+   "4828c110",
+   "Kliknij Dalej, aby spróbować ponownie."
+  ],
+  "failure.netlify_signin.NotFinished.what": [
+   "426cfc53",
+   "Logowanie nie zostało dokończone."
+  ],
+  "failure.netlify_signin.PortTaken.next": [
+   "46c6a475",
+   "Zamknij ten program albo poczekaj minutę, a potem kliknij Dalej, aby spróbować ponownie."
+  ],
+  "failure.netlify_signin.PortTaken.what": [
+   "02692daa",
+   "Inny program używa portu, do którego wraca Netlify."
+  ],
   "failure.open_folder": [
    "6a908402",
    "Otwórz folder"
@@ -2819,6 +2955,10 @@
    "31e7ed82",
    "Twojego logowania do Google"
   ],
+  "failure.secret.netlify_sign_in": [
+   "63247e07",
+   "Twojego logowania do serwisu Netlify"
+  ],
   "failure.secret.publishing_key": [
    "fb417fb1",
    "Twojego klucza publikowania"
@@ -3018,6 +3158,10 @@
   "files_screen.bytes": [
    "0d2a0d3c",
    "{n} B"
+  ],
+  "files_screen.entry": [
+   "e3619731",
+   "wpis {slug}"
   ],
   "files_screen.footer": [
    "5bd1ea30",
@@ -4252,6 +4396,14 @@
    "8e1e21d0",
    "{{#c0453a}}the red line{{/}}"
   ],
+  "mark.file": [
+   "eb570fc3",
+   "Link do pliku, który trzymasz w Pressless: jego nazwa, a potem słowa, które klika czytelnik."
+  ],
+  "mark.file.example": [
+   "1b5bca88",
+   "{{file: report.pdf}}the report{{/}}"
+  ],
   "mark.italic": [
    "f27a25b6",
    "Kursywa, dla słowa odchylonego od reszty."
@@ -4307,6 +4459,114 @@
   "mark.years_since.example": [
    "0388bfb8",
    "{{years_since: 2010-01-01}}"
+  ],
+  "move.already": [
+   "e21d9dbf",
+   "Ta witryna jest już opublikowana w serwisie Netlify."
+  ],
+  "move.dns_changes": [
+   "b831fb97",
+   "Twoja witryna ma własny adres. Po przeniesieniu jego rekordy DNS muszą wskazywać na Netlify; Pressless pokaże, które."
+  ],
+  "move.done": [
+   "a8b706b0",
+   "Twoja witryna jest w serwisie Netlify."
+  ],
+  "move.done.address": [
+   "8e955116",
+   "Jej adres to {link}."
+  ],
+  "move.done.dns": [
+   "1b902b7d",
+   "Zmień rekordy DNS swojego adresu na te poniżej."
+  ],
+  "move.done.github": [
+   "dd76b2a7",
+   "Twoja witryna w serwisie GitHub nadal tam jest, bez zmian."
+  ],
+  "move.explain": [
+   "18ea9ccd",
+   "Pressless może publikować tę witrynę w serwisie Netlify zamiast w serwisie GitHub. Logujesz się do serwisu Netlify, nadajesz tam witrynie nazwę, a Pressless ją publikuje."
+  ],
+  "move.github_stays": [
+   "e0f8fe70",
+   "Twoja witryna w serwisie GitHub pozostaje w sieci bez zmian, dopóki sam jej nie usuniesz. Pressless nigdy jej nie usuwa."
+  ],
+  "move.left": [
+   "b4aea468",
+   "Te pliki w serwisie GitHub nie zostały utworzone przez Pressless i zostają w serwisie GitHub:"
+  ],
+  "move.limit": [
+   "95594640",
+   "Plan bezpłatny serwisu Netlify pozwala na około 20 publikacji miesięcznie na całym Twoim koncie. Jeśli limit się wyczerpie, Netlify wyłączy wszystkie witryny na koncie aż do następnego miesiąca."
+  ],
+  "move.ready": [
+   "42750278",
+   "Kliknij Dalej, aby opublikować witrynę w serwisie Netlify. Pressless przełącza się na Netlify dopiero wtedy, gdy Netlify potwierdzi, że witryna działa."
+  ],
+  "move.step.move": [
+   "6ecc3df6",
+   "Przenieś"
+  ],
+  "move.title": [
+   "4d4cb320",
+   "Przenieś tę witrynę do serwisu Netlify"
+  ],
+  "netlify_setup.back.done": [
+   "4d816440",
+   "Zalogowano. Wróć do Pressless i kliknij Dalej."
+  ],
+  "netlify_setup.back.not_done": [
+   "fe614a65",
+   "Logowanie nie zostało dokończone. Wróć do Pressless i spróbuj ponownie."
+  ],
+  "netlify_setup.back.working": [
+   "3bf21a3a",
+   "Kończę Twoje logowanie…"
+  ],
+  "netlify_setup.how": [
+   "2d905377",
+   "Pressless loguje się do serwisu Netlify w Twojej przeglądarce. Nigdy nie widzi Twojego hasła."
+  ],
+  "netlify_setup.how.1": [
+   "b7ddd164",
+   "Kliknij <b>Dalej</b>. Pressless pokaże link do serwisu Netlify."
+  ],
+  "netlify_setup.how.2": [
+   "d008a969",
+   "Otwórz link, zaloguj się do serwisu Netlify, jeśli o to poprosi, i kliknij <b>Autoryzuj</b> (Authorize)."
+  ],
+  "netlify_setup.how.3": [
+   "7e0aab95",
+   "Wróć tutaj i kliknij <b>Dalej</b>."
+  ],
+  "netlify_setup.not_finished": [
+   "3eab9c75",
+   "Logowanie nie zostało dokończone. Kliknij Dalej, aby spróbować ponownie."
+  ],
+  "netlify_setup.not_heard": [
+   "90240f2d",
+   "Netlify nie przekazał jeszcze Pressless Twojego logowania. Dokończ logowanie na stronie serwisu Netlify, a potem kliknij Dalej."
+  ],
+  "netlify_setup.open_it": [
+   "ee7bdc59",
+   "Otwórz link poniżej, potem wróć tutaj i kliknij Dalej."
+  ],
+  "netlify_setup.open_link": [
+   "37067b7d",
+   "Otwórz stronę logowania serwisu Netlify"
+  ],
+  "netlify_setup.signed_in": [
+   "21b99b2c",
+   "Zalogowano do serwisu Netlify jako {name}."
+  ],
+  "netlify_setup.title": [
+   "4fc4e9b8",
+   "Zaloguj się do serwisu Netlify"
+  ],
+  "netlify_setup.unavailable": [
+   "bac2e134",
+   "Ta kopia Pressless nie może logować się do serwisu Netlify."
   ],
   "notice.editor.left_out.categories": [
    "316ba6c1",
@@ -4789,6 +5049,25 @@
    "090cb4fd",
    "Godzinny limit serwisu GitHub został wyczerpany; dalsza praca za {left}."
   ],
+  "publishing.allowance": [
+   "03991155",
+   {
+    "few": "Opublikowano w serwisie Netlify {count} razy w ciągu ostatnich 30 dni. Plan bezpłatny pozwala na około 20 publikacji miesięcznie na całym Twoim koncie, mniej, gdy Twoja witryna ma duży ruch.",
+    "many": "Opublikowano w serwisie Netlify {count} razy w ciągu ostatnich 30 dni. Plan bezpłatny pozwala na około 20 publikacji miesięcznie na całym Twoim koncie, mniej, gdy Twoja witryna ma duży ruch."
+   }
+  ],
+  "publishing.allowance.unknown": [
+   "dabf8e2c",
+   "Pressless nie mógł zapytać serwisu Netlify, ile publikacji zostało."
+  ],
+  "publishing.allowance.warning": [
+   "b81cdea6",
+   "Jeśli limit się wyczerpie, Netlify wyłączy wszystkie witryny na koncie aż do następnego miesiąca."
+  ],
+  "publishing.allowance_one": [
+   "6ab69315",
+   "Opublikowano w serwisie Netlify {count} raz w ciągu ostatnich 30 dni. Plan bezpłatny pozwala na około 20 publikacji miesięcznie na całym Twoim koncie, mniej, gdy Twoja witryna ma duży ruch."
+  ],
   "publishing.hint": [
    "9567d670",
    "Wpisz nazwę repozytorium dokładnie tak, jak pokazano wyżej."
@@ -5026,6 +5305,14 @@
   "script.editor.confirm_throw_entry": [
    "ad76485e",
    "Wyrzucić ten wpis? Od razu trafi do kosza w folderze Pressless-data, a z Twojej witryny zniknie przy następnym wysłaniu do witryny. Potem Cofnij ostatnie wysłanie może go przywrócić."
+  ],
+  "script.editor.missing_file_many": [
+   "77c5614f",
+   "Brakujące pliki: {names}. Prześlij każdy w sekcji wideo, muzyki lub plików do pobrania na stronie albo popraw nazwy, zanim wyślesz."
+  ],
+  "script.editor.missing_file_one": [
+   "404010f9",
+   "Brakujący plik: {names}. Prześlij go w sekcji wideo, muzyki lub plików do pobrania na stronie albo popraw jego nazwę, zanim wyślesz."
   ],
   "script.editor.missing_many": [
    "fc2de995",
@@ -5648,6 +5935,10 @@
    "ed150a81",
    "Aplikacja Pressless nie ma dostępu do tego repozytorium. W serwisie GitHub kliknij swoje zdjęcie, potem Ustawienia (Settings), potem Aplikacje (Applications), i sprawdź, czy instalacja Pressless App je obejmuje. Potem ponownie kliknij Dalej."
   ],
+  "setup.hint.choose_host": [
+   "c492c471",
+   "Wybierz GitHub albo Netlify."
+  ],
   "setup.hint.elsewhere": [
    "6ce5b053",
    "To repozytorium już umieszcza witrynę w sieci w inny sposób, więc Pressless nie może do niego publikować. Kliknij Wstecz i wybierz inne, nowe repozytorium. Zostaw ustawienia GitHub Pages tego repozytorium bez zmian: ich zmiana wyłączyłaby działającą tam witrynę."
@@ -5675,6 +5966,14 @@
   "setup.hint.name_alone": [
    "dc6f333b",
    "Wpisz samą nazwę repozytorium, tak jak GitHub pokazuje ją po nazwie Twojego konta."
+  ],
+  "setup.hint.netlify_name": [
+   "d82e9bc1",
+   "Używaj tylko małych liter, cyfr i myślników, nie zaczynaj ani nie kończ myślnikiem, najwyżej 63 znaków."
+  ],
+  "setup.hint.netlify_taken": [
+   "4ef18c18",
+   "Ta nazwa jest już zajęta w serwisie Netlify. Wybierz inną nazwę."
   ],
   "setup.hint.no_account": [
    "4d954191",
@@ -5747,6 +6046,26 @@
   "setup.hint.type_account": [
    "a7a0a5f3",
    "Wpisz nazwę swojego konta GitHub tak, jak pokazuje ją GitHub."
+  ],
+  "setup.host.explain": [
+   "7f3237c2",
+   "Pressless publikuje Twoją witrynę na bezpłatnym hostingu. Witrynę z serwisu GitHub możesz później przenieść do serwisu Netlify w Ustawieniach."
+  ],
+  "setup.host.github": [
+   "f911e414",
+   "GitHub"
+  ],
+  "setup.host.github.cost": [
+   "407daf8b",
+   "Bez ograniczeń, jak często publikujesz."
+  ],
+  "setup.host.netlify": [
+   "55c13c73",
+   "Netlify"
+  ],
+  "setup.host.netlify.cost": [
+   "68a9f6cc",
+   "Około 20 publikacji miesięcznie w planie bezpłatnym."
   ],
   "setup.install": [
    "2bccb307",
@@ -5856,6 +6175,10 @@
    "6829eb08",
    "osobista witryna lub dziennik"
   ],
+  "setup.move_netlify": [
+   "4d4cb320",
+   "Przenieś tę witrynę do serwisu Netlify"
+  ],
   "setup.name_not_moved": [
    "4c459c5c",
    "Pressless nie mógł przenieść nazwy Twojej witryny do jej własnych plików i spróbuje ponownie przy następnym uruchomieniu: {reason}"
@@ -5863,6 +6186,18 @@
   "setup.narrow": [
    "22dac239",
    "Aplikacja Pressless może dotrzeć do każdego repozytorium na Twoim koncie. Aby docierała tylko do repozytorium Twojej witryny: w serwisie GitHub kliknij swoje zdjęcie, potem <b>Ustawienia</b> (Settings), potem <b>Aplikacje</b> (Applications). Kliknij <b>Konfiguruj</b> (Configure) obok <b>Pressless App</b>, wybierz <b>Tylko wybrane repozytoria</b> (Only select repositories), wskaż <b>{repository}</b> i kliknij <b>Zapisz</b> (Save)."
+  ],
+  "setup.netlify_again": [
+   "df1709b0",
+   "Zaloguj się ponownie do serwisu Netlify"
+  ],
+  "setup.netlify_name.explain": [
+   "3ab1c821",
+   "Adres Twojej witryny będzie tą nazwą, po której następuje .netlify.app. Używaj małych liter, cyfr i myślników."
+  ],
+  "setup.netlify_name.label": [
+   "dcd1d522",
+   "Nazwa"
   ],
   "setup.new_key.1": [
    "e7612ac1",
@@ -6003,6 +6338,14 @@
   "setup.section.connection.holds": [
    "23384fff",
    "Repozytorium, do którego publikowana jest Twoja witryna, i jego klucz."
+  ],
+  "setup.section.connection.holds.netlify": [
+   "bb873d3d",
+   "Ponowne logowanie do serwisu Netlify."
+  ],
+  "setup.section.connection.netlify": [
+   "55c13c73",
+   "Netlify"
   ],
   "setup.section.elsewhere": [
    "f9ae5003",
@@ -6160,6 +6503,10 @@
    "d9246f26",
    "Konto GitHub"
   ],
+  "setup.step.host": [
+   "38151d90",
+   "Gdzie jest Twoja witryna"
+  ],
   "setup.step.install": [
    "5878fcbd",
    "Pozwól Pressless dotrzeć do witryny"
@@ -6167,6 +6514,10 @@
   "setup.step.key": [
    "ba46cbad",
    "Klucz dla Pressless"
+  ],
+  "setup.step.netlify_name": [
+   "511d7936",
+   "Nazwa Twojej witryny w serwisie Netlify"
   ],
   "setup.step.pages": [
    "38162e61",
@@ -6914,6 +7265,10 @@
   "undo.kept_one": [
    "fa733e32",
    "Twoja własna wersja {count} wpisu zachowana jako szkic"
+  ],
+  "undo.next_publish": [
+   "1c1f5c60",
+   "Netlify przywrócił wcześniejszą wersję. Wszystko nowsze, co nadal jest w Twoich plikach, na przykład szablon, trafi do Twojej witryny przy następnej publikacji."
   ],
   "undo.one_entry": [
    "c2448afb",

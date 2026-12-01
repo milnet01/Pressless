@@ -153,6 +153,10 @@
    "09842849",
    "다시 시도하세요. 작성자가 {log}을(를) 도와주는 분께 보낼 수 있어요."
   ],
+  "assistant.next.unsendable": [
+   "92dfb32b",
+   "{log}에 파일 이름이 있어요. 작성자가 사이트에서 그 파일의 이름을 바꾸고 다시 게시하세요."
+  ],
   "assistant.next.would_replace": [
    "992dcafe",
    "작성자가 그 사이트를 바꾸려는 것이라면, Pressless에서 게시를 누르고 GitHub의 사이트 바꾸기를 골라요. 그다음 다시 게시를 요청하세요."
@@ -1769,9 +1773,21 @@
    "3b037137",
    "Pressless가 {domain}이(가) 적힌 CNAME 파일을 추가해요. 저장소의 기록에 남아요."
   ],
+  "domain.change.file.netlify": [
+   "b8049c86",
+   "Netlify가 이름을 보관해요. 사이트의 파일에는 아무것도 추가되지 않아요."
+  ],
   "domain.change.gap": [
    "4ff78d25",
    "예전 주소는 {domain}(으)로 연결돼요. 도메인 판매처에 아래 레코드를 넣기 전까지는 사이트에 들어갈 수 없으니, 바로 입력할 수 있게 준비해 두세요."
+  ],
+  "domain.change.gap.netlify": [
+   "d6dedb0e",
+   "사이트의 .netlify.app 주소는 계속 작동해요. 도메인 판매처에 아래 레코드를 넣기 전까지는 {domain}(으)로는 사이트가 열리지 않아요."
+  ],
+  "domain.change.netlify": [
+   "cccf9834",
+   "다음을 누르면 Netlify에서 다음이 바뀌어요:"
   ],
   "domain.change.next": [
    "9cedfcec",
@@ -1784,6 +1800,10 @@
   "domain.change.verify": [
    "5cbbe037",
    "GitHub는 다른 계정이 이 이름을 가져가지 못하도록 먼저 GitHub에서 이름을 인증하라고 권해요. 선택 사항이고, GitHub 계정의 Pages 설정에서 해요."
+  ],
+  "domain.change.verify.netlify": [
+   "e13ae43d",
+   "Netlify는 아래 레코드로 이 이름이 내 것인지 확인해요."
   ],
   "domain.done": [
    "f788fa26",
@@ -1801,6 +1821,10 @@
    "feae9791",
    "이 이름을 그만 쓰려면 GitHub에서 저장소의 Pages 설정에서 이름을 지운 다음, 설정에서 사이트 주소를 바꾸세요."
   ],
+  "domain.done.remove.netlify": [
+   "0a9c6aa4",
+   "이 이름을 그만 쓰려면 Netlify에서 사이트의 도메인 설정에서 이름을 지운 다음, 설정에서 사이트 주소를 바꾸세요."
+  ],
   "domain.field": [
    "4cbcc019",
    "내 도메인 이름"
@@ -1816,6 +1840,10 @@
   "domain.hint.certificate_wait": [
    "10f9fd83",
    "인증서가 아직 준비되지 않았어요. 문제는 없으니 나갔다가 다시 와도 돼요. GitHub에 따르면 최대 24시간이 걸릴 수 있어요."
+  ],
+  "domain.hint.certificate_wait.netlify": [
+   "49878d83",
+   "보안 주소가 아직 응답하지 않아요. 문제는 없으니 나갔다가 다시 와도 돼요. 최대 24시간이 걸릴 수 있어요."
   ],
   "domain.hint.name": [
    "6689b686",
@@ -1836,6 +1864,10 @@
   "domain.leave": [
    "b1c80427",
    "이 창을 닫았다가 다시 와도 돼요. 설정에서 내 도메인 이름 사용을 누르면 이 단계가 다시 열려요. 이름이 GitHub로 연결되면 다음을 누르세요."
+  ],
+  "domain.leave.netlify": [
+   "d0cdfba1",
+   "이 창을 닫았다가 다시 와도 돼요. 설정에서 내 도메인 이름 사용을 누르면 이 단계가 다시 열려요. 이름이 Netlify로 연결되면 다음을 누르세요."
   ],
   "domain.records.name": [
    "c7e114e7",
@@ -1865,9 +1897,17 @@
    "d79b33df",
    "이제 GitHub가 {domain}의 보안 인증서를 만들어요. 인증서가 있어야 https로 열려요. 이름이 GitHub로 연결된 뒤에도 시간이 좀 걸릴 수 있어요. 확인하려면 다음을 누르세요. 준비되었으면 Pressless가 보안 주소를 켜요."
   ],
+  "domain.secure.netlify": [
+   "4ffa253b",
+   "이제 Netlify가 {domain}의 보안 인증서를 만들어요. 인증서가 있어야 https로 열려요. 이름이 Netlify로 연결된 뒤에도 시간이 좀 걸릴 수 있어요. 확인하려면 다음을 누르세요. 준비되었으면 Pressless가 보안 주소를 켜요."
+  ],
   "domain.set": [
    "a2ed1d0a",
    "이제 GitHub는 사이트가 {domain}에 있다는 것을 알아요. 지금 도메인 판매처에 다음을 입력하세요:"
+  ],
+  "domain.set.netlify": [
+   "37cfd6c3",
+   "이제 Netlify는 사이트가 {domain}에 있다는 것을 알아요. 지금 도메인 판매처에 다음을 입력하세요:"
   ],
   "domain.settings_link": [
    "9d3805b8",
@@ -1877,6 +1917,10 @@
    "229832ad",
    "이름이 GitHub가 아닌 다른 곳으로 연결돼요. 사이트 앞에 Cloudflare 같은 서비스를 쓰는 게 아니라면 다른 레코드가 있는지 확인하세요."
   ],
+  "domain.state.elsewhere.netlify": [
+   "db595093",
+   "이름이 Netlify가 아닌 다른 곳으로 연결돼요. 사이트 앞에 Cloudflare 같은 서비스를 쓰는 게 아니라면 다른 레코드가 있는지 확인하세요."
+  ],
   "domain.state.not_yet": [
    "ca5b2e5d",
    "이 컴퓨터에서는 아직 이름을 찾을 수 없어요. 레코드를 입력한 뒤 모든 곳에 퍼지기까지 최대 24시간이 걸릴 수 있어요."
@@ -1884,6 +1928,10 @@
   "domain.state.ready": [
    "ecd13fe9",
    "이 컴퓨터에서 보기에는 이제 이름이 GitHub로 연결돼요."
+  ],
+  "domain.state.ready.netlify": [
+   "0008034b",
+   "이 컴퓨터에서 보기에는 이제 이름이 Netlify로 연결돼요."
   ],
   "domain.step.change": [
    "6eb4bc42",
@@ -2577,6 +2625,94 @@
    "af84b27c",
    "Pressless는 이런 구성의 메뉴를 편집하지 않아요."
   ],
+  "failure.netlify.DeployFailed.what": [
+   "c696ac4b",
+   "Netlify가 게시를 거부했어요."
+  ],
+  "failure.netlify.Missing.what": [
+   "da8357d2",
+   "Pressless에 필요한 것이 Netlify에 없어요."
+  ],
+  "failure.netlify.NameTaken.next": [
+   "5608b66b",
+   "다른 이름을 고르세요."
+  ],
+  "failure.netlify.NameTaken.what": [
+   "261fb746",
+   "그 이름은 Netlify에서 이미 쓰고 있어요."
+  ],
+  "failure.netlify.NoEarlier.what": [
+   "2718c864",
+   "Netlify에는 Pressless가 되돌아갈 이전 버전의 사이트가 없어요."
+  ],
+  "failure.netlify.NotAllowed.next": [
+   "704caacb",
+   "설정에서 사이트를 가진 계정으로 Netlify에 다시 로그인한 다음 다시 시도하세요."
+  ],
+  "failure.netlify.NotAllowed.what": [
+   "a307a360",
+   "Netlify가 Pressless의 그 작업을 허락하지 않았어요."
+  ],
+  "failure.netlify.OutcomeUnknown.what": [
+   "1e4e5c6c",
+   "Netlify의 답만으로는 사이트가 업데이트되었는지 알 수 없어요."
+  ],
+  "failure.netlify.PreviousGone.next": [
+   "ed56d7e6",
+   "아무것도 바뀌지 않았어요. Netlify는 이전 버전을 30일 동안 보관해요."
+  ],
+  "failure.netlify.PreviousGone.what": [
+   "e60bbaa3",
+   "Netlify가 이전 버전을 더는 보관하지 않아요."
+  ],
+  "failure.netlify.RateLimited.what": [
+   "e72c0175",
+   "Netlify가 Pressless에게 속도를 늦춰 달라고 했어요."
+  ],
+  "failure.netlify.SignInAgain.link": [
+   "df1709b0",
+   "Netlify에 다시 로그인"
+  ],
+  "failure.netlify.SignInAgain.next": [
+   "c48d0d4c",
+   "Netlify에 다시 로그인한 다음 다시 시도하세요."
+  ],
+  "failure.netlify.SignInAgain.what": [
+   "a427ea13",
+   "Netlify가 Pressless의 로그인을 받아 주지 않았어요."
+  ],
+  "failure.netlify.Unexpected.what": [
+   "ae5e08d1",
+   "Netlify가 Pressless가 예상하지 못한 방식으로 답했어요."
+  ],
+  "failure.netlify.Unreachable.what": [
+   "d119408a",
+   "Pressless가 Netlify에 연결할 수 없어요."
+  ],
+  "failure.netlify.UnsendablePath.next": [
+   "05e82923",
+   "아래 자세한 내용에 나온 파일의 이름을 바꾼 다음 사이트에 올리기를 다시 클릭하세요."
+  ],
+  "failure.netlify.UnsendablePath.what": [
+   "20eb2824",
+   "사이트의 파일 이름에 #, ? 또는 특이한 문자가 있어서 Netlify로 보낼 수 없어요."
+  ],
+  "failure.netlify_signin.NotFinished.next": [
+   "4828c110",
+   "다음을 눌러 다시 시도하세요."
+  ],
+  "failure.netlify_signin.NotFinished.what": [
+   "426cfc53",
+   "로그인이 끝나지 않았어요."
+  ],
+  "failure.netlify_signin.PortTaken.next": [
+   "46c6a475",
+   "그 프로그램을 닫거나 1분 기다린 다음 다음을 눌러 다시 시도하세요."
+  ],
+  "failure.netlify_signin.PortTaken.what": [
+   "02692daa",
+   "Netlify에서 돌아올 때 쓰는 포트를 다른 프로그램이 쓰고 있어요."
+  ],
   "failure.open_folder": [
    "6a908402",
    "폴더 열기"
@@ -2813,6 +2949,10 @@
    "31e7ed82",
    "Google 로그인 정보"
   ],
+  "failure.secret.netlify_sign_in": [
+   "63247e07",
+   "Netlify 로그인 정보"
+  ],
   "failure.secret.publishing_key": [
    "fb417fb1",
    "게시 키"
@@ -3012,6 +3152,10 @@
   "files_screen.bytes": [
    "0d2a0d3c",
    "{n}바이트"
+  ],
+  "files_screen.entry": [
+   "e3619731",
+   "글 {slug}"
   ],
   "files_screen.footer": [
    "5bd1ea30",
@@ -4213,6 +4357,14 @@
    "8e1e21d0",
    "{{#c0453a}}the red line{{/}}"
   ],
+  "mark.file": [
+   "eb570fc3",
+   "Pressless에 보관한 파일로 가는 링크: 파일 이름, 그다음 읽는 사람이 클릭할 말."
+  ],
+  "mark.file.example": [
+   "1b5bca88",
+   "{{file: report.pdf}}the report{{/}}"
+  ],
   "mark.italic": [
    "f27a25b6",
    "기울임: 나머지와 다르게 기울어진 단어에."
@@ -4268,6 +4420,114 @@
   "mark.years_since.example": [
    "0388bfb8",
    "{{years_since: 2010-01-01}}"
+  ],
+  "move.already": [
+   "e21d9dbf",
+   "이 사이트는 이미 Netlify에 게시되어 있어요."
+  ],
+  "move.dns_changes": [
+   "b831fb97",
+   "사이트에 내 주소가 있어요. 옮긴 뒤에는 DNS 레코드를 Netlify를 가리키도록 바꿔야 해요. 무엇을 바꿀지 Pressless가 보여 줘요."
+  ],
+  "move.done": [
+   "a8b706b0",
+   "사이트가 Netlify에 있어요."
+  ],
+  "move.done.address": [
+   "8e955116",
+   "주소는 {link}예요."
+  ],
+  "move.done.dns": [
+   "1b902b7d",
+   "주소의 DNS 레코드를 아래 내용으로 바꾸세요."
+  ],
+  "move.done.github": [
+   "dd76b2a7",
+   "GitHub에 있는 사이트는 바뀌지 않고 그대로 있어요."
+  ],
+  "move.explain": [
+   "18ea9ccd",
+   "Pressless는 이 사이트를 GitHub 대신 Netlify에 게시할 수 있어요. Netlify에 로그인하고 거기서 사이트 이름을 정하면 Pressless가 사이트를 게시해요."
+  ],
+  "move.github_stays": [
+   "e0f8fe70",
+   "GitHub에 있는 사이트는 직접 지울 때까지 온라인에 그대로 남아 있어요. Pressless는 절대 지우지 않아요."
+  ],
+  "move.left": [
+   "b4aea468",
+   "GitHub에 있는 다음 파일은 Pressless가 만든 것이 아니라서 GitHub에 그대로 남아요:"
+  ],
+  "move.limit": [
+   "95594640",
+   "Netlify 무료 요금제는 계정 전체에서 한 달에 약 20번까지 게시할 수 있어요. 한도를 다 쓰면 Netlify가 다음 달까지 계정의 모든 사이트를 오프라인으로 만들어요."
+  ],
+  "move.ready": [
+   "42750278",
+   "다음을 누르면 사이트를 Netlify에 게시해요. Netlify가 사이트가 공개됐다고 알려 주면 그때서야 Pressless가 Netlify로 바꿔요."
+  ],
+  "move.step.move": [
+   "6ecc3df6",
+   "옮기기"
+  ],
+  "move.title": [
+   "4d4cb320",
+   "이 사이트를 Netlify로 옮기기"
+  ],
+  "netlify_setup.back.done": [
+   "4d816440",
+   "로그인했어요. Pressless로 돌아가서 다음을 누르세요."
+  ],
+  "netlify_setup.back.not_done": [
+   "fe614a65",
+   "로그인이 끝나지 않았어요. Pressless로 돌아가서 다시 시도하세요."
+  ],
+  "netlify_setup.back.working": [
+   "3bf21a3a",
+   "로그인을 마치는 중…"
+  ],
+  "netlify_setup.how": [
+   "2d905377",
+   "Pressless는 브라우저에서 Netlify에 로그인해요. 비밀번호는 보지 못해요."
+  ],
+  "netlify_setup.how.1": [
+   "b7ddd164",
+   "<b>다음</b>을 누르세요. Pressless가 Netlify 링크를 보여 줘요."
+  ],
+  "netlify_setup.how.2": [
+   "d008a969",
+   "링크를 열고, Netlify가 요청하면 로그인한 다음 <b>승인(Authorize)</b>을 클릭하세요."
+  ],
+  "netlify_setup.how.3": [
+   "7e0aab95",
+   "여기로 돌아와서 <b>다음</b>을 누르세요."
+  ],
+  "netlify_setup.not_finished": [
+   "3eab9c75",
+   "로그인이 끝나지 않았어요. 다음을 눌러 다시 시도하세요."
+  ],
+  "netlify_setup.not_heard": [
+   "90240f2d",
+   "Netlify가 아직 로그인 정보를 Pressless에 보내지 않았어요. Netlify 페이지에서 로그인을 마친 다음 다음을 누르세요."
+  ],
+  "netlify_setup.open_it": [
+   "ee7bdc59",
+   "아래 링크를 열고, 여기로 돌아와서 다음을 누르세요."
+  ],
+  "netlify_setup.open_link": [
+   "37067b7d",
+   "Netlify 로그인 페이지 열기"
+  ],
+  "netlify_setup.signed_in": [
+   "21b99b2c",
+   "{name}(으)로 Netlify에 로그인했어요."
+  ],
+  "netlify_setup.title": [
+   "4fc4e9b8",
+   "Netlify에 로그인"
+  ],
+  "netlify_setup.unavailable": [
+   "bac2e134",
+   "이 Pressless는 Netlify에 로그인할 수 없어요."
   ],
   "notice.editor.left_out.categories": [
    "316ba6c1",
@@ -4729,6 +4989,22 @@
    "090cb4fd",
    "GitHub의 시간당 허용량을 다 썼어요. {left} 뒤에 이어서 해요."
   ],
+  "publishing.allowance": [
+   "03991155",
+   "최근 30일 동안 Netlify에 {count}번 게시했어요. 무료 요금제는 계정 전체에서 한 달에 약 20번까지 게시할 수 있고, 사이트가 바쁘면 더 적어요."
+  ],
+  "publishing.allowance.unknown": [
+   "dabf8e2c",
+   "Pressless가 Netlify에 게시 가능 횟수가 얼마나 남았는지 물어볼 수 없었어요."
+  ],
+  "publishing.allowance.warning": [
+   "b81cdea6",
+   "한도를 다 쓰면 Netlify가 다음 달까지 계정의 모든 사이트를 오프라인으로 만들어요."
+  ],
+  "publishing.allowance_one": [
+   "6ab69315",
+   "최근 30일 동안 Netlify에 {count}번 게시했어요. 무료 요금제는 계정 전체에서 한 달에 약 20번까지 게시할 수 있고, 사이트가 바쁘면 더 적어요."
+  ],
   "publishing.hint": [
    "9567d670",
    "위에 보이는 그대로 저장소 이름을 입력하세요."
@@ -4960,6 +5236,14 @@
   "script.editor.confirm_throw_entry": [
    "ad76485e",
    "이 글을 버릴까요? 지금 Pressless-data 폴더의 휴지통으로 옮겨지고, 다음에 사이트에 올릴 때 사이트에서 내려가요. 그 뒤에는 마지막으로 올린 것 되돌리기로 되살릴 수 있어요."
+  ],
+  "script.editor.missing_file_many": [
+   "77c5614f",
+   "없는 파일: {names}. 올리기 전에 페이지의 동영상, 음악 또는 다운로드 부분에 하나씩 올리거나 이름을 고치세요."
+  ],
+  "script.editor.missing_file_one": [
+   "404010f9",
+   "없는 파일: {names}. 올리기 전에 페이지의 동영상, 음악 또는 다운로드 부분에 올리거나 이름을 고치세요."
   ],
   "script.editor.missing_many": [
    "fc2de995",
@@ -5573,6 +5857,10 @@
    "ed150a81",
    "Pressless 앱이 이 저장소에 접근할 수 없어요. GitHub에서 내 사진, 설정(Settings), 애플리케이션(Applications)을 차례로 클릭하고, Pressless App의 설치 범위에 이 저장소가 들어 있는지 확인하세요. 그다음 다음을 다시 누르세요."
   ],
+  "setup.hint.choose_host": [
+   "c492c471",
+   "GitHub 또는 Netlify를 고르세요."
+  ],
   "setup.hint.elsewhere": [
    "6ce5b053",
    "이 저장소는 이미 다른 방식으로 사이트를 웹에 올리고 있어서 Pressless가 게시할 수 없어요. 뒤로를 누르고 다른 새 저장소를 고르세요. 이 저장소의 GitHub Pages 설정은 그대로 두세요: 바꾸면 이미 있는 사이트가 웹에서 내려가요."
@@ -5600,6 +5888,14 @@
   "setup.hint.name_alone": [
    "dc6f333b",
    "GitHub에서 계정 이름 뒤에 나오는 저장소 이름만 입력하세요."
+  ],
+  "setup.hint.netlify_name": [
+   "d82e9bc1",
+   "영문 소문자, 숫자, 하이픈만 쓰세요. 하이픈으로 시작하거나 끝날 수 없고, 최대 63자예요."
+  ],
+  "setup.hint.netlify_taken": [
+   "4ef18c18",
+   "그 이름은 Netlify에서 이미 쓰고 있어요. 다른 이름을 고르세요."
   ],
   "setup.hint.no_account": [
    "4d954191",
@@ -5672,6 +5968,26 @@
   "setup.hint.type_account": [
    "a7a0a5f3",
    "GitHub에 나오는 대로 GitHub 계정 이름을 입력하세요."
+  ],
+  "setup.host.explain": [
+   "7f3237c2",
+   "Pressless는 사이트를 무료 호스팅에 게시해요. GitHub에 있는 사이트는 나중에 설정에서 Netlify로 옮길 수 있어요."
+  ],
+  "setup.host.github": [
+   "f911e414",
+   "GitHub"
+  ],
+  "setup.host.github.cost": [
+   "407daf8b",
+   "게시하는 횟수에 제한이 없어요."
+  ],
+  "setup.host.netlify": [
+   "55c13c73",
+   "Netlify"
+  ],
+  "setup.host.netlify.cost": [
+   "68a9f6cc",
+   "무료 요금제로는 한 달에 약 20번 게시할 수 있어요."
   ],
   "setup.install": [
    "2bccb307",
@@ -5781,6 +6097,10 @@
    "6829eb08",
    "개인 사이트나 일기"
   ],
+  "setup.move_netlify": [
+   "4d4cb320",
+   "이 사이트를 Netlify로 옮기기"
+  ],
   "setup.name_not_moved": [
    "4c459c5c",
    "Pressless가 사이트 이름을 사이트 자체 파일로 옮기지 못했어요. 다음에 시작할 때 다시 시도해요: {reason}"
@@ -5788,6 +6108,18 @@
   "setup.narrow": [
    "22dac239",
    "Pressless 앱은 계정의 모든 저장소에 접근할 수 있어요. 사이트의 저장소에만 접근하게 하려면: GitHub에서 내 사진, <b>설정(Settings)</b>, <b>애플리케이션(Applications)</b>을 차례로 클릭하세요. <b>Pressless App</b> 옆의 <b>구성(Configure)</b>을 클릭하고, <b>선택한 저장소만(Only select repositories)</b>을 고른 다음 <b>{repository}</b>를 골라 <b>저장(Save)</b>을 클릭하세요."
+  ],
+  "setup.netlify_again": [
+   "df1709b0",
+   "Netlify에 다시 로그인"
+  ],
+  "setup.netlify_name.explain": [
+   "3ab1c821",
+   "사이트 주소는 이 이름 뒤에 .netlify.app이 붙은 형태가 돼요. 영문 소문자, 숫자, 하이픈을 쓰세요."
+  ],
+  "setup.netlify_name.label": [
+   "dcd1d522",
+   "이름"
   ],
   "setup.new_key.1": [
    "e7612ac1",
@@ -5928,6 +6260,14 @@
   "setup.section.connection.holds": [
    "23384fff",
    "사이트가 게시되는 저장소와 그 키."
+  ],
+  "setup.section.connection.holds.netlify": [
+   "bb873d3d",
+   "Netlify에 다시 로그인."
+  ],
+  "setup.section.connection.netlify": [
+   "55c13c73",
+   "Netlify"
   ],
   "setup.section.elsewhere": [
    "f9ae5003",
@@ -6085,6 +6425,10 @@
    "d9246f26",
    "GitHub 계정"
   ],
+  "setup.step.host": [
+   "38151d90",
+   "사이트가 살 곳"
+  ],
   "setup.step.install": [
    "5878fcbd",
    "Pressless가 사이트에 접근하게 하기"
@@ -6092,6 +6436,10 @@
   "setup.step.key": [
    "ba46cbad",
    "Pressless용 키"
+  ],
+  "setup.step.netlify_name": [
+   "511d7936",
+   "Netlify에서 쓸 사이트 이름"
   ],
   "setup.step.pages": [
    "38162e61",
@@ -6824,6 +7172,10 @@
   "undo.kept_one": [
    "fa733e32",
    "직접 고친 {count}은(는) 초안으로 보관"
+  ],
+  "undo.next_publish": [
+   "1c1f5c60",
+   "Netlify가 이전 버전을 다시 올렸어요. 파일에 아직 남아 있는 더 새로운 내용(예: 템플릿)은 다음에 게시할 때 사이트에 반영돼요."
   ],
   "undo.one_entry": [
    "c2448afb",

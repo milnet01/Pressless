@@ -153,6 +153,10 @@
    "09842849",
    "Probeer weer, en die skrywer kan {log} aan wie hulle ook al help, stuur."
   ],
+  "assistant.next.unsendable": [
+   "92dfb32b",
+   "{log} noem die lêer. Die skrywer hernoem dit in die werf en publiseer weer."
+  ],
   "assistant.next.would_replace": [
    "992dcafe",
    "As die skrywer dit wil vervang, druk hulle Publiseer in Pressless en kies Vervang die werf op GitHub; vra dan om weer te publiseer."
@@ -1769,9 +1773,21 @@
    "3b037137",
    "Pressless voeg 'n lêer, CNAME, by wat {domain} bevat. Dit bly in die bewaarplek se geskiedenis."
   ],
+  "domain.change.file.netlify": [
+   "b8049c86",
+   "Netlify hou die naam. Niks word by jou werf se lêers gevoeg nie."
+  ],
   "domain.change.gap": [
    "4ff78d25",
    "Jou ou adres sal na {domain} aanstuur. Totdat jou domeinverkoper die rekords hieronder het, kan jou werf nie bereik word nie, so hou hulle gereed om dadelik in te voer."
+  ],
+  "domain.change.gap.netlify": [
+   "d6dedb0e",
+   "Jou werf se .netlify.app-adres bly werk. Totdat jou domeinverkoper die rekords hieronder het, maak {domain} nie jou werf oop nie."
+  ],
+  "domain.change.netlify": [
+   "cccf9834",
+   "As jy Volgende druk, verander dit op Netlify die volgende:"
   ],
   "domain.change.next": [
    "9cedfcec",
@@ -1784,6 +1800,10 @@
   "domain.change.verify": [
    "5cbbe037",
    "GitHub raai aan om die naam eers by GitHub te verifieer, sodat geen ander rekening dit kan opeis nie. Dit is opsioneel, en word in jou GitHub-rekening se Pages-instellings gedoen."
+  ],
+  "domain.change.verify.netlify": [
+   "e13ae43d",
+   "Netlify gaan deur die rekords hieronder na dat die naam joune is."
   ],
   "domain.done": [
    "f788fa26",
@@ -1801,6 +1821,10 @@
    "feae9791",
    "Om op te hou om hierdie naam te gebruik, verwyder dit in jou bewaarplek se Pages-instellings op GitHub, en verander dan jou werf se adres in Instellings."
   ],
+  "domain.done.remove.netlify": [
+   "0a9c6aa4",
+   "Om op te hou om hierdie naam te gebruik, verwyder dit in jou werf se domeininstellings op Netlify, en verander dan jou werf se adres in Instellings."
+  ],
   "domain.field": [
    "4cbcc019",
    "Jou domeinnaam"
@@ -1816,6 +1840,10 @@
   "domain.hint.certificate_wait": [
    "10f9fd83",
    "Die sertifikaat is nog nie gereed nie. Niks is fout nie, en jy kan weggaan en terugkom. GitHub sê dit kan tot 24 uur neem."
+  ],
+  "domain.hint.certificate_wait.netlify": [
+   "49878d83",
+   "Die veilige adres antwoord nog nie. Niks is fout nie, en jy kan weggaan en terugkom. Dit kan tot 24 uur neem."
   ],
   "domain.hint.name": [
    "6689b686",
@@ -1836,6 +1864,10 @@
   "domain.leave": [
    "b1c80427",
    "Jy kan dit toemaak en terugkom. Instellings, dan Gebruik jou eie domeinnaam, maak hierdie stap weer oop. Druk Volgende wanneer die naam na GitHub wys."
+  ],
+  "domain.leave.netlify": [
+   "d0cdfba1",
+   "Jy kan dit toemaak en terugkom. Instellings, dan Gebruik jou eie domeinnaam, maak hierdie stap weer oop. Druk Volgende wanneer die naam na Netlify wys."
   ],
   "domain.records.name": [
    "c7e114e7",
@@ -1865,9 +1897,17 @@
    "d79b33df",
    "GitHub maak nou 'n sekuriteitsertifikaat vir {domain}, wat dit met https laat oopmaak. Dit kan 'n rukkie neem nadat die naam na GitHub wys. Druk Volgende om na te gaan. As dit gereed is, skakel Pressless die veilige adres aan."
   ],
+  "domain.secure.netlify": [
+   "4ffa253b",
+   "Netlify maak nou 'n sekuriteitsertifikaat vir {domain}, wat dit met https laat oopmaak. Dit kan 'n rukkie neem nadat die naam na Netlify wys. Druk Volgende om na te gaan. As dit gereed is, skakel Pressless die veilige adres aan."
+  ],
   "domain.set": [
    "a2ed1d0a",
    "GitHub weet nou jou werf hoort by {domain}. Voer hierdie nou by jou domeinverkoper in:"
+  ],
+  "domain.set.netlify": [
+   "37cfd6c3",
+   "Netlify weet nou jou werf hoort by {domain}. Voer hierdie nou by jou domeinverkoper in:"
   ],
   "domain.settings_link": [
    "9d3805b8",
@@ -1877,6 +1917,10 @@
    "229832ad",
    "Die naam wys êrens anders heen as na GitHub. Kyk vir 'n ander rekord, tensy jy 'n diens soos Cloudflare voor jou werf gebruik."
   ],
+  "domain.state.elsewhere.netlify": [
+   "db595093",
+   "Die naam wys êrens anders heen as na Netlify. Kyk vir 'n ander rekord, tensy jy 'n diens soos Cloudflare voor jou werf gebruik."
+  ],
   "domain.state.not_yet": [
    "ca5b2e5d",
    "Hierdie rekenaar kan die naam nog nie vind nie. Nadat jy die rekords invoer, kan dit tot 24 uur neem om oral deur te kom."
@@ -1884,6 +1928,10 @@
   "domain.state.ready": [
    "ecd13fe9",
    "Die naam wys nou na GitHub, sover hierdie rekenaar kan sien."
+  ],
+  "domain.state.ready.netlify": [
+   "0008034b",
+   "Die naam wys nou na Netlify, sover hierdie rekenaar kan sien."
   ],
   "domain.step.change": [
    "6eb4bc42",
@@ -2577,6 +2625,94 @@
    "af84b27c",
    "Pressless wysig nie 'n kieslys wat soos joune uitgelê is nie."
   ],
+  "failure.netlify.DeployFailed.what": [
+   "c696ac4b",
+   "Netlify het die publisering geweier."
+  ],
+  "failure.netlify.Missing.what": [
+   "da8357d2",
+   "Iets wat Pressless van Netlify nodig gehad het, was nie daar nie."
+  ],
+  "failure.netlify.NameTaken.next": [
+   "5608b66b",
+   "Kies 'n ander naam."
+  ],
+  "failure.netlify.NameTaken.what": [
+   "261fb746",
+   "Daardie naam is op Netlify reeds in gebruik."
+  ],
+  "failure.netlify.NoEarlier.what": [
+   "2718c864",
+   "Netlify hou geen vroeër weergawe van jou werf waarna Pressless kan teruggaan nie."
+  ],
+  "failure.netlify.NotAllowed.next": [
+   "704caacb",
+   "Meld weer by Netlify aan in Instellings met die rekening wat die werf besit, en probeer dan weer."
+  ],
+  "failure.netlify.NotAllowed.what": [
+   "a307a360",
+   "Netlify wou nie toelaat dat Pressless dit doen nie."
+  ],
+  "failure.netlify.OutcomeUnknown.what": [
+   "1e4e5c6c",
+   "Netlify se antwoord het nie gesê of jou werf opgedateer is nie."
+  ],
+  "failure.netlify.PreviousGone.next": [
+   "ed56d7e6",
+   "Niks is verander nie. Netlify hou vroeëre weergawes 30 dae lank."
+  ],
+  "failure.netlify.PreviousGone.what": [
+   "e60bbaa3",
+   "Netlify hou nie meer die vroeër weergawe nie."
+  ],
+  "failure.netlify.RateLimited.what": [
+   "e72c0175",
+   "Netlify het Pressless gevra om stadiger te gaan."
+  ],
+  "failure.netlify.SignInAgain.link": [
+   "df1709b0",
+   "Meld weer by Netlify aan"
+  ],
+  "failure.netlify.SignInAgain.next": [
+   "c48d0d4c",
+   "Meld weer by Netlify aan, en probeer dan weer."
+  ],
+  "failure.netlify.SignInAgain.what": [
+   "a427ea13",
+   "Netlify wou nie Pressless se aanmelding aanvaar nie."
+  ],
+  "failure.netlify.Unexpected.what": [
+   "ae5e08d1",
+   "Netlify het op 'n manier geantwoord wat Pressless nie verwag het nie."
+  ],
+  "failure.netlify.Unreachable.what": [
+   "d119408a",
+   "Pressless kon nie Netlify bereik nie."
+  ],
+  "failure.netlify.UnsendablePath.next": [
+   "05e82923",
+   "Hernoem die lêer wat in die besonderhede hieronder genoem word, en klik dan weer op Pers na werf."
+  ],
+  "failure.netlify.UnsendablePath.what": [
+   "20eb2824",
+   "'n Lêer in jou werf het 'n #, 'n ? of 'n ongewone karakter in sy naam, wat nie na Netlify gestuur kan word nie."
+  ],
+  "failure.netlify_signin.NotFinished.next": [
+   "4828c110",
+   "Druk Volgende om weer te probeer."
+  ],
+  "failure.netlify_signin.NotFinished.what": [
+   "426cfc53",
+   "Die aanmelding is nie voltooi nie."
+  ],
+  "failure.netlify_signin.PortTaken.next": [
+   "46c6a475",
+   "Maak daardie program toe, of wag 'n minuut, en druk dan Volgende om weer te probeer."
+  ],
+  "failure.netlify_signin.PortTaken.what": [
+   "02692daa",
+   "Nog 'n program gebruik die poort waarna Netlify terugkeer."
+  ],
   "failure.open_folder": [
    "6a908402",
    "Maak gids oop"
@@ -2813,6 +2949,10 @@
    "31e7ed82",
    "jou Google-aanmelding"
   ],
+  "failure.secret.netlify_sign_in": [
+   "63247e07",
+   "jou Netlify-aanmelding"
+  ],
   "failure.secret.publishing_key": [
    "fb417fb1",
    "jou publiseersleutel"
@@ -3012,6 +3152,10 @@
   "files_screen.bytes": [
    "0d2a0d3c",
    "{n} grepe"
+  ],
+  "files_screen.entry": [
+   "e3619731",
+   "die inskrywing {slug}"
   ],
   "files_screen.footer": [
    "5bd1ea30",
@@ -4213,6 +4357,14 @@
    "8e1e21d0",
    "{{#c0453a}}the red line{{/}}"
   ],
+  "mark.file": [
+   "eb570fc3",
+   "'n Skakel na 'n lêer wat jy in Pressless hou: sy naam, dan die woorde waarop 'n leser klik."
+  ],
+  "mark.file.example": [
+   "1b5bca88",
+   "{{file: report.pdf}}the report{{/}}"
+  ],
   "mark.italic": [
    "f27a25b6",
    "Skuinsdruk, vir 'n woord wat van die res af leun."
@@ -4268,6 +4420,114 @@
   "mark.years_since.example": [
    "0388bfb8",
    "{{years_since: 2010-01-01}}"
+  ],
+  "move.already": [
+   "e21d9dbf",
+   "Hierdie werf is reeds na Netlify gepubliseer."
+  ],
+  "move.dns_changes": [
+   "b831fb97",
+   "Jou werf het sy eie adres. Ná die skuif moet sy DNS-rekords verander om na Netlify te wys; Pressless wys jou watter."
+  ],
+  "move.done": [
+   "a8b706b0",
+   "Jou werf is op Netlify."
+  ],
+  "move.done.address": [
+   "8e955116",
+   "Sy adres is {link}."
+  ],
+  "move.done.dns": [
+   "1b902b7d",
+   "Verander jou adres se DNS-rekords na die een hieronder."
+  ],
+  "move.done.github": [
+   "dd76b2a7",
+   "Jou werf op GitHub is steeds daar, onveranderd."
+  ],
+  "move.explain": [
+   "18ea9ccd",
+   "Pressless kan hierdie werf na Netlify publiseer in plaas van GitHub. Jy meld by Netlify aan, gee die werf daar 'n naam, en Pressless publiseer dit."
+  ],
+  "move.github_stays": [
+   "e0f8fe70",
+   "Jou werf op GitHub bly aanlyn en onveranderd totdat jy dit self verwyder. Pressless verwyder dit nooit nie."
+  ],
+  "move.left": [
+   "b4aea468",
+   "Hierdie lêers op GitHub is nie deur Pressless gemaak nie, en bly op GitHub:"
+  ],
+  "move.limit": [
+   "95594640",
+   "Netlify se gratis plan laat ongeveer 20 publiserings per maand toe oor jou hele rekening. As die toelae opraak, neem Netlify elke werf op die rekening af tot volgende maand."
+  ],
+  "move.ready": [
+   "42750278",
+   "Druk Volgende om jou werf na Netlify te publiseer. Pressless skakel eers oor na Netlify wanneer Netlify sê die werf is aanlyn."
+  ],
+  "move.step.move": [
+   "6ecc3df6",
+   "Skuif"
+  ],
+  "move.title": [
+   "4d4cb320",
+   "Skuif hierdie werf na Netlify"
+  ],
+  "netlify_setup.back.done": [
+   "4d816440",
+   "Aangemeld. Gaan terug na Pressless en druk Volgende."
+  ],
+  "netlify_setup.back.not_done": [
+   "fe614a65",
+   "Die aanmelding is nie voltooi nie. Gaan terug na Pressless en probeer weer."
+  ],
+  "netlify_setup.back.working": [
+   "3bf21a3a",
+   "Jou aanmelding word afgehandel…"
+  ],
+  "netlify_setup.how": [
+   "2d905377",
+   "Pressless meld in jou blaaier by Netlify aan. Dit sien nooit jou wagwoord nie."
+  ],
+  "netlify_setup.how.1": [
+   "b7ddd164",
+   "Druk <b>Volgende</b>. Pressless wys 'n skakel na Netlify."
+  ],
+  "netlify_setup.how.2": [
+   "d008a969",
+   "Maak die skakel oop, meld by Netlify aan as dit vra, en klik <b>Authorize</b>."
+  ],
+  "netlify_setup.how.3": [
+   "7e0aab95",
+   "Kom terug hierheen en druk <b>Volgende</b>."
+  ],
+  "netlify_setup.not_finished": [
+   "3eab9c75",
+   "Die aanmelding is nie voltooi nie. Druk Volgende om weer te probeer."
+  ],
+  "netlify_setup.not_heard": [
+   "90240f2d",
+   "Netlify het jou aanmelding nog nie na Pressless gestuur nie. Voltooi die aanmelding op Netlify se bladsy, en druk dan Volgende."
+  ],
+  "netlify_setup.open_it": [
+   "ee7bdc59",
+   "Maak die skakel hieronder oop, kom dan terug hierheen en druk Volgende."
+  ],
+  "netlify_setup.open_link": [
+   "37067b7d",
+   "Maak Netlify se aanmeldbladsy oop"
+  ],
+  "netlify_setup.signed_in": [
+   "21b99b2c",
+   "By Netlify aangemeld as {name}."
+  ],
+  "netlify_setup.title": [
+   "4fc4e9b8",
+   "Meld by Netlify aan"
+  ],
+  "netlify_setup.unavailable": [
+   "bac2e134",
+   "Hierdie kopie van Pressless kan nie by Netlify aanmeld nie."
   ],
   "notice.editor.left_out.categories": [
    "316ba6c1",
@@ -4729,6 +4989,22 @@
    "090cb4fd",
    "GitHub se uurlikse toelaag is op; gaan voort oor {left}."
   ],
+  "publishing.allowance": [
+   "03991155",
+   "{count} keer in die afgelope 30 dae na Netlify gepubliseer. Die gratis plan laat ongeveer 20 publiserings per maand toe oor jou hele rekening, minder wanneer jou werf besig is."
+  ],
+  "publishing.allowance.unknown": [
+   "dabf8e2c",
+   "Pressless kon nie vir Netlify vra hoeveel publiserings oor is nie."
+  ],
+  "publishing.allowance.warning": [
+   "b81cdea6",
+   "As die toelae opraak, neem Netlify elke werf op die rekening af tot volgende maand."
+  ],
+  "publishing.allowance_one": [
+   "6ab69315",
+   "{count} keer in die afgelope 30 dae na Netlify gepubliseer. Die gratis plan laat ongeveer 20 publiserings per maand toe oor jou hele rekening, minder wanneer jou werf besig is."
+  ],
   "publishing.hint": [
    "9567d670",
    "Tik die bewaarplek se naam presies soos hierbo gewys."
@@ -4960,6 +5236,14 @@
   "script.editor.confirm_throw_entry": [
    "ad76485e",
    "Gooi hierdie inskrywing weg? Dit skuif nou na die snippermandjie in jou Pressless-data-gids, en word van jou werf verwyder die volgende keer wat jy na die werf pers. Ontdoen die laaste pers kan dit daarna terugbring."
+  ],
+  "script.editor.missing_file_many": [
+   "77c5614f",
+   "Lêers ontbreek: {names}. Laai elkeen op in 'n bladsy se video-, musiek- of aflaaiafdeling, of regstel die name, voordat jy pers."
+  ],
+  "script.editor.missing_file_one": [
+   "404010f9",
+   "Lêer ontbreek: {names}. Laai dit op in 'n bladsy se video-, musiek- of aflaaiafdeling, of regstel sy naam, voordat jy pers."
   ],
   "script.editor.missing_many": [
    "fc2de995",
@@ -5573,6 +5857,10 @@
    "ed150a81",
    "Die Pressless-toep het nie toegang tot hierdie bewaarplek nie. Klik op GitHub jou prent, dan Settings, dan Applications, en kyk dat Pressless App se installasie dit insluit. Druk dan weer Volgende."
   ],
+  "setup.hint.choose_host": [
+   "c492c471",
+   "Kies GitHub of Netlify."
+  ],
   "setup.hint.elsewhere": [
    "6ce5b053",
    "Hierdie bewaarplek sit reeds op 'n ander manier 'n werf op die web, so Pressless kan nie daarheen publiseer nie. Druk Terug en kies 'n ander, nuwe bewaarplek. Laat hierdie een se GitHub Pages-instellings soos hulle is: as jy dit verander, sal die werf wat reeds daar is, vanlyn gaan."
@@ -5600,6 +5888,14 @@
   "setup.hint.name_alone": [
    "dc6f333b",
    "Tik net die bewaarplek se naam, soos GitHub dit ná jou rekeningnaam wys."
+  ],
+  "setup.hint.netlify_name": [
+   "d82e9bc1",
+   "Gebruik net kleinletters, syfers en koppeltekens, nie met 'n koppelteken aan die begin of einde nie, en hoogstens 63 daarvan."
+  ],
+  "setup.hint.netlify_taken": [
+   "4ef18c18",
+   "Daardie naam is op Netlify reeds in gebruik. Kies 'n ander naam."
   ],
   "setup.hint.no_account": [
    "4d954191",
@@ -5672,6 +5968,26 @@
   "setup.hint.type_account": [
    "a7a0a5f3",
    "Tik jou GitHub-rekeningnaam, soos GitHub dit wys."
+  ],
+  "setup.host.explain": [
+   "7f3237c2",
+   "Pressless publiseer jou werf na 'n gratis gasheer. Jy kan later in Instellings 'n GitHub-werf na Netlify skuif."
+  ],
+  "setup.host.github": [
+   "f911e414",
+   "GitHub"
+  ],
+  "setup.host.github.cost": [
+   "407daf8b",
+   "Geen perk op hoe gereeld jy publiseer nie."
+  ],
+  "setup.host.netlify": [
+   "55c13c73",
+   "Netlify"
+  ],
+  "setup.host.netlify.cost": [
+   "68a9f6cc",
+   "Ongeveer 20 publiserings per maand op die gratis plan."
   ],
   "setup.install": [
    "2bccb307",
@@ -5781,6 +6097,10 @@
    "6829eb08",
    "'n persoonlike werf of joernaal"
   ],
+  "setup.move_netlify": [
+   "4d4cb320",
+   "Skuif hierdie werf na Netlify"
+  ],
   "setup.name_not_moved": [
    "4c459c5c",
    "Pressless kon nie jou werf se naam na jou werf se eie lêers skuif nie, en sal weer probeer wanneer dit volgende begin: {reason}"
@@ -5788,6 +6108,18 @@
   "setup.narrow": [
    "22dac239",
    "Die Pressless-toep het toegang tot elke bewaarplek in jou rekening. Om dit tot net jou werf s'n te beperk: klik op GitHub jou prent, dan <b>Settings</b>, dan <b>Applications</b>. Klik <b>Configure</b> langs <b>Pressless App</b>, kies <b>Only select repositories</b>, kies <b>{repository}</b>, en klik <b>Save</b>."
+  ],
+  "setup.netlify_again": [
+   "df1709b0",
+   "Meld weer by Netlify aan"
+  ],
+  "setup.netlify_name.explain": [
+   "3ab1c821",
+   "Jou werf se adres sal hierdie naam wees, gevolg deur .netlify.app. Gebruik kleinletters, syfers en koppeltekens."
+  ],
+  "setup.netlify_name.label": [
+   "dcd1d522",
+   "Naam"
   ],
   "setup.new_key.1": [
    "e7612ac1",
@@ -5928,6 +6260,14 @@
   "setup.section.connection.holds": [
    "23384fff",
    "Die bewaarplek waarheen jou werf gepubliseer word, en sy sleutel."
+  ],
+  "setup.section.connection.holds.netlify": [
+   "bb873d3d",
+   "Meld weer by Netlify aan."
+  ],
+  "setup.section.connection.netlify": [
+   "55c13c73",
+   "Netlify"
   ],
   "setup.section.elsewhere": [
    "f9ae5003",
@@ -6085,6 +6425,10 @@
    "d9246f26",
    "'n GitHub-rekening"
   ],
+  "setup.step.host": [
+   "38151d90",
+   "Waar jou werf woon"
+  ],
   "setup.step.install": [
    "5878fcbd",
    "Gee Pressless toegang tot jou werf"
@@ -6092,6 +6436,10 @@
   "setup.step.key": [
    "ba46cbad",
    "'n Sleutel vir Pressless"
+  ],
+  "setup.step.netlify_name": [
+   "511d7936",
+   "Jou werf se naam op Netlify"
   ],
   "setup.step.pages": [
    "38162e61",
@@ -6824,6 +7172,10 @@
   "undo.kept_one": [
    "fa733e32",
    "jou eie weergawe van {count} as 'n konsep gehou"
+  ],
+  "undo.next_publish": [
+   "1c1f5c60",
+   "Netlify het die vroeër weergawe teruggesit. Enigiets nuwers wat jou lêers nog hou, soos 'n sjabloon, bereik jou werf met jou volgende publisering."
   ],
   "undo.one_entry": [
    "c2448afb",

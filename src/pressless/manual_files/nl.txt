@@ -13,9 +13,11 @@ video searching.webm | Een woord typen in het zoekvak, en de taken die het niet 
 == setting-up | Pressless de eerste keer instellen
 De eerste keer dat Pressless start, loopt het met je door de installatie,
 één scherm tegelijk. Je hebt een e-mailadres nodig. Je site staat op
-GitHub, dat hem gratis host.
+een gratis host: GitHub of Netlify. Op het scherm Waar je site staat heeft
+GitHub geen limiet op hoe vaak je publiceert; het gratis abonnement van
+Netlify staat ongeveer 20 publicaties per maand toe.
 
-1. Lees elk scherm en doe wat er staat. Sommige stappen gebeuren op de eigen pagina's van GitHub, en het scherm zegt waarop je daar moet klikken.
+1. Lees elk scherm en doe wat er staat. Sommige stappen gebeuren op de eigen pagina's van GitHub of Netlify, en het scherm zegt waarop je daar moet klikken.
 picture setup-welcome.png | Het eerste installatiescherm, met de kop Pressless instellen, en een knop Volgende.
 2. Klik op Volgende om verder te gaan, of op Terug om naar het vorige scherm te gaan.
 3. Klik op Wat er gebeurt op een scherm om te lezen wat die stap doet.
@@ -145,7 +147,9 @@ Wat je schreef blijft als concept op deze computer.
 1. Klik op Je site in de balk.
 2. Klik op Maak de laatste plaatsing ongedaan.
 
-Pressless kan je allereerste publicatie niet ongedaan maken.
+Pressless kan je allereerste publicatie niet ongedaan maken. Op Netlify kan
+Ongedaan maken niet verder terug dan een verhuizing naar Netlify, en ook
+niet naar een versie die ouder is dan 30 dagen.
 
 == throwing-away | Een bericht weggooien
 1. Open het bericht.
@@ -338,12 +342,31 @@ De tellingen staan in je eigen gratis Firebase-database van Google.
 2. Volg de stappen op het scherm om een sleutel te maken.
 3. Typ het adres van je kanaal, plak de sleutel en klik op Opslaan en controleren.
 
-== publishing-key | Opnieuw inloggen bij GitHub, of je publicatiesleutel wijzigen
+== publishing-key | Opnieuw inloggen bij GitHub of Netlify, of je publicatiesleutel wijzigen
 1. Klik op Instellingen in de balk en dan op GitHub.
 2. Klik op Opnieuw inloggen bij GitHub en volg het scherm. Of plak een nieuwe sleutel in het vak Je publicatiesleutel.
 3. Klik op Controleer de repository opnieuw en sla op.
 
 Laat het sleutelvak leeg om de sleutel te houden die Pressless al heeft.
+
+Klik bij een site op Netlify op Instellingen in de balk, dan op Netlify, dan
+op Opnieuw inloggen bij Netlify en volg het scherm.
+
+== netlify | Een site naar Netlify verhuizen
+Een site op GitHub kan naar Netlify verhuizen, een andere gratis host. Het
+gratis abonnement van Netlify staat ongeveer 20 publicaties per maand toe voor
+je hele account, minder als je site druk bezocht wordt. Als de ruimte op is,
+zet Netlify elke site van het account offline tot volgende maand. Op Netlify
+zegt het vak met de kop Voordat je site verandert hoe vaak je de afgelopen
+30 dagen hebt gepubliceerd.
+
+1. Klik op Instellingen in de balk en dan op GitHub.
+2. Klik op Deze site naar Netlify verhuizen.
+3. Volg de stappen met Volgende: log in bij Netlify, kies daar de naam van je site, en Pressless publiceert je site op Netlify.
+
+Je site op GitHub blijft online en ongewijzigd staan tot je hem zelf
+verwijdert. Als je site je eigen domeinnaam gebruikt, laat de laatste stap
+zien wat je moet wijzigen waar je hem hebt gekocht.
 
 == more-sites | Meer dan één site beheren
 1. Klik op Sites in de balk.
@@ -362,7 +385,7 @@ nooit de publicatiesleutel.
 1. Klik op Sites in de balk.
 2. Klik op Deze site in een bestand opslaan. Je browser slaat het bestand op.
 3. Om een site terug te halen, klik je op Een sitebestand openen en kies je het bestand.
-4. Open Instellingen en dan GitHub voor die site en voer de publicatiesleutel één keer in.
+4. Open Instellingen en dan GitHub voor die site en voer de publicatiesleutel één keer in. Voor een site op Netlify open je Instellingen en dan Netlify, en klik je op Opnieuw inloggen bij Netlify.
 
 == moving-computer | Pressless naar een nieuwe computer verhuizen
 1. Klik op Sites in de balk.

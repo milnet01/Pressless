@@ -13,9 +13,11 @@ video searching.webm | Una parola scritta nella casella di ricerca, e le attivit
 == setting-up | Configurare Pressless la prima volta
 La prima volta che Pressless si avvia, ti guida nella configurazione una
 schermata alla volta. Ti serve un indirizzo email. Il tuo sito vive su
-GitHub, che lo ospita gratis.
+un servizio gratuito: GitHub oppure Netlify. Nella schermata Dove vive il tuo
+sito, GitHub non ha limiti a quante volte pubblichi; il piano gratuito di
+Netlify consente circa 20 pubblicazioni al mese.
 
-1. Leggi ogni schermata e fai quello che dice. Alcuni passi si svolgono sulle pagine di GitHub, e la schermata dice cosa cliccare lì.
+1. Leggi ogni schermata e fai quello che dice. Alcuni passi si svolgono sulle pagine di GitHub o di Netlify, e la schermata dice cosa cliccare lì.
 picture setup-welcome.png | La prima schermata di configurazione, con il titolo Configura Pressless e un pulsante Avanti.
 2. Clicca Avanti per proseguire, oppure Indietro per tornare alla schermata precedente.
 3. Clicca Cosa sta succedendo su una schermata per leggere cosa fa quel passo.
@@ -141,7 +143,9 @@ che hai scritto resta su questo computer come bozza.
 1. Clicca Il tuo sito nella barra.
 2. Clicca Annulla l'ultima pubblicazione.
 
-Pressless non può annullare la tua primissima pubblicazione.
+Pressless non può annullare la tua primissima pubblicazione. Su Netlify,
+Annulla non può tornare indietro oltre uno spostamento su Netlify, né a una
+versione più vecchia di 30 giorni.
 
 == throwing-away | Buttare via una voce
 1. Apri la voce.
@@ -330,12 +334,31 @@ I conteggi vivono nel tuo database Firebase gratuito, di Google.
 2. Segui i passi sulla schermata per creare una chiave.
 3. Scrivi l'indirizzo del tuo canale, incolla la chiave e clicca Salva e controlla.
 
-== publishing-key | Accedere di nuovo a GitHub, o cambiare la chiave di pubblicazione
+== publishing-key | Accedere di nuovo a GitHub o Netlify, o cambiare la chiave di pubblicazione
 1. Clicca Impostazioni nella barra, poi GitHub.
 2. Clicca Accedi di nuovo a GitHub e segui la schermata. Oppure incolla una nuova chiave nella casella La tua chiave di pubblicazione.
 3. Clicca Controlla di nuovo il repository e salva.
 
 Lascia vuota la casella della chiave per tenere la chiave che Pressless ha già.
+
+Su un sito Netlify, clicca Impostazioni nella barra, poi Netlify, poi Accedi
+di nuovo a Netlify, e segui la schermata.
+
+== netlify | Spostare un sito su Netlify
+Un sito su GitHub può passare a Netlify, un altro servizio gratuito. Il piano
+gratuito di Netlify consente circa 20 pubblicazioni al mese per tutto il tuo
+account, meno se il tuo sito è molto attivo. Se il limite si esaurisce,
+Netlify mette offline ogni sito dell'account fino al mese prossimo. Su
+Netlify, la casella intitolata Prima che il tuo sito cambi dice quante volte
+hai pubblicato negli ultimi 30 giorni.
+
+1. Clicca Impostazioni nella barra, poi GitHub.
+2. Clicca Sposta questo sito su Netlify.
+3. Segui i suoi passi con Avanti: accedi a Netlify, scegli lì il nome del tuo sito, e Pressless pubblica il tuo sito su Netlify.
+
+Il tuo sito su GitHub resta online, invariato, finché non lo rimuovi tu. Se il
+tuo sito usa un tuo nome di dominio, l'ultimo passo mostra cosa cambiare dove
+l'hai comprato.
 
 == more-sites | Occuparsi di più di un sito
 1. Clicca Siti nella barra.
@@ -354,7 +377,7 @@ contiene mai la chiave di pubblicazione.
 1. Clicca Siti nella barra.
 2. Clicca Salva questo sito in un file. Il tuo browser salva il file.
 3. Per riavere un sito, clicca Apri un file del sito e scegli il file.
-4. Apri Impostazioni, poi GitHub, per quel sito e inserisci la chiave di pubblicazione una volta.
+4. Apri Impostazioni, poi GitHub, per quel sito e inserisci la chiave di pubblicazione una volta. Per un sito su Netlify, apri Impostazioni, poi Netlify, e clicca Accedi di nuovo a Netlify.
 
 == moving-computer | Spostare Pressless su un nuovo computer
 1. Clicca Siti nella barra.

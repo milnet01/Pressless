@@ -12,10 +12,12 @@ video searching.webm | 'n Woord in die soekblokkie tik, en die take wat dit nie 
 
 == setting-up | Pressless die eerste keer opstel
 Die eerste keer wat Pressless begin, lei dit jou een skerm op 'n slag
-deur die opstelling. Jy het 'n e-posadres nodig. Jou werf woon op
-GitHub, wat dit gratis huisves.
+deur die opstelling. Jy het 'n e-posadres nodig. Jou werf woon op 'n
+gratis gasheer: GitHub, of Netlify. Op die skerm Waar jou werf woon het
+GitHub geen perk op hoe gereeld jy publiseer nie; Netlify se gratis plan
+laat ongeveer 20 publiserings per maand toe.
 
-1. Lees elke skerm en doen wat dit sê. Sommige stappe gebeur op GitHub se eie bladsye, en die skerm sê waarop om daar te klik.
+1. Lees elke skerm en doen wat dit sê. Sommige stappe gebeur op GitHub of Netlify se eie bladsye, en die skerm sê waarop om daar te klik.
 picture setup-welcome.png | Die eerste opstellingskerm, met die opskrif Stel Pressless op, en 'n Volgende-knoppie.
 2. Klik Volgende om voort te gaan, of Terug om na die vorige skerm terug te gaan.
 3. Klik Wat aan die gebeur is op 'n skerm om te lees wat daardie stap doen.
@@ -144,7 +146,9 @@ jy geskryf het, bly as 'n konsep op hierdie rekenaar.
 1. Klik Jou werf in die balk.
 2. Klik Ontdoen die laaste pers.
 
-Pressless kan nie jou allereerste publisering ontdoen nie.
+Pressless kan nie jou allereerste publisering ontdoen nie. Op Netlify kan
+Ontdoen nie verder terug gaan as 'n skuif na Netlify nie, ook nie na 'n
+weergawe wat ouer as 30 dae is nie.
 
 == throwing-away | 'n Inskrywing weggooi
 1. Maak die inskrywing oop.
@@ -336,12 +340,31 @@ Die tellings woon in jou eie gratis Firebase-databasis, van Google.
 2. Volg die stappe op die skerm om 'n sleutel te maak.
 3. Tik jou kanaal se adres, plak die sleutel en klik Stoor en kyk na.
 
-== publishing-key | Weer by GitHub aanmeld, of jou publiseersleutel verander
+== publishing-key | Weer by GitHub of Netlify aanmeld, of jou publiseersleutel verander
 1. Klik Instellings in die balk, dan GitHub.
 2. Klik Meld weer by GitHub aan, en volg die skerm. Of plak 'n nuwe sleutel in die Jou publiseersleutel-blokkie.
 3. Klik Kyk die bewaarplek weer na en stoor.
 
 Laat die sleutelblokkie leeg om die sleutel te hou wat Pressless reeds het.
+
+Op 'n Netlify-werf, klik Instellings in die balk, dan Netlify, dan Meld
+weer by Netlify aan, en volg die skerm.
+
+== netlify | 'n Werf na Netlify skuif
+'n Werf op GitHub kan na Netlify skuif, nog 'n gratis gasheer. Netlify se
+gratis plan laat ongeveer 20 publiserings per maand toe oor jou hele
+rekening, minder wanneer jou werf besig is. As dit opraak, neem Netlify
+elke werf op die rekening af tot volgende maand. Op Netlify sê die blokkie
+met die opskrif Voordat jou werf verander hoeveel keer jy in die afgelope
+30 dae gepubliseer het.
+
+1. Klik Instellings in die balk, dan GitHub.
+2. Klik Skuif hierdie werf na Netlify.
+3. Volg die stappe met Volgende: meld by Netlify aan, kies daar jou werf se naam, en Pressless publiseer jou werf na Netlify.
+
+Jou werf op GitHub bly aanlyn, onveranderd, totdat jy dit self verwyder.
+As jou werf jou eie domeinnaam gebruik, wys die laaste stap wat om te
+verander waar jy dit gekoop het.
 
 == more-sites | Meer as een werf versorg
 1. Klik Werwe in die balk.
@@ -360,7 +383,7 @@ die publiseersleutel nie.
 1. Klik Werwe in die balk.
 2. Klik Stoor hierdie werf in 'n lêer. Jou blaaier stoor die lêer.
 3. Om 'n werf terug te bring, klik Maak 'n werflêer oop en kies die lêer.
-4. Maak Instellings, dan GitHub, vir daardie werf oop en voer die publiseersleutel een keer in.
+4. Maak Instellings, dan GitHub, vir daardie werf oop en voer die publiseersleutel een keer in. Vir 'n werf op Netlify, maak Instellings, dan Netlify oop, en klik Meld weer by Netlify aan.
 
 == moving-computer | Pressless na 'n nuwe rekenaar skuif
 1. Klik Werwe in die balk.

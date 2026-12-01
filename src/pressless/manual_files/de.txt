@@ -13,9 +13,12 @@ video searching.webm | Ein Wort ins Suchfeld tippen, und die Aufgaben, die es ni
 == setting-up | Pressless zum ersten Mal einrichten
 Beim ersten Start führt Pressless dich Bildschirm für Bildschirm durch
 die Einrichtung. Du brauchst eine E-Mail-Adresse. Deine Website wohnt
-auf GitHub, das sie kostenlos hostet.
+bei einem kostenlosen Anbieter: GitHub oder Netlify. Auf dem Bildschirm Wo
+deine Website wohnt gibt es bei GitHub keine Grenze dafür, wie oft du
+veröffentlichst; der kostenlose Tarif von Netlify erlaubt etwa 20
+Veröffentlichungen im Monat.
 
-1. Lies jeden Bildschirm und tu, was dort steht. Einige Schritte finden auf den eigenen Seiten von GitHub statt, und der Bildschirm sagt, worauf du dort klicken sollst.
+1. Lies jeden Bildschirm und tu, was dort steht. Einige Schritte finden auf den eigenen Seiten von GitHub oder Netlify statt, und der Bildschirm sagt, worauf du dort klicken sollst.
 picture setup-welcome.png | Der erste Einrichtungsbildschirm mit der Überschrift Pressless einrichten und einer Schaltfläche Weiter.
 2. Klicke auf Weiter, um fortzufahren, oder auf Zurück, um zum Bildschirm davor zu gehen.
 3. Klicke auf einem Bildschirm auf Was gerade passiert, um zu lesen, was dieser Schritt macht.
@@ -150,6 +153,9 @@ diesem Computer.
 2. Klicke auf Das letzte Hochladen rückgängig machen.
 
 Pressless kann deine allererste Veröffentlichung nicht rückgängig machen.
+Bei Netlify kann Rückgängigmachen nicht über einen Umzug zu Netlify
+hinaus zurückgehen und auch nicht zu einer Version, die älter als 30
+Tage ist.
 
 == throwing-away | Einen Eintrag wegwerfen
 1. Öffne den Eintrag.
@@ -350,13 +356,34 @@ Google.
 2. Folge den Schritten auf dem Bildschirm, um einen Schlüssel anzulegen.
 3. Tippe die Adresse deines Kanals, füge den Schlüssel ein und klicke auf Speichern und prüfen.
 
-== publishing-key | Dich noch einmal bei GitHub anmelden oder deinen Veröffentlichungsschlüssel ändern
+== publishing-key | Dich noch einmal bei GitHub oder Netlify anmelden oder deinen Veröffentlichungsschlüssel ändern
 1. Klicke in der Leiste auf Einstellungen und dann auf GitHub.
 2. Klicke auf Noch einmal bei GitHub anmelden und folge dem Bildschirm. Oder füge einen neuen Schlüssel ins Feld Dein Veröffentlichungsschlüssel ein.
 3. Klicke auf Das Repository noch einmal prüfen und speichern.
 
 Lass das Schlüsselfeld leer, um den Schlüssel zu behalten, den Pressless
 schon hat.
+
+Bei einer Netlify-Website klicke in der Leiste auf Einstellungen, dann auf
+Netlify, dann auf Noch einmal bei Netlify anmelden und folge dem
+Bildschirm.
+
+== netlify | Eine Website zu Netlify umziehen
+Eine Website auf GitHub kann zu Netlify umziehen, einem weiteren
+kostenlosen Anbieter. Der kostenlose Tarif von Netlify erlaubt etwa 20
+Veröffentlichungen im Monat für dein ganzes Konto, weniger, wenn deine
+Website stark besucht wird. Ist das Kontingent aufgebraucht, nimmt Netlify
+bis zum nächsten Monat jede Website des Kontos vom Netz. Bei Netlify sagt
+das Feld mit der Überschrift Bevor sich deine Website ändert, wie oft du in
+den letzten 30 Tagen veröffentlicht hast.
+
+1. Klicke in der Leiste auf Einstellungen und dann auf GitHub.
+2. Klicke auf Diese Website zu Netlify umziehen.
+3. Folge den Schritten mit Weiter: melde dich bei Netlify an, wähle dort den Namen deiner Website, und Pressless veröffentlicht deine Website bei Netlify.
+
+Deine Website auf GitHub bleibt online und unverändert, bis du sie selbst
+entfernst. Wenn deine Website deinen eigenen Domainnamen verwendet, zeigt
+der letzte Schritt, was du dort ändern musst, wo du ihn gekauft hast.
 
 == more-sites | Dich um mehr als eine Website kümmern
 1. Klicke in der Leiste auf Websites.
@@ -375,7 +402,7 @@ Veröffentlichungsschlüssel enthält sie nie.
 1. Klicke in der Leiste auf Websites.
 2. Klicke auf Diese Website in eine Datei speichern. Dein Browser speichert die Datei.
 3. Um eine Website zurückzuholen, klicke auf Eine Website-Datei öffnen und wähle die Datei.
-4. Öffne für diese Website Einstellungen, dann GitHub, und gib den Veröffentlichungsschlüssel einmal ein.
+4. Öffne für diese Website Einstellungen, dann GitHub, und gib den Veröffentlichungsschlüssel einmal ein. Öffne bei einer Website auf Netlify Einstellungen, dann Netlify, und klicke auf Noch einmal bei Netlify anmelden.
 
 == moving-computer | Pressless auf einen neuen Computer umziehen
 1. Klicke in der Leiste auf Websites.
