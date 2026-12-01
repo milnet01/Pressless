@@ -23,6 +23,11 @@ The `[Unreleased]` block stays at the top, always, even when empty.
   Text in an existing entry that already reads `{file: …}…{/}` now
   shows as a link.
 
+- **The editor warns about a linked file it does not have** (PRESS-0502)
+  While you write, the line that names a missing photograph also names
+  any file an entry links to that is not in your Files, so you can
+  upload it or fix its name before you publish.
+
 - **Pressless in Arabic and Hebrew, laid out right to left** (PRESS-0500)
   The screens, the manual and its video captions, in Arabic and Hebrew.
   Every screen mirrors, reading from the right, and a site written in

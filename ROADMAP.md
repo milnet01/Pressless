@@ -10361,12 +10361,15 @@ A site can be published to a free host other than GitHub Pages.
   Source: gate-hang-2026-11-30.
   Lanes: Main.
 
-- 📋 [PRESS-0502] **The editor flags a linked file Pressless does not hold, as it flags a missing photograph.**
+- ✅ [PRESS-0502] **The editor flags a linked file Pressless does not hold, as it flags a missing photograph.**
   Follows PRESS-0483 (its spec § 15's open question). User decision
   2026-12-01: yes, as its own item in the same version. Publishing
   already stops on a missing named file; this moves the warning to
   the editor, the way a missing photograph is shown. Build after
   PRESS-0483.
+  Built 2026-12-01 (962f3ce): the missing-photograph line also names
+  linked files Pressless lacks, in its own sentence (files.missing).
+  New English words await translation with the release report.
   **Layman:** While you write, Pressless warns you when a post links to a file it does not have, before you publish.
   Kind: feature.
   Source: user-request-2026-12-01.
