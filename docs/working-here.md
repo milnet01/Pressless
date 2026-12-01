@@ -230,6 +230,19 @@ permission pages on 2026-10-05.
    page from an account with no repositories. Before a release, § 7's
    whole-wizard run on both systems.
 
+## Registering the Netlify app
+
+Publishing to Netlify (PRESS-0354) needs one OAuth app, registered once by
+the maintainer under their own Netlify account. Its id is
+`netlify_signin.CLIENT_ID`.
+
+1. On Netlify: your picture, **Account settings**, **Applications**
+   (`https://app.netlify.com/user/applications`), **New OAuth app**.
+2. Name it **Pressless**. The redirect address is
+   `http://127.0.0.1:47613/netlify/back`.
+3. Save. Its **Client ID** goes into `CLIENT_ID`; it is not a secret. The
+   sign-in needs no client secret: never copy or store it.
+
 ## Registering the usage-report property
 
 Usage reports (PRESS-0262) go to a Google Analytics property kept for

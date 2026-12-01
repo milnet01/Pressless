@@ -2,8 +2,7 @@
 # PRESS-0354 — Publish a site to Netlify, and move a GitHub site there
 
 **Status:** accepted (2026-12-01). Gated for one round, the user's budget for
-a new spec; every verified finding fixed. § 15's questions 1 and 4 are
-settled before building.
+a new spec; every verified finding fixed.
 **Kind:** feature.
 **Source:** ROADMAP PRESS-0354 (user request 2026-11-13; host, sign-in and
 moving decided by the user 2026-12-01).
@@ -255,7 +254,7 @@ means only that the host has no limit.
    Pressless). `Fetched.commit` is P's id.
 4. Reconcile the Store as today (PRESS-0015 § 4).
 5. `step_back`: `POST /sites/{id}/deploys/{P}/restore`, P being
-   `fetched.commit`. A 201 is success. A refusal is definite, and the Store is
+   `fetched.commit`. A 200 or 201 is success; Netlify answered 200. A refusal is definite, and the Store is
    put back as on GitHub. A request sent and not answered is `OutcomeUnknown`,
    and the Store stays as Undo made it.
 
@@ -264,11 +263,10 @@ leaves it. What the Store keeps that P lacks (PRESS-0015 § 4.4's files kept
 untouched, such as a newer template) reaches the site with the next publish,
 and the Undo page says so.
 
-Because P is chosen by publish time, a second Undo restores D again, whether
-or not a restore updates `published_at` (PRESS-0015 § 3 decision 6). After an
-Undo and a later publish, the next Undo reaches the deploy live before that
-publish only where a restore updates `published_at`; § 15 asks whether it
-does. Netlify keeps a deploy for 30 days on the free plan, and
+Because P is chosen by publish time, a second Undo restores D again
+(PRESS-0015 § 3 decision 6). A restore updates the restored deploy's
+`published_at`, so after an Undo and a later publish, the next Undo reaches
+the deploy live before that publish. Netlify keeps a deploy for 30 days on the free plan, and
 always keeps the published one and the latest one.
 Source: https://docs.netlify.com/deploy/manage-deploys/manage-deploys-overview/
 
@@ -583,15 +581,11 @@ that needs a guard.
 
 ## 15. Open questions
 
-1. **Does Netlify accept `http://127.0.0.1:47613/netlify/back` as a redirect
-   address?** Its documentation is silent. The maintainer's registration
-   (§ 11) settles it, and it must be settled before building: if refused,
-   § 3 decision 6 is re-decided.
-2. **Does a deploy uploaded through the API cost 15 credits?** The pricing
+1. **Does a deploy uploaded through the API cost 15 credits?** The pricing
    pages do not say; § 4.5 assumes it does, which only over-warns.
-3. **Should an older Pressless refuse a Netlify site?** An older copy ignores
+2. **Should an older Pressless refuse a Netlify site?** An older copy ignores
    `host`. A site file is the only way one would meet it.
-4. **Does a restore set the restored deploy's `published_at`?** The API
-   description does not say. The maintainer's first by-hand restore settles
-   it, before building § 4.6. If it does not, P must be chosen another way
-   (§ 4.6).
+
+Settled against a real account on 2026-12-01: Netlify accepts the redirect
+address and returns a pass to it, and a restore updates the restored
+deploy's `published_at`.
