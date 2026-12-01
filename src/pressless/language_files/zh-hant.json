@@ -2419,7 +2419,7 @@
   ],
   "failure.github_signin.Pending.next": [
    "9e9fd091",
-   "請在 GitHub 的頁面上輸入代碼，按一下「Authorize」，然後再試一次。"
+   "請在 GitHub 的頁面上輸入代碼，按一下「授權（Authorize）」，然後再試一次。"
   ],
   "failure.github_signin.Pending.what": [
    "56f5cf02",
@@ -3095,7 +3095,7 @@
   ],
   "github_setup.how.3": [
    "53fb70b5",
-   "在 GitHub 的頁面上按一下 <b>Authorize</b>。"
+   "在 GitHub 的頁面上按一下 <b>授權（Authorize）</b>。"
   ],
   "github_setup.how.4": [
    "ab21827c",
@@ -3103,7 +3103,7 @@
   ],
   "github_setup.not_heard": [
    "4348ebc1",
-   "GitHub 還沒有收到你的回應。請在 GitHub 的頁面上輸入代碼，按一下「Authorize」，然後在這裡按「下一步」。"
+   "GitHub 還沒有收到你的回應。請在 GitHub 的頁面上輸入代碼，按一下「授權（Authorize）」，然後在這裡按「下一步」。"
   ],
   "github_setup.title": [
    "47e9895d",
@@ -3115,7 +3115,7 @@
   ],
   "github_setup.type_it": [
    "832b672d",
-   "請在 GitHub 的頁面上輸入這組代碼，按一下「Authorize」，然後在這裡按「下一步」。"
+   "請在 GitHub 的頁面上輸入這組代碼，按一下「授權（Authorize）」，然後在這裡按「下一步」。"
   ],
   "github_setup.unavailable": [
    "f1e70b95",
@@ -3155,7 +3155,7 @@
   ],
   "google_setup.counting.none": [
    "536bd3ba",
-   "這個網站在 Google Analytics 中還沒有網站資料串流，所以統計是關閉的。請在 Google Analytics 中開啟「管理」，接著是「資料串流」，再按「新增串流」，選擇「網站」並輸入你網站的網址。然後在「設定」頁面輸入它顯示的評估 ID。"
+   "這個網站在 Google Analytics 中還沒有網站資料串流，所以統計是關閉的。請在 Google Analytics 中開啟「管理（Admin）」，接著是「資料串流（Data streams）」，再按「新增串流（Add stream）」，選擇「網站（Web）」並輸入你網站的網址。然後在「設定」頁面輸入它顯示的評估 ID。"
   ],
   "google_setup.counting.removed": [
    "da6716e9",
@@ -3239,7 +3239,7 @@
   ],
   "google_setup.unverified": [
    "64e8c90d",
-   "Google 仍在審查 Pressless，所以會顯示尚未驗證這個應用程式。Pressless 只會讀取你的訪客人數。要繼續，請按一下<strong>進階</strong>，然後按<strong>前往 Pressless</strong>。"
+   "Google 仍在審查 Pressless，所以會顯示尚未驗證這個應用程式。Pressless 只會讀取你的訪客人數。要繼續，請按一下<strong>進階（Advanced）</strong>，然後按<strong>前往 Pressless（Go to Pressless）</strong>。"
   ],
   "google_setup.use": [
    "f86b5282",
@@ -4875,7 +4875,7 @@
   ],
   "publishing.takeover.steps": [
    "022b8a72",
-   "首先，請自行移除建置檔案，因為 Pressless 不能變更它。按一下下面的每個連結，它會在新分頁中開啟 GitHub。在那裡按「Commit changes」，然後回到這裡。"
+   "首先，請自行移除建置檔案，因為 Pressless 不能變更它。按一下下面的每個連結，它會在新分頁中開啟 GitHub。在那裡按「提交變更（Commit changes）」，然後回到這裡。"
   ],
   "publishing.takeover.still_there": [
    "385d298e",
@@ -5539,7 +5539,7 @@
   ],
   "setup.help.site_address": [
    "1a26d74f",
-   "別人用來開啟你網站的網址，以 https:// 開頭。在 GitHub 上開啟你網站的存放庫，按一下 <b>Settings</b>，再按 <b>Pages</b>：網站上線後，網址就會顯示在那裡。"
+   "別人用來開啟你網站的網址，以 https:// 開頭。在 GitHub 上開啟你網站的存放庫，按一下 <b>設定（Settings）</b>，再按 <b>Pages</b>：網站上線後，網址就會顯示在那裡。"
   ],
   "setup.help.site_address.named": [
    "0ff3494b",
@@ -5567,11 +5567,11 @@
   ],
   "setup.hint.add_to_app": [
    "f73a10d7",
-   "Pressless 已經建立了存放庫，但 Pressless 應用程式還無法存取它。請在 GitHub 上按一下你的頭像，接著按 Settings，再按 Applications。按一下 Pressless App 旁邊的 Configure，按 Select repositories，選取 {repository}，然後按 Save。接著再按一次「下一步」。"
+   "Pressless 已經建立了存放庫，但 Pressless 應用程式還無法存取它。請在 GitHub 上按一下你的頭像，接著按「設定（Settings）」，再按「應用程式（Applications）」。按一下 Pressless App 旁邊的「設定（Configure）」，按「選取存放庫（Select repositories）」，選取 {repository}，然後按「儲存（Save）」。接著再按一次「下一步」。"
   ],
   "setup.hint.app_cannot_reach": [
    "ed150a81",
-   "Pressless 應用程式無法存取這個存放庫。請在 GitHub 上按一下你的頭像，接著按 Settings，再按 Applications，確認 Pressless App 的安裝範圍包含這個存放庫。然後再按一次「下一步」。"
+   "Pressless 應用程式無法存取這個存放庫。請在 GitHub 上按一下你的頭像，接著按「設定（Settings）」，再按「應用程式（Applications）」，確認 Pressless App 的安裝範圍包含這個存放庫。然後再按一次「下一步」。"
   ],
   "setup.hint.elsewhere": [
    "6ce5b053",
@@ -5611,7 +5611,7 @@
   ],
   "setup.hint.no_pages_write": [
    "05f5ce77",
-   "這把金鑰無法開啟 GitHub Pages。請在 GitHub 上編輯金鑰，在 Repository permissions 下方把 Pages 和 Administration 設為 Read and write，然後再按一次「下一步」。"
+   "這把金鑰無法開啟 GitHub Pages。請在 GitHub 上編輯金鑰，在 「存放庫權限（Repository permissions）」下方把 Pages 和「管理（Administration）」設為「讀取與寫入（Read and write）」，然後再按一次「下一步」。"
   ],
   "setup.hint.no_such_repository": [
    "8fe6ccf9",
@@ -5683,7 +5683,7 @@
   ],
   "setup.install.2": [
    "83eadfbb",
-   "如果 GitHub 要你選擇使用者，請按一下 <b>{account}</b> 旁邊的 <b>Continue</b>。"
+   "如果 GitHub 要你選擇使用者，請按一下 <b>{account}</b> 旁邊的 <b>繼續（Continue）</b>。"
   ],
   "setup.install.3": [
    "ac4ea87e",
@@ -5695,7 +5695,7 @@
   ],
   "setup.install.already": [
    "758303b8",
-   "如果 GitHub 顯示的是設定頁面，而且沒有 <b>Install</b> 按鈕，就表示 Pressless 已經有權限了。請回到這裡按<b>下一步</b>。"
+   "如果 GitHub 顯示的是設定頁面，而且沒有 <b>安裝（Install）</b> 按鈕，就表示 Pressless 已經有權限了。請回到這裡按<b>下一步</b>。"
   ],
   "setup.install.happening": [
    "a77c1b3c",
@@ -5787,31 +5787,31 @@
   ],
   "setup.narrow": [
    "22dac239",
-   "Pressless 應用程式可以存取你帳戶中的每個存放庫。如果只想讓它存取你網站的存放庫：在 GitHub 上按一下你的頭像，接著按 <b>Settings</b>，再按 <b>Applications</b>。按一下 <b>Pressless App</b> 旁邊的 <b>Configure</b>，選擇 <b>Only select repositories</b>，選取 <b>{repository}</b>，然後按一下 <b>Save</b>。"
+   "Pressless 應用程式可以存取你帳戶中的每個存放庫。如果只想讓它存取你網站的存放庫：在 GitHub 上按一下你的頭像，接著按 <b>設定（Settings）</b>，再按<b>應用程式（Applications）</b>。按一下 <b>Pressless App</b> 旁邊的 <b>設定（Configure）</b>，選擇 <b>僅限選取的存放庫（Only select repositories）</b>，選取 <b>{repository}</b>，然後按一下 <b>儲存（Save）</b>。"
   ],
   "setup.new_key.1": [
    "e7612ac1",
-   "在 GitHub 上按一下右上角你的頭像，再按 <b>Settings</b>。"
+   "在 GitHub 上按一下右上角你的頭像，再按 <b>設定（Settings）</b>。"
   ],
   "setup.new_key.2": [
    "1ff5c047",
-   "在左側清單的最下方，按一下 <b>Developer settings</b>，接著按 <b>Personal access tokens</b>，再按 <b>Fine-grained tokens</b>。"
+   "在左側清單的最下方，按一下 <b>開發人員設定（Developer settings）</b>，接著按 <b>個人存取權杖（Personal access tokens）</b>，再按 <b>精細權杖（Fine-grained tokens）</b>。"
   ],
   "setup.new_key.3": [
    "0e2c490e",
-   "按一下 <b>Generate new token</b>。把它命名為 <b>Pressless</b>，並選擇有效期限。過期後，用同樣的方式建立一把新的，貼到「設定」中。"
+   "按一下 <b>產生新權杖（Generate new token）</b>。把它命名為 <b>Pressless</b>，並選擇有效期限。過期後，用同樣的方式建立一把新的，貼到「設定」中。"
   ],
   "setup.new_key.4": [
    "0cc91817",
-   "在 <b>Repository access</b> 下方，選擇 <b>Only select repositories</b>，再選擇你網站的存放庫。"
+   "在 <b>存放庫存取權（Repository access）</b> 下方，選擇 <b>僅限選取的存放庫（Only select repositories）</b>，再選擇你網站的存放庫。"
   ],
   "setup.new_key.5": [
    "a2b102d9",
-   "在 <b>Repository permissions</b> 下方，把 <b>Contents</b>、<b>Pages</b> 和 <b>Administration</b> 都設為 <b>Read and write</b>。Pressless 需要 Administration 權限才能開啟你的網站。"
+   "在 <b>存放庫權限（Repository permissions）</b> 下方，把 <b>內容（Contents）</b>、<b>Pages</b> 和 <b>管理（Administration）</b>都設為<b>讀取與寫入（Read and write）</b>。Pressless 需要「管理」權限才能開啟你的網站。"
   ],
   "setup.new_key.6": [
    "a2d8db20",
-   "按一下 <b>Generate token</b>，然後複製它。GitHub 只會顯示一次。"
+   "按一下 <b>產生權杖（Generate token）</b>，然後複製它。GitHub 只會顯示一次。"
   ],
   "setup.new_repository": [
    "5a37d17f",
@@ -5819,19 +5819,19 @@
   ],
   "setup.new_repository.1": [
    "696c612a",
-   "開啟 <a href=\"https://github.com/new\" target=\"_blank\" rel=\"noopener\">github.com/new</a>。或者在 GitHub 上按一下右上角的 <b>+</b>，再按 <b>New repository</b>。"
+   "開啟 <a href=\"https://github.com/new\" target=\"_blank\" rel=\"noopener\">github.com/new</a>。或者在 GitHub 上按一下右上角的 <b>+</b>，再按 <b>新增存放庫（New repository）</b>。"
   ],
   "setup.new_repository.2": [
    "9c107e11",
-   "在 <b>Repository name</b> 下方輸入 <b>{account}.github.io</b>。這樣你網站的網址就是 https://{account}.github.io。其他名稱也可以，網址會是 https://{account}.github.io/<i>名稱</i>/。"
+   "在 <b>存放庫名稱（Repository name）</b> 下方輸入 <b>{account}.github.io</b>。這樣你網站的網址就是 https://{account}.github.io。其他名稱也可以，網址會是 https://{account}.github.io/<i>名稱</i>/。"
   ],
   "setup.new_repository.3": [
    "fa131e81",
-   "選擇 <b>Public</b>。GitHub 只免費代管公開存放庫中的網站。"
+   "選擇 <b>公開（Public）</b>。GitHub 只免費代管公開存放庫中的網站。"
   ],
   "setup.new_repository.4": [
    "bad217a0",
-   "按一下 <b>Create repository</b>。其他設定都保持原樣。"
+   "按一下 <b>建立存放庫（Create repository）</b>。其他設定都保持原樣。"
   ],
   "setup.new_repository.happening": [
    "cc93ef31",
@@ -6331,7 +6331,7 @@
   ],
   "sites_screen.backups.folder": [
    "60049b2d",
-   "其他資料夾：貼上它的完整位址"
+   "其他資料夾：貼上它的完整路徑"
   ],
   "sites_screen.backups.not_a_folder": [
    "e3b298bf",
@@ -7083,15 +7083,15 @@
   ],
   "votes_setup.step.2": [
    "d2a1cf28",
-   "以正式版模式建立 <b>Firestore</b> 資料庫，位置選擇離你最近的地點。"
+   "以正式版模式（production mode）建立 <b>Firestore</b> 資料庫，位置選擇離你最近的地點。"
   ],
   "votes_setup.step.3": [
    "2f4220a7",
-   "在資料庫的<b>規則</b>中，把文字換成下面的文字，然後發佈。"
+   "在資料庫的<b>規則（Rules）</b>中，把文字換成下面的文字，然後發佈。"
   ],
   "votes_setup.step.4": [
    "5bb19f18",
-   "在 <b>Authentication</b> 中按<b>開始使用</b>，然後開啟<b>匿名</b>登入方式。"
+   "在 <b>Authentication</b> 中按<b>開始使用（Get started）</b>，然後開啟<b>匿名（Anonymous）</b>登入方式。"
   ],
   "votes_setup.step.5": [
    "df6ca418",
@@ -7239,15 +7239,15 @@
   ],
   "youtube.step.1": [
    "323eb62c",
-   "前往 <b>console.cloud.google.com</b>，用你的 Google 帳戶登入。按一下左上角「Google Cloud」旁邊的專案按鈕，再按<b>新增專案</b>。隨意取個名稱，然後按<b>建立</b>。建立好後，用同一個按鈕選擇它。你已有的專案也可以使用：改選那個專案即可。"
+   "前往 <b>console.cloud.google.com</b>，用你的 Google 帳戶登入。按一下左上角「Google Cloud」旁邊的專案按鈕，再按<b>新增專案（New project）</b>。隨意取個名稱，然後按<b>建立（Create）</b>。建立好後，用同一個按鈕選擇它。你已有的專案也可以使用：改選那個專案即可。"
   ],
   "youtube.step.2": [
    "6186ff5d",
-   "在頂端的搜尋框中輸入 <b>YouTube Data API v3</b>，開啟它，然後按<b>啟用</b>。"
+   "在頂端的搜尋框中輸入 <b>YouTube Data API v3</b>，開啟它，然後按<b>啟用（Enable）</b>。"
   ],
   "youtube.step.3": [
    "ee7bd5a4",
-   "在那個頁面上開啟<b>憑證</b>分頁，按<b>建立憑證</b>，再按 <b>API 金鑰</b>；即使你已經有其他金鑰，也請建立一把新的。在「選取 API 限制」下方，只勾選 <b>YouTube Data API v3</b>。「應用程式限制」請保持為<b>無</b>：Pressless 是在你的電腦上執行，而不是在網站上。按<b>建立</b>，然後複製金鑰。"
+   "在那個頁面上開啟<b>憑證（Credentials）</b>分頁，按<b>建立憑證（Create credentials）</b>，再按 <b>API 金鑰（API key）</b>；即使你已經有其他金鑰，也請建立一把新的。在「選取 API 限制（Select API restrictions）」下方，只勾選 <b>YouTube Data API v3</b>。「應用程式限制（Application restrictions）」請保持為<b>無（None）</b>：Pressless 是在你的電腦上執行，而不是在網站上。按<b>建立（Create）</b>，然後複製金鑰。"
   ],
   "youtube.step.4": [
    "14df0c94",

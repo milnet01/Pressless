@@ -11,7 +11,7 @@
   ],
   "about.licence": [
    "1a5d3feb",
-   "Można go za darmo używać, zmieniać i udostępniać na licencji MIT. Jego kod źródłowy jest na <a href=\"{address}\" target=\"_blank\" rel=\"noopener noreferrer\">stronie Pressless na GitHubie</a>."
+   "Można go za darmo używać, zmieniać i udostępniać na licencji MIT. Jego kod źródłowy jest na <a href=\"{address}\" target=\"_blank\" rel=\"noopener noreferrer\">stronie Pressless w serwisie GitHub</a>."
   ],
   "about.version": [
    "1505db47",
@@ -155,7 +155,7 @@
   ],
   "assistant.next.would_replace": [
    "992dcafe",
-   "Jeśli osoba pisząca chce ją zastąpić, klika Opublikuj w Pressless i wybiera Zastąp witrynę na GitHubie; potem poproś o publikację ponownie."
+   "Jeśli osoba pisząca chce ją zastąpić, klika Opublikuj w Pressless i wybiera Zastąp witrynę w serwisie GitHub; potem poproś o publikację ponownie."
   ],
   "assistant.no_program": [
    "663b312e",
@@ -1765,7 +1765,7 @@
   ],
   "domain.change": [
    "38804fcf",
-   "Kliknięcie Dalej zmieni to na GitHubie:"
+   "Kliknięcie Dalej zmieni to w serwisie GitHub:"
   ],
   "domain.change.address": [
    "c3689a57",
@@ -1789,7 +1789,7 @@
   ],
   "domain.change.verify": [
    "5cbbe037",
-   "GitHub zaleca najpierw zweryfikować nazwę w GitHubie, aby żadne inne konto nie mogło jej przejąć. To opcjonalne i robi się to w ustawieniach Pages Twojego konta GitHub."
+   "GitHub zaleca najpierw zweryfikować nazwę w serwisie GitHub, aby żadne inne konto nie mogło jej przejąć. To opcjonalne i robi się to w ustawieniach Pages Twojego konta GitHub."
   ],
   "domain.done": [
    "f788fa26",
@@ -1805,7 +1805,7 @@
   ],
   "domain.done.remove": [
    "feae9791",
-   "Aby przestać używać tej nazwy, usuń ją w ustawieniach Pages swojego repozytorium na GitHubie, a potem zmień adres witryny w Ustawieniach."
+   "Aby przestać używać tej nazwy, usuń ją w ustawieniach Pages swojego repozytorium w serwisie GitHub, a potem zmień adres witryny w Ustawieniach."
   ],
   "domain.field": [
    "4cbcc019",
@@ -1841,7 +1841,7 @@
   ],
   "domain.leave": [
    "b1c80427",
-   "Możesz to zamknąć i wrócić później. Ustawienia, a potem Użyj własnej nazwy domeny, ponownie otwierają ten krok. Kliknij Dalej, gdy nazwa będzie prowadzić do GitHuba."
+   "Możesz to zamknąć i wrócić później. Ustawienia, a potem Użyj własnej nazwy domeny, ponownie otwierają ten krok. Kliknij Dalej, gdy nazwa będzie prowadzić do serwisu GitHub."
   ],
   "domain.records.name": [
    "c7e114e7",
@@ -1869,7 +1869,7 @@
   ],
   "domain.secure": [
    "d79b33df",
-   "GitHub tworzy teraz certyfikat bezpieczeństwa dla {domain}, dzięki któremu witryna otwiera się przez https. Może to chwilę potrwać, gdy nazwa zacznie prowadzić do GitHuba. Kliknij Dalej, aby sprawdzić. Jeśli certyfikat jest gotowy, Pressless włączy bezpieczny adres."
+   "GitHub tworzy teraz certyfikat bezpieczeństwa dla {domain}, dzięki któremu witryna otwiera się przez https. Może to chwilę potrwać, gdy nazwa zacznie prowadzić do serwisu GitHub. Kliknij Dalej, aby sprawdzić. Jeśli certyfikat jest gotowy, Pressless włączy bezpieczny adres."
   ],
   "domain.set": [
    "a2ed1d0a",
@@ -1881,7 +1881,7 @@
   ],
   "domain.state.elsewhere": [
    "229832ad",
-   "Nazwa prowadzi gdzieś poza GitHuba. Poszukaj innego rekordu, chyba że przed witryną używasz usługi takiej jak Cloudflare."
+   "Nazwa prowadzi gdzieś poza serwisem GitHub. Poszukaj innego rekordu, chyba że przed witryną używasz usługi takiej jak Cloudflare."
   ],
   "domain.state.not_yet": [
    "ca5b2e5d",
@@ -1889,7 +1889,7 @@
   ],
   "domain.state.ready": [
    "ecd13fe9",
-   "Nazwa prowadzi już do GitHuba, o ile widzi to ten komputer."
+   "Nazwa prowadzi już do serwisu GitHub, o ile widzi to ten komputer."
   ],
   "domain.step.change": [
    "6eb4bc42",
@@ -2409,23 +2409,23 @@
   ],
   "failure.github_signin.Declined.next": [
    "21bc03fd",
-   "Zaloguj się ponownie do GitHuba w Ustawieniach, kiedy tylko zechcesz."
+   "Zaloguj się ponownie do serwisu GitHub w Ustawieniach, kiedy tylko zechcesz."
   ],
   "failure.github_signin.Declined.what": [
    "27af435a",
-   "Logowanie zostało anulowane na GitHubie."
+   "Logowanie zostało anulowane w serwisie GitHub."
   ],
   "failure.github_signin.Expired.next": [
    "8ef472f6",
-   "Zaloguj się ponownie do GitHuba w Ustawieniach."
+   "Zaloguj się ponownie do serwisu GitHub w Ustawieniach."
   ],
   "failure.github_signin.Expired.what": [
    "e815cc08",
-   "Kod do logowania w GitHubie wygasł."
+   "Kod do logowania w serwisie GitHub wygasł."
   ],
   "failure.github_signin.Pending.next": [
    "9e9fd091",
-   "Wpisz kod na stronie GitHuba, kliknij Authorize, a potem spróbuj ponownie."
+   "Wpisz kod na stronie serwisu GitHub, kliknij Autoryzuj (Authorize), a potem spróbuj ponownie."
   ],
   "failure.github_signin.Pending.what": [
    "56f5cf02",
@@ -2433,11 +2433,11 @@
   ],
   "failure.github_signin.SignedOut.link": [
    "2e5f7935",
-   "Zaloguj się ponownie do GitHuba"
+   "Zaloguj się ponownie do serwisu GitHub"
   ],
   "failure.github_signin.SignedOut.next": [
    "af9a7566",
-   "Zaloguj się ponownie do GitHuba w Ustawieniach i spróbuj jeszcze raz."
+   "Zaloguj się ponownie do serwisu GitHub w Ustawieniach i spróbuj jeszcze raz."
   ],
   "failure.github_signin.SignedOut.what": [
    "5d4e3573",
@@ -2641,7 +2641,7 @@
   ],
   "failure.publisher.Conflict.what": [
    "4c8f2731",
-   "Twoja witryna na GitHubie zmieniła się w trakcie publikowania przez Pressless."
+   "Twoja witryna w serwisie GitHub zmieniła się w trakcie publikowania przez Pressless."
   ],
   "failure.publisher.FetchNotWritten.next": [
    "1cb6acfa",
@@ -2665,7 +2665,7 @@
   ],
   "failure.publisher.OutcomeUnknown.what": [
    "68259b15",
-   "Z odpowiedzi GitHuba nie wynika, czy Twoja witryna została zaktualizowana."
+   "Z odpowiedzi serwisu GitHub nie wynika, czy Twoja witryna została zaktualizowana."
   ],
   "failure.publisher.PublishError.what": [
    "20bf4b5a",
@@ -2693,7 +2693,7 @@
   ],
   "failure.publisher.RemoteStateMissing.what": [
    "a49acd0b",
-   "Czegoś, czego Pressless potrzebował od GitHuba, tam nie było."
+   "Czegoś, czego Pressless potrzebował od serwisu GitHub, tam nie było."
   ],
   "failure.publisher.RepositoryMissing.next": [
    "fd060be7",
@@ -2713,11 +2713,11 @@
   ],
   "failure.publisher.SignInRefused.link": [
    "2e5f7935",
-   "Zaloguj się ponownie do GitHuba"
+   "Zaloguj się ponownie do serwisu GitHub"
   ],
   "failure.publisher.SignInRefused.next": [
    "af9a7566",
-   "Zaloguj się ponownie do GitHuba w Ustawieniach i spróbuj jeszcze raz."
+   "Zaloguj się ponownie do serwisu GitHub w Ustawieniach i spróbuj jeszcze raz."
   ],
   "failure.publisher.SignInRefused.what": [
    "ceb97be0",
@@ -2769,7 +2769,7 @@
   ],
   "failure.publisher.Unreachable.what": [
    "611332c7",
-   "Pressless nie może połączyć się z GitHubem."
+   "Pressless nie może połączyć się z serwisem GitHub."
   ],
   "failure.publishing.JournalOff.next": [
    "29c2c049",
@@ -2781,11 +2781,11 @@
   ],
   "failure.publishing.KeptFolderBuilt.next": [
    "8aefb81c",
-   "Zmień nazwę lub przenieś {folder} w swoim repozytorium na GitHubie, a potem ponownie zapisz stronę Ustawień i opublikuj."
+   "Zmień nazwę lub przenieś {folder} w swoim repozytorium w serwisie GitHub, a potem ponownie zapisz stronę Ustawień i opublikuj."
   ],
   "failure.publishing.KeptFolderBuilt.what": [
    "306da5a1",
-   "Twoja witryna tworzy teraz {folder}, a Ustawienia zachowują {folder} na GitHubie bez zmian, więc publikacja pominęłaby Twoje nowe pliki."
+   "Twoja witryna tworzy teraz {folder}, a Ustawienia zachowują {folder} w serwisie GitHub bez zmian, więc publikacja pominęłaby Twoje nowe pliki."
   ],
   "failure.publishing.NothingToPublish.next": [
    "7e324b55",
@@ -2805,15 +2805,15 @@
   ],
   "failure.publishing.WouldReplaceASite.next": [
    "2c432687",
-   "Jeśli chcesz ją zastąpić, wybierz poniżej Zastąp witrynę na GitHubie, a potem opublikuj ponownie."
+   "Jeśli chcesz ją zastąpić, wybierz poniżej Zastąp witrynę w serwisie GitHub, a potem opublikuj ponownie."
   ],
   "failure.publishing.WouldReplaceASite.what": [
    "66b01a4b",
-   "Twoje repozytorium na GitHubie zawiera już witrynę, a publikacja Twojej witryny startowej by ją zastąpiła, więc Pressless przerwał."
+   "Twoje repozytorium w serwisie GitHub zawiera już witrynę, a publikacja Twojej witryny startowej by ją zastąpiła, więc Pressless przerwał."
   ],
   "failure.secret.github_sign_in": [
    "8feb3d43",
-   "Twojego logowania do GitHuba"
+   "Twojego logowania do serwisu GitHub"
   ],
   "failure.secret.google_sign_in": [
    "31e7ed82",
@@ -3077,11 +3077,11 @@
   ],
   "github_setup.cancelled": [
    "69deb0d4",
-   "Logowanie zostało anulowane na GitHubie. Kliknij Dalej, aby zacząć od nowa."
+   "Logowanie zostało anulowane w serwisie GitHub. Kliknij Dalej, aby zacząć od nowa."
   ],
   "github_setup.cannot_write": [
    "cc7b5b24",
-   "Zalogowano się do GitHuba jako {signed_in}, a to konto nie może zmieniać {repository}. Nic nie zostało zapisane, więc Twoje wcześniejsze logowanie nadal działa. Aby użyć innego konta, przełącz się na nie na github.com, a potem kliknij Dalej, aby zalogować się ponownie."
+   "Zalogowano się do serwisu GitHub jako {signed_in}, a to konto nie może zmieniać {repository}. Nic nie zostało zapisane, więc Twoje wcześniejsze logowanie nadal działa. Aby użyć innego konta, przełącz się na nie na github.com, a potem kliknij Dalej, aby zalogować się ponownie."
   ],
   "github_setup.code": [
    "eeba8207",
@@ -3089,19 +3089,19 @@
   ],
   "github_setup.how": [
    "7e8447e8",
-   "Pressless loguje się do GitHuba za pomocą krótkiego kodu, a nie Twojego hasła."
+   "Pressless loguje się do serwisu GitHub za pomocą krótkiego kodu, a nie Twojego hasła."
   ],
   "github_setup.how.1": [
    "d25e27d7",
-   "Kliknij <b>Dalej</b>. Pressless pokaże kod i link do GitHuba."
+   "Kliknij <b>Dalej</b>. Pressless pokaże kod i link do serwisu GitHub."
   ],
   "github_setup.how.2": [
    "0510dd85",
-   "Otwórz link, zaloguj się do GitHuba, jeśli o to poprosi, i wpisz kod."
+   "Otwórz link, zaloguj się do serwisu GitHub, jeśli o to poprosi, i wpisz kod."
   ],
   "github_setup.how.3": [
    "53fb70b5",
-   "Kliknij <b>Authorize</b> na stronie GitHuba."
+   "Kliknij <b>Autoryzuj</b> (Authorize) na stronie serwisu GitHub."
   ],
   "github_setup.how.4": [
    "ab21827c",
@@ -3109,11 +3109,11 @@
   ],
   "github_setup.not_heard": [
    "4348ebc1",
-   "GitHub nie otrzymał jeszcze od Ciebie odpowiedzi. Wpisz kod na stronie GitHuba, kliknij Authorize, a potem kliknij tutaj Dalej."
+   "GitHub nie otrzymał jeszcze od Ciebie odpowiedzi. Wpisz kod na stronie serwisu GitHub, kliknij Autoryzuj (Authorize), a potem kliknij tutaj Dalej."
   ],
   "github_setup.title": [
    "47e9895d",
-   "Zaloguj się do GitHuba"
+   "Zaloguj się do serwisu GitHub"
   ],
   "github_setup.type_at": [
    "85e49155",
@@ -3121,11 +3121,11 @@
   ],
   "github_setup.type_it": [
    "832b672d",
-   "Wpisz ten kod na stronie GitHuba, kliknij Authorize, a potem kliknij tutaj Dalej."
+   "Wpisz ten kod na stronie serwisu GitHub, kliknij Autoryzuj (Authorize), a potem kliknij tutaj Dalej."
   ],
   "github_setup.unavailable": [
    "f1e70b95",
-   "Ta kopia Pressless nie może logować się do GitHuba. Zamiast tego wklej klucz publikowania w Ustawieniach."
+   "Ta kopia Pressless nie może logować się do serwisu GitHub. Zamiast tego wklej klucz publikowania w Ustawieniach."
   ],
   "google_setup.choose_hint": [
    "0aa2b0d0",
@@ -3161,7 +3161,7 @@
   ],
   "google_setup.counting.none": [
    "536bd3ba",
-   "Ta witryna nie ma jeszcze strumienia danych z sieci w Google Analytics, więc liczenie jest wyłączone. W Google Analytics otwórz Administracja, potem Strumienie danych, potem Dodaj strumień, wybierz Sieć i wpisz adres swojej witryny. Następnie wpisz pokazany identyfikator pomiaru na stronie Ustawień."
+   "Ta witryna nie ma jeszcze strumienia danych z sieci w Google Analytics, więc liczenie jest wyłączone. W Google Analytics otwórz Administracja (Admin), potem Strumienie danych (Data streams), potem Dodaj strumień (Add stream), wybierz Sieć (Web) i wpisz adres swojej witryny. Następnie wpisz pokazany identyfikator pomiaru na stronie Ustawień."
   ],
   "google_setup.counting.removed": [
    "da6716e9",
@@ -3245,7 +3245,7 @@
   ],
   "google_setup.unverified": [
    "64e8c90d",
-   "Google wciąż sprawdza Pressless, więc wyświetli informację, że nie zweryfikował tej aplikacji. Pressless odczytuje tylko liczby odwiedzających. Aby kontynuować, kliknij <strong>Zaawansowane</strong>, a potem <strong>Przejdź do Pressless</strong>."
+   "Google wciąż sprawdza Pressless, więc wyświetli informację, że nie zweryfikował tej aplikacji. Pressless odczytuje tylko liczby odwiedzających. Aby kontynuować, kliknij <strong>Zaawansowane</strong> (Advanced), a potem <strong>Przejdź do Pressless</strong> (Go to Pressless)."
   ],
   "google_setup.use": [
    "f86b5282",
@@ -3373,15 +3373,15 @@
   ],
   "import.export.none": [
    "3ca6e74c",
-   "Najpierw wybierz plik eksportu z WordPressa."
+   "Najpierw wybierz plik eksportu z WordPress."
   ],
   "import.export.refused": [
    "d9b0aec7",
-   "Ten plik nie jest eksportem WordPressa, który Pressless potrafi odczytać, więc nie został zachowany. Wybierz plik .xml utworzony przez WordPressa."
+   "Ten plik nie jest eksportem WordPress, który Pressless potrafi odczytać, więc nie został zachowany. Wybierz plik .xml utworzony przez WordPress."
   ],
   "import.export.too_large": [
    "da5e2ab9",
-   "Ten plik jest większy niż jakikolwiek eksport WordPressa, który odczytuje Pressless, więc nie został zachowany."
+   "Ten plik jest większy niż jakikolwiek eksport WordPress, który odczytuje Pressless, więc nie został zachowany."
   ],
   "import.fetch.why.answered": [
    "e87f1b57",
@@ -3569,7 +3569,7 @@
   ],
   "import.folder.why.cname": [
    "01f497cc",
-   "określa, który adres internetowy udostępnia GitHub, i zostaje na GitHubie"
+   "określa, który adres internetowy udostępnia GitHub, i zostaje w serwisie GitHub"
   ],
   "import.folder.why.deep": [
    "71bd5cbb",
@@ -3683,7 +3683,7 @@
   ],
   "import.look": [
    "67434d3f",
-   "Twój motyw WordPressa nie zostanie przeniesiony, więc wybierz wygląd swojej witryny. Możesz go później zmienić na ekranie Wygląd."
+   "Twój motyw WordPress nie zostanie przeniesiony, więc wybierz wygląd swojej witryny. Możesz go później zmienić na ekranie Wygląd."
   ],
   "import.look.choose": [
    "7411e643",
@@ -3715,7 +3715,7 @@
   ],
   "import.offer": [
    "94356e3e",
-   "Masz witrynę w WordPressie? <a href=\"{link}\">Przenieś ją do Pressless</a>: jej wpisy, strony, menu, komentarze, zdjęcia i pliki."
+   "Masz witrynę w WordPress? <a href=\"{link}\">Przenieś ją do Pressless</a>: jej wpisy, strony, menu, komentarze, zdjęcia i pliki."
   ],
   "import.offer.folder": [
    "77aa4a88",
@@ -3802,7 +3802,7 @@
   ],
   "import.step.export": [
    "6f0ef038",
-   "Twój eksport z WordPressa"
+   "Twój eksport z WordPress"
   ],
   "import.step.folder": [
    "ecf42c87",
@@ -4767,7 +4767,7 @@
   ],
   "progress.sending": [
    "cacd2f5e",
-   "Wysyłanie Twojej witryny do GitHuba"
+   "Wysyłanie Twojej witryny do serwisu GitHub"
   ],
   "progress.size_of": [
    "a8168903",
@@ -4787,7 +4787,7 @@
   ],
   "progress.waiting": [
    "090cb4fd",
-   "Godzinny limit GitHuba został wyczerpany; dalsza praca za {left}."
+   "Godzinny limit serwisu GitHub został wyczerpany; dalsza praca za {left}."
   ],
   "publishing.hint": [
    "9567d670",
@@ -4819,7 +4819,7 @@
   ],
   "publishing.replace": [
    "e1fbba80",
-   "Zastąp witrynę na GitHubie"
+   "Zastąp witrynę w serwisie GitHub"
   ],
   "publishing.replace.button": [
    "7485abff",
@@ -4855,7 +4855,7 @@
   ],
   "publishing.takeover.delete": [
    "ea357dfe",
-   "Usuń {file} na GitHubie"
+   "Usuń {file} w serwisie GitHub"
   ],
   "publishing.takeover.done.added": [
    "79ded52e",
@@ -4933,7 +4933,7 @@
   ],
   "publishing.takeover.not_switched": [
    "6a9a7a18",
-   "Twoja nowa witryna jest na GitHubie, ale jeszcze nie w sieci, bo GitHub Pages się nie przełączył. Twoja stara witryna nadal działa. Kliknij przycisk ponownie."
+   "Twoja nowa witryna jest w serwisie GitHub, ale jeszcze nie w sieci, bo GitHub Pages się nie przełączył. Twoja stara witryna nadal działa. Kliknij przycisk ponownie."
   ],
   "publishing.takeover.removed": [
    "a5b82e3f",
@@ -4941,11 +4941,11 @@
   ],
   "publishing.takeover.steps": [
    "022b8a72",
-   "Najpierw usuń sam plik budowania, bo Pressless nie może go zmieniać. Kliknij każdy link poniżej. Otwiera GitHub w nowej karcie. Kliknij tam Commit changes, a potem wróć tutaj."
+   "Najpierw usuń sam plik budowania, bo Pressless nie może go zmieniać. Kliknij każdy link poniżej. Otwiera GitHub w nowej karcie. Kliknij tam Zatwierdź zmiany (Commit changes), a potem wróć tutaj."
   ],
   "publishing.takeover.still_there": [
    "385d298e",
-   "Plik budowania nadal jest w repozytorium. Najpierw usuń go na GitHubie. Nic nie zostało zmienione."
+   "Plik budowania nadal jest w repozytorium. Najpierw usuń go w serwisie GitHub. Nic nie zostało zmienione."
   ],
   "report.log": [
    "3e2038c6",
@@ -4953,7 +4953,7 @@
   ],
   "report.open": [
    "cdf87d16",
-   "<a href=\"{address}\" target=\"_blank\" rel=\"noopener noreferrer\">Otwórz zgłoszenie na GitHubie</a>"
+   "<a href=\"{address}\" target=\"_blank\" rel=\"noopener noreferrer\">Otwórz zgłoszenie w serwisie GitHub</a>"
   ],
   "report.public": [
    "cb233f0a",
@@ -4961,11 +4961,11 @@
   ],
   "report.security": [
    "6e122766",
-   "Znaleziono problem z bezpieczeństwem? Nie zgłaszaj go tutaj. Zamiast tego użyj <a href=\"{address}\" target=\"_blank\" rel=\"noopener noreferrer\">prywatnego zgłoszenia</a> na GitHubie."
+   "Znaleziono problem z bezpieczeństwem? Nie zgłaszaj go tutaj. Zamiast tego użyj <a href=\"{address}\" target=\"_blank\" rel=\"noopener noreferrer\">prywatnego zgłoszenia</a> w serwisie GitHub."
   ],
   "report.what": [
    "b5ef92b1",
-   "To otwiera nowe zgłoszenie na stronie Pressless na GitHubie, z wypełnionym już krótkim formularzem: którą wersję Pressless masz, w jakim systemie działa i trzy pytania do Ciebie. Nic więcej nie jest wysyłane, a wszystko możesz przeczytać i zmienić przed wysłaniem."
+   "To otwiera nowe zgłoszenie na stronie Pressless w serwisie GitHub, z wypełnionym już krótkim formularzem: którą wersję Pressless masz, w jakim systemie działa i trzy pytania do Ciebie. Nic więcej nie jest wysyłane, a wszystko możesz przeczytać i zmienić przed wysłaniem."
   ],
   "restarting.ask": [
    "6d878e2f",
@@ -5450,11 +5450,11 @@
   ],
   "setup.bringin.publish": [
    "46f25722",
-   "Następna publikacja zmieni wtedy na GitHubie te elementy. Stare strony staną się przekierowaniami na nowe adresy, a wszystko inne tutaj zostanie zastąpione lub usunięte. Wszystko to pozostanie w historii repozytorium:"
+   "Następna publikacja zmieni wtedy w serwisie GitHub te elementy. Stare strony staną się przekierowaniami na nowe adresy, a wszystko inne tutaj zostanie zastąpione lub usunięte. Wszystko to pozostanie w historii repozytorium:"
   ],
   "setup.bringin.stays": [
    "ad43d80d",
-   "Te zostają na GitHubie i Pressless ich nie ruszy:"
+   "Te zostają w serwisie GitHub i Pressless ich nie ruszy:"
   ],
   "setup.cannot_finish": [
    "52812e2c",
@@ -5482,7 +5482,7 @@
   ],
   "setup.done.kept_sign_in": [
    "657cea78",
-   "Twoje logowanie do GitHuba jest przechowywane w: {store}."
+   "Twoje logowanie do serwisu GitHub jest przechowywane w: {store}."
   ],
   "setup.done.left_alone": [
    "e1932b2a",
@@ -5502,7 +5502,7 @@
   ],
   "setup.done.taken_in": [
    "c638685b",
-   "Twoja witryna została przeniesiona z GitHuba. Pressless zawiera teraz:"
+   "Twoja witryna została przeniesiona z serwisu GitHub. Pressless zawiera teraz:"
   ],
   "setup.field.account": [
    "2f6afca6",
@@ -5530,7 +5530,7 @@
   ],
   "setup.field.repository": [
    "197019fd",
-   "Repozytorium Twojej witryny na GitHubie (właściciel/nazwa)"
+   "Repozytorium Twojej witryny w serwisie GitHub (właściciel/nazwa)"
   ],
   "setup.field.repository_name": [
    "c201b15b",
@@ -5594,15 +5594,15 @@
   ],
   "setup.help.measurement_id.2": [
    "79104a28",
-   "Kliknij <b>Administracja</b> (koło zębate w lewym dolnym rogu)."
+   "Kliknij <b>Administracja</b> (Admin) (koło zębate w lewym dolnym rogu)."
   ],
   "setup.help.measurement_id.3": [
    "34eb63d7",
-   "W części <b>Zbieranie i modyfikowanie danych</b> kliknij <b>Strumienie danych</b>, a potem strumień swojej witryny. Jeśli go nie ma, kliknij <b>Dodaj strumień</b>, potem <b>Sieć</b>, i wpisz adres swojej witryny."
+   "W części <b>Zbieranie i modyfikowanie danych</b> (Data collection and modification) kliknij <b>Strumienie danych</b> (Data streams), a potem strumień swojej witryny. Jeśli go nie ma, kliknij <b>Dodaj strumień</b> (Add stream), potem <b>Sieć</b> (Web), i wpisz adres swojej witryny."
   ],
   "setup.help.measurement_id.4": [
    "e70ce3b9",
-   "Skopiuj <b>Identyfikator pomiaru</b>. Zaczyna się od G-."
+   "Skopiuj <b>Identyfikator pomiaru</b> (Measurement ID). Zaczyna się od G-."
   ],
   "setup.help.repository": [
    "79cec522",
@@ -5614,11 +5614,11 @@
   ],
   "setup.help.site_address": [
    "1a26d74f",
-   "Adres, który ludzie wpisują, aby dotrzeć do Twojej witryny, zaczynający się od https://. Na GitHubie otwórz repozytorium swojej witryny i kliknij <b>Settings</b>, a potem <b>Pages</b>: gdy witryna działa, jej adres jest tam pokazany."
+   "Adres, który ludzie wpisują, aby dotrzeć do Twojej witryny, zaczynający się od https://. W serwisie GitHub otwórz repozytorium swojej witryny i kliknij <b>Ustawienia</b> (Settings), a potem <b>Pages</b>: gdy witryna działa, jej adres jest tam pokazany."
   ],
   "setup.help.site_address.named": [
    "0ff3494b",
-   "Repozytorium o nazwie <b>twoja-nazwa.github.io</b> jest pod adresem https://twoja-nazwa.github.io. Każda inna nazwa jest pod https://twoja-nazwa.github.io/<i>nazwa</i>/. Jeśli na tej stronie nadano witrynie własną domenę w polu <b>Custom domain</b>, wpisz ją zamiast tego."
+   "Repozytorium o nazwie <b>twoja-nazwa.github.io</b> jest pod adresem https://twoja-nazwa.github.io. Każda inna nazwa jest pod https://twoja-nazwa.github.io/<i>nazwa</i>/. Jeśli na tej stronie nadano witrynie własną domenę w polu <b>Domena niestandardowa</b> (Custom domain), wpisz ją zamiast tego."
   ],
   "setup.help.site_description": [
    "50d940f5",
@@ -5642,11 +5642,11 @@
   ],
   "setup.hint.add_to_app": [
    "f73a10d7",
-   "Pressless utworzył repozytorium, ale aplikacja Pressless nie ma jeszcze do niego dostępu. Na GitHubie kliknij swoje zdjęcie, potem Settings, potem Applications. Kliknij Configure obok Pressless App, kliknij Select repositories, wskaż {repository} i kliknij Save. Potem ponownie kliknij Dalej."
+   "Pressless utworzył repozytorium, ale aplikacja Pressless nie ma jeszcze do niego dostępu. W serwisie GitHub kliknij swoje zdjęcie, potem Ustawienia (Settings), potem Aplikacje (Applications). Kliknij Konfiguruj (Configure) obok Pressless App, kliknij Wybierz repozytoria (Select repositories), wskaż {repository} i kliknij Zapisz (Save). Potem ponownie kliknij Dalej."
   ],
   "setup.hint.app_cannot_reach": [
    "ed150a81",
-   "Aplikacja Pressless nie ma dostępu do tego repozytorium. Na GitHubie kliknij swoje zdjęcie, potem Settings, potem Applications, i sprawdź, czy instalacja Pressless App je obejmuje. Potem ponownie kliknij Dalej."
+   "Aplikacja Pressless nie ma dostępu do tego repozytorium. W serwisie GitHub kliknij swoje zdjęcie, potem Ustawienia (Settings), potem Aplikacje (Applications), i sprawdź, czy instalacja Pressless App je obejmuje. Potem ponownie kliknij Dalej."
   ],
   "setup.hint.elsewhere": [
    "6ce5b053",
@@ -5662,7 +5662,7 @@
   ],
   "setup.hint.key_not_granted": [
    "9be0608c",
-   "Ten klucz nie ma dostępu do tego repozytorium. Na GitHubie edytuj klucz i wybierz repozytorium swojej witryny w części Repository access."
+   "Ten klucz nie ma dostępu do tego repozytorium. W serwisie GitHub edytuj klucz i wybierz repozytorium swojej witryny w części Repository access."
   ],
   "setup.hint.made_elsewhere": [
    "1bce5cca",
@@ -5678,19 +5678,19 @@
   ],
   "setup.hint.no_account": [
    "4d954191",
-   "Na GitHubie nie ma konta o tej nazwie. Sprawdź pisownię albo najpierw dokończ zakładanie konta."
+   "W serwisie GitHub nie ma konta o tej nazwie. Sprawdź pisownię albo najpierw dokończ zakładanie konta."
   ],
   "setup.hint.no_pages_read": [
    "8019e313",
-   "Ten klucz nie widzi GitHub Pages. Na GitHubie edytuj klucz i ustaw Pages na Read and write w części Repository permissions."
+   "Ten klucz nie widzi GitHub Pages. W serwisie GitHub edytuj klucz i ustaw Pages na Read and write w części Repository permissions."
   ],
   "setup.hint.no_pages_write": [
    "05f5ce77",
-   "Ten klucz nie może włączyć GitHub Pages. Na GitHubie edytuj klucz i ustaw Pages oraz Administration na Read and write w części Repository permissions, a potem ponownie kliknij Dalej."
+   "Ten klucz nie może włączyć GitHub Pages. W serwisie GitHub edytuj klucz i ustaw Pages oraz Administracja (Administration) na Odczyt i zapis (Read and write) w części Uprawnienia repozytorium (Repository permissions), a potem ponownie kliknij Dalej."
   ],
   "setup.hint.no_such_repository": [
    "8fe6ccf9",
-   "Na GitHubie nie ma repozytorium o tej nazwie, do którego ten klucz ma dostęp."
+   "W serwisie GitHub nie ma repozytorium o tej nazwie, do którego ten klucz ma dostęp."
   ],
   "setup.hint.not_installed": [
    "d861b927",
@@ -5702,7 +5702,7 @@
   ],
   "setup.hint.other_account": [
    "942815db",
-   "Zalogowano się do GitHuba jako {signed_in}, a nie {typed}. Aby użyć {typed}, przełącz się na to konto na github.com albo popraw nazwę powyżej. Potem kliknij Dalej, aby zalogować się ponownie."
+   "Zalogowano się do serwisu GitHub jako {signed_in}, a nie {typed}. Aby użyć {typed}, przełącz się na to konto na github.com albo popraw nazwę powyżej. Potem kliknij Dalej, aby zalogować się ponownie."
   ],
   "setup.hint.repository": [
    "6b113953",
@@ -5750,7 +5750,7 @@
   ],
   "setup.install": [
    "2bccb307",
-   "Twoja witryna będzie na GitHubie, który udostępnia ją za darmo. Daj Pressless pozwolenie, by ją tam umieścić:"
+   "Twoja witryna będzie w serwisie GitHub, który udostępnia ją za darmo. Daj Pressless pozwolenie, by ją tam umieścić:"
   ],
   "setup.install.1": [
    "6057c012",
@@ -5758,23 +5758,23 @@
   ],
   "setup.install.2": [
    "83eadfbb",
-   "Jeśli GitHub poprosi o wybranie użytkownika, kliknij <b>Continue</b> obok <b>{account}</b>."
+   "Jeśli GitHub poprosi o wybranie użytkownika, kliknij <b>Kontynuuj</b> (Continue) obok <b>{account}</b>."
   ],
   "setup.install.3": [
    "ac4ea87e",
-   "W części <b>for these repositories</b> zostaw wybrane <b>All repositories</b>. Pressless zawęzi to na końcu."
+   "W części <b>dla tych repozytoriów</b> (for these repositories) zostaw wybrane <b>Wszystkie repozytoria</b> (All repositories). Pressless zawęzi to na końcu."
   ],
   "setup.install.4": [
    "4d18a292",
-   "Kliknij <b>Install</b>, a potem wróć tutaj i kliknij <b>Dalej</b>."
+   "Kliknij <b>Zainstaluj</b> (Install), a potem wróć tutaj i kliknij <b>Dalej</b>."
   ],
   "setup.install.already": [
    "758303b8",
-   "Jeśli GitHub zamiast tego pokazuje ustawienia, bez przycisku <b>Install</b>, Pressless ma już pozwolenie. Wróć tutaj i kliknij <b>Dalej</b>."
+   "Jeśli GitHub zamiast tego pokazuje ustawienia, bez przycisku <b>Zainstaluj</b> (Install), Pressless ma już pozwolenie. Wróć tutaj i kliknij <b>Dalej</b>."
   ],
   "setup.install.happening": [
    "a77c1b3c",
-   "Pressless działa przez własną aplikację na GitHubie, Pressless App, która dociera tylko do repozytoriów, na które jej pozwolisz. Repozytorium to folder na GitHubie, w którym jest witryna. Pressless utworzy teraz repozytorium Twojej witryny, a na końcu powie Ci, jak pozwolić aplikacji docierać tylko do niego."
+   "Pressless działa przez własną aplikację w serwisie GitHub, Pressless App, która dociera tylko do repozytoriów, na które jej pozwolisz. Repozytorium to folder w serwisie GitHub, w którym jest witryna. Pressless utworzy teraz repozytorium Twojej witryny, a na końcu powie Ci, jak pozwolić aplikacji docierać tylko do niego."
   ],
   "setup.key": [
    "5b5a0c9e",
@@ -5862,55 +5862,55 @@
   ],
   "setup.narrow": [
    "22dac239",
-   "Aplikacja Pressless może dotrzeć do każdego repozytorium na Twoim koncie. Aby docierała tylko do repozytorium Twojej witryny: na GitHubie kliknij swoje zdjęcie, potem <b>Settings</b>, potem <b>Applications</b>. Kliknij <b>Configure</b> obok <b>Pressless App</b>, wybierz <b>Only select repositories</b>, wskaż <b>{repository}</b> i kliknij <b>Save</b>."
+   "Aplikacja Pressless może dotrzeć do każdego repozytorium na Twoim koncie. Aby docierała tylko do repozytorium Twojej witryny: w serwisie GitHub kliknij swoje zdjęcie, potem <b>Ustawienia</b> (Settings), potem <b>Aplikacje</b> (Applications). Kliknij <b>Konfiguruj</b> (Configure) obok <b>Pressless App</b>, wybierz <b>Tylko wybrane repozytoria</b> (Only select repositories), wskaż <b>{repository}</b> i kliknij <b>Zapisz</b> (Save)."
   ],
   "setup.new_key.1": [
    "e7612ac1",
-   "Na GitHubie kliknij swoje zdjęcie w prawym górnym rogu, a potem <b>Settings</b>."
+   "W serwisie GitHub kliknij swoje zdjęcie w prawym górnym rogu, a potem <b>Ustawienia</b> (Settings)."
   ],
   "setup.new_key.2": [
    "1ff5c047",
-   "Na dole listy po lewej kliknij <b>Developer settings</b>, potem <b>Personal access tokens</b>, potem <b>Fine-grained tokens</b>."
+   "Na dole listy po lewej kliknij <b>Ustawienia dewelopera</b> (Developer settings), potem <b>Osobiste tokeny dostępu</b> (Personal access tokens), potem <b>Tokeny szczegółowe</b> (Fine-grained tokens)."
   ],
   "setup.new_key.3": [
    "0e2c490e",
-   "Kliknij <b>Generate new token</b>. Nazwij go <b>Pressless</b> i wybierz, jak długo ma być ważny. Gdy wygaśnie, utwórz nowy w ten sam sposób i wklej go w Ustawieniach."
+   "Kliknij <b>Wygeneruj nowy token</b> (Generate new token). Nazwij go <b>Pressless</b> i wybierz, jak długo ma być ważny. Gdy wygaśnie, utwórz nowy w ten sam sposób i wklej go w Ustawieniach."
   ],
   "setup.new_key.4": [
    "0cc91817",
-   "W części <b>Repository access</b> wybierz <b>Only select repositories</b>, a potem repozytorium swojej witryny."
+   "W części <b>Dostęp do repozytorium</b> (Repository access) wybierz <b>Tylko wybrane repozytoria</b> (Only select repositories), a potem repozytorium swojej witryny."
   ],
   "setup.new_key.5": [
    "a2b102d9",
-   "W części <b>Repository permissions</b> ustaw <b>Contents</b>, <b>Pages</b> i <b>Administration</b> na <b>Read and write</b>. Pressless potrzebuje Administration, aby włączyć Twoją witrynę."
+   "W części <b>Uprawnienia repozytorium</b> (Repository permissions) ustaw <b>Zawartość</b> (Contents), <b>Pages</b> i <b>Administracja</b> (Administration) na <b>Odczyt i zapis</b> (Read and write). Pressless potrzebuje Administracji, aby włączyć Twoją witrynę."
   ],
   "setup.new_key.6": [
    "a2d8db20",
-   "Kliknij <b>Generate token</b>, a potem go skopiuj. GitHub pokazuje go tylko raz."
+   "Kliknij <b>Wygeneruj token</b> (Generate token), a potem go skopiuj. GitHub pokazuje go tylko raz."
   ],
   "setup.new_repository": [
    "5a37d17f",
-   "Pressless utworzy teraz miejsce na Twoją witrynę na GitHubie. Jego nazwa ustala adres Twojej witryny."
+   "Pressless utworzy teraz miejsce na Twoją witrynę w serwisie GitHub. Jego nazwa ustala adres Twojej witryny."
   ],
   "setup.new_repository.1": [
    "696c612a",
-   "Otwórz <a href=\"https://github.com/new\" target=\"_blank\" rel=\"noopener\">github.com/new</a>. Albo na GitHubie kliknij <b>+</b> w prawym górnym rogu, a potem <b>New repository</b>."
+   "Otwórz <a href=\"https://github.com/new\" target=\"_blank\" rel=\"noopener\">github.com/new</a>. Albo w serwisie GitHub kliknij <b>+</b> w prawym górnym rogu, a potem <b>Nowe repozytorium</b> (New repository)."
   ],
   "setup.new_repository.2": [
    "9c107e11",
-   "W polu <b>Repository name</b> wpisz <b>{account}.github.io</b>. Adres Twojej witryny to wtedy https://{account}.github.io. Każda inna nazwa też działa i daje https://{account}.github.io/<i>nazwa</i>/."
+   "W polu <b>Nazwa repozytorium</b> (Repository name) wpisz <b>{account}.github.io</b>. Adres Twojej witryny to wtedy https://{account}.github.io. Każda inna nazwa też działa i daje https://{account}.github.io/<i>nazwa</i>/."
   ],
   "setup.new_repository.3": [
    "fa131e81",
-   "Wybierz <b>Public</b>. GitHub udostępnia witryny za darmo tylko z publicznych repozytoriów."
+   "Wybierz <b>Publiczne</b> (Public). GitHub udostępnia witryny za darmo tylko z publicznych repozytoriów."
   ],
   "setup.new_repository.4": [
    "bad217a0",
-   "Kliknij <b>Create repository</b>. Resztę zostaw bez zmian."
+   "Kliknij <b>Utwórz repozytorium</b> (Create repository). Resztę zostaw bez zmian."
   ],
   "setup.new_repository.happening": [
    "cc93ef31",
-   "To miejsce to repozytorium: folder na GitHubie, w którym jest Twoja witryna. Pressless ustawia je jako publiczne (Public), bo GitHub udostępnia witryny za darmo tylko z publicznych repozytoriów."
+   "To miejsce to repozytorium: folder w serwisie GitHub, w którym jest Twoja witryna. Pressless ustawia je jako publiczne (Public), bo GitHub udostępnia witryny za darmo tylko z publicznych repozytoriów."
   ],
   "setup.new_repository.named": [
    "39156c52",
@@ -5922,7 +5922,7 @@
   ],
   "setup.pages": [
    "49266583",
-   "Kliknij Dalej, a Pressless sprawdzi Twoją witrynę na GitHubie. Jeśli nie ma jej jeszcze w sieci, Pressless ją włączy, a wszystko, co już jest w miejscu na Twoją witrynę, także trafi do sieci. Witryna, która już jest w sieci, pozostaje bez zmian."
+   "Kliknij Dalej, a Pressless sprawdzi Twoją witrynę w serwisie GitHub. Jeśli nie ma jej jeszcze w sieci, Pressless ją włączy, a wszystko, co już jest w miejscu na Twoją witrynę, także trafi do sieci. Witryna, która już jest w sieci, pozostaje bez zmian."
   ],
   "setup.pages.happening": [
    "5719890f",
@@ -5966,7 +5966,7 @@
   ],
   "setup.repository": [
    "ac7eb37f",
-   "Repozytorium to folder na GitHubie, w którym jest Twoja witryna. Utwórz je:"
+   "Repozytorium to folder w serwisie GitHub, w którym jest Twoja witryna. Utwórz je:"
   ],
   "setup.save": [
    "bd10af12",
@@ -6102,7 +6102,7 @@
   ],
   "setup.sign_up.2": [
    "d61a6c56",
-   "Wpisz swój adres e-mail, hasło i nazwę użytkownika, a potem wykonaj kroki GitHuba. GitHub wyśle kod na Twój e-mail, aby sprawdzić, że należy do Ciebie."
+   "Wpisz swój adres e-mail, hasło i nazwę użytkownika, a potem wykonaj kroki serwisu GitHub. GitHub wyśle kod na Twój e-mail, aby sprawdzić, że należy do Ciebie."
   ],
   "setup.sign_up.3": [
    "d34536d5",
@@ -6110,7 +6110,7 @@
   ],
   "setup.signed_in": [
    "23eb87a8",
-   "Pressless jest zalogowany do GitHuba. Wpisanie klucza poniżej zastąpi logowanie. <a href=\"/setup/github\">Zaloguj się ponownie do GitHuba</a>."
+   "Pressless jest zalogowany do serwisu GitHub. Wpisanie klucza poniżej zastąpi logowanie. <a href=\"/setup/github\">Zaloguj się ponownie do serwisu GitHub</a>."
   ],
   "setup.signin.account": [
    "104b73d1",
@@ -6126,7 +6126,7 @@
   ],
   "setup.signin.which": [
    "06488a1f",
-   "Inna z Twoich witryn jest już zalogowana do GitHuba."
+   "Inna z Twoich witryn jest już zalogowana do serwisu GitHub."
   ],
   "setup.site": [
    "b82de6bd",
@@ -6134,7 +6134,7 @@
   ],
   "setup.site.finish": [
    "6ff88876",
-   "Kliknij Dalej, aby ostatni raz sprawdzić wszystko na GitHubie i zakończyć."
+   "Kliknij Dalej, aby ostatni raz sprawdzić wszystko w serwisie GitHub i zakończyć."
   ],
   "setup.starter.box": [
    "9c91ac53",
@@ -6202,7 +6202,7 @@
   ],
   "setup.takein.finish": [
    "eaed4741",
-   "Kliknij Dalej, aby skopiować tę witrynę do Pressless na tym komputerze i zakończyć. Nic na GitHubie się nie zmieni."
+   "Kliknij Dalej, aby skopiować tę witrynę do Pressless na tym komputerze i zakończyć. Nic w serwisie GitHub się nie zmieni."
   ],
   "setup.takein.left": [
    "d6714dd9",
@@ -6214,7 +6214,7 @@
   ],
   "setup.takein.moved": [
    "d17040b2",
-   "Twoja witryna na GitHubie zmieniła się po tym, jak Pressless ją pokazał. Nic nie zostało skopiowane. Kliknij Wstecz, aby wrócić do kroku GitHub Pages i zobaczyć jej obecny stan."
+   "Twoja witryna w serwisie GitHub zmieniła się po tym, jak Pressless ją pokazał. Nic nie zostało skopiowane. Kliknij Wstecz, aby wrócić do kroku GitHub Pages i zobaczyć jej obecny stan."
   ],
   "setup.takein.name": [
    "f692ce9a",
@@ -6250,7 +6250,7 @@
   ],
   "setup.takeover.owed": [
    "ebb02d2c",
-   "Twoja witryna w sieci nadal pochodzi z budowania na GitHubie."
+   "Twoja witryna w sieci nadal pochodzi z budowania w serwisie GitHub."
   ],
   "setup.takeover.unread": [
    "66194fc5",
@@ -6258,11 +6258,11 @@
   ],
   "setup.welcome": [
    "9c5f9b94",
-   "Pressless publikuje Twoją witrynę na GitHubie, który udostępnia ją za darmo. Te kroki przeprowadzą Cię przez przygotowania, ekran po ekranie. Potrzebujesz adresu e-mail i około piętnastu minut."
+   "Pressless publikuje Twoją witrynę w serwisie GitHub, który udostępnia ją za darmo. Te kroki przeprowadzą Cię przez przygotowania, ekran po ekranie. Potrzebujesz adresu e-mail i około piętnastu minut."
   ],
   "setup.welcome.beside": [
    "3bc24a27",
-   "Niektóre kroki odbywają się na stronach GitHuba. Trzymaj tę stronę otwartą obok nich. Jeśli zamkniesz Pressless w połowie, zacznie od miejsca, w którym przerwano."
+   "Niektóre kroki odbywają się na stronach serwisu GitHub. Trzymaj tę stronę otwartą obok nich. Jeśli zamkniesz Pressless w połowie, zacznie od miejsca, w którym przerwano."
   ],
   "setup.welcome.moving": [
    "f14a1101",
@@ -6520,7 +6520,7 @@
   ],
   "sites_screen.remove.what": [
    "4f9e84b3",
-   "Pressless najpierw zapisze ją jako jeden plik w folderze {folder}, gdzie trafiają Twoje kopie zapasowe, a potem usunie ją z tego komputera. Jej witryna na GitHubie pozostanie w sieci. Aby ją przywrócić, otwórz tutaj ten plik."
+   "Pressless najpierw zapisze ją jako jeden plik w folderze {folder}, gdzie trafiają Twoje kopie zapasowe, a potem usunie ją z tego komputera. Jej witryna w serwisie GitHub pozostanie w sieci. Aby ją przywrócić, otwórz tutaj ten plik."
   ],
   "sites_screen.removed": [
    "83cb53fb",
@@ -6636,7 +6636,7 @@
   ],
   "takeover.changes": [
    "fbabfeac",
-   "Nic na GitHubie się nie zmieni, a stara witryna będzie działać aż do Twojej pierwszej publikacji. Pressless zapyta Cię wtedy jeszcze raz. Ta publikacja zmieni to:"
+   "Nic w serwisie GitHub się nie zmieni, a stara witryna będzie działać aż do Twojej pierwszej publikacji. Pressless zapyta Cię wtedy jeszcze raz. Ta publikacja zmieni to:"
   ],
   "takeover.domain": [
    "88be4932",
@@ -6644,7 +6644,7 @@
   ],
   "takeover.file": [
    "b53d2a4b",
-   "Usuniesz plik budowania {file} na GitHubie. Pozostanie on w historii repozytorium."
+   "Usuniesz plik budowania {file} w serwisie GitHub. Pozostanie on w historii repozytorium."
   ],
   "takeover.other_files": [
    "90eec23e",
@@ -7288,7 +7288,7 @@
   ],
   "youtube.not_removed": [
    "490f0982",
-   "Pressless nie mógł usunąć wszystkiego, co przechowywał. Klucz możesz też usunąć w konsoli Google."
+   "Pressless nie mógł usunąć wszystkiego, co przechowywał. Klucz możesz też usunąć w konsoli Google Cloud."
   ],
   "youtube.off": [
    "7563080d",
@@ -7332,15 +7332,15 @@
   ],
   "youtube.step.1": [
    "323eb62c",
-   "Przejdź do <b>console.cloud.google.com</b> i zaloguj się kontem Google. Kliknij przycisk projektu w lewym górnym rogu, obok „Google Cloud”, a potem <b>Nowy projekt</b>. Nadaj mu dowolną nazwę i kliknij <b>Utwórz</b>. Gdy będzie gotowy, wybierz go tym samym przyciskiem. Projekt, który już masz, też się nada: wybierz go zamiast tego."
+   "Przejdź do <b>console.cloud.google.com</b> i zaloguj się kontem Google. Kliknij przycisk projektu w lewym górnym rogu, obok „Google Cloud”, a potem <b>Nowy projekt</b> (New project). Nadaj mu dowolną nazwę i kliknij <b>Utwórz</b> (Create). Gdy będzie gotowy, wybierz go tym samym przyciskiem. Projekt, który już masz, też się nada: wybierz go zamiast tego."
   ],
   "youtube.step.2": [
    "6186ff5d",
-   "W polu wyszukiwania u góry wpisz <b>YouTube Data API v3</b>, otwórz je i kliknij <b>Włącz</b>."
+   "W polu wyszukiwania u góry wpisz <b>YouTube Data API v3</b>, otwórz je i kliknij <b>Włącz</b> (Enable)."
   ],
   "youtube.step.3": [
    "ee7bd5a4",
-   "Na tej stronie otwórz kartę <b>Dane logowania</b> i kliknij <b>Utwórz dane logowania</b>, a potem <b>Klucz interfejsu API</b> – nowy, nawet jeśli masz inne. W części „Wybierz ograniczenia interfejsu API” zaznacz tylko <b>YouTube Data API v3</b>. Pozostaw „Ograniczenia aplikacji” na <b>Brak</b>: Pressless działa na Twoim komputerze, a nie w witrynie internetowej. Kliknij <b>Utwórz</b>, a potem skopiuj klucz."
+   "Na tej stronie otwórz kartę <b>Dane logowania</b> (Credentials) i kliknij <b>Utwórz dane logowania</b> (Create credentials), a potem <b>Klucz interfejsu API</b> (API key) – nowy, nawet jeśli masz inne. W części „Wybierz ograniczenia interfejsu API” (Select API restrictions) zaznacz tylko <b>YouTube Data API v3</b>. Pozostaw „Ograniczenia aplikacji” (Application restrictions) na <b>Brak</b> (None): Pressless działa na Twoim komputerze, a nie w witrynie internetowej. Kliknij <b>Utwórz</b> (Create), a potem skopiuj klucz."
   ],
   "youtube.step.4": [
    "14df0c94",

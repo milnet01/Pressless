@@ -1783,7 +1783,7 @@
   ],
   "domain.change.verify": [
    "5cbbe037",
-   "GitHub consiglia di verificare prima il nome con GitHub, così nessun altro account può rivendicarlo. È facoltativo e si fa nelle impostazioni Pages del tuo account GitHub."
+   "GitHub consiglia di verificare prima il nome con GitHub, così nessun altro account può rivendicarlo. È facoltativo e si fa nelle impostazioni (Settings) di Pages del tuo account GitHub."
   ],
   "domain.done": [
    "f788fa26",
@@ -1799,7 +1799,7 @@
   ],
   "domain.done.remove": [
    "feae9791",
-   "Per smettere di usare questo nome, rimuovilo nelle impostazioni Pages del tuo repository su GitHub, poi cambia l'indirizzo del tuo sito nelle Impostazioni."
+   "Per smettere di usare questo nome, rimuovilo nelle impostazioni (Settings) di Pages del tuo repository su GitHub, poi cambia l'indirizzo del tuo sito nelle Impostazioni."
   ],
   "domain.field": [
    "4cbcc019",
@@ -2419,7 +2419,7 @@
   ],
   "failure.github_signin.Pending.next": [
    "9e9fd091",
-   "Scrivi il codice nella pagina di GitHub, clicca Authorize, poi riprova."
+   "Scrivi il codice nella pagina di GitHub, clicca Autorizza (Authorize), poi riprova."
   ],
   "failure.github_signin.Pending.what": [
    "56f5cf02",
@@ -3095,7 +3095,7 @@
   ],
   "github_setup.how.3": [
    "53fb70b5",
-   "Clicca <b>Authorize</b> nella pagina di GitHub."
+   "Clicca <b>Autorizza (Authorize)</b> nella pagina di GitHub."
   ],
   "github_setup.how.4": [
    "ab21827c",
@@ -3103,7 +3103,7 @@
   ],
   "github_setup.not_heard": [
    "4348ebc1",
-   "GitHub non ha ancora ricevuto nulla da te. Scrivi il codice nella pagina di GitHub, clicca Authorize, poi premi Avanti qui."
+   "GitHub non ha ancora ricevuto nulla da te. Scrivi il codice nella pagina di GitHub, clicca Autorizza (Authorize), poi premi Avanti qui."
   ],
   "github_setup.title": [
    "47e9895d",
@@ -3115,7 +3115,7 @@
   ],
   "github_setup.type_it": [
    "832b672d",
-   "Scrivi questo codice nella pagina di GitHub, clicca Authorize, poi premi Avanti qui."
+   "Scrivi questo codice nella pagina di GitHub, clicca Autorizza (Authorize), poi premi Avanti qui."
   ],
   "github_setup.unavailable": [
    "f1e70b95",
@@ -3155,7 +3155,7 @@
   ],
   "google_setup.counting.none": [
    "536bd3ba",
-   "Questo sito non ha ancora nessun flusso web in Google Analytics, quindi il conteggio è spento. In Google Analytics apri Admin, poi Data streams, poi Add stream, scegli Web e inserisci l'indirizzo del tuo sito. Poi scrivi nella pagina delle Impostazioni l'ID di misurazione che mostra."
+   "Questo sito non ha ancora nessun flusso web in Google Analytics, quindi il conteggio è spento. In Google Analytics apri Amministrazione (Admin), poi Flussi di dati (Data streams), poi Aggiungi flusso (Add stream), scegli Web e inserisci l'indirizzo del tuo sito. Poi scrivi nella pagina delle Impostazioni l'ID di misurazione che mostra."
   ],
   "google_setup.counting.removed": [
    "da6716e9",
@@ -3239,7 +3239,7 @@
   ],
   "google_setup.unverified": [
    "64e8c90d",
-   "Google sta ancora controllando Pressless, quindi dirà che non ha verificato questa app. Pressless legge solo i numeri dei tuoi visitatori. Per continuare, clicca <strong>Advanced</strong>, poi <strong>Go to Pressless</strong>."
+   "Google sta ancora controllando Pressless, quindi dirà che non ha verificato questa app. Pressless legge solo i numeri dei tuoi visitatori. Per continuare, clicca <strong>Avanzate (Advanced)</strong>, poi <strong>Vai a Pressless (Go to Pressless)</strong>."
   ],
   "google_setup.use": [
    "f86b5282",
@@ -4875,7 +4875,7 @@
   ],
   "publishing.takeover.steps": [
    "022b8a72",
-   "Prima rimuovi tu il file di costruzione, perché Pressless non ha il permesso di modificarlo. Clicca ogni link qui sotto. Si apre GitHub in una nuova scheda. Lì clicca Commit changes, poi torna qui."
+   "Prima rimuovi tu il file di costruzione, perché Pressless non ha il permesso di modificarlo. Clicca ogni link qui sotto. Si apre GitHub in una nuova scheda. Lì clicca Conferma le modifiche (Commit changes), poi torna qui."
   ],
   "publishing.takeover.still_there": [
    "385d298e",
@@ -5519,11 +5519,11 @@
   ],
   "setup.help.measurement_id.2": [
    "79104a28",
-   "Clicca <b>Admin</b>, l'ingranaggio in basso a sinistra."
+   "Clicca <b>Amministrazione (Admin)</b>, l'ingranaggio in basso a sinistra."
   ],
   "setup.help.measurement_id.3": [
    "34eb63d7",
-   "Sotto <b>Data collection and modification</b>, clicca <b>Data streams</b>, poi il flusso del tuo sito. Se non ce n'è, clicca <b>Add stream</b>, poi <b>Web</b>, e scrivi l'indirizzo del tuo sito."
+   "Sotto <b>Raccolta e modifica dei dati (Data collection and modification)</b>, clicca <b>Flussi di dati (Data streams)</b>, poi il flusso del tuo sito. Se non ce n'è, clicca <b>Aggiungi flusso (Add stream)</b>, poi <b>Web</b>, e scrivi l'indirizzo del tuo sito."
   ],
   "setup.help.measurement_id.4": [
    "e70ce3b9",
@@ -5539,11 +5539,11 @@
   ],
   "setup.help.site_address": [
    "1a26d74f",
-   "L'indirizzo che le persone scrivono per raggiungere il tuo sito, che inizia con https://. Su GitHub, apri il repository del tuo sito e clicca <b>Settings</b>, poi <b>Pages</b>: quando il sito è online, il suo indirizzo è mostrato lì."
+   "L'indirizzo che le persone scrivono per raggiungere il tuo sito, che inizia con https://. Su GitHub, apri il repository del tuo sito e clicca <b>Impostazioni (Settings)</b>, poi <b>Pages</b>: quando il sito è online, il suo indirizzo è mostrato lì."
   ],
   "setup.help.site_address.named": [
    "0ff3494b",
-   "Un repository chiamato <b>il-tuo-nome.github.io</b> si trova su https://il-tuo-nome.github.io. Qualsiasi altro nome si trova su https://il-tuo-nome.github.io/<i>il-nome</i>/. Se hai dato al tuo sito un dominio tuo sotto <b>Custom domain</b> in quella pagina, scrivi invece quello."
+   "Un repository chiamato <b>il-tuo-nome.github.io</b> si trova su https://il-tuo-nome.github.io. Qualsiasi altro nome si trova su https://il-tuo-nome.github.io/<i>il-nome</i>/. Se hai dato al tuo sito un dominio tuo sotto <b>Dominio personalizzato (Custom domain)</b> in quella pagina, scrivi invece quello."
   ],
   "setup.help.site_description": [
    "50d940f5",
@@ -5567,11 +5567,11 @@
   ],
   "setup.hint.add_to_app": [
    "f73a10d7",
-   "Pressless ha creato il repository, ma l'app Pressless non può ancora raggiungerlo. Su GitHub, clicca la tua immagine, poi Settings, poi Applications. Clicca Configure accanto a Pressless App, clicca Select repositories, scegli {repository} e clicca Save. Poi premi di nuovo Avanti."
+   "Pressless ha creato il repository, ma l'app Pressless non può ancora raggiungerlo. Su GitHub, clicca la tua immagine, poi Impostazioni (Settings), poi Applicazioni (Applications). Clicca Configura (Configure) accanto a Pressless App, clicca Seleziona repository (Select repositories), scegli {repository} e clicca Salva (Save). Poi premi di nuovo Avanti."
   ],
   "setup.hint.app_cannot_reach": [
    "ed150a81",
-   "L'app Pressless non può raggiungere questo repository. Su GitHub, clicca la tua immagine, poi Settings, poi Applications, e controlla che l'installazione di Pressless App lo includa. Poi premi di nuovo Avanti."
+   "L'app Pressless non può raggiungere questo repository. Su GitHub, clicca la tua immagine, poi Impostazioni (Settings), poi Applicazioni (Applications), e controlla che l'installazione di Pressless App lo includa. Poi premi di nuovo Avanti."
   ],
   "setup.hint.elsewhere": [
    "6ce5b053",
@@ -5587,7 +5587,7 @@
   ],
   "setup.hint.key_not_granted": [
    "9be0608c",
-   "Questa chiave non può raggiungere quel repository. Su GitHub, modifica la chiave e scegli il repository del tuo sito sotto Repository access."
+   "Questa chiave non può raggiungere quel repository. Su GitHub, modifica la chiave e scegli il repository del tuo sito sotto Accesso al repository (Repository access)."
   ],
   "setup.hint.made_elsewhere": [
    "1bce5cca",
@@ -5607,11 +5607,11 @@
   ],
   "setup.hint.no_pages_read": [
    "8019e313",
-   "Questa chiave non può vedere GitHub Pages. Su GitHub, modifica la chiave e imposta Pages su Read and write sotto Repository permissions."
+   "Questa chiave non può vedere GitHub Pages. Su GitHub, modifica la chiave e imposta Pages su Lettura e scrittura (Read and write) sotto Permessi del repository (Repository permissions)."
   ],
   "setup.hint.no_pages_write": [
    "05f5ce77",
-   "Questa chiave non può accendere GitHub Pages. Su GitHub, modifica la chiave e imposta Pages e Administration su Read and write sotto Repository permissions, poi premi di nuovo Avanti."
+   "Questa chiave non può accendere GitHub Pages. Su GitHub, modifica la chiave e imposta Pages e Amministrazione (Administration) su Lettura e scrittura (Read and write) sotto Permessi del repository (Repository permissions), poi premi di nuovo Avanti."
   ],
   "setup.hint.no_such_repository": [
    "8fe6ccf9",
@@ -5623,7 +5623,7 @@
   ],
   "setup.hint.not_public": [
    "18a10e42",
-   "GitHub non mostra nessun repository pubblico con quel nome. Controlla come l'hai scritto, e che tu abbia scelto Public quando l'hai creato."
+   "GitHub non mostra nessun repository pubblico con quel nome. Controlla come l'hai scritto, e che tu abbia scelto Pubblico (Public) quando l'hai creato."
   ],
   "setup.hint.other_account": [
    "942815db",
@@ -5683,19 +5683,19 @@
   ],
   "setup.install.2": [
    "83eadfbb",
-   "Se GitHub ti chiede di selezionare un utente, clicca <b>Continue</b> accanto a <b>{account}</b>."
+   "Se GitHub ti chiede di selezionare un utente, clicca <b>Continua (Continue)</b> accanto a <b>{account}</b>."
   ],
   "setup.install.3": [
    "ac4ea87e",
-   "Sotto <b>for these repositories</b>, lascia scelto <b>All repositories</b>. Pressless lo restringe alla fine."
+   "Sotto <b>Per questi repository (for these repositories)</b>, lascia scelto <b>Tutti i repository (All repositories)</b>. Pressless lo restringe alla fine."
   ],
   "setup.install.4": [
    "4d18a292",
-   "Clicca <b>Install</b>, poi torna qui e premi <b>Avanti</b>."
+   "Clicca <b>Installa (Install)</b>, poi torna qui e premi <b>Avanti</b>."
   ],
   "setup.install.already": [
    "758303b8",
-   "Se GitHub mostra invece delle impostazioni, senza il pulsante <b>Install</b>, Pressless ha già il permesso. Torna qui e premi <b>Avanti</b>."
+   "Se GitHub mostra invece delle impostazioni, senza il pulsante <b>Installa (Install)</b>, Pressless ha già il permesso. Torna qui e premi <b>Avanti</b>."
   ],
   "setup.install.happening": [
    "a77c1b3c",
@@ -5787,31 +5787,31 @@
   ],
   "setup.narrow": [
    "22dac239",
-   "L'app Pressless può raggiungere tutti i repository del tuo account. Per fare in modo che raggiunga solo quello del tuo sito: su GitHub clicca la tua immagine, poi <b>Settings</b>, poi <b>Applications</b>. Clicca <b>Configure</b> accanto a <b>Pressless App</b>, scegli <b>Only select repositories</b>, seleziona <b>{repository}</b> e clicca <b>Save</b>."
+   "L'app Pressless può raggiungere tutti i repository del tuo account. Per fare in modo che raggiunga solo quello del tuo sito: su GitHub clicca la tua immagine, poi <b>Impostazioni (Settings)</b>, poi <b>Applicazioni (Applications)</b>. Clicca <b>Configura (Configure)</b> accanto a <b>Pressless App</b>, scegli <b>Solo repository selezionati (Only select repositories)</b>, seleziona <b>{repository}</b> e clicca <b>Salva (Save)</b>."
   ],
   "setup.new_key.1": [
    "e7612ac1",
-   "Su GitHub, clicca la tua immagine in alto a destra, poi <b>Settings</b>."
+   "Su GitHub, clicca la tua immagine in alto a destra, poi <b>Impostazioni (Settings)</b>."
   ],
   "setup.new_key.2": [
    "1ff5c047",
-   "In fondo all'elenco a sinistra, clicca <b>Developer settings</b>, poi <b>Personal access tokens</b>, poi <b>Fine-grained tokens</b>."
+   "In fondo all'elenco a sinistra, clicca <b>Impostazioni sviluppatore (Developer settings)</b>, poi <b>Token di accesso personali (Personal access tokens)</b>, poi <b>Token a granularità fine (Fine-grained tokens)</b>."
   ],
   "setup.new_key.3": [
    "0e2c490e",
-   "Clicca <b>Generate new token</b>. Chiamalo <b>Pressless</b> e scegli quanto dura. Quando scade, creane uno nuovo allo stesso modo e incollalo nelle Impostazioni."
+   "Clicca <b>Genera nuovo token (Generate new token)</b>. Chiamalo <b>Pressless</b> e scegli quanto dura. Quando scade, creane uno nuovo allo stesso modo e incollalo nelle Impostazioni."
   ],
   "setup.new_key.4": [
    "0cc91817",
-   "Sotto <b>Repository access</b>, scegli <b>Only select repositories</b>, poi il repository del tuo sito."
+   "Sotto <b>Accesso al repository (Repository access)</b>, scegli <b>Solo repository selezionati (Only select repositories)</b>, poi il repository del tuo sito."
   ],
   "setup.new_key.5": [
    "a2b102d9",
-   "Sotto <b>Repository permissions</b>, imposta <b>Contents</b>, <b>Pages</b> e <b>Administration</b> ciascuno su <b>Read and write</b>. Pressless ha bisogno di Administration per accendere il tuo sito."
+   "Sotto <b>Permessi del repository (Repository permissions)</b>, imposta <b>Contenuti (Contents)</b>, <b>Pages</b> e <b>Amministrazione (Administration)</b> ciascuno su <b>Lettura e scrittura (Read and write)</b>. Pressless ha bisogno di Amministrazione per accendere il tuo sito."
   ],
   "setup.new_key.6": [
    "a2d8db20",
-   "Clicca <b>Generate token</b>, poi copialo. GitHub lo mostra una volta sola."
+   "Clicca <b>Genera token (Generate token)</b>, poi copialo. GitHub lo mostra una volta sola."
   ],
   "setup.new_repository": [
    "5a37d17f",
@@ -5819,23 +5819,23 @@
   ],
   "setup.new_repository.1": [
    "696c612a",
-   "Apri <a href=\"https://github.com/new\" target=\"_blank\" rel=\"noopener\">github.com/new</a>. Oppure, su GitHub, clicca il <b>+</b> in alto a destra, poi <b>New repository</b>."
+   "Apri <a href=\"https://github.com/new\" target=\"_blank\" rel=\"noopener\">github.com/new</a>. Oppure, su GitHub, clicca il <b>+</b> in alto a destra, poi <b>Nuovo repository (New repository)</b>."
   ],
   "setup.new_repository.2": [
    "9c107e11",
-   "Sotto <b>Repository name</b>, scrivi <b>{account}.github.io</b>. L'indirizzo del tuo sito sarà allora https://{account}.github.io. Va bene anche qualsiasi altro nome, e dà https://{account}.github.io/<i>il-nome</i>/."
+   "Sotto <b>Nome del repository (Repository name)</b>, scrivi <b>{account}.github.io</b>. L'indirizzo del tuo sito sarà allora https://{account}.github.io. Va bene anche qualsiasi altro nome, e dà https://{account}.github.io/<i>il-nome</i>/."
   ],
   "setup.new_repository.3": [
    "fa131e81",
-   "Scegli <b>Public</b>. GitHub ospita gratis i siti solo da repository pubblici."
+   "Scegli <b>Pubblico (Public)</b>. GitHub ospita gratis i siti solo da repository pubblici."
   ],
   "setup.new_repository.4": [
    "bad217a0",
-   "Clicca <b>Create repository</b>. Lascia tutto il resto com'è."
+   "Clicca <b>Crea repository (Create repository)</b>. Lascia tutto il resto com'è."
   ],
   "setup.new_repository.happening": [
    "cc93ef31",
-   "La casa è un repository: la cartella su GitHub in cui vive il tuo sito. Pressless lo rende Public, perché GitHub ospita gratis i siti solo da repository pubblici."
+   "La casa è un repository: la cartella su GitHub in cui vive il tuo sito. Pressless lo rende pubblico (Public), perché GitHub ospita gratis i siti solo da repository pubblici."
   ],
   "setup.new_repository.named": [
    "39156c52",
@@ -6995,7 +6995,7 @@
   ],
   "votes_setup.check.anonymous": [
    "faad4ebd",
-   "Google ha rifiutato un accesso anonimo. Attiva l'accesso Anonymous (passo 4)."
+   "Google ha rifiutato un accesso anonimo. Attiva l'accesso anonimo (Anonymous) (passo 4)."
   ],
   "votes_setup.check.busy": [
    "d33997f8",
@@ -7083,15 +7083,15 @@
   ],
   "votes_setup.step.2": [
    "d2a1cf28",
-   "Crea un database <b>Firestore</b> in modalità produzione, nella località più vicina a te."
+   "Crea un database <b>Firestore</b> in modalità di produzione (production mode), nella località più vicina a te."
   ],
   "votes_setup.step.3": [
    "2f4220a7",
-   "Nelle <b>Rules</b> del database, sostituisci il testo con il testo qui sotto e pubblica."
+   "Nelle <b>Regole (Rules)</b> del database, sostituisci il testo con il testo qui sotto e pubblica."
   ],
   "votes_setup.step.4": [
    "5bb19f18",
-   "In <b>Authentication</b>, premi <b>Get started</b>, poi attiva il metodo di accesso <b>Anonymous</b>."
+   "In <b>Autenticazione (Authentication)</b>, premi <b>Inizia (Get started)</b>, poi attiva il metodo di accesso <b>Anonimo (Anonymous)</b>."
   ],
   "votes_setup.step.5": [
    "df6ca418",
@@ -7239,15 +7239,15 @@
   ],
   "youtube.step.1": [
    "323eb62c",
-   "Vai su <b>console.cloud.google.com</b> e accedi con il tuo account Google. Clicca il pulsante del progetto in alto a sinistra, accanto a \"Google Cloud\", poi <b>New project</b>. Dagli un nome qualsiasi e premi <b>Create</b>. Quando è pronto, sceglilo con lo stesso pulsante. Va bene anche un progetto che hai già: scegli quello."
+   "Vai su <b>console.cloud.google.com</b> e accedi con il tuo account Google. Clicca il pulsante del progetto in alto a sinistra, accanto a \"Google Cloud\", poi <b>Nuovo progetto (New project)</b>. Dagli un nome qualsiasi e premi <b>Crea (Create)</b>. Quando è pronto, sceglilo con lo stesso pulsante. Va bene anche un progetto che hai già: scegli quello."
   ],
   "youtube.step.2": [
    "6186ff5d",
-   "Nella casella di ricerca in alto, scrivi <b>YouTube Data API v3</b>, aprila e premi <b>Enable</b>."
+   "Nella casella di ricerca in alto, scrivi <b>YouTube Data API v3</b>, aprila e premi <b>Abilita (Enable)</b>."
   ],
   "youtube.step.3": [
    "ee7bd5a4",
-   "In quella pagina, apri la scheda <b>Credentials</b> e premi <b>Create credentials</b>, poi <b>API key</b>, una nuova anche se ne hai altre. Sotto \"Select API restrictions\", spunta solo <b>YouTube Data API v3</b>. Lascia \"Application restrictions\" su <b>None</b>: Pressless gira sul tuo computer, non su un sito web. Premi <b>Create</b>, poi copia la chiave."
+   "In quella pagina, apri la scheda <b>Credenziali (Credentials)</b> e premi <b>Crea credenziali (Create credentials)</b>, poi <b>Chiave API (API key)</b>, una nuova anche se ne hai altre. Sotto \"Seleziona restrizioni API (Select API restrictions)\", spunta solo <b>YouTube Data API v3</b>. Lascia \"Restrizioni per le applicazioni (Application restrictions)\" su <b>Nessuna (None)</b>: Pressless gira sul tuo computer, non su un sito web. Premi <b>Crea (Create)</b>, poi copia la chiave."
   ],
   "youtube.step.4": [
    "14df0c94",

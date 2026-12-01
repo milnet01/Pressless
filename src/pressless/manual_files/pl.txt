@@ -10,9 +10,9 @@ picture help-link.png | Pasek u góry ekranu Pressless, z Pomocą za Plikami.
 video searching.webm | Wpisywanie słowa w polu wyszukiwania i znikanie zadań, które go nie zawierają.
 
 == setting-up | Pierwsza konfiguracja Pressless
-Przy pierwszym uruchomieniu Pressless przeprowadza Cię przez konfigurację, ekran po ekranie. Potrzebujesz adresu e-mail. Twoja witryna jest na GitHubie, który udostępnia ją za darmo.
+Przy pierwszym uruchomieniu Pressless przeprowadza Cię przez konfigurację, ekran po ekranie. Potrzebujesz adresu e-mail. Twoja witryna jest w serwisie GitHub, który udostępnia ją za darmo.
 
-1. Przeczytaj każdy ekran i zrób to, co mówi. Niektóre kroki odbywają się na stronach GitHuba, a ekran mówi, co tam kliknąć.
+1. Przeczytaj każdy ekran i zrób to, co mówi. Niektóre kroki odbywają się na stronach serwisu GitHub, a ekran mówi, co tam kliknąć.
 picture setup-welcome.png | Pierwszy ekran konfiguracji, z nagłówkiem Skonfiguruj Pressless i przyciskiem Dalej.
 2. Kliknij Dalej, aby przejść dalej, albo Wstecz, aby wrócić do poprzedniego ekranu.
 3. Kliknij Co się dzieje na ekranie, aby przeczytać, co robi ten krok.
@@ -292,9 +292,9 @@ Liczby są przechowywane w Twojej własnej, darmowej bazie danych Firebase od Go
 2. Wykonaj kroki na ekranie, aby utworzyć klucz.
 3. Wpisz adres swojego kanału, wklej klucz i kliknij Zapisz i sprawdź.
 
-== publishing-key | Ponowne logowanie do GitHuba lub zmiana klucza publikowania
+== publishing-key | Ponowne logowanie do serwisu GitHub lub zmiana klucza publikowania
 1. Kliknij Ustawienia na pasku, a potem GitHub.
-2. Kliknij Zaloguj się ponownie do GitHuba i postępuj zgodnie z ekranem. Albo wklej nowy klucz w polu Twój klucz publikowania.
+2. Kliknij Zaloguj się ponownie do serwisu GitHub i postępuj zgodnie z ekranem. Albo wklej nowy klucz w polu Twój klucz publikowania.
 3. Kliknij Sprawdź repozytorium ponownie i zapisz.
 
 Zostaw pole klucza puste, aby zachować klucz, który Pressless już ma.
@@ -331,14 +331,14 @@ Każdego dnia Pressless sam zapisuje każdą witrynę do pliku i przechowuje naj
 
 Kopię zapasową otwiera się przez Otwórz plik witryny, jak każdą zapisaną witrynę.
 
-== bringing-in-wordpress | Przenoszenie witryny z WordPressa
+== bringing-in-wordpress | Przenoszenie witryny z WordPress
 Witryna, która jeszcze nic nie zawiera, oferuje to na końcu konfiguracji.
 
 1. Kliknij Przenieś ją do Pressless.
-2. W WordPressie wybierz Narzędzia, potem Eksport, potem Cała zawartość, i kliknij Pobierz plik eksportu.
+2. W WordPress wybierz Narzędzia, potem Eksport, potem Cała zawartość, i kliknij Pobierz plik eksportu.
 3. W Pressless kliknij Wybierz plik eksportu i wybierz ten plik.
 4. Przejdź przez każdy ekran, klikając Dalej. Pressless skopiuje zdjęcia i pliki z Twojej starej witryny i wymieni te, których nie mógł skopiować.
-5. Wybierz wygląd, bo motyw WordPressa nie zostanie przeniesiony.
+5. Wybierz wygląd, bo motyw WordPress nie zostanie przeniesiony.
 
 Przenoszone są wpisy, strony, menu, komentarze, zdjęcia i pliki. Nic nie trafi do sieci, dopóki nie opublikujesz.
 
@@ -403,8 +403,8 @@ Ten sam ekran wymienia każdy wysłany raport.
 
 == reporting-a-problem | Proponowanie zmian lub zgłaszanie problemu
 1. Kliknij Więcej na pasku, a potem Zaproponuj lub zgłoś problem.
-2. Kliknij Otwórz zgłoszenie na GitHubie.
-3. Odpowiedz na pytania na stronie GitHuba i wyślij zgłoszenie.
+2. Kliknij Otwórz zgłoszenie w serwisie GitHub.
+3. Odpowiedz na pytania na stronie serwisu GitHub i wyślij zgłoszenie.
 
 Zgłoszenie jest publiczne. Nie podawaj adresu swojej witryny, swoich tekstów ani klucza publikowania.
 

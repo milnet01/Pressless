@@ -3101,7 +3101,7 @@
   ],
   "github_setup.how.3": [
    "53fb70b5",
-   "יש ללחוץ על <b>Authorize</b> בדף של GitHub."
+   "יש ללחוץ על <b>הרשאה (Authorize)</b> בדף של GitHub."
   ],
   "github_setup.how.4": [
    "ab21827c",
@@ -3109,7 +3109,7 @@
   ],
   "github_setup.not_heard": [
    "4348ebc1",
-   "GitHub עדיין לא קיבל ממך תשובה. יש להקליד את הקוד בדף של GitHub, ללחוץ על Authorize, ואז ללחוץ כאן על \"הבא\"."
+   "GitHub עדיין לא קיבל ממך תשובה. יש להקליד את הקוד בדף של GitHub, ללחוץ על \"הרשאה (Authorize)\", ואז ללחוץ כאן על \"הבא\"."
   ],
   "github_setup.title": [
    "47e9895d",
@@ -3121,7 +3121,7 @@
   ],
   "github_setup.type_it": [
    "832b672d",
-   "יש להקליד את הקוד הזה בדף של GitHub, ללחוץ על Authorize, ואז ללחוץ כאן על \"הבא\"."
+   "יש להקליד את הקוד הזה בדף של GitHub, ללחוץ על \"הרשאה (Authorize)\", ואז ללחוץ כאן על \"הבא\"."
   ],
   "github_setup.unavailable": [
    "f1e70b95",
@@ -3161,7 +3161,7 @@
   ],
   "google_setup.counting.none": [
    "536bd3ba",
-   "לאתר הזה עדיין אין זרם נתונים לאינטרנט ב-Google Analytics, ולכן הספירה כבויה. ב-Google Analytics יש לפתוח את Admin, ואז Data streams, ואז Add stream, לבחור Web ולהזין את כתובת האתר שלך. אחר כך יש להקליד בדף ההגדרות את מזהה המדידה שמוצג שם."
+   "לאתר הזה עדיין אין זרם נתונים לאינטרנט ב-Google Analytics, ולכן הספירה כבויה. ב-Google Analytics יש לפתוח את ניהול (Admin), ואז זרמי נתונים (Data streams), ואז הוספת זרם (Add stream), לבחור אינטרנט (Web) ולהזין את כתובת האתר שלך. אחר כך יש להקליד בדף ההגדרות את מזהה המדידה שמוצג שם."
   ],
   "google_setup.counting.removed": [
    "da6716e9",
@@ -5594,15 +5594,15 @@
   ],
   "setup.help.measurement_id.2": [
    "79104a28",
-   "יש ללחוץ על <b>Admin</b>, גלגל השיניים בפינה התחתונה."
+   "יש ללחוץ על <b>ניהול (Admin)</b>, גלגל השיניים בפינה הימנית התחתונה."
   ],
   "setup.help.measurement_id.3": [
    "34eb63d7",
-   "תחת <b>Data collection and modification</b>, יש ללחוץ על <b>Data streams</b>, ואז על הזרם של האתר שלך. אם אין, יש ללחוץ על <b>Add stream</b>, ואז על <b>Web</b>, ולהקליד את הכתובת של האתר שלך."
+   "תחת <b>איסוף ושינוי נתונים (Data collection and modification)</b>, יש ללחוץ על <b>זרמי נתונים (Data streams)</b>, ואז על הזרם של האתר שלך. אם אין, יש ללחוץ על <b>הוספת זרם (Add stream)</b>, ואז על <b>אינטרנט (Web)</b>, ולהקליד את הכתובת של האתר שלך."
   ],
   "setup.help.measurement_id.4": [
    "e70ce3b9",
-   "יש להעתיק את <b>Measurement ID</b>. הוא מתחיל ב-G-."
+   "יש להעתיק את <b>מזהה מדידה (Measurement ID)</b>. הוא מתחיל ב-G-."
   ],
   "setup.help.repository": [
    "79cec522",
@@ -5614,7 +5614,7 @@
   ],
   "setup.help.site_address": [
    "1a26d74f",
-   "הכתובת שאנשים מקלידים כדי להגיע לאתר שלך, שמתחילה ב-https://‎. ב-GitHub, יש לפתוח את המאגר של האתר וללחוץ על <b>Settings</b>, ואז על <b>Pages</b>: כשהאתר פעיל, הכתובת שלו מוצגת שם."
+   "הכתובת שאנשים מקלידים כדי להגיע לאתר שלך, שמתחילה ב-https://‎. ב-GitHub, יש לפתוח את המאגר של האתר וללחוץ על <b>הגדרות (Settings)</b>, ואז על <b>Pages</b>: כשהאתר פעיל, הכתובת שלו מוצגת שם."
   ],
   "setup.help.site_address.named": [
    "0ff3494b",
@@ -5686,7 +5686,7 @@
   ],
   "setup.hint.no_pages_write": [
    "05f5ce77",
-   "המפתח הזה לא יכול להפעיל את GitHub Pages. ב-GitHub, יש לערוך את המפתח ולהגדיר את Pages ואת Administration ל-Read and write תחת Repository permissions, ואז ללחוץ שוב על \"הבא\"."
+   "המפתח הזה לא יכול להפעיל את GitHub Pages. ב-GitHub, יש לערוך את המפתח ולהגדיר את Pages ואת \"ניהול (Administration)\" ל\"קריאה וכתיבה (Read and write)\" תחת \"הרשאות מאגר (Repository permissions)\", ואז ללחוץ שוב על \"הבא\"."
   ],
   "setup.hint.no_such_repository": [
    "8fe6ccf9",
@@ -5758,19 +5758,19 @@
   ],
   "setup.install.2": [
    "83eadfbb",
-   "אם GitHub מבקש לבחור משתמש, יש ללחוץ על <b>Continue</b> ליד <b>{account}</b>."
+   "אם GitHub מבקש לבחור משתמש, יש ללחוץ על <b>המשך (Continue)</b> ליד <b>{account}</b>."
   ],
   "setup.install.3": [
    "ac4ea87e",
-   "תחת <b>for these repositories</b>, יש להשאיר את <b>All repositories</b> בחור. Pressless יצמצם את זה בסוף."
+   "תחת <b>עבור המאגרים האלה (for these repositories)</b>, יש להשאיר את <b>כל המאגרים (All repositories)</b> בחור. Pressless יצמצם את זה בסוף."
   ],
   "setup.install.4": [
    "4d18a292",
-   "יש ללחוץ על <b>Install</b>, ואז לחזור לכאן וללחוץ על <b>הבא</b>."
+   "יש ללחוץ על <b>התקנה (Install)</b>, ואז לחזור לכאן וללחוץ על <b>הבא</b>."
   ],
   "setup.install.already": [
    "758303b8",
-   "אם GitHub מציג הגדרות במקום, בלי כפתור <b>Install</b>, ל-Pressless כבר יש הרשאה. יש לחזור לכאן וללחוץ על <b>הבא</b>."
+   "אם GitHub מציג הגדרות במקום, בלי כפתור <b>התקנה (Install)</b>, ל-Pressless כבר יש הרשאה. יש לחזור לכאן וללחוץ על <b>הבא</b>."
   ],
   "setup.install.happening": [
    "a77c1b3c",
@@ -5862,31 +5862,31 @@
   ],
   "setup.narrow": [
    "22dac239",
-   "האפליקציה של Pressless יכולה להגיע לכל מאגר בחשבון שלך. כדי שתגיע רק למאגר של האתר שלך: ב-GitHub, יש ללחוץ על התמונה שלך, ואז על <b>Settings</b>, ואז על <b>Applications</b>. ללחוץ על <b>Configure</b> ליד <b>Pressless App</b>, לבחור <b>Only select repositories</b>, לבחור את <b>{repository}</b>, וללחוץ על <b>Save</b>."
+   "האפליקציה של Pressless יכולה להגיע לכל מאגר בחשבון שלך. כדי שתגיע רק למאגר של האתר שלך: ב-GitHub, יש ללחוץ על התמונה שלך, ואז על <b>הגדרות (Settings)</b>, ואז על <b>יישומים (Applications)</b>. ללחוץ על <b>הגדרה (Configure)</b> ליד <b>Pressless App</b>, לבחור <b>רק מאגרים נבחרים (Only select repositories)</b>, לבחור את <b>{repository}</b>, וללחוץ על <b>שמירה (Save)</b>."
   ],
   "setup.new_key.1": [
    "e7612ac1",
-   "ב-GitHub, יש ללחוץ על התמונה שלך בפינה העליונה, ואז על <b>Settings</b>."
+   "ב-GitHub, יש ללחוץ על התמונה שלך בפינה הימנית העליונה, ואז על <b>הגדרות (Settings)</b>."
   ],
   "setup.new_key.2": [
    "1ff5c047",
-   "בתחתית הרשימה שבצד, יש ללחוץ על <b>Developer settings</b>, ואז על <b>Personal access tokens</b>, ואז על <b>Fine-grained tokens</b>."
+   "בתחתית הרשימה בצד שמאל, יש ללחוץ על <b>הגדרות למפתחים (Developer settings)</b>, ואז על <b>אסימוני גישה אישיים (Personal access tokens)</b>, ואז על <b>אסימונים מדויקים (Fine-grained tokens)</b>."
   ],
   "setup.new_key.3": [
    "0e2c490e",
-   "יש ללחוץ על <b>Generate new token</b>. לתת לו את השם <b>Pressless</b>, ולבחור כמה זמן הוא יהיה תקף. כשהתוקף שלו פג, יוצרים חדש באותה דרך ומדביקים אותו בהגדרות."
+   "יש ללחוץ על <b>יצירת אסימון חדש (Generate new token)</b>. לתת לו את השם <b>Pressless</b>, ולבחור כמה זמן הוא יהיה תקף. כשהתוקף שלו פג, יוצרים חדש באותה דרך ומדביקים אותו בהגדרות."
   ],
   "setup.new_key.4": [
    "0cc91817",
-   "תחת <b>Repository access</b>, יש לבחור <b>Only select repositories</b>, ואז את המאגר של האתר שלך."
+   "תחת <b>גישה למאגרים (Repository access)</b>, יש לבחור <b>רק מאגרים נבחרים (Only select repositories)</b>, ואז את המאגר של האתר שלך."
   ],
   "setup.new_key.5": [
    "a2b102d9",
-   "תחת <b>Repository permissions</b>, יש להגדיר את <b>Contents</b>, ‏<b>Pages</b> ו-<b>Administration</b>, כל אחד ל-<b>Read and write</b>. ‏Pressless צריך את Administration כדי להפעיל את האתר שלך."
+   "תחת <b>הרשאות מאגר (Repository permissions)</b>, יש להגדיר את <b>תוכן (Contents)</b>, <b>Pages</b> ו-<b>ניהול (Administration)</b>, כל אחד ל-<b>קריאה וכתיבה (Read and write)</b>. Pressless צריך את ההרשאה \"ניהול (Administration)\" כדי להפעיל את האתר שלך."
   ],
   "setup.new_key.6": [
    "a2d8db20",
-   "יש ללחוץ על <b>Generate token</b>, ואז להעתיק אותו. GitHub מציג אותו רק פעם אחת."
+   "יש ללחוץ על <b>יצירת אסימון (Generate token)</b>, ואז להעתיק אותו. GitHub מציג אותו רק פעם אחת."
   ],
   "setup.new_repository": [
    "5a37d17f",
@@ -5894,19 +5894,19 @@
   ],
   "setup.new_repository.1": [
    "696c612a",
-   "יש לפתוח את <a href=\"https://github.com/new\" target=\"_blank\" rel=\"noopener\">github.com/new</a>. או, ב-GitHub, ללחוץ על <b>+</b> בפינה העליונה, ואז על <b>New repository</b>."
+   "יש לפתוח את <a href=\"https://github.com/new\" target=\"_blank\" rel=\"noopener\">github.com/new</a>. או, ב-GitHub, ללחוץ על <b>+</b> בפינה הימנית העליונה, ואז על <b>מאגר חדש (New repository)</b>."
   ],
   "setup.new_repository.2": [
    "9c107e11",
-   "תחת <b>Repository name</b>, יש להקליד <b>{account}.github.io</b>. אז הכתובת של האתר שלך היא https://{account}.github.io. גם כל שם אחר עובד, ונותן https://{account}.github.io/<i>the-name</i>/."
+   "תחת <b>שם המאגר (Repository name)</b>, יש להקליד <b>{account}.github.io</b>. אז הכתובת של האתר שלך היא https://{account}.github.io. גם כל שם אחר עובד, ונותן https://{account}.github.io/<i>the-name</i>/."
   ],
   "setup.new_repository.3": [
    "fa131e81",
-   "יש לבחור <b>Public</b>. ‏GitHub מארח אתרים בחינם רק ממאגרים ציבוריים."
+   "יש לבחור <b>ציבורי (Public)</b>. GitHub מארח אתרים בחינם רק ממאגרים ציבוריים."
   ],
   "setup.new_repository.4": [
    "bad217a0",
-   "יש ללחוץ על <b>Create repository</b>. את כל השאר משאירים כמו שהוא."
+   "יש ללחוץ על <b>יצירת מאגר (Create repository)</b>. את כל השאר משאירים כמו שהוא."
   ],
   "setup.new_repository.happening": [
    "cc93ef31",
@@ -7088,7 +7088,7 @@
   ],
   "votes_setup.check.anonymous": [
    "faad4ebd",
-   "Google דחתה כניסה אנונימית. יש להפעיל את הכניסה Anonymous (שלב 4)."
+   "Google דחתה כניסה אנונימית. יש להפעיל את הכניסה האנונימית (Anonymous) (שלב 4)."
   ],
   "votes_setup.check.busy": [
    "d33997f8",
@@ -7176,15 +7176,15 @@
   ],
   "votes_setup.step.2": [
    "d2a1cf28",
-   "יש ליצור מסד נתונים <b>Firestore</b> במצב production, במיקום הקרוב אליך ביותר."
+   "יש ליצור מסד נתונים <b>Firestore</b> במצב ייצור (production mode), במיקום הקרוב אליך ביותר."
   ],
   "votes_setup.step.3": [
    "2f4220a7",
-   "ב-<b>Rules</b> של מסד הנתונים, יש להחליף את הטקסט בטקסט שלמטה, ולפרסם."
+   "ב<b>כללים (Rules)</b> של מסד הנתונים, יש להחליף את הטקסט בטקסט שלמטה, ולפרסם."
   ],
   "votes_setup.step.4": [
    "5bb19f18",
-   "ב-<b>Authentication</b>, יש ללחוץ על <b>Get started</b>, ואז להפעיל את שיטת הכניסה <b>Anonymous</b>."
+   "ב<b>אימות (Authentication)</b>, יש ללחוץ על <b>תחילת העבודה (Get started)</b>, ואז להפעיל את שיטת הכניסה <b>אנונימי (Anonymous)</b>."
   ],
   "votes_setup.step.5": [
    "df6ca418",
@@ -7332,15 +7332,15 @@
   ],
   "youtube.step.1": [
    "323eb62c",
-   "יש להיכנס ל-<b>console.cloud.google.com</b> עם חשבון Google שלך. ללחוץ על כפתור הפרויקט בפינה העליונה, ליד \"Google Cloud\", ואז על <b>New project</b>. לתת לו שם כלשהו וללחוץ על <b>Create</b>. כשהוא מוכן, לבחור אותו עם אותו כפתור. גם פרויקט שכבר יש לך מתאים: אפשר לבחור אותו במקום."
+   "יש להיכנס ל-<b>console.cloud.google.com</b> עם חשבון Google שלך. ללחוץ על כפתור הפרויקט בפינה הימנית העליונה, ליד \"Google Cloud\", ואז על <b>פרויקט חדש (New project)</b>. לתת לו שם כלשהו וללחוץ על <b>יצירה (Create)</b>. כשהוא מוכן, לבחור אותו עם אותו כפתור. גם פרויקט שכבר יש לך מתאים: אפשר לבחור אותו במקום."
   ],
   "youtube.step.2": [
    "6186ff5d",
-   "בתיבת החיפוש למעלה, יש להקליד <b>YouTube Data API v3</b>, לפתוח אותו וללחוץ על <b>Enable</b>."
+   "בתיבת החיפוש למעלה, יש להקליד <b>YouTube Data API v3</b>, לפתוח אותו וללחוץ על <b>הפעלה (Enable)</b>."
   ],
   "youtube.step.3": [
    "ee7bd5a4",
-   "באותו דף, יש לפתוח את הכרטיסייה <b>Credentials</b> וללחוץ על <b>Create credentials</b>, ואז על <b>API key</b>, מפתח חדש גם אם יש לך אחרים. תחת \"Select API restrictions\", לסמן רק את <b>YouTube Data API v3</b>. להשאיר את \"Application restrictions\" על <b>None</b>: ‏Pressless פועל במחשב שלך, לא באתר אינטרנט. ללחוץ על <b>Create</b>, ואז להעתיק את המפתח."
+   "באותו דף, יש לפתוח את הכרטיסייה <b>פרטי כניסה (Credentials)</b> וללחוץ על <b>יצירת פרטי כניסה (Create credentials)</b>, ואז על <b>מפתח API (API key)</b>, מפתח חדש גם אם יש לך אחרים. תחת \"בחירת הגבלות API (Select API restrictions)\", לסמן רק את <b>YouTube Data API v3</b>. להשאיר את \"הגבלות אפליקציה (Application restrictions)\" על <b>ללא (None)</b>: Pressless פועל במחשב שלך, לא באתר אינטרנט. ללחוץ על <b>יצירה (Create)</b>, ואז להעתיק את המפתח."
   ],
   "youtube.step.4": [
    "14df0c94",

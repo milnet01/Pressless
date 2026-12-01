@@ -1463,7 +1463,7 @@
   ],
   "dashboard.off": [
    "49409ef6",
-   "訪問者数はオフです。Google でサインインすると、Pressless が Google アナリティクスから読み取れます：<a href=\"{page}\">訪問者数をオンにする</a>。"
+   "訪問者数はオフです。Google でサインインすると、Pressless が Google Analytics から読み取れます：<a href=\"{page}\">訪問者数をオンにする</a>。"
   ],
   "dashboard.page": [
    "0a30a815",
@@ -2419,7 +2419,7 @@
   ],
   "failure.github_signin.Pending.next": [
    "9e9fd091",
-   "GitHub のページでコードを入力し、Authorize をクリックしてから、もう一度お試しください。"
+   "GitHub のページでコードを入力し、「承認」（Authorize）をクリックしてから、もう一度お試しください。"
   ],
   "failure.github_signin.Pending.what": [
    "56f5cf02",
@@ -3095,7 +3095,7 @@
   ],
   "github_setup.how.3": [
    "53fb70b5",
-   "GitHub のページで <b>Authorize</b> をクリックします。"
+   "GitHub のページで <b>承認（Authorize）</b>をクリックします。"
   ],
   "github_setup.how.4": [
    "ab21827c",
@@ -3103,7 +3103,7 @@
   ],
   "github_setup.not_heard": [
    "4348ebc1",
-   "GitHub ではまだ操作が完了していません。GitHub のページでコードを入力し、Authorize をクリックしてから、ここで「次へ」を押してください。"
+   "GitHub ではまだ操作が完了していません。GitHub のページでコードを入力し、「承認」（Authorize）をクリックしてから、ここで「次へ」を押してください。"
   ],
   "github_setup.title": [
    "47e9895d",
@@ -3115,7 +3115,7 @@
   ],
   "github_setup.type_it": [
    "832b672d",
-   "このコードを GitHub のページで入力し、Authorize をクリックしてから、ここで「次へ」を押してください。"
+   "このコードを GitHub のページで入力し、「承認」（Authorize）をクリックしてから、ここで「次へ」を押してください。"
   ],
   "github_setup.unavailable": [
    "f1e70b95",
@@ -3155,7 +3155,7 @@
   ],
   "google_setup.counting.none": [
    "536bd3ba",
-   "このサイトにはまだ Google アナリティクスのウェブストリームがないため、計測はオフです。Google アナリティクスで「管理」、「データストリーム」、「ストリームを追加」の順に開き、「ウェブ」を選んでサイトのアドレスを入力してください。それから、表示された測定 ID を設定ページで入力してください。"
+   "このサイトにはまだ Google Analytics のウェブストリームがないため、計測はオフです。Google Analytics で「管理」（Admin）、「データストリーム」（Data streams）、「ストリームを追加」（Add stream）の順に開き、「ウェブ」（Web）を選んでサイトのアドレスを入力してください。それから、表示された測定 ID を設定ページで入力してください。"
   ],
   "google_setup.counting.removed": [
    "da6716e9",
@@ -3171,11 +3171,11 @@
   ],
   "google_setup.none_found": [
    "8ec6329f",
-   "この Google アカウントでは Google アナリティクスのプロパティが一つも見つかりません。プロパティを見られるアカウントでサインインしてください。"
+   "この Google アカウントでは Google Analytics のプロパティが一つも見つかりません。プロパティを見られるアカウントでサインインしてください。"
   ],
   "google_setup.none_found.title": [
    "58ad4b86",
-   "アナリティクスのサイトが見つかりません"
+   "Analytics のサイトが見つかりません"
   ],
   "google_setup.not_forgotten": [
    "bdf3c5b3",
@@ -3195,7 +3195,7 @@
   ],
   "google_setup.offer": [
    "3e12a457",
-   "Pressless は Google アナリティクスから読み取って、サイトを読んだ人の数とその国を表示できます。これは任意です。使わない場合も、訪問者数が表示されないだけです。"
+   "Pressless は Google Analytics から読み取って、サイトを読んだ人の数とその国を表示できます。これは任意です。使わない場合も、訪問者数が表示されないだけです。"
   ],
   "google_setup.privacy": [
    "b5190c41",
@@ -3207,7 +3207,7 @@
   ],
   "google_setup.reading": [
    "a6e97bd0",
-   "Pressless はアナリティクスのプロパティ {property} の訪問者数を読み取ります。"
+   "Pressless は Analytics のプロパティ {property} の訪問者数を読み取ります。"
   ],
   "google_setup.ready": [
    "f8b7cb95",
@@ -3239,7 +3239,7 @@
   ],
   "google_setup.unverified": [
    "64e8c90d",
-   "Google はまだ Pressless を審査中のため、このアプリは確認されていないと表示されます。Pressless が読み取るのは訪問者数だけです。続けるには、<strong>詳細</strong>をクリックしてから、<strong>Pressless（安全ではないページ）に移動</strong>をクリックしてください。"
+   "Google はまだ Pressless を審査中のため、このアプリは確認されていないと表示されます。Pressless が読み取るのは訪問者数だけです。続けるには、<strong>詳細</strong>（Advanced）をクリックしてから、<strong>Pressless（安全ではないページ）に移動</strong>（Go to Pressless (unsafe)）をクリックしてください。"
   ],
   "google_setup.use": [
    "f86b5282",
@@ -4875,7 +4875,7 @@
   ],
   "publishing.takeover.steps": [
    "022b8a72",
-   "まず、作成用のファイルをご自分で削除してください。Pressless にはそれを変更する権限がありません。下のリンクをそれぞれ押してください。新しいタブで GitHub が開きます。そこで Commit changes を押してから、ここに戻ってください。"
+   "まず、作成用のファイルをご自分で削除してください。Pressless にはそれを変更する権限がありません。下のリンクをそれぞれ押してください。新しいタブで GitHub が開きます。そこで「変更をコミット」（Commit changes）を押してから、ここに戻ってください。"
   ],
   "publishing.takeover.still_there": [
    "385d298e",
@@ -5315,7 +5315,7 @@
   ],
   "sendlog.holds": [
    "ee8a8fe5",
-   "ログには、Pressless が何をしたか、何がうまくいかなかったかが書かれています。サイト、そのページ、ファイルの名前が含まれます。キー、パスワード、アカウント名、完全なパスは含まないように書かれています。Google が要求を拒否した場合は、Google 自身の短いエラーメッセージが残り、アナリティクスのプロパティや YouTube チャンネルの名前が含まれることがあります。"
+   "ログには、Pressless が何をしたか、何がうまくいかなかったかが書かれています。サイト、そのページ、ファイルの名前が含まれます。キー、パスワード、アカウント名、完全なパスは含まないように書かれています。Google が要求を拒否した場合は、Google 自身の短いエラーメッセージが残り、Analytics のプロパティや YouTube チャンネルの名前が含まれることがあります。"
   ],
   "sendlog.not_now": [
    "a0e63d7c",
@@ -5491,7 +5491,7 @@
   ],
   "setup.google.offer": [
    "229c3d44",
-   "任意：Google アナリティクスで<a href=\"/setup/google\">サイトを読んだ人の数を確認</a>できます。"
+   "任意：Google Analytics で<a href=\"/setup/google\">サイトを読んだ人の数を確認</a>できます。"
   ],
   "setup.google.on": [
    "07b16a0e",
@@ -5511,7 +5511,7 @@
   ],
   "setup.help.measurement_id": [
    "b5787eb4",
-   "Google アナリティクスで訪問者をどのカウンターで数えるかを指定します。空のままにすると、Pressless はサイトに計測コードを入れません。確認するには："
+   "Google Analytics で訪問者をどのカウンターで数えるかを指定します。空のままにすると、Pressless はサイトに計測コードを入れません。確認するには："
   ],
   "setup.help.measurement_id.1": [
    "1b5db3bc",
@@ -5519,15 +5519,15 @@
   ],
   "setup.help.measurement_id.2": [
    "79104a28",
-   "左下の歯車、<b>管理</b>をクリックします。"
+   "左下の歯車、<b>管理</b>（Admin）をクリックします。"
   ],
   "setup.help.measurement_id.3": [
    "34eb63d7",
-   "<b>データの収集と修正</b>で<b>データストリーム</b>をクリックし、サイトのストリームをクリックします。ない場合は、<b>ストリームを追加</b>、<b>ウェブ</b>の順にクリックし、サイトのアドレスを入力します。"
+   "<b>データの収集と修正</b>（Data collection and modification）で<b>データストリーム</b>（Data streams）をクリックし、サイトのストリームをクリックします。ない場合は、<b>ストリームを追加</b>（Add stream）、<b>ウェブ</b>（Web）の順にクリックし、サイトのアドレスを入力します。"
   ],
   "setup.help.measurement_id.4": [
    "e70ce3b9",
-   "<b>測定 ID</b> をコピーします。G- で始まります。"
+   "<b>測定 ID</b>（Measurement ID）をコピーします。G- で始まります。"
   ],
   "setup.help.repository": [
    "79cec522",
@@ -5539,11 +5539,11 @@
   ],
   "setup.help.site_address": [
    "1a26d74f",
-   "サイトにたどり着くために入力するアドレスで、https:// で始まります。GitHub でサイトのリポジトリを開き、<b>Settings</b>、<b>Pages</b> の順にクリックしてください。サイトが公開されていれば、そこにアドレスが表示されます。"
+   "サイトにたどり着くために入力するアドレスで、https:// で始まります。GitHub でサイトのリポジトリを開き、<b>設定（Settings）</b>、<b>Pages</b> の順にクリックしてください。サイトが公開されていれば、そこにアドレスが表示されます。"
   ],
   "setup.help.site_address.named": [
    "0ff3494b",
-   "<b>your-name.github.io</b> という名前のリポジトリは https://your-name.github.io にあります。ほかの名前の場合は https://your-name.github.io/<i>名前</i>/ にあります。そのページの <b>Custom domain</b> で独自ドメインを設定した場合は、代わりにそれを入力してください。"
+   "<b>your-name.github.io</b> という名前のリポジトリは https://your-name.github.io にあります。ほかの名前の場合は https://your-name.github.io/<i>名前</i>/ にあります。そのページの <b>カスタムドメイン（Custom domain）</b>で独自ドメインを設定した場合は、代わりにそれを入力してください。"
   ],
   "setup.help.site_description": [
    "50d940f5",
@@ -5567,11 +5567,11 @@
   ],
   "setup.hint.add_to_app": [
    "f73a10d7",
-   "Pressless はリポジトリを作成しましたが、Pressless App はまだアクセスできません。GitHub で自分の画像をクリックし、Settings、Applications の順に開きます。Pressless App の横の Configure をクリックし、Select repositories をクリックして {repository} を選択し、Save をクリックします。それから、もう一度「次へ」を押してください。"
+   "Pressless はリポジトリを作成しましたが、Pressless App はまだアクセスできません。GitHub で自分の画像をクリックし、「設定」（Settings）、「アプリケーション」（Applications）の順に開きます。Pressless App の横の「構成」（Configure）をクリックし、「リポジトリを選択」（Select repositories）をクリックして {repository} を選択し、「保存」（Save）をクリックします。それから、もう一度「次へ」を押してください。"
   ],
   "setup.hint.app_cannot_reach": [
    "ed150a81",
-   "Pressless App はこのリポジトリにアクセスできません。GitHub で自分の画像をクリックし、Settings、Applications の順に開いて、Pressless App のインストール先にこのリポジトリが含まれているか確認してください。それから、もう一度「次へ」を押してください。"
+   "Pressless App はこのリポジトリにアクセスできません。GitHub で自分の画像をクリックし、「設定」（Settings）、「アプリケーション」（Applications）の順に開いて、Pressless App のインストール先にこのリポジトリが含まれているか確認してください。それから、もう一度「次へ」を押してください。"
   ],
   "setup.hint.elsewhere": [
    "6ce5b053",
@@ -5587,7 +5587,7 @@
   ],
   "setup.hint.key_not_granted": [
    "9be0608c",
-   "このキーではそのリポジトリにアクセスできません。GitHub でキーを編集し、Repository access でサイトのリポジトリを選んでください。"
+   "このキーではそのリポジトリにアクセスできません。GitHub でキーを編集し、「リポジトリへのアクセス」（Repository access）でサイトのリポジトリを選んでください。"
   ],
   "setup.hint.made_elsewhere": [
    "1bce5cca",
@@ -5607,11 +5607,11 @@
   ],
   "setup.hint.no_pages_read": [
    "8019e313",
-   "このキーでは GitHub Pages を確認できません。GitHub でキーを編集し、Repository permissions で Pages を Read and write にしてください。"
+   "このキーでは GitHub Pages を確認できません。GitHub でキーを編集し、「リポジトリの権限」（Repository permissions）で Pages を「読み取りと書き込み」（Read and write）にしてください。"
   ],
   "setup.hint.no_pages_write": [
    "05f5ce77",
-   "このキーでは GitHub Pages をオンにできません。GitHub でキーを編集し、Repository permissions で Pages と Administration を Read and write にしてから、もう一度「次へ」を押してください。"
+   "このキーでは GitHub Pages をオンにできません。GitHub でキーを編集し、「リポジトリの権限」（Repository permissions）で Pages と「管理」（Administration）を「読み取りと書き込み」（Read and write）にしてから、もう一度「次へ」を押してください。"
   ],
   "setup.hint.no_such_repository": [
    "8fe6ccf9",
@@ -5623,7 +5623,7 @@
   ],
   "setup.hint.not_public": [
    "18a10e42",
-   "その名前の Public リポジトリは GitHub に見つかりません。綴りと、作成時に Public を選んだかを確認してください。"
+   "その名前の「パブリック」（Public）リポジトリは GitHub に見つかりません。綴りと、作成時に「パブリック」（Public）を選んだかを確認してください。"
   ],
   "setup.hint.other_account": [
    "942815db",
@@ -5683,19 +5683,19 @@
   ],
   "setup.install.2": [
    "83eadfbb",
-   "GitHub でユーザーの選択を求められたら、<b>Continue</b>（<b>{account}</b> の横）をクリックします。"
+   "GitHub でユーザーの選択を求められたら、<b>続行（Continue）</b>（<b>{account}</b> の横）をクリックします。"
   ],
   "setup.install.3": [
    "ac4ea87e",
-   "<b>for these repositories</b> では、<b>All repositories</b> を選んだままにします。最後に Pressless が範囲を絞ります。"
+   "<b>これらのリポジトリ用（for these repositories）</b>では、<b>すべてのリポジトリ（All repositories）</b>を選んだままにします。最後に Pressless が範囲を絞ります。"
   ],
   "setup.install.4": [
    "4d18a292",
-   "<b>Install</b> をクリックしてから、ここに戻って<b>次へ</b>を押します。"
+   "<b>インストール（Install）</b>をクリックしてから、ここに戻って<b>次へ</b>を押します。"
   ],
   "setup.install.already": [
    "758303b8",
-   "<b>Install</b> ボタンがなく設定画面が表示された場合は、Pressless はすでに許可を得ています。ここに戻って<b>次へ</b>を押してください。"
+   "<b>インストール（Install）</b>ボタンがなく設定画面が表示された場合は、Pressless はすでに許可を得ています。ここに戻って<b>次へ</b>を押してください。"
   ],
   "setup.install.happening": [
    "a77c1b3c",
@@ -5787,31 +5787,31 @@
   ],
   "setup.narrow": [
    "22dac239",
-   "Pressless App はアカウントのすべてのリポジトリにアクセスできます。サイトのリポジトリだけに絞るには、GitHub で自分の画像をクリックし、<b>Settings</b>、<b>Applications</b> の順に開きます。<b>Configure</b>（<b>Pressless App</b> の横）をクリックし、<b>Only select repositories</b> を選んで <b>{repository}</b> を選択し、<b>Save</b> をクリックします。"
+   "Pressless App はアカウントのすべてのリポジトリにアクセスできます。サイトのリポジトリだけに絞るには、GitHub で自分の画像をクリックし、<b>設定（Settings）</b>、<b>アプリケーション（Applications）</b>の順に開きます。<b>構成（Configure）</b>（<b>Pressless App</b> の横）をクリックし、<b>選択したリポジトリのみ（Only select repositories）</b>を選んで <b>{repository}</b> を選択し、<b>保存（Save）</b>をクリックします。"
   ],
   "setup.new_key.1": [
    "e7612ac1",
-   "GitHub で右上の自分の画像をクリックし、<b>Settings</b> をクリックします。"
+   "GitHub で右上の自分の画像をクリックし、<b>設定（Settings）</b>をクリックします。"
   ],
   "setup.new_key.2": [
    "1ff5c047",
-   "左側の一覧のいちばん下にある <b>Developer settings</b>、<b>Personal access tokens</b>、<b>Fine-grained tokens</b> の順にクリックします。"
+   "左側の一覧のいちばん下にある <b>開発者向け設定（Developer settings）</b>、<b>個人用アクセストークン（Personal access tokens）</b>、<b>きめ細かいトークン（Fine-grained tokens）</b>の順にクリックします。"
   ],
   "setup.new_key.3": [
    "0e2c490e",
-   "<b>Generate new token</b> をクリックします。名前を <b>Pressless</b> にして、有効期限を選びます。期限が切れたら、同じ方法で新しいキーを作り、設定に貼り付けてください。"
+   "<b>新しいトークンを生成（Generate new token）</b>をクリックします。名前を <b>Pressless</b> にして、有効期限を選びます。期限が切れたら、同じ方法で新しいキーを作り、設定に貼り付けてください。"
   ],
   "setup.new_key.4": [
    "0cc91817",
-   "<b>Repository access</b> で <b>Only select repositories</b> を選び、サイトのリポジトリを選びます。"
+   "<b>リポジトリへのアクセス（Repository access）</b>で <b>選択したリポジトリのみ（Only select repositories）</b>を選び、サイトのリポジトリを選びます。"
   ],
   "setup.new_key.5": [
    "a2b102d9",
-   "<b>Repository permissions</b> で、<b>Contents</b>、<b>Pages</b>、<b>Administration</b> をそれぞれ <b>Read and write</b> にします。サイトをオンにするには Administration が必要です。"
+   "<b>リポジトリの権限（Repository permissions）</b>で、<b>コンテンツ（Contents）</b>、<b>Pages</b>、<b>管理（Administration）</b>をそれぞれ <b>読み取りと書き込み（Read and write）</b>にします。サイトをオンにするには「管理」（Administration）が必要です。"
   ],
   "setup.new_key.6": [
    "a2d8db20",
-   "<b>Generate token</b> をクリックして、コピーします。GitHub が表示するのは一度だけです。"
+   "<b>トークンを生成（Generate token）</b>をクリックして、コピーします。GitHub が表示するのは一度だけです。"
   ],
   "setup.new_repository": [
    "5a37d17f",
@@ -5819,19 +5819,19 @@
   ],
   "setup.new_repository.1": [
    "696c612a",
-   "<a href=\"https://github.com/new\" target=\"_blank\" rel=\"noopener\">github.com/new</a> を開きます。または GitHub で、右上の <b>+</b> をクリックしてから <b>New repository</b> をクリックします。"
+   "<a href=\"https://github.com/new\" target=\"_blank\" rel=\"noopener\">github.com/new</a> を開きます。または GitHub で、右上の <b>+</b> をクリックしてから <b>新しいリポジトリ（New repository）</b>をクリックします。"
   ],
   "setup.new_repository.2": [
    "9c107e11",
-   "<b>Repository name</b> に <b>{account}.github.io</b> と入力します。するとサイトのアドレスは https://{account}.github.io になります。ほかの名前でもかまいません。その場合は https://{account}.github.io/<i>名前</i>/ になります。"
+   "<b>リポジトリ名（Repository name）</b>に <b>{account}.github.io</b> と入力します。するとサイトのアドレスは https://{account}.github.io になります。ほかの名前でもかまいません。その場合は https://{account}.github.io/<i>名前</i>/ になります。"
   ],
   "setup.new_repository.3": [
    "fa131e81",
-   "<b>Public</b> を選びます。GitHub が無料でサイトを公開するのは Public リポジトリからだけです。"
+   "<b>パブリック（Public）</b>を選びます。GitHub が無料でサイトを公開するのは「パブリック」（Public）リポジトリからだけです。"
   ],
   "setup.new_repository.4": [
    "bad217a0",
-   "<b>Create repository</b> をクリックします。ほかはすべてそのままにします。"
+   "<b>リポジトリを作成（Create repository）</b>をクリックします。ほかはすべてそのままにします。"
   ],
   "setup.new_repository.happening": [
    "cc93ef31",
@@ -6155,7 +6155,7 @@
   ],
   "setup.takein.never.settings": [
    "e392377b",
-   "別のコンピューターで保存していた設定：Google アナリティクスの測定 ID、アナリティクスのプロパティ、「いいね」「よくないね」ボタン、YouTube チャンネル、デイリープロンプトの除外設定。サイトに何かを反映する前に、設定でもう一度設定してください。それまでは、次回の公開ですべてのページから Google アナリティクスと「いいね」「よくないね」ボタンが外れます。"
+   "別のコンピューターで保存していた設定：Google Analytics の測定 ID、Analytics のプロパティ、「いいね」「よくないね」ボタン、YouTube チャンネル、デイリープロンプトの除外設定。サイトに何かを反映する前に、設定でもう一度設定してください。それまでは、次回の公開ですべてのページから Google Analytics と「いいね」「よくないね」ボタンが外れます。"
   ],
   "setup.takein.pages": [
    "45aba1a4",
@@ -6503,11 +6503,11 @@
   ],
   "starter.privacy.counting": [
    "79964aa6",
-   "このサイトは、Google が運営するサービスである Google アナリティクスで訪問を数えています。Google アナリティクスは、訪問を一つずつ区別するために、ブラウザーが保存する小さなファイルである Cookie を使います。"
+   "このサイトは、Google が運営するサービスである Google Analytics で訪問を数えています。Google Analytics は、訪問を一つずつ区別するために、ブラウザーが保存する小さなファイルである Cookie を使います。"
   ],
   "starter.privacy.policy": [
    "fcdfae96",
-   "Google がこの情報をどう扱うかは、Google 自身のプライバシーポリシーに書かれています：<a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>。どのサイトでも Google アナリティクスに訪問を数えられないようにするには、Google の<a href=\"https://tools.google.com/dlpage/gaoptout\">オプトアウト アドオン</a>をインストールできます。"
+   "Google がこの情報をどう扱うかは、Google 自身のプライバシーポリシーに書かれています：<a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>。どのサイトでも Google Analytics に訪問を数えられないようにするには、Google の<a href=\"https://tools.google.com/dlpage/gaoptout\">オプトアウト アドオン</a>をインストールできます。"
   ],
   "starter.privacy.questions": [
    "20d25518",
@@ -7079,19 +7079,19 @@
   ],
   "votes_setup.step.1": [
    "28088834",
-   "<a href=\"https://console.firebase.google.com\" target=\"_blank\" rel=\"noopener\">console.firebase.google.com</a> を開いて、プロジェクトを追加します。有料プランを勧められても断ってください。Google アナリティクスは不要です。"
+   "<a href=\"https://console.firebase.google.com\" target=\"_blank\" rel=\"noopener\">console.firebase.google.com</a> を開いて、「プロジェクトを追加」（Add project）をクリックします。有料プランを勧められても断ってください。Google Analytics は不要です。"
   ],
   "votes_setup.step.2": [
    "d2a1cf28",
-   "<b>Firestore</b> データベースを本番環境モードで、いちばん近いロケーションに作成します。"
+   "<b>Firestore</b> データベースを本番環境モード（production mode）で、いちばん近いロケーションに作成します。"
   ],
   "votes_setup.step.3": [
    "2f4220a7",
-   "データベースの<b>ルール</b>で、テキストを下のテキストに置き換えて公開します。"
+   "データベースの<b>ルール</b>（Rules）で、テキストを下のテキストに置き換えて公開します。"
   ],
   "votes_setup.step.4": [
    "5bb19f18",
-   "<b>Authentication</b> で<b>始める</b>を押し、ログイン方法の<b>匿名</b>をオンにします。"
+   "<b>Authentication</b> で<b>始める</b>（Get started）を押し、ログイン方法の<b>匿名</b>（Anonymous）をオンにします。"
   ],
   "votes_setup.step.5": [
    "df6ca418",
@@ -7239,15 +7239,15 @@
   ],
   "youtube.step.1": [
    "323eb62c",
-   "<b>console.cloud.google.com</b> を開き、Google アカウントでログインします。左上の「Google Cloud」の横にあるプロジェクトのボタンをクリックし、<b>新しいプロジェクト</b>をクリックします。好きな名前を付けて<b>作成</b>を押します。準備ができたら、同じボタンでそのプロジェクトを選びます。既存のプロジェクトでもかまいません。その場合はそれを選んでください。"
+   "<b>console.cloud.google.com</b> を開き、Google アカウントでログインします。左上の「Google Cloud」の横にあるプロジェクトのボタンをクリックし、<b>新しいプロジェクト</b>（New project）をクリックします。好きな名前を付けて<b>作成</b>（Create）を押します。準備ができたら、同じボタンでそのプロジェクトを選びます。既存のプロジェクトでもかまいません。その場合はそれを選んでください。"
   ],
   "youtube.step.2": [
    "6186ff5d",
-   "上部の検索欄に <b>YouTube Data API v3</b> と入力して開き、<b>有効にする</b>を押します。"
+   "上部の検索欄に <b>YouTube Data API v3</b> と入力して開き、<b>有効にする</b>（Enable）を押します。"
   ],
   "youtube.step.3": [
    "ee7bd5a4",
-   "そのページで<b>認証情報</b>タブを開き、<b>認証情報を作成</b>、<b>API キー</b>の順に押します。ほかのキーがあっても新しく作成してください。「API の制限」では <b>YouTube Data API v3</b> だけにチェックを入れます。「アプリケーションの制限」は<b>なし</b>のままにします。Pressless はウェブサイトではなくコンピューターで動くためです。<b>作成</b>を押してから、キーをコピーします。"
+   "そのページで<b>認証情報</b>（Credentials）タブを開き、<b>認証情報を作成</b>（Create credentials）、<b>API キー</b>（API key）の順に押します。ほかのキーがあっても新しく作成してください。「API の制限」（Select API restrictions）では <b>YouTube Data API v3</b> だけにチェックを入れます。「アプリケーションの制限」（Application restrictions）は<b>なし</b>（None）のままにします。Pressless はウェブサイトではなくコンピューターで動くためです。<b>作成</b>（Create）を押してから、キーをコピーします。"
   ],
   "youtube.step.4": [
    "14df0c94",

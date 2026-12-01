@@ -2419,7 +2419,7 @@
   ],
   "failure.github_signin.Pending.next": [
    "9e9fd091",
-   "在 GitHub 的页面上输入代码，点击 Authorize，然后再试一次。"
+   "在 GitHub 的页面上输入代码，点击“授权（Authorize）”，然后再试一次。"
   ],
   "failure.github_signin.Pending.what": [
    "56f5cf02",
@@ -3095,7 +3095,7 @@
   ],
   "github_setup.how.3": [
    "53fb70b5",
-   "在 GitHub 的页面上点击 <b>Authorize</b>。"
+   "在 GitHub 的页面上点击 <b>授权（Authorize）</b>。"
   ],
   "github_setup.how.4": [
    "ab21827c",
@@ -3103,7 +3103,7 @@
   ],
   "github_setup.not_heard": [
    "4348ebc1",
-   "GitHub 还没有收到你的确认。在 GitHub 的页面上输入代码，点击 Authorize，然后在这里点击“下一步”。"
+   "GitHub 还没有收到你的确认。在 GitHub 的页面上输入代码，点击“授权（Authorize）”，然后在这里点击“下一步”。"
   ],
   "github_setup.title": [
    "47e9895d",
@@ -3115,7 +3115,7 @@
   ],
   "github_setup.type_it": [
    "832b672d",
-   "在 GitHub 的页面上输入这个代码，点击 Authorize，然后在这里点击“下一步”。"
+   "在 GitHub 的页面上输入这个代码，点击“授权（Authorize）”，然后在这里点击“下一步”。"
   ],
   "github_setup.unavailable": [
    "f1e70b95",
@@ -3155,7 +3155,7 @@
   ],
   "google_setup.counting.none": [
    "536bd3ba",
-   "这个网站在 Google Analytics 中还没有网站数据流，所以统计处于关闭状态。在 Google Analytics 中打开“管理”，然后是“数据流”，再点“添加数据流”，选择“网站”并输入你网站的地址。然后在“设置”页面中输入它显示的衡量 ID。"
+   "这个网站在 Google Analytics 中还没有网站数据流，所以统计处于关闭状态。在 Google Analytics 中打开“管理（Admin）”，然后是“数据流（Data streams）”，再点“添加数据流（Add stream）”，选择“网站（Web）”并输入你网站的地址。然后在“设置”页面中输入它显示的衡量 ID。"
   ],
   "google_setup.counting.removed": [
    "da6716e9",
@@ -3239,7 +3239,7 @@
   ],
   "google_setup.unverified": [
    "64e8c90d",
-   "Google 还在审核 Pressless，所以会提示它尚未验证这个应用。Pressless 只读取你的访客人数。要继续，请点击<strong>高级</strong>，然后点击<strong>转至 Pressless</strong>。"
+   "Google 还在审核 Pressless，所以会提示它尚未验证这个应用。Pressless 只读取你的访客人数。要继续，请点击<strong>高级（Advanced）</strong>，然后点击<strong>转至 Pressless（Go to Pressless (unsafe)）</strong>。"
   ],
   "google_setup.use": [
    "f86b5282",
@@ -4875,7 +4875,7 @@
   ],
   "publishing.takeover.steps": [
    "022b8a72",
-   "首先，你需要自己删除生成文件，因为 Pressless 无权修改它。点击下面的每个链接，会在新标签页中打开 GitHub。在那里点击 Commit changes，然后回到这里。"
+   "首先，你需要自己删除生成文件，因为 Pressless 无权修改它。点击下面的每个链接，会在新标签页中打开 GitHub。在那里点击“提交更改（Commit changes）”，然后回到这里。"
   ],
   "publishing.takeover.still_there": [
    "385d298e",
@@ -5519,15 +5519,15 @@
   ],
   "setup.help.measurement_id.2": [
    "79104a28",
-   "点击左下角的齿轮<b>管理</b>。"
+   "点击左下角的齿轮<b>管理（Admin）</b>。"
   ],
   "setup.help.measurement_id.3": [
    "34eb63d7",
-   "在<b>数据收集和修改</b>下，点击<b>数据流</b>，然后点击你网站的数据流。如果一个都没有，请点击<b>添加数据流</b>，然后点击<b>网站</b>，并输入你网站的地址。"
+   "在<b>数据收集和修改（Data collection and modification）</b>下，点击<b>数据流（Data streams）</b>，然后点击你网站的数据流。如果一个都没有，请点击<b>添加数据流（Add stream）</b>，然后点击<b>网站（Web）</b>，并输入你网站的地址。"
   ],
   "setup.help.measurement_id.4": [
    "e70ce3b9",
-   "复制<b>衡量 ID</b>。它以 G- 开头。"
+   "复制<b>衡量 ID（Measurement ID）</b>。它以 G- 开头。"
   ],
   "setup.help.repository": [
    "79cec522",
@@ -5539,11 +5539,11 @@
   ],
   "setup.help.site_address": [
    "1a26d74f",
-   "别人访问你网站时输入的地址，以 https:// 开头。在 GitHub 上打开你网站的仓库，点击 <b>Settings</b>，然后点击 <b>Pages</b>：网站上线后，地址就显示在那里。"
+   "别人访问你网站时输入的地址，以 https:// 开头。在 GitHub 上打开你网站的仓库，点击 <b>设置（Settings）</b>，然后点击 <b>Pages</b>：网站上线后，地址就显示在那里。"
   ],
   "setup.help.site_address.named": [
    "0ff3494b",
-   "名为 <b>your-name.github.io</b> 的仓库，地址是 https://your-name.github.io。其他名称的地址是 https://your-name.github.io/<i>名称</i>/。如果你在那个页面的 <b>Custom domain</b> 下为网站设置了自己的域名，请改为输入那个域名。"
+   "名为 <b>your-name.github.io</b> 的仓库，地址是 https://your-name.github.io。其他名称的地址是 https://your-name.github.io/<i>名称</i>/。如果你在那个页面的 <b>自定义域名（Custom domain）</b> 下为网站设置了自己的域名，请改为输入那个域名。"
   ],
   "setup.help.site_description": [
    "50d940f5",
@@ -5683,19 +5683,19 @@
   ],
   "setup.install.2": [
    "83eadfbb",
-   "如果 GitHub 让你选择用户，请点击 <b>{account}</b> 旁边的 <b>Continue</b>。"
+   "如果 GitHub 让你选择用户，请点击 <b>{account}</b> 旁边的 <b>继续（Continue）</b>。"
   ],
   "setup.install.3": [
    "ac4ea87e",
-   "在 <b>for these repositories</b> 下，保持选中 <b>All repositories</b>。Pressless 会在最后缩小范围。"
+   "在 <b>这些仓库（for these repositories）</b> 下，保持选中 <b>所有仓库（All repositories）</b>。Pressless 会在最后缩小范围。"
   ],
   "setup.install.4": [
    "4d18a292",
-   "点击 <b>Install</b>，然后回到这里点击<b>下一步</b>。"
+   "点击 <b>安装（Install）</b>，然后回到这里点击<b>下一步</b>。"
   ],
   "setup.install.already": [
    "758303b8",
-   "如果 GitHub 显示的是设置页面，没有 <b>Install</b> 按钮，说明 Pressless 已经有权限了。回到这里点击<b>下一步</b>。"
+   "如果 GitHub 显示的是设置页面，没有 <b>安装（Install）</b> 按钮，说明 Pressless 已经有权限了。回到这里点击<b>下一步</b>。"
   ],
   "setup.install.happening": [
    "a77c1b3c",
@@ -5787,31 +5787,31 @@
   ],
   "setup.narrow": [
    "22dac239",
-   "Pressless 应用可以访问你账号中的所有仓库。要让它只能访问你网站的仓库：在 GitHub 上点击你的头像，然后点击 <b>Settings</b>，再点 <b>Applications</b>。点击 <b>Pressless App</b> 旁边的 <b>Configure</b>，选择 <b>Only select repositories</b>，选中 <b>{repository}</b>，然后点击 <b>Save</b>。"
+   "Pressless 应用可以访问你账号中的所有仓库。要让它只能访问你网站的仓库：在 GitHub 上点击你的头像，然后点击 <b>设置（Settings）</b>，再点 <b>应用（Applications）</b>。点击 <b>Pressless App</b> 旁边的 <b>配置（Configure）</b>，选择 <b>仅选定的仓库（Only select repositories）</b>，选中 <b>{repository}</b>，然后点击 <b>保存（Save）</b>。"
   ],
   "setup.new_key.1": [
    "e7612ac1",
-   "在 GitHub 上，点击右上角你的头像，然后点击 <b>Settings</b>。"
+   "在 GitHub 上，点击右上角你的头像，然后点击 <b>设置（Settings）</b>。"
   ],
   "setup.new_key.2": [
    "1ff5c047",
-   "在左侧列表的最下方，点击 <b>Developer settings</b>，然后是 <b>Personal access tokens</b>，再点 <b>Fine-grained tokens</b>。"
+   "在左侧列表的最下方，点击 <b>开发者设置（Developer settings）</b>，然后是 <b>个人访问令牌（Personal access tokens）</b>，再点 <b>细粒度令牌（Fine-grained tokens）</b>。"
   ],
   "setup.new_key.3": [
    "0e2c490e",
-   "点击 <b>Generate new token</b>。把它命名为 <b>Pressless</b>，并选择有效期。到期后，用同样的方法再创建一个，然后粘贴到“设置”中。"
+   "点击 <b>生成新令牌（Generate new token）</b>。把它命名为 <b>Pressless</b>，并选择有效期。到期后，用同样的方法再创建一个，然后粘贴到“设置”中。"
   ],
   "setup.new_key.4": [
    "0cc91817",
-   "在 <b>Repository access</b> 下，选择 <b>Only select repositories</b>，然后选择你网站的仓库。"
+   "在 <b>仓库访问权限（Repository access）</b> 下，选择 <b>仅选定的仓库（Only select repositories）</b>，然后选择你网站的仓库。"
   ],
   "setup.new_key.5": [
    "a2b102d9",
-   "在 <b>Repository permissions</b> 下，把 <b>Contents</b>、<b>Pages</b> 和 <b>Administration</b> 都设为 <b>Read and write</b>。Pressless 需要 Administration 权限来开启你的网站。"
+   "在 <b>仓库权限（Repository permissions）</b> 下，把 <b>内容（Contents）</b>、<b>Pages</b> 和 <b>管理（Administration）</b> 都设为 <b>读取和写入（Read and write）</b>。Pressless 需要 Administration 权限来开启你的网站。"
   ],
   "setup.new_key.6": [
    "a2d8db20",
-   "点击 <b>Generate token</b>，然后复制它。GitHub 只显示一次。"
+   "点击 <b>生成令牌（Generate token）</b>，然后复制它。GitHub 只显示一次。"
   ],
   "setup.new_repository": [
    "5a37d17f",
@@ -5819,19 +5819,19 @@
   ],
   "setup.new_repository.1": [
    "696c612a",
-   "打开 <a href=\"https://github.com/new\" target=\"_blank\" rel=\"noopener\">github.com/new</a>。或者在 GitHub 上点击右上角的 <b>+</b>，然后点击 <b>New repository</b>。"
+   "打开 <a href=\"https://github.com/new\" target=\"_blank\" rel=\"noopener\">github.com/new</a>。或者在 GitHub 上点击右上角的 <b>+</b>，然后点击 <b>新建仓库（New repository）</b>。"
   ],
   "setup.new_repository.2": [
    "9c107e11",
-   "在 <b>Repository name</b> 下输入 <b>{account}.github.io</b>。这样你网站的地址就是 https://{account}.github.io。其他名称也可以，地址会是 https://{account}.github.io/<i>名称</i>/。"
+   "在 <b>仓库名称（Repository name）</b> 下输入 <b>{account}.github.io</b>。这样你网站的地址就是 https://{account}.github.io。其他名称也可以，地址会是 https://{account}.github.io/<i>名称</i>/。"
   ],
   "setup.new_repository.3": [
    "fa131e81",
-   "选择 <b>Public</b>。GitHub 只免费托管公开仓库中的网站。"
+   "选择 <b>公开（Public）</b>。GitHub 只免费托管公开仓库中的网站。"
   ],
   "setup.new_repository.4": [
    "bad217a0",
-   "点击 <b>Create repository</b>。其他内容保持不变。"
+   "点击 <b>创建仓库（Create repository）</b>。其他内容保持不变。"
   ],
   "setup.new_repository.happening": [
    "cc93ef31",
@@ -6995,7 +6995,7 @@
   ],
   "votes_setup.check.anonymous": [
    "faad4ebd",
-   "Google 拒绝了匿名登录。请开启 Anonymous（匿名）登录（第 4 步）。"
+   "Google 拒绝了匿名登录。请开启 匿名（Anonymous）登录（第 4 步）。"
   ],
   "votes_setup.check.busy": [
    "d33997f8",
@@ -7087,11 +7087,11 @@
   ],
   "votes_setup.step.3": [
    "2f4220a7",
-   "在数据库的 <b>Rules</b>（规则）中，把文字替换为下面的文字，然后发布。"
+   "在数据库的 <b>规则（Rules）</b>中，把文字替换为下面的文字，然后发布。"
   ],
   "votes_setup.step.4": [
    "5bb19f18",
-   "在 <b>Authentication</b>（身份验证）中，点击 <b>Get started</b>（开始），然后开启 <b>Anonymous</b>（匿名）登录方式。"
+   "在 <b>身份验证（Authentication）</b>中，点击 <b>开始（Get started）</b>，然后开启 <b>匿名（Anonymous）</b>登录方式。"
   ],
   "votes_setup.step.5": [
    "df6ca418",
@@ -7239,15 +7239,15 @@
   ],
   "youtube.step.1": [
    "323eb62c",
-   "前往 <b>console.cloud.google.com</b>，用你的 Google 账号登录。点击左上角“Google Cloud”旁边的项目按钮，然后点击<b>新建项目</b>。随便起个名称，然后点击<b>创建</b>。准备好后，用同一个按钮选中它。你已有的项目也可以：改为选中它即可。"
+   "前往 <b>console.cloud.google.com</b>，用你的 Google 账号登录。点击左上角“Google Cloud”旁边的项目按钮，然后点击<b>新建项目（New project）</b>。随便起个名称，然后点击<b>创建（Create）</b>。准备好后，用同一个按钮选中它。你已有的项目也可以：改为选中它即可。"
   ],
   "youtube.step.2": [
    "6186ff5d",
-   "在顶部的搜索框中输入 <b>YouTube Data API v3</b>，打开它，然后点击<b>启用</b>。"
+   "在顶部的搜索框中输入 <b>YouTube Data API v3</b>，打开它，然后点击<b>启用（Enable）</b>。"
   ],
   "youtube.step.3": [
    "ee7bd5a4",
-   "在那个页面上，打开<b>凭据</b>标签页，点击<b>创建凭据</b>，然后选择 <b>API 密钥</b>，即使你已有其他密钥，也要新建一个。在“选择 API 限制”下，只勾选 <b>YouTube Data API v3</b>。让“应用限制”保持为<b>无</b>：Pressless 运行在你的电脑上，而不是网站上。点击<b>创建</b>，然后复制密钥。"
+   "在那个页面上，打开<b>凭据（Credentials）</b>标签页，点击<b>创建凭据（Create credentials）</b>，然后选择 <b>API 密钥（API key）</b>，即使你已有其他密钥，也要新建一个。在“选择 API 限制（Select API restrictions）”下，只勾选 <b>YouTube Data API v3</b>。让“应用限制（Application restrictions）”保持为<b>无（None）</b>：Pressless 运行在你的电脑上，而不是网站上。点击<b>创建（Create）</b>，然后复制密钥。"
   ],
   "youtube.step.4": [
    "14df0c94",

@@ -3095,7 +3095,7 @@
   ],
   "github_setup.how.3": [
    "53fb70b5",
-   "Klik op <b>Authorize</b> op de pagina van GitHub."
+   "Klik op <b>Autoriseren (Authorize)</b> op de pagina van GitHub."
   ],
   "github_setup.how.4": [
    "ab21827c",
@@ -3239,7 +3239,7 @@
   ],
   "google_setup.unverified": [
    "64e8c90d",
-   "Google controleert Pressless nog, dus het zegt dat het deze app niet heeft geverifieerd. Pressless leest alleen je bezoekersaantallen. Om door te gaan klik je op <strong>Geavanceerd</strong> en dan op <strong>Ga naar Pressless</strong>."
+   "Google controleert Pressless nog, dus het zegt dat het deze app niet heeft geverifieerd. Pressless leest alleen je bezoekersaantallen. Om door te gaan klik je op <strong>Geavanceerd (Advanced)</strong> en dan op <strong>Ga naar Pressless (Go to Pressless)</strong>."
   ],
   "google_setup.use": [
    "f86b5282",
@@ -5519,15 +5519,15 @@
   ],
   "setup.help.measurement_id.2": [
    "79104a28",
-   "Klik op <b>Admin</b>, het tandwiel linksonder."
+   "Klik op <b>Beheerder (Admin)</b>, het tandwiel linksonder."
   ],
   "setup.help.measurement_id.3": [
    "34eb63d7",
-   "Klik onder <b>Data collection and modification</b> op <b>Data streams</b> en dan op de stream van je site. Is er geen, klik dan op <b>Add stream</b>, dan op <b>Web</b>, en typ het adres van je site."
+   "Klik onder <b>Gegevensverzameling en -aanpassing (Data collection and modification)</b> op <b>Gegevensstreams (Data streams)</b> en dan op de stream van je site. Is er geen, klik dan op <b>Stream toevoegen (Add stream)</b>, dan op <b>Web</b>, en typ het adres van je site."
   ],
   "setup.help.measurement_id.4": [
    "e70ce3b9",
-   "Kopieer de <b>Measurement ID</b>. Die begint met G-."
+   "Kopieer de <b>Meet-ID (Measurement ID)</b>. Die begint met G-."
   ],
   "setup.help.repository": [
    "79cec522",
@@ -5539,11 +5539,11 @@
   ],
   "setup.help.site_address": [
    "1a26d74f",
-   "Het adres dat mensen typen om je site te bereiken, beginnend met https://. Open op GitHub de repository van je site en klik op <b>Settings</b>, dan op <b>Pages</b>: zodra de site live is, staat zijn adres daar."
+   "Het adres dat mensen typen om je site te bereiken, beginnend met https://. Open op GitHub de repository van je site en klik op <b>Instellingen (Settings)</b>, dan op <b>Pages</b>: zodra de site live is, staat zijn adres daar."
   ],
   "setup.help.site_address.named": [
    "0ff3494b",
-   "Een repository met de naam <b>jouw-naam.github.io</b> staat op https://jouw-naam.github.io. Elke andere naam staat op https://jouw-naam.github.io/<i>de-naam</i>/. Heb je je site een eigen domein gegeven onder <b>Custom domain</b> op die pagina, typ dan dat."
+   "Een repository met de naam <b>jouw-naam.github.io</b> staat op https://jouw-naam.github.io. Elke andere naam staat op https://jouw-naam.github.io/<i>de-naam</i>/. Heb je je site een eigen domein gegeven onder <b>Aangepast domein (Custom domain)</b> op die pagina, typ dan dat."
   ],
   "setup.help.site_description": [
    "50d940f5",
@@ -5567,11 +5567,11 @@
   ],
   "setup.hint.add_to_app": [
    "f73a10d7",
-   "Pressless heeft de repository gemaakt, maar de Pressless-app kan er nog niet bij. Klik op GitHub op je afbeelding, dan op Settings en dan op Applications. Klik op Configure naast Pressless App, klik op Select repositories, kies {repository} en klik op Save. Klik daarna opnieuw op Volgende."
+   "Pressless heeft de repository gemaakt, maar de Pressless-app kan er nog niet bij. Klik op GitHub op je afbeelding, dan op Instellingen (Settings) en dan op Toepassingen (Applications). Klik op Configureren (Configure) naast Pressless App, klik op Repository's selecteren (Select repositories), kies {repository} en klik op Opslaan (Save). Klik daarna opnieuw op Volgende."
   ],
   "setup.hint.app_cannot_reach": [
    "ed150a81",
-   "De Pressless-app kan niet bij deze repository. Klik op GitHub op je afbeelding, dan op Settings en dan op Applications, en controleer of de installatie van Pressless App hem omvat. Klik daarna opnieuw op Volgende."
+   "De Pressless-app kan niet bij deze repository. Klik op GitHub op je afbeelding, dan op Instellingen (Settings) en dan op Toepassingen (Applications), en controleer of de installatie van Pressless App hem omvat. Klik daarna opnieuw op Volgende."
   ],
   "setup.hint.elsewhere": [
    "6ce5b053",
@@ -5683,19 +5683,19 @@
   ],
   "setup.install.2": [
    "83eadfbb",
-   "Vraagt GitHub je een gebruiker te kiezen, klik dan op <b>Continue</b> naast <b>{account}</b>."
+   "Vraagt GitHub je een gebruiker te kiezen, klik dan op <b>Doorgaan (Continue)</b> naast <b>{account}</b>."
   ],
   "setup.install.3": [
    "ac4ea87e",
-   "Laat onder <b>for these repositories</b> <b>All repositories</b> gekozen. Pressless beperkt dit aan het eind."
+   "Laat onder <b>voor deze repository's (for these repositories)</b> <b>Alle repository's (All repositories)</b> gekozen. Pressless beperkt dit aan het eind."
   ],
   "setup.install.4": [
    "4d18a292",
-   "Klik op <b>Install</b>, kom dan hier terug en klik op <b>Volgende</b>."
+   "Klik op <b>Installeren (Install)</b>, kom dan hier terug en klik op <b>Volgende</b>."
   ],
   "setup.install.already": [
    "758303b8",
-   "Toont GitHub in plaats daarvan instellingen, zonder knop <b>Install</b>, dan heeft Pressless al toestemming. Kom hier terug en klik op <b>Volgende</b>."
+   "Toont GitHub in plaats daarvan instellingen, zonder knop <b>Installeren (Install)</b>, dan heeft Pressless al toestemming. Kom hier terug en klik op <b>Volgende</b>."
   ],
   "setup.install.happening": [
    "a77c1b3c",
@@ -5787,31 +5787,31 @@
   ],
   "setup.narrow": [
    "22dac239",
-   "De Pressless-app kan bij elke repository in je account. Zo laat je hem alleen bij die van je site: klik op GitHub op je afbeelding, dan op <b>Settings</b> en dan op <b>Applications</b>. Klik op <b>Configure</b> naast <b>Pressless App</b>, kies <b>Only select repositories</b>, kies <b>{repository}</b> en klik op <b>Save</b>."
+   "De Pressless-app kan bij elke repository in je account. Zo laat je hem alleen bij die van je site: klik op GitHub op je afbeelding, dan op <b>Instellingen (Settings)</b> en dan op <b>Toepassingen (Applications)</b>. Klik op <b>Configureren (Configure)</b> naast <b>Pressless App</b>, kies <b>Alleen geselecteerde repository's (Only select repositories)</b>, kies <b>{repository}</b> en klik op <b>Opslaan (Save)</b>."
   ],
   "setup.new_key.1": [
    "e7612ac1",
-   "Klik op GitHub rechtsboven op je afbeelding en dan op <b>Settings</b>."
+   "Klik op GitHub rechtsboven op je afbeelding en dan op <b>Instellingen (Settings)</b>."
   ],
   "setup.new_key.2": [
    "1ff5c047",
-   "Klik onderaan de lijst links op <b>Developer settings</b>, dan op <b>Personal access tokens</b> en dan op <b>Fine-grained tokens</b>."
+   "Klik onderaan de lijst links op <b>Ontwikkelaarsinstellingen (Developer settings)</b>, dan op <b>Persoonlijke toegangstokens (Personal access tokens)</b> en dan op <b>Fijnmazige tokens (Fine-grained tokens)</b>."
   ],
   "setup.new_key.3": [
    "0e2c490e",
-   "Klik op <b>Generate new token</b>. Noem hem <b>Pressless</b> en kies hoe lang hij geldig blijft. Is hij verlopen, maak dan op dezelfde manier een nieuwe en plak die in Instellingen."
+   "Klik op <b>Nieuw token genereren (Generate new token)</b>. Noem hem <b>Pressless</b> en kies hoe lang hij geldig blijft. Is hij verlopen, maak dan op dezelfde manier een nieuwe en plak die in Instellingen."
   ],
   "setup.new_key.4": [
    "0cc91817",
-   "Kies onder <b>Repository access</b> <b>Only select repositories</b> en dan de repository van je site."
+   "Kies onder <b>Toegang tot repository's (Repository access)</b> <b>Alleen geselecteerde repository's (Only select repositories)</b> en dan de repository van je site."
   ],
   "setup.new_key.5": [
    "a2b102d9",
-   "Zet onder <b>Repository permissions</b> <b>Contents</b>, <b>Pages</b> en <b>Administration</b> elk op <b>Read and write</b>. Pressless heeft Administration nodig om je site aan te zetten."
+   "Zet onder <b>Rechten voor repository's (Repository permissions)</b> <b>Inhoud (Contents)</b>, <b>Pages</b> en <b>Beheer (Administration)</b> elk op <b>Lezen en schrijven (Read and write)</b>. Pressless heeft Beheer nodig om je site aan te zetten."
   ],
   "setup.new_key.6": [
    "a2d8db20",
-   "Klik op <b>Generate token</b> en kopieer hem dan. GitHub toont hem maar één keer."
+   "Klik op <b>Token genereren (Generate token)</b> en kopieer hem dan. GitHub toont hem maar één keer."
   ],
   "setup.new_repository": [
    "5a37d17f",
@@ -5819,11 +5819,11 @@
   ],
   "setup.new_repository.1": [
    "696c612a",
-   "Open <a href=\"https://github.com/new\" target=\"_blank\" rel=\"noopener\">github.com/new</a>. Of klik op GitHub rechtsboven op de <b>+</b> en dan op <b>New repository</b>."
+   "Open <a href=\"https://github.com/new\" target=\"_blank\" rel=\"noopener\">github.com/new</a>. Of klik op GitHub rechtsboven op de <b>+</b> en dan op <b>Nieuwe repository (New repository)</b>."
   ],
   "setup.new_repository.2": [
    "9c107e11",
-   "Typ onder <b>Repository name</b> <b>{account}.github.io</b>. Het adres van je site is dan https://{account}.github.io. Elke andere naam kan ook en geeft https://{account}.github.io/<i>de-naam</i>/."
+   "Typ onder <b>Naam van de repository (Repository name)</b> <b>{account}.github.io</b>. Het adres van je site is dan https://{account}.github.io. Elke andere naam kan ook en geeft https://{account}.github.io/<i>de-naam</i>/."
   ],
   "setup.new_repository.3": [
    "fa131e81",
@@ -7087,11 +7087,11 @@
   ],
   "votes_setup.step.3": [
    "2f4220a7",
-   "Vervang bij de <b>Rules</b> van de database de tekst door de tekst hieronder en publiceer."
+   "Vervang bij de <b>Regels (Rules)</b> van de database de tekst door de tekst hieronder en publiceer."
   ],
   "votes_setup.step.4": [
    "5bb19f18",
-   "Klik bij <b>Authentication</b> op <b>Get started</b> en zet dan de aanmeldmethode <b>Anonymous</b> aan."
+   "Klik bij <b>Authenticatie (Authentication)</b> op <b>Aan de slag (Get started)</b> en zet dan de aanmeldmethode <b>Anoniem (Anonymous)</b> aan."
   ],
   "votes_setup.step.5": [
    "df6ca418",
@@ -7239,15 +7239,15 @@
   ],
   "youtube.step.1": [
    "323eb62c",
-   "Ga naar <b>console.cloud.google.com</b> en log in met je Google-account. Klik linksboven op de projectknop, naast \"Google Cloud\", en dan op <b>New project</b>. Geef het een willekeurige naam en klik op <b>Create</b>. Kies het met dezelfde knop zodra het klaar is. Een project dat je al hebt werkt ook: kies dat dan."
+   "Ga naar <b>console.cloud.google.com</b> en log in met je Google-account. Klik linksboven op de projectknop, naast \"Google Cloud\", en dan op <b>Nieuw project (New project)</b>. Geef het een willekeurige naam en klik op <b>Maken (Create)</b>. Kies het met dezelfde knop zodra het klaar is. Een project dat je al hebt werkt ook: kies dat dan."
   ],
   "youtube.step.2": [
    "6186ff5d",
-   "Typ in het zoekvak bovenaan <b>YouTube Data API v3</b>, open het en klik op <b>Enable</b>."
+   "Typ in het zoekvak bovenaan <b>YouTube Data API v3</b>, open het en klik op <b>Inschakelen (Enable)</b>."
   ],
   "youtube.step.3": [
    "ee7bd5a4",
-   "Open op die pagina het tabblad <b>Credentials</b> en klik op <b>Create credentials</b>, dan op <b>API key</b>, een nieuwe, ook als je er al andere hebt. Vink onder \"Select API restrictions\" alleen <b>YouTube Data API v3</b> aan. Laat \"Application restrictions\" op <b>None</b>: Pressless draait op je computer, niet op een website. Klik op <b>Create</b> en kopieer dan de sleutel."
+   "Open op die pagina het tabblad <b>Inloggegevens (Credentials)</b> en klik op <b>Inloggegevens maken (Create credentials)</b>, dan op <b>API-sleutel (API key)</b>, een nieuwe, ook als je er al andere hebt. Vink onder \"API-beperkingen selecteren (Select API restrictions)\" alleen <b>YouTube Data API v3</b> aan. Laat \"Toepassingsbeperkingen (Application restrictions)\" op <b>Geen (None)</b>: Pressless draait op je computer, niet op een website. Klik op <b>Maken (Create)</b> en kopieer dan de sleutel."
   ],
   "youtube.step.4": [
    "14df0c94",
