@@ -78,6 +78,9 @@ class Undone:
     demoted: tuple[str, ...]   # entries turned back into drafts
     kept: tuple[str, ...]      # addresses his own versions were kept under
     waiting: tuple[str, ...] = ()   # fixed pages taken off the site, kept waiting
+    # PRESS-0354 § 4.6: the host put its earlier version back, so what the
+    # Store keeps beyond it reaches the site with the next publish.
+    put_back: bool = False
 
 
 def undo(folder: Path, saved: settings.Settings, key: str, *,
@@ -110,6 +113,7 @@ def undo(folder: Path, saved: settings.Settings, key: str, *,
             # A host that keeps earlier versions puts one back; GitHub has the
             # reconciled Store published (PRESS-0354 § 4.2, § 4.6).
             outcome = host.step_back(saved, key, fetched, transport)    # step 6
+            put_back = outcome is not None
             if outcome is None:
                 outcome = publishing.publish(
                     folder, saved, key, entry=None, emptying=True,
@@ -132,7 +136,8 @@ def undo(folder: Path, saved: settings.Settings, key: str, *,
             raise
 
     return Undone(outcome, tuple(changed.restored),
-                  tuple(changed.demoted), tuple(changed.kept), tuple(changed.waiting))
+                  tuple(changed.demoted), tuple(changed.kept), tuple(changed.waiting),
+                  put_back)
 
 
 def empty_fetch(fetch: Path) -> None:
@@ -641,9 +646,10 @@ def _summary(result: Undone) -> str:
         pages = len(result.waiting)
         clauses.append(say("undo.waiting",
                            count=say_count(pages, "undo.one_page", "undo.pages")))
+    after = f" {say('undo.next_publish')}" if result.put_back else ""
     if not clauses:
-        return say("undo.unchanged")
-    return say("undo.summary", clauses=", ".join(clauses))
+        return say("undo.unchanged") + after
+    return say("undo.summary", clauses=", ".join(clauses)) + after
 
 
 def _count(number: int) -> str:

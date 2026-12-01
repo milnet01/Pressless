@@ -11,11 +11,13 @@ from __future__ import annotations
 
 import base64
 import contextlib
+import dataclasses
 import json
 from collections.abc import Iterator
 from pathlib import Path
 
 import pytest
+from test_netlify import API, SITE, FakeNetlify
 from test_publishing import _settings
 from test_setup import _Browser, _step
 from test_takein import KEY, REPOSITORY, _published, _Repository
@@ -315,3 +317,70 @@ def test_a_site_not_set_up_is_told_so(tmp_path, monkeypatch):
     assert status == 200 and 'name="domain"' not in page
 
 
+
+
+# ---------------------------------------------------- PRESS-0354 INV-17 ---
+
+
+class _OnNetlify(FakeNetlify):
+    """FakeNetlify taking a site's changes, and answering the new address."""
+
+    def __init__(self) -> None:
+        super().__init__()
+        self.changes: list[dict] = []
+
+    def request(self, method, url, body, headers):
+        if method == "PATCH" and url == f"{API}/sites/{SITE}":
+            self.requests.append((method, url, body))
+            self.changes.append(json.loads(body))
+            return 200, {}, b"{}"
+        if url.startswith(f"https://{OWN}/"):
+            self.requests.append((method, url, body))
+            return 200, {}, b"<html></html>"
+        return super().request(method, url, body, headers)
+
+
+def test_netlify_domain_never_asks_github(tmp_path, monkeypatch):
+    """PRESS-0354 INV-17: on a Netlify site the wizard shows Netlify's records,
+    sets the name on Netlify, and sends GitHub nothing. Breaks when a GitHub
+    record shows, or a request reaches api.github.com."""
+    monkeypatch.setattr(credentials, "read", lambda kind, folder, account: KEY)
+    _github, folder = _published(tmp_path)
+    settings.save(folder, dataclasses.replace(
+        _settings(folder), host="netlify", netlify_site=SITE, repository="",
+        site_address="https://sea.netlify.app",
+        credentials=dataclasses.replace(_settings(folder).credentials,
+                                        netlify_account="netlify")))
+    fake = _OnNetlify()
+    fake.seed({"index.html": b"<p>sea</p>"})
+    leads = {OWN: ["198.51.100.7"], "sea.netlify.app": ["198.51.100.7"]}
+    served = face.serve(folder)
+    try:
+        domain.register(served, folder, transport=fake,
+                        resolve=lambda name, _port: leads[name])
+        browser = _Browser(served)
+        change = _post(browser, "name", domain=OWN)
+        assert "sea.netlify.app" in change and domain.NETLIFY_CHALLENGE in change
+        assert not any(address in change for address in GITHUB_A)
+        assert fake.changes == []
+        shown = _next(browser, change)
+        assert fake.changes[0]["custom_domain"] == OWN
+        challenge = fake.changes[0]["txt_record_value"]
+        assert challenge and challenge in change and challenge in shown
+        assert "leads to Netlify" in shown
+        done = _next(browser, _next(browser, shown))
+    finally:
+        served.stop()
+    assert "Your site has its own domain name" in done
+    assert fake.changes[-1] == {"force_ssl": True}
+    assert settings.load(folder).site_address == f"https://{OWN}/"
+    assert not any(url.startswith(publisher.API) for _, url, _ in fake.requests)
+
+
+def test_netlify_records_for_a_whole_name():
+    """§ 4.9's table: a whole bought name points at Netlify's address and
+    carries no challenge; a part carries one."""
+    whole = domain.records("example.org", "", netlify_name="sea", challenge="abc")
+    assert domain.NETLIFY_APEX in whole and "netlify-challenge" not in whole
+    part = domain.records("blog.example.org", "", netlify_name="sea", challenge="abc")
+    assert "sea.netlify.app" in part and "abc" in part and domain.NETLIFY_APEX not in part

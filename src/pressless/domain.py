@@ -9,11 +9,20 @@ from __future__ import annotations
 
 import dataclasses
 import html
+import secrets
 import unicodedata
 from collections.abc import Callable
 from pathlib import Path
 
-from pressless import _public_suffixes, publisher, publishing, settings, takeover, wizard
+from pressless import (
+    _public_suffixes,
+    netlify,
+    publisher,
+    publishing,
+    settings,
+    takeover,
+    wizard,
+)
 from pressless.face import Face, Request, render_notices
 from pressless.words import say
 from pressless_import import fetch
@@ -27,7 +36,10 @@ _LABEL_LONGEST = 63
 _NAME_LONGEST = 253
 _CERTIFICATE_READY = "approved"
 _CERTIFICATE_FAILED = frozenset({"errored", "bad_authz", "dns_changed", "authorization_revoked"})
-_OWN_NAMES = ("github.io", "github.com")   # GitHub's, so never a person's own domain
+_OWN_NAMES = ("github.io", "github.com", "netlify.app")   # hosts', never a person's own
+# PRESS-0354 § 4.9: Netlify's load balancer, and the record proving a subdomain.
+NETLIFY_APEX = "75.2.60.5"
+NETLIFY_CHALLENGE = "netlify-challenge"
 # The full stops other alphabets type, which today's rules (UTS #46) read as ".".
 _OTHER_DOTS = ("\u3002", "\uff0e", "\uff61")
 
@@ -118,32 +130,77 @@ def _apex_rows() -> list[str]:
     return [_record_row("A", "@", address) for address in _APEX_ADDRESSES]
 
 
-def records(domain: str, repository: str) -> str:
-    """The records to copy to the seller, GitHub's own values: the address records
-    for a whole bought name, one CNAME for a part of one, and both for www, so the
-    bought name leads to the site too (PRESS-0342)."""
-    e = html.escape
-    host = f"{repository.split('/', 1)[0].lower()}.github.io"
+def _part(domain: str) -> tuple[str, str]:
+    """The bought name, and the part of it `domain` names ("" for the whole)."""
     whole = bought_name(domain) or domain
-    part = domain.removesuffix(whole).removesuffix(".")
+    return whole, domain.removesuffix(whole).removesuffix(".")
+
+
+def records(domain: str, repository: str, *, netlify_name: str | None = None,
+            challenge: str = "") -> str:
+    """The records to copy to the seller, the host's own values: the address records
+    for a whole bought name, one CNAME for a part of one, and both for www, so the
+    bought name leads to the site too (PRESS-0342). On Netlify, `netlify_name` is
+    the site's name there, and a part also carries `challenge` in a TXT record
+    (PRESS-0354 § 4.9)."""
+    e = html.escape
+    whole, part = _part(domain)
+    if netlify_name is None:
+        host = f"{repository.split('/', 1)[0].lower()}.github.io"
+        apex = _apex_rows()
+        own: list[str] = []
+    else:
+        host = f"{netlify_name}.netlify.app"
+        apex = [_record_row("A", "@", NETLIFY_APEX)]
+        own = [_record_row("TXT", NETLIFY_CHALLENGE, challenge)]
     if part == "www":
         return (f"<p>{say('domain.records.www', domain=e(domain), bought=e(whole))}</p>"
-                + _table([_record_row("CNAME", "www", host), *_apex_rows()]))
+                + _table([_record_row("CNAME", "www", host), *apex, *own]))
     if not part:
-        return (f"<p>{say('domain.records.whole', domain=e(domain))}</p>" + _table(_apex_rows()))
+        return (f"<p>{say('domain.records.whole', domain=e(domain))}</p>" + _table(apex))
     return (f"<p>{say('domain.records.part', domain=e(domain), bought=e(whole), part=e(part))}"
-            "</p>" + _table([_record_row("CNAME", part, host)]))
+            "</p>" + _table([_record_row("CNAME", part, host), *own]))
 
 
-def _where_it_leads(domain: str, resolve: fetch.Resolve) -> str:
-    """Where the name leads from this computer, as a words key."""
+def _addresses(name: str, resolve: fetch.Resolve) -> set[str]:
     try:
-        found = set(resolve(domain, 443))
+        return set(resolve(name, 443))
     except (OSError, UnicodeError):
-        found = set()
+        return set()
+
+
+def _where_it_leads(domain: str, resolve: fetch.Resolve, netlify_name: str | None = None) -> str:
+    """Where the name leads from this computer, as a words key. On Netlify a
+    whole name leads there where its only address is Netlify's, and a part
+    where it has the addresses its `.netlify.app` name has (§ 4.9)."""
+    found = _addresses(domain, resolve)
     if not found:
         return "domain.state.not_yet"
-    return "domain.state.ready" if found <= _GITHUB else "domain.state.elsewhere"
+    if netlify_name is None:
+        return "domain.state.ready" if found <= _GITHUB else "domain.state.elsewhere"
+    expected = ({NETLIFY_APEX} if not _part(domain)[1]
+                else _addresses(f"{netlify_name}.netlify.app", resolve))
+    return "domain.state.ready" if expected and found == expected else "domain.state.elsewhere"
+
+
+# PRESS-0354 § 4.2: the words a Netlify site reads in place of GitHub's.
+_ON_NETLIFY = {
+    "domain.change": "domain.change.netlify",
+    "domain.change.file": "domain.change.file.netlify",
+    "domain.change.gap": "domain.change.gap.netlify",
+    "domain.change.verify": "domain.change.verify.netlify",
+    "domain.set": "domain.set.netlify",
+    "domain.state.ready": "domain.state.ready.netlify",
+    "domain.state.elsewhere": "domain.state.elsewhere.netlify",
+    "domain.leave": "domain.leave.netlify",
+    "domain.secure": "domain.secure.netlify",
+    "domain.done.remove": "domain.done.remove.netlify",
+}
+
+
+def _words(host: str, key: str, **slots: str) -> str:
+    """`key`'s words, or its Netlify variant's on a Netlify site."""
+    return say(_ON_NETLIFY.get(key, key) if host == "netlify" else key, **slots)
 
 
 def _steps(face: Face, folder: Path, transport: publisher.Transport | None,
@@ -156,6 +213,16 @@ def _steps(face: Face, folder: Path, transport: publisher.Transport | None,
 
     def repository() -> str:
         return settings.load(folder).repository
+
+    def host() -> str:
+        return settings.load(folder).host
+
+    def shown_records(answers: wizard.Answers) -> str:
+        domain = answers.get("domain", "")
+        if host() == "netlify":
+            return records(domain, "", netlify_name=answers.get("netlify_name", ""),
+                           challenge=answers.get("challenge", ""))
+        return records(domain, repository())
 
     def show_name(answers: wizard.Answers, hint: wizard.Hint | None) -> str:
         return (f"<p>{say('domain.intro')}</p>"
@@ -171,6 +238,12 @@ def _steps(face: Face, folder: Path, transport: publisher.Transport | None,
             return wizard.Hint("", say("domain.hint.takeover"))
         try:
             saved, key = settings_and_key()
+            if saved.host == "netlify":
+                # PRESS-0354 § 4.9: the records name the site's Netlify name,
+                # and a part proves itself with a value made here, once.
+                return {**answers, "domain": domain,
+                        "netlify_name": netlify.site(saved, key, transport)["name"],
+                        "challenge": answers.get("challenge") or secrets.token_hex(16)}
             shown = publisher.pages(saved.repository, key, transport)
         except Exception as exc:  # noqa: BLE001 -- every failure is shown on the page
             return stopped(exc)
@@ -181,17 +254,27 @@ def _steps(face: Face, folder: Path, transport: publisher.Transport | None,
     def show_change(answers: wizard.Answers, _hint: wizard.Hint | None) -> str:
         e = html.escape
         domain = answers.get("domain", "")
-        rows = "".join(f"<li>{say(key, domain=e(domain))}</li>" for key in (
+        on = host()
+        rows = "".join(f"<li>{_words(on, key, domain=e(domain))}</li>" for key in (
             "domain.change.address", "domain.change.file", "domain.change.gap"))
-        return (f"<p>{say('domain.change')}</p><ul>{rows}</ul>"
-                + f"<p>{say('domain.change.ready')}</p>" + records(domain, repository())
-                + f"<p>{say('domain.change.verify')}</p>"
+        return (f"<p>{_words(on, 'domain.change')}</p><ul>{rows}</ul>"
+                + f"<p>{say('domain.change.ready')}</p>" + shown_records(answers)
+                + f"<p>{_words(on, 'domain.change.verify')}</p>"
                 + f"<p>{say('domain.change.next')}</p>")
 
     def check_change(answers: wizard.Answers):
         domain = answers.get("domain", "")
         try:
             saved, key = settings_and_key()
+            if saved.host == "netlify":
+                # § 4.9: Netlify keeps the name; no CNAME file is written.
+                part = _part(domain)[1]
+                netlify.change_site(saved, key, {"custom_domain": domain, **(
+                    {"txt_record_value": answers.get("challenge", "")} if part else {})},
+                    transport)
+                settings.save(folder, dataclasses.replace(
+                    saved, site_address=f"https://{domain}/"))
+                return answers
             publisher.set_domain(saved.repository, key, domain, transport)
             # A branch build keeps its CNAME file only while a publish leaves
             # it alone, so the domain joins the untouchable files.
@@ -204,18 +287,24 @@ def _steps(face: Face, folder: Path, transport: publisher.Transport | None,
 
     def show_records(answers: wizard.Answers, _hint: wizard.Hint | None) -> str:
         domain = answers.get("domain", "")
-        return (f"<p>{say('domain.set', domain=html.escape(domain))}</p>"
-                + records(domain, repository())
-                + f'<p id="domain-state">{say(_where_it_leads(domain, resolve))}</p>'
-                + f"<p>{say('domain.leave')}</p>")
+        on = host()
+        leads = _where_it_leads(domain, resolve, answers.get("netlify_name") if on == "netlify"
+                                else None)
+        return (f"<p>{_words(on, 'domain.set', domain=html.escape(domain))}</p>"
+                + shown_records(answers)
+                + f'<p id="domain-state">{_words(on, leads)}</p>'
+                + f"<p>{_words(on, 'domain.leave')}</p>")
 
     def show_secure(answers: wizard.Answers, _hint: wizard.Hint | None) -> str:
-        return f"<p>{say('domain.secure', domain=html.escape(answers.get('domain', '')))}</p>"
+        domain = html.escape(answers.get("domain", ""))
+        return f"<p>{_words(host(), 'domain.secure', domain=domain)}</p>"
 
     def check_secure(answers: wizard.Answers):
         domain = answers.get("domain", "")
         try:
             saved, key = settings_and_key()
+            if saved.host == "netlify":
+                return _secure_on_netlify(saved, key, domain, transport)
             shown = publisher.pages(saved.repository, key, transport)
             if not shown.https_enforced:
                 if shown.certificate in _CERTIFICATE_FAILED:
@@ -235,12 +324,24 @@ def _steps(face: Face, folder: Path, transport: publisher.Transport | None,
     )
 
 
-def _finished(domain: str) -> str:
+def _secure_on_netlify(saved: settings.Settings, key: str, domain: str,
+                       transport: publisher.Transport | None):
+    """§ 4.9: HTTPS is Netlify's. Once https://<domain>/ answers, Netlify is
+    told to send every visitor there."""
+    try:
+        (transport or publisher._Urllib()).request("GET", f"https://{domain}/", None, {})
+    except OSError:
+        return wizard.Hint("", say("domain.hint.certificate_wait.netlify"))
+    netlify.change_site(saved, key, {"force_ssl": True}, transport)
+    return wizard.Done(_finished(domain, saved.host))
+
+
+def _finished(domain: str, host: str = "github") -> str:
     e = html.escape
     address = e(f"https://{domain}/", quote=True)
     link = f'<a href="{address}">{e(domain)}</a>'
     return (f"<h1>{say('domain.done.heading')}</h1><p>{say('domain.done', link=link)}</p>"
-            f"<p>{say('domain.done.publish')}</p><p>{say('domain.done.remove')}</p>"
+            f"<p>{say('domain.done.publish')}</p><p>{_words(host, 'domain.done.remove')}</p>"
             f'<p class="nav"><a href="/">{say("face.your_site")}</a></p>')
 
 

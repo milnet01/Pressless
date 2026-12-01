@@ -71,6 +71,8 @@ from pressless import (  # noqa: E402 -- after the bridge's route, above
     look_screen,
     manager_link,
     manual,
+    netlify_move,
+    netlify_setup,
     os_reason,
     overview,
     page_editor,
@@ -432,6 +434,8 @@ def _serve_once(own: Path, updates: updating.Updates, icon: tray.Tray,
     try:
         setup.register(served, folder, own=own)
         github_setup.register(served, folder)
+        netlify_setup.register(served, folder)              # PRESS-0354
+        netlify_move.register(served, folder)
         google_setup.register(served, folder)
         votes_setup.register(served, folder)
         youtube_screen.register(served, folder)

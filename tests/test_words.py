@@ -344,6 +344,12 @@ NOT_SCREEN_WORDS: dict[str, dict[str, str]] = {
         "REPLACES": _FIELDS, "UNDONE": _FIELDS,
         "Escape": "a key's name, as the browser reports it",
     },
+    "netlify_signin.py": {
+        "Pressless": "the app's name",
+        "Netlify": "the host's name, where Netlify gives no person's name",
+        **dict.fromkeys(("Content-Type", "Content-Length", "Cache-Control",
+                         "Referrer-Policy"), _HTTP_HEADERS),
+    },
     "face.py": {
         "FILES_POLICY": "a Content-Security-Policy value",
         "_FRAMES_POLICY": "a Content-Security-Policy value",

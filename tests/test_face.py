@@ -218,7 +218,8 @@ def test_what_it_means_for_his_site() -> None:
     assert unchanged.words == UNCHANGED_WORDS
 
     for kind, sentence in face.SENTENCES.items():
-        expected = unknown if kind is publisher.OutcomeUnknown else unchanged
+        # PRESS-0354: Netlify's unknown outcome is publisher's, worded for Netlify.
+        expected = unknown if issubclass(kind, publisher.OutcomeUnknown) else unchanged
         assert sentence.site is expected, kind
 
     for publishing in (True, False):

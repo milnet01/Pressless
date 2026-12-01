@@ -248,6 +248,7 @@ _CHAT_NEXT = {
     # A publish builds the site first, so trying again is building again.
     "failure.publisher.SiteFolderMissing.next": "assistant.next.again",
     "failure.publisher.UnfetchablePath.next": "assistant.next.unfetchable",
+    "failure.netlify.UnsendablePath.next": "assistant.next.unsendable",     # PRESS-0354
     "failure.publishing.NothingToPublish.next": "assistant.next.nothing_to_publish",
     "failure.publishing.TakeoverOwed.next": "assistant.next.takeover",
     "failure.publishing.WouldReplaceASite.next": "assistant.next.would_replace",
@@ -637,7 +638,8 @@ class _Door:
             else:
                 shown = publishing.press_preview(folder, transport=self.transport)
             return {"pages": sorted(shown.pages.values()), "added": shown.added,
-                    "removed": shown.removed, "lines": lines}
+                    "removed": shown.removed,
+                    "lines": [*lines, shown.allowance] if shown.allowance else lines}
         if tool == "undo_last_publish":
             lines.append(say("assistant.box.undo"))
         elif tool in ("remove_page", "rename_page"):

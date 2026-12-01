@@ -176,6 +176,47 @@ _WORDS: dict[str, str] = {
         "Something Pressless needed from GitHub was not there."
     ),
     "failure.publisher.RemoteStateMissing.next": "Try again.",
+    # PRESS-0354: Netlify's own kind of each publishing failure.
+    "failure.netlify.Unexpected.what": "Netlify answered in a way Pressless did not expect.",
+    "failure.netlify.Unreachable.what": "Pressless could not reach Netlify.",
+    "failure.netlify.OutcomeUnknown.what": (
+        "Netlify's answer did not say whether your site was updated."
+    ),
+    "failure.netlify.NotAllowed.what": "Netlify would not let Pressless do that.",
+    "failure.netlify.NotAllowed.next": (
+        "Sign in to Netlify again in Settings with the account that owns the site, then "
+        "try again."
+    ),
+    "failure.netlify.SignInAgain.what": "Netlify would not accept Pressless's sign-in.",
+    "failure.netlify.SignInAgain.next": "Sign in to Netlify again, then try again.",
+    "failure.netlify.SignInAgain.link": "Sign in to Netlify again",
+    "failure.netlify.RateLimited.what": "Netlify asked Pressless to slow down.",
+    "failure.netlify.Missing.what": "Something Pressless needed from Netlify was not there.",
+    "failure.netlify.NoEarlier.what": (
+        "Netlify holds no earlier version of your site that Pressless can go back to."
+    ),
+    "failure.netlify.PreviousGone.what": "Netlify no longer keeps the earlier version.",
+    "failure.netlify.PreviousGone.next": (
+        "Nothing was changed. Netlify keeps earlier versions for 30 days."
+    ),
+    "failure.netlify.UnsendablePath.what": (
+        "A file in your site has a #, a ? or an unusual character in its name, which "
+        "Netlify cannot be sent."
+    ),
+    "failure.netlify.UnsendablePath.next": (
+        "Rename the file named in the details below, then click Press to site again."
+    ),
+    "failure.netlify.DeployFailed.what": "Netlify refused the publish.",
+    "failure.netlify.NameTaken.what": "That name is taken on Netlify.",
+    "failure.netlify.NameTaken.next": "Choose another name.",
+    "failure.netlify_signin.PortTaken.what": (
+        "Another program is using the port Netlify returns to."
+    ),
+    "failure.netlify_signin.PortTaken.next": (
+        "Close that program, or wait a minute, then press Next to try again."
+    ),
+    "failure.netlify_signin.NotFinished.what": "Sign-in was not finished.",
+    "failure.netlify_signin.NotFinished.next": "Press Next to try again.",
     "failure.github_signin.Pending.what": "GitHub has not heard from you yet.",
     "failure.github_signin.Pending.next": (
         "Type the code on GitHub's page, click Authorize, then try again."
@@ -503,6 +544,21 @@ _WORDS: dict[str, str] = {
     # The box before a press (pressing.py, PRESS-0345).
     "script.press.checking": "Checking what will change on your site…",
     "script.plan.title": "Before your site changes",
+    "publishing.allowance_one": (
+        "Published to Netlify {count} time in the last 30 days. The free plan allows about "
+        "20 publishes a month across your whole account, fewer when your site is busy."
+    ),
+    "publishing.allowance": (
+        "Published to Netlify {count} times in the last 30 days. The free plan allows about "
+        "20 publishes a month across your whole account, fewer when your site is busy."
+    ),
+    "publishing.allowance.warning": (
+        "If the allowance runs out, Netlify takes every site on the account offline until "
+        "next month."
+    ),
+    "publishing.allowance.unknown": (
+        "Pressless could not ask Netlify how many publishes are left."
+    ),
     "script.plan.pages": "These pages will change:",
     "script.plan.added_one": "{count} other file will be added or changed.",
     "script.plan.added": "{count} other files will be added or changed.",
@@ -908,6 +964,10 @@ _WORDS: dict[str, str] = {
     # What Undo the last press did (undo.py), one clause each.
     "undo.summary": "Your site is back the way it was: {clauses}.",
     "undo.unchanged": "Your site was already as it was before the last publish.",
+    "undo.next_publish": (
+        "Netlify put the earlier version back. Anything newer that your files still hold, "
+        "such as a template, reaches your site with your next publish."
+    ),
     "undo.restored": "{count} put back",
     "undo.demoted_one": "{count} turned back into a draft",
     "undo.demoted_many": "{count} turned back into drafts",
@@ -1007,6 +1067,29 @@ _WORDS: dict[str, str] = {
     # Signing in to GitHub (github_setup.py), and the links its page shares with Google's.
     "setup.back": "Back to Settings",
     "setup.first": "Set up Pressless first, <a href=\"/setup\">on the setup page</a>.",
+    "netlify_setup.title": "Sign in to Netlify",
+    "netlify_setup.unavailable": "This copy of Pressless cannot sign in to Netlify.",
+    "netlify_setup.how": (
+        "Pressless signs in to Netlify in your browser. It never sees your password."
+    ),
+    "netlify_setup.how.1": "Press <b>Next</b>. Pressless shows a link to Netlify.",
+    "netlify_setup.how.2": (
+        "Open the link, sign in to Netlify if it asks, and click <b>Authorize</b>."
+    ),
+    "netlify_setup.how.3": "Come back here and press <b>Next</b>.",
+    "netlify_setup.open_it": "Open the link below, then come back here and press Next.",
+    "netlify_setup.open_link": "Open Netlify's sign-in page",
+    "netlify_setup.not_heard": (
+        "Netlify has not sent Pressless your sign-in yet. Finish signing in on Netlify's "
+        "page, then press Next."
+    ),
+    "netlify_setup.not_finished": "Sign-in was not finished. Press Next to try again.",
+    "netlify_setup.signed_in": "Signed in to Netlify as {name}.",
+    "netlify_setup.back.working": "Finishing your sign-in…",
+    "netlify_setup.back.done": "Signed in. Go back to Pressless and press Next.",
+    "netlify_setup.back.not_done": (
+        "Sign-in was not finished. Go back to Pressless and try again."
+    ),
     "github_setup.title": "Sign in to GitHub",
     "github_setup.unavailable": (
         "This copy of Pressless cannot sign in to GitHub. Paste a publishing key in Settings "
@@ -1030,6 +1113,7 @@ _WORDS: dict[str, str] = {
     # The secret a credential failure names (PRESS-0011 § 4.2).
     "failure.secret.publishing_key": "your publishing key",
     "failure.secret.github_sign_in": "your GitHub sign-in",
+    "failure.secret.netlify_sign_in": "your Netlify sign-in",
     "failure.secret.google_sign_in": "your Google sign-in",
     "failure.secret.youtube_key": "your YouTube key",
     "failure.youtube.YouTubeError.what": "YouTube answered in a way Pressless did not expect.",
@@ -1128,6 +1212,58 @@ _WORDS: dict[str, str] = {
     ),
     # Setup: the first-run wizard, Settings and the shortcuts (setup.py).
     "setup.step.welcome": "Set up Pressless",
+    "move.title": "Move this site to Netlify",
+    "move.explain": (
+        "Pressless can publish this site to Netlify instead of GitHub. You sign in to "
+        "Netlify, name the site there, and Pressless publishes it."
+    ),
+    "move.limit": (
+        "Netlify's free plan allows about 20 publishes a month across your whole account. "
+        "If the allowance runs out, Netlify takes every site on the account offline until "
+        "next month."
+    ),
+    "move.github_stays": (
+        "Your site on GitHub stays online and unchanged until you remove it yourself. "
+        "Pressless never removes it."
+    ),
+    "move.left": "These files on GitHub were not made by Pressless, and stay on GitHub:",
+    "move.dns_changes": (
+        "Your site has its own address. After the move, its DNS records must change to "
+        "point at Netlify; Pressless shows you which."
+    ),
+    "move.step.move": "Move",
+    "move.ready": (
+        "Press Next to publish your site to Netlify. Pressless switches to Netlify only "
+        "once Netlify says the site is live."
+    ),
+    "move.done": "Your site is on Netlify.",
+    "move.done.address": "Its address is {link}.",
+    "move.done.github": "Your site on GitHub is still there, unchanged.",
+    "move.done.dns": "Change your address's DNS records to the ones below.",
+    "move.already": "This site is already published to Netlify.",
+    "setup.move_netlify": "Move this site to Netlify",
+    "setup.netlify_again": "Sign in to Netlify again",
+    "setup.step.host": "Where your site lives",
+    "setup.host.explain": (
+        "Pressless publishes your site to a free host. You can move a GitHub site to "
+        "Netlify later in Settings."
+    ),
+    "setup.host.github": "GitHub",
+    "setup.host.github.cost": "No limit on how often you publish.",
+    "setup.host.netlify": "Netlify",
+    "setup.host.netlify.cost": "About 20 publishes a month on the free plan.",
+    "setup.hint.choose_host": "Choose GitHub or Netlify.",
+    "setup.step.netlify_name": "Your site's name on Netlify",
+    "setup.netlify_name.explain": (
+        "Your site's address will be this name followed by .netlify.app. Use lowercase "
+        "letters, numbers and hyphens."
+    ),
+    "setup.netlify_name.label": "Name",
+    "setup.hint.netlify_name": (
+        "Use only lowercase letters, numbers and hyphens, not starting or ending with a "
+        "hyphen, and at most 63 of them."
+    ),
+    "setup.hint.netlify_taken": "That name is taken on Netlify. Choose another name.",
     "setup.step.account": "A GitHub account",
     "setup.step.repository": "A home for your site",
     "setup.step.key": "A key for Pressless",
@@ -1403,6 +1539,43 @@ _WORDS: dict[str, str] = {
     "domain.hint.certificate_failed": (
         "GitHub could not make the certificate. Check that your domain seller has only the "
         "records shown on the step before, then wait and press Next again."
+    ),
+    # PRESS-0354 § 4.9: the same steps on a Netlify site.
+    "domain.change.netlify": "Pressing Next changes these on Netlify:",
+    "domain.change.file.netlify": "Netlify keeps the name. Nothing is added to your site's files.",
+    "domain.change.gap.netlify": (
+        "Your site's .netlify.app address keeps working. Until your domain seller has the "
+        "records below, {domain} does not open your site."
+    ),
+    "domain.change.verify.netlify": (
+        "Netlify checks that the name is yours through the records below."
+    ),
+    "domain.set.netlify": (
+        "Netlify now knows your site belongs at {domain}. Enter these at your domain seller now:"
+    ),
+    "domain.state.ready.netlify": (
+        "The name now leads to Netlify, as far as this computer can see."
+    ),
+    "domain.state.elsewhere.netlify": (
+        "The name leads somewhere besides Netlify. Check for another record, unless you "
+        "use a service such as Cloudflare in front of your site."
+    ),
+    "domain.leave.netlify": (
+        "You can close this and come back. Settings, then Use your own domain name, opens this "
+        "step again. Press Next when the name leads to Netlify."
+    ),
+    "domain.secure.netlify": (
+        "Netlify now makes a security certificate for {domain}, which lets it open with "
+        "https. It can take a while after the name leads to Netlify. Press Next to check. "
+        "If it is ready, Pressless switches the secure address on."
+    ),
+    "domain.hint.certificate_wait.netlify": (
+        "The secure address does not answer yet. Nothing is wrong, and you can leave and come "
+        "back. It can take up to 24 hours."
+    ),
+    "domain.done.remove.netlify": (
+        "To stop using this name, remove it in your site's domain settings on Netlify, then "
+        "change your site's address in Settings."
     ),
     "domain.done.heading": "Your site has its own domain name",
     "domain.done": "Your site's address is now {link}, and it opens securely.",
@@ -2132,6 +2305,9 @@ _WORDS: dict[str, str] = {
     "assistant.next.unfetchable": (
         "{log} names the file. The writer renames it on the site and publishes; then ask "
         "again."
+    ),
+    "assistant.next.unsendable": (
+        "{log} names the file. The writer renames it in the site and publishes again."
     ),
     "assistant.next.nothing_to_publish": (
         "Publish an entry first, or the writer turns the journal off on Pressless's Journal "

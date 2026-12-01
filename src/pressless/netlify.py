@@ -49,6 +49,43 @@ class NameTaken(publisher.PublishError):
     """Another Netlify site already has the name."""
 
 
+# Netlify's own kind of each publisher failure. The Face words a failure by
+# its exact class, so each says "Netlify" where publisher's says "GitHub",
+# while every caller that catches publisher's class still catches it.
+
+
+class Unexpected(publisher.PublishError):
+    """Netlify answered in a way Pressless does not read."""
+
+
+class Unreachable(publisher.Unreachable):
+    """No answer from Netlify, before anything changed."""
+
+
+class OutcomeUnknown(publisher.OutcomeUnknown):
+    """A write to Netlify whose result is unknown."""
+
+
+class NotAllowed(publisher.Refused):
+    """Netlify refused the request (403)."""
+
+
+class SignInAgain(publisher.SignInRefused):
+    """Netlify refused the pass (401): sign in again (§ 4.3 step 5)."""
+
+
+class RateLimited(publisher.RateLimited):
+    """Netlify asked Pressless to slow down, and retrying did not clear it."""
+
+
+class Missing(publisher.RemoteStateMissing):
+    """Something asked of Netlify is not there."""
+
+
+class NoEarlier(publisher.NoPreviousState):
+    """Netlify holds no earlier version Pressless can put back."""
+
+
 def _now() -> datetime:
     """Read at call time, so a test can fix the clock."""
     return datetime.now(UTC)
@@ -120,7 +157,7 @@ class Netlify:
         earlier = [deploy for deploy in _ready_deploys(session, site)
                    if deploy.get("id") != live and deploy.get("published_at")]
         if not earlier:
-            raise publisher.NoPreviousState("Netlify holds no earlier version of the site")
+            raise NoEarlier("Netlify holds no earlier version of the site")
         previous = max(earlier, key=lambda deploy: _when(deploy["published_at"]))
         previous_id = _field(previous, "id", "the earlier deploy")
         base = _deploy_address(previous)
@@ -128,9 +165,9 @@ class Netlify:
         if listing is None:
             try:
                 session.json("GET", f"{API}/deploys/{previous_id}")
-            except publisher.RemoteStateMissing:
+            except Missing:
                 raise PreviousGone("Netlify no longer keeps the earlier version") from None
-            raise publisher.NoPreviousState(
+            raise NoEarlier(
                 "the earlier version on Netlify was not published by Pressless")
         files = _read_list(listing)
         wanted = sorted(path for path in files
@@ -141,7 +178,7 @@ class Netlify:
             progress.count("progress.downloading", index, len(wanted))
             data = session.download(f"{base}/{urllib.parse.quote(path)}")
             if data is None or _sha1(data) != files[path]:
-                raise publisher.RemoteStateMissing(
+                raise Missing(
                     f"{path} of the earlier version on Netlify could not be read")
             target = into / path
             if not publisher._within_folder(target, into):
@@ -175,16 +212,34 @@ class Netlify:
 
 
 def create_site(name: str, key: str, transport: publisher.Transport | None = None) -> dict:
-    """§ 4.4: a new Netlify site serving files as built. Raises NameTaken
-    where the name is another site's."""
+    """§ 4.4: a new Netlify site serving files as built, answered with at
+    least its `id` and `ssl_url`. Raises NameTaken where the name is another
+    site's."""
     status, made = _Session(transport, key).call(
         "POST", f"{API}/sites", passing={422},
         payload={"name": name, "processing_settings": {"html": {"pretty_urls": False}}})
     if status == 422:
         if "subdomain" in made.decode("utf-8", "replace"):
             raise NameTaken(f"the name {name} is taken on Netlify")
-        raise publisher.PublishError(f"Netlify refused the name {name}")
-    return _parse(made)
+        raise Unexpected(f"Netlify refused the name {name}")
+    site = _parse(made)
+    _field(site, "id", "the new site")
+    _field(site, "ssl_url", "the new site's address")
+    return site
+
+
+def site(saved: Settings, key: str, transport: publisher.Transport | None = None) -> dict:
+    """The Netlify site as Netlify describes it: its `name` among the rest."""
+    shown = _Session(transport, key).json("GET", f"{API}/sites/{saved.netlify_site}")
+    _field(shown, "name", "the site's name")
+    return shown
+
+
+def change_site(saved: Settings, key: str, fields: dict,
+                transport: publisher.Transport | None = None) -> None:
+    """§ 4.9: set `fields` on the Netlify site, such as its custom domain."""
+    _Session(transport, key).json("PATCH", f"{API}/sites/{saved.netlify_site}",
+                                  payload=fields)
 
 
 # --------------------------------------------------------------- publishing --
@@ -236,7 +291,7 @@ def _live_files(session: _Session, site: str | None) -> dict[str, str]:
     """§ 4.4 step 2: the live deploy's paths and SHA1s."""
     listing = session.json("GET", f"{API}/sites/{site}/files")
     if not isinstance(listing, list):
-        raise publisher.PublishError("Netlify's list of the site's files is not readable")
+        raise Unexpected("Netlify's list of the site's files is not readable")
     return {entry["path"].lstrip("/"): entry["sha"] for entry in listing
             if isinstance(entry, dict) and isinstance(entry.get("path"), str)
             and isinstance(entry.get("sha"), str)}
@@ -254,7 +309,7 @@ def _upload(session: _Session, deploy_id: str, required: list[str], full: dict[s
         progress.count("progress.sending", index, len(required))
         path = first.get(sha)
         if path is None or (path != FILE_LIST and path not in built):
-            raise publisher.PublishError("Netlify asked for a file Pressless did not send")
+            raise Unexpected("Netlify asked for a file Pressless did not send")
         if path == FILE_LIST:
             data = listed
         else:
@@ -285,7 +340,7 @@ def _wait_for(session: _Session, deploy_id: str, wanted: set[str],
             reason = deploy.get("error_message") or "no reason given"
             raise DeployFailed(f"Netlify refused the publish: {reason}")
         if waited >= READY_WITHIN:
-            raise publisher.PublishError(
+            raise Unexpected(
                 f"Netlify had not finished the publish after {READY_WITHIN:.0f}s")
         session.pause(POLL_SECONDS)
         waited += POLL_SECONDS
@@ -293,7 +348,7 @@ def _wait_for(session: _Session, deploy_id: str, wanted: set[str],
 
 
 def _unknown(exc: publisher.PublishError) -> publisher.OutcomeUnknown:
-    return publisher.OutcomeUnknown(f"after the last write to Netlify, {exc}")
+    return OutcomeUnknown(f"after the last write to Netlify, {exc}")
 
 
 # --------------------------------------------------------------------- undo --
@@ -309,7 +364,7 @@ def _ready_deploys(session: _Session, site: str | None, *,
             "GET", f"{API}/sites/{site}/deploys?production=true&state=ready"
                    f"&page={page}&per_page={PER_PAGE}")
         if not isinstance(shown, list):
-            raise publisher.PublishError("Netlify's list of deploys is not readable")
+            raise Unexpected("Netlify's list of deploys is not readable")
         held.extend(deploy for deploy in shown if isinstance(deploy, dict))
         if len(shown) < PER_PAGE or (since is not None and shown and isinstance(
                 shown[-1], dict) and _when(shown[-1].get("created_at")) < since):
@@ -323,7 +378,7 @@ def _deploy_address(deploy: dict) -> str:
     parts = urllib.parse.urlsplit(address if isinstance(address, str) else "")
     if parts.scheme != "https" or not (parts.hostname or "").endswith(DEPLOY_HOSTS) \
             or parts.path.strip("/") or parts.query:
-        raise publisher.RemoteStateMissing(
+        raise Missing(
             "the earlier version on Netlify is not at a Netlify address")
     return f"https://{parts.hostname}"
 
@@ -338,7 +393,7 @@ def _read_list(data: bytes) -> dict[str, str]:
     files = held.get("files") if isinstance(held, dict) and held.get("format") == 1 else None
     if not isinstance(files, dict) or not all(
             isinstance(p, str) and isinstance(s, str) for p, s in files.items()):
-        raise publisher.NoPreviousState(
+        raise NoEarlier(
             "the earlier version on Netlify carries no list Pressless can read")
     return {path.lstrip("/"): sha for path, sha in files.items()}
 
@@ -369,7 +424,7 @@ class _Session:
             return _parse(data)
         except publisher.PublishError:
             if unknown:
-                raise publisher.OutcomeUnknown(
+                raise OutcomeUnknown(
                     f"Netlify's answer to {method} {_where(url)} is not readable") from None
             raise
 
@@ -404,7 +459,7 @@ class _Session:
                 status, answered_headers, answer = self._client.request(
                     method, url, body, headers)
             except OSError as exc:
-                failure = publisher.OutcomeUnknown if unknown else publisher.Unreachable
+                failure = OutcomeUnknown if unknown else Unreachable
                 raise failure(f"no answer from Netlify for {where} "
                               f"({type(exc).__name__})") from None
             hint = publisher._retry_hint(status, answered_headers, answer)
@@ -417,14 +472,14 @@ class _Session:
                     continue
                 attempts += 1
                 if hint.seconds > publisher.MAX_WAIT_SECONDS or attempts > publisher.MAX_RETRIES:
-                    raise publisher.RateLimited(f"Netlify asked us to wait on {where}")
+                    raise RateLimited(f"Netlify asked us to wait on {where}")
                 self._client.wait(min(hint.seconds * publisher.RETRY_BACKOFF ** (attempts - 1),
                                       publisher.MAX_WAIT_SECONDS))
                 continue
             if 200 <= status < 300 or status in passing:
                 return status, answer
             if unknown and status >= 500:
-                raise publisher.OutcomeUnknown(
+                raise OutcomeUnknown(
                     f"Netlify answered {status} to {where}, so whether it was applied "
                     f"is unknown")
             raise _failure(status, where)
@@ -447,12 +502,12 @@ def _failure(status: int, where: str) -> publisher.PublishError:
     """The typed failure for a status. A 401 is a pass to sign in again for
     (§ 4.3 step 5)."""
     if status == 401:
-        return publisher.SignInRefused(f"Netlify refused the sign-in for {where}")
+        return SignInAgain(f"Netlify refused the sign-in for {where}")
     if status == 403:
-        return publisher.Refused(f"Netlify refused {where}")
+        return NotAllowed(f"Netlify refused {where}")
     if status == 404:
-        return publisher.RemoteStateMissing(f"Netlify has nothing at {where}")
-    return publisher.PublishError(f"Netlify answered {status} for {where}")
+        return Missing(f"Netlify has nothing at {where}")
+    return Unexpected(f"Netlify answered {status} for {where}")
 
 
 def _where(url: str) -> str:
@@ -465,13 +520,13 @@ def _parse(data: bytes):
     try:
         return json.loads(data or b"{}")
     except (ValueError, RecursionError):
-        raise publisher.PublishError("Netlify's answer is not valid JSON") from None
+        raise Unexpected("Netlify's answer is not valid JSON") from None
 
 
 def _field(mapping, key: str, what: str) -> str:
     value = mapping.get(key) if isinstance(mapping, dict) else None
     if not isinstance(value, str) or not value:
-        raise publisher.PublishError(f"Netlify's answer does not name {what}")
+        raise Unexpected(f"Netlify's answer does not name {what}")
     return value
 
 

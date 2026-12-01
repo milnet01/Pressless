@@ -35,6 +35,9 @@ from pressless import (
     google_signin,
     import_report,
     look,
+    netlify_move,
+    netlify_setup,
+    netlify_signin,
     photographs,
     pressing,
     publisher,
@@ -272,11 +275,11 @@ def _submit(face: Face, folder: Path, saved: settings.Settings,
     if hints:
         return _elsewhere(hints, section) + _form(
             values, hints, google_on=_google_on(saved), start=start, look=answers["look"],
-            signed_in=_signed_in(folder, saved), section=section)
+            signed_in=_signed_in(folder, saved), section=section, host=saved.host)
 
     # § 4.6 step 1: the key in hand, or the pass a sign-in buys (PRESS-0231).
     key = typed_key
-    if not key:
+    if not key and saved.host == "github":   # a Netlify site's save asks GitHub nothing
         try:
             key = github_setup.token(folder, saved.credentials.store,
                                      saved.credentials.github_account)
@@ -295,7 +298,7 @@ def _submit(face: Face, folder: Path, saved: settings.Settings,
         missing = {"repository": say("setup.hint.no_such_repository")}
         return _elsewhere(missing, section) + _form(
             values, missing, google_on=_google_on(saved), start=start, look=answers["look"],
-            signed_in=_signed_in(folder, saved), section=section)
+            signed_in=_signed_in(folder, saved), section=section, host=saved.host)
     return done.page if isinstance(done, _Saved) else done
 
 
@@ -340,9 +343,11 @@ def _save_sequence(face: Face, folder: Path, candidate: settings.Settings,
     `owned` names the settings fields a Settings save writes; every other one
     is taken from the file as it stands at the save (`_onto_saved_now`). None
     is first run's, whose save writes the whole file."""
-    # Step 2: ask GitHub.
+    # Step 2: ask GitHub. A site set up on Netlify was just made, empty
+    # (PRESS-0354 § 4.7).
     try:
-        entries = publisher.root_entries(candidate, key, transport)
+        entries = (() if candidate.host == "netlify"
+                   else publisher.root_entries(candidate, key, transport))
     except publisher.RemoteStateMissing as exc:
         # root_entries reads commits/HEAD first, and a 404 there is this type,
         # never RepositoryMissing (§ 4.6 step 2).
@@ -608,6 +613,8 @@ def _candidate(folder: Path, saved: settings.Settings | None,
         measurement_id=values["measurement_id"] or None,   # PRESS-0199 § 4.4
         votes=None if saved is None else saved.votes,      # PRESS-0211 § 4.1
         youtube_channel=None if saved is None else saved.youtube_channel,   # PRESS-0081 § 4.1
+        host="github" if saved is None else saved.host,                     # PRESS-0354 § 4.1
+        netlify_site=None if saved is None else saved.netlify_site,
     )
 
 
@@ -678,6 +685,16 @@ def follow_the_folder(folder: Path) -> None:
             pass        # the press names the folder it cannot use
 
 
+def _netlify_link(host: str) -> str:
+    """PRESS-0354 § 4.8: a GitHub site may move to Netlify, and a Netlify
+    site signs in to Netlify again, where this copy carries the app."""
+    if not netlify_signin.available():
+        return ""
+    if host == "netlify":
+        return f'<p><a href="{netlify_setup.PAGE}">{say("setup.netlify_again")}</a></p>'
+    return f'<p><a href="{netlify_move.ADDRESS}">{say("setup.move_netlify")}</a></p>'
+
+
 def _credential_failure(face: Face, failure: Exception,
                         noun: str = "failure.secret.publishing_key") -> str:
     fragment = face.fail(failure, publishing=False, secret=say(noun))
@@ -688,7 +705,7 @@ def _credential_failure(face: Face, failure: Exception,
 
 def _form(values: dict[str, str], hints: dict[str, str], *,
           google_on: bool = False, start: bool | None = None, look: str = "",
-          signed_in: bool = False, section: str | None = None) -> str:
+          signed_in: bool = False, section: str | None = None, host: str = "github") -> str:
     """The Settings form: one section's (PRESS-0353 § 4.5), or with `section`
     None every field at once, which POST /setup still takes. `start` is None
     where the starter site is not offered, else whether its box is ticked
@@ -726,7 +743,8 @@ def _form(values: dict[str, str], hints: dict[str, str], *,
                  + f"<p>{say('setup.key_kept')}</p>"
                  + field("key", say("setup.field.key"), "password"))
     links = (
-        (f'<p><a href="{domain.ADDRESS}">{say("domain.settings_link")}</a></p>'
+        (_netlify_link(host) if shown("connection") else "")
+        + (f'<p><a href="{domain.ADDRESS}">{say("domain.settings_link")}</a></p>'
          if shown("address") else "")
         + (_google_link(google_on) if shown("visitors") else "")
         + (f'<p><a href="{votes.ADDRESS}">{say("votes_setup.settings_link")}</a></p>'
@@ -812,7 +830,7 @@ def _section(face: Face, folder: Path, request: Request, name: str,
     if request.method != "POST":
         return render_notices(notices) + _form(
             values, {}, google_on=_google_on(saved), start=False if offer else None,
-            signed_in=_signed_in(folder, saved), section=name)
+            signed_in=_signed_in(folder, saved), section=name, host=saved.host)
     posted = _read_answers(request)
     answers = {**values, "key": "", "start": "", "look": ""}
     answers.update({field: posted[field] for field in _SECTION_FIELDS[name]})
@@ -837,7 +855,7 @@ def _section_saved(folder: Path, final: settings.Settings, name: str) -> str:
     """The section again, as saved, under a line saying so."""
     return (message_box("section-saved", f"<p>{say('setup.section.saved')}</p>")
             + _form(_values_from(folder, final), {}, google_on=_google_on(final),
-                    signed_in=_signed_in(folder, final), section=name))
+                    signed_in=_signed_in(folder, final), section=name, host=final.host))
 
 
 def _language_row(values: dict[str, str], hints: dict[str, str]) -> str:
@@ -1318,10 +1336,18 @@ def _first_run_wizard(face: Face, folder: Path, transport: publisher.Transport |
         candidate = dataclasses.replace(
             candidate, credentials=dataclasses.replace(
                 candidate.credentials, store=store_kind, github_account=filed_under(answers)))
+        if on_netlify(answers):
+            candidate = dataclasses.replace(
+                candidate, repository="", host="netlify",
+                netlify_site=answers.get("netlify_site") or None,
+                credentials=dataclasses.replace(
+                    candidate.credentials,
+                    netlify_account=answers.get("netlify_account") or None))
         problem = refused(candidate)
         if problem is not None:
             return wizard.Stop(face.fail(problem, publishing=False))
-        key = key_for(answers)
+        # A Netlify site's save asks nothing of a host, so it needs no key.
+        key = "" if on_netlify(answers) else key_for(answers)
         if isinstance(key, wizard.Stop):
             return key
         choice = credentials.Choice(store_kind, answers.get("store_name", store_kind))
@@ -1330,7 +1356,7 @@ def _first_run_wizard(face: Face, folder: Path, transport: publisher.Transport |
         done = _save_sequence(face, folder, candidate, identity, key, transport, typed_key="",
                               starter_ticked=not carrying_in and answers.get("start") == "starter",
                               look=answers.get("look", ""), choice=choice, where=shortcut_places(),
-                              signed_in=signing_in, narrow=narrow,
+                              signed_in=signing_in or on_netlify(answers), narrow=narrow,
                               take_in_commit=take_in_commit,
                               bring_in_commit=bring_in_commit,
                               take_over=answers.get("take_over") == "yes")
@@ -1491,6 +1517,16 @@ def _first_run_wizard(face: Face, folder: Path, transport: publisher.Transport |
             return wizard.Stop(face.fail(exc, publishing=False))
         return kept
 
+    # PRESS-0354 § 4.7: the Netlify path, offered where this copy carries a
+    # registered Netlify app: host, then netlify_setup's sign-in and name.
+
+    netlify_offered = netlify_signin.available()
+
+    def check_host(answers: wizard.Answers):
+        if answers.get("host") not in settings.HOSTS:
+            return wizard.Hint("", say("setup.hint.choose_host"))
+        return answers
+
     # Both flows: check_reports.
 
     def check_reports(answers: wizard.Answers):
@@ -1506,32 +1542,39 @@ def _first_run_wizard(face: Face, folder: Path, transport: publisher.Transport |
     reports = ((wizard.Step("reports", "usage.title", ("reports",), _show_reports,
                             check_reports),)
                if usage.can_send() and usage.answer(own) is None else ())
-    pages = wizard.Step("pages", "setup.step.pages", (), _show_pages, check_pages)
+    pages = wizard.Step("pages", "setup.step.pages", (), _show_pages, check_pages,
+                        when=on_github)
     site = wizard.Step("site", "setup.step.site",
                        ("site_name", "site_description", "start", "look"),
                        show_site, check_site)
+    # PRESS-0354 § 4.7: with a Netlify app, `host` comes next, and each
+    # GitHub step is taken on the GitHub path alone.
+    on_netlify_path = ((
+        wizard.Step("host", "setup.step.host", ("host",), _show_host, check_host),
+        *netlify_setup.steps(face, folder, transport, when=on_netlify),
+    ) if netlify_offered else ())
     if signing_in:
         return wizard.Wizard("setup", (
             wizard.Step("welcome", "setup.step.welcome", (), _show_welcome_signing_in),
-            *reports,
+            *reports, *on_netlify_path,
             wizard.Step("signin", "github_setup.title", ("account", "reuse"),
                         lambda answers, hint: _show_signin(
                             answers, hint, sign_in, _sign_ins(own, folder)),
-                        check_signin),
+                        check_signin, when=on_github),
             wizard.Step("install", "setup.step.install", (), _show_install,
-                        check_install),
+                        check_install, when=on_github),
             wizard.Step("repository", "setup.step.repository", ("repository", "pick"),
-                        show_new_repository, check_new_repository),
+                        show_new_repository, check_new_repository, when=on_github),
             pages, site,
         ), folder, "/setup")
     return wizard.Wizard("setup", (
         wizard.Step("welcome", "setup.step.welcome", (), _show_welcome),
-        *reports,
+        *reports, *on_netlify_path,
         wizard.Step("account", "setup.step.account", ("account",), _show_account,
-                    check_account),
+                    check_account, when=on_github),
         wizard.Step("repository", "setup.step.repository", ("repository",),
-                    _show_repository, check_repository),
-        wizard.Step("key", "setup.step.key", ("key",), _show_key, check_key),
+                    _show_repository, check_repository, when=on_github),
+        wizard.Step("key", "setup.step.key", ("key",), _show_key, check_key, when=on_github),
         pages, site,
     ), folder, "/setup")
 
@@ -1551,6 +1594,28 @@ def _show_reports(answers: wizard.Answers, hint: wizard.Hint | None) -> str:
     return (f"<p>{say('usage.explain')}</p>"
             f'<p><label><input type="checkbox" name="reports" value="yes"{ticked}> '
             f"{say('usage.agree')}</label></p>")
+
+
+def on_netlify(answers: wizard.Answers) -> bool:
+    """The answers took first run's Netlify path (PRESS-0354 § 4.7)."""
+    return answers.get("host") == "netlify"
+
+
+def on_github(answers: wizard.Answers) -> bool:
+    return not on_netlify(answers)
+
+
+def _show_host(answers: wizard.Answers, hint: wizard.Hint | None) -> str:
+    """PRESS-0354 § 4.7: where the site lives, and what each costs."""
+    chosen = answers.get("host", "github")
+    choices = "".join(
+        f'<p><label><input type="radio" name="host" value="{value}"'
+        f'{" checked" if chosen == value else ""}> <b>{say(label)}</b> '
+        f"{say(cost)}</label></p>"
+        for value, label, cost in (("github", "setup.host.github", "setup.host.github.cost"),
+                                   ("netlify", "setup.host.netlify",
+                                    "setup.host.netlify.cost")))
+    return f"<p>{say('setup.host.explain')}</p>" + choices
 
 
 def _sign_up() -> str:

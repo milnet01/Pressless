@@ -60,6 +60,10 @@ class Step:
     # The last step's check finishes the wizard only by returning Done; any
     # other answers show that step again, and nothing is saved.
     check: Callable[[Answers], Answers | Hint | Stop | Done] | None = None
+    # Whether the answers so far take this step; None takes it always. A step
+    # not taken is passed over both ways and left out of the count, so one
+    # wizard can hold two paths (PRESS-0354 § 4.7).
+    when: Callable[[Answers], bool] | None = None
 
 
 def is_secret(name: str) -> bool:
@@ -140,9 +144,10 @@ class Wizard:
             if one("step") != step.name:          # a stale tab, or a forged post
                 return self._show(index, answers)
             if one("go") == "back":
-                if index == 0:
+                before = self._taken(answers, below=index)
+                if not before:
                     return self._show(index, answers)
-                return self._move(face, index - 1, index, answers)
+                return self._move(face, before[-1], index, answers)
             merged = {**answers, **{name: one(name).strip() for name in step.fields}}
             result = step.check(merged) if step.check is not None else merged
             if isinstance(result, Hint):
@@ -153,9 +158,16 @@ class Wizard:
                 usage.report("wizard_done", wizard=self._name)
                 self._forget(face)
                 return result.fragment
-            if index + 1 == len(self._steps):
+            after = [taken for taken in self._taken(result) if taken > index]
+            if not after:
                 return self._show(index, result)
-            return self._move(face, index + 1, index, result)
+            return self._move(face, after[0], index, result)
+
+    def _taken(self, answers: Answers, *, below: int | None = None) -> list[int]:
+        """The steps `answers` take, by index, those before `below` alone."""
+        return [index for index, step in enumerate(self._steps)
+                if (below is None or index < below)
+                and (step.when is None or step.when(answers))]
 
     def _move(self, face: Face, index: int, stay: int, answers: Answers) -> str:
         """Record `index` as the step reached and show it; on a write failure,
@@ -200,12 +212,14 @@ class Wizard:
         usage.report("wizard_step", wizard=self._name, step=step.name)
         loose = (message_box("step-hint", e(hint.text))
                  if hint is not None and hint.field not in step.fields else "")
+        taken = self._taken(answers)
+        number = sum(1 for one in taken if one <= index)
         back = (f'<button type="submit" name="go" value="back">{say("wizard.back")}</button>'
-                if index > 0 else "")
+                if self._taken(answers, below=index) else "")
         return (
             f"<h1>{e(say(step.title))}</h1>"
             f'<p class="wizard-step">'
-            f'{say("wizard.step", number=str(index + 1), total=str(len(self._steps)))}</p>'
+            f'{say("wizard.step", number=str(number), total=str(len(taken)))}</p>'
             + above + loose
             + f'<form method="post" action="{e(self._address, quote=True)}">'
             f'<input type="hidden" name="step" value="{e(step.name, quote=True)}">'

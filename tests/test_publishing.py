@@ -16,10 +16,11 @@ import html
 import json
 import shutil
 from collections.abc import Iterator
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 
 import pytest
+import test_netlify as netlify_fake
 from _face_session import Browser
 from test_editor import _binned
 from test_publisher import (
@@ -909,3 +910,65 @@ def test_the_plan_route_holds_the_editor_lock(tmp_path, monkeypatch):
     with _pressless(folder, _github()) as browser:
         browser.request("POST", publishing.PLAN_ADDRESS, {})
     assert held == [True]
+
+
+# ---------------------------------------------------------- PRESS-0354 ----
+
+
+def _on_netlify_site(folder: Path) -> settings.Settings:
+    saved = dataclasses.replace(
+        _settings(folder), host="netlify", netlify_site=netlify_fake.SITE, repository="",
+        credentials=dataclasses.replace(_settings(folder).credentials,
+                                        netlify_account="netlify"))
+    settings.save(folder, saved)
+    return saved
+
+
+@pytest.mark.parametrize(("published", "warns"), [(14, False), (15, True)])
+def test_the_netlify_warning_starts_at_15(tmp_path, published, warns):
+    """PRESS-0354 INV-11: the preview says how often the site was published
+    to Netlify in 30 days, and warns from 15. Breaks when the warning shows
+    at 14, or not at 15."""
+    folder = _folder(tmp_path)
+    saved = _on_netlify_site(folder)
+    store.write(folder, _entry("seaside"), draft=False)
+    fake = netlify_fake.FakeNetlify()
+    for day in range(published):
+        fake.seed({"a.html": b"%d" % day}, created=netlify_fake.NOW - timedelta(days=day))
+    shown = publishing.preview(folder, saved, KEY, transport=fake)
+    assert f"Published to Netlify {published} times in the last 30 days." in shown.allowance
+    assert shown.warn is warns
+    assert ("takes every site on the account offline" in shown.allowance) is warns
+    assert all(method == "GET" for method, _, _ in fake.requests)
+
+
+def test_a_failed_count_is_said_and_the_preview_carries_on(tmp_path):
+    """§ 4.5: a count Netlify does not answer is said; the preview still shows."""
+    folder = _folder(tmp_path)
+    saved = _on_netlify_site(folder)
+    store.write(folder, _entry("seaside"), draft=False)
+    fake = netlify_fake.FakeNetlify()
+    fake.fail = lambda method, url, _: (500, {}) if "state=ready" in url else None
+    shown = publishing.preview(folder, saved, KEY, transport=fake)
+    assert shown.allowance == "Pressless could not ask Netlify how many publishes are left."
+    assert not shown.warn and shown.pages
+
+
+def test_a_github_preview_says_nothing_of_a_limit(tmp_path):
+    """§ 4.5: GitHub has no limit to show."""
+    folder = _folder(tmp_path)
+    store.write(folder, _entry("seaside"), draft=False)
+    shown = publishing.preview(folder, _settings(folder), KEY, transport=_github())
+    assert (shown.allowance, shown.warn) == ("", False)
+
+
+def test_a_press_on_netlify_reads_the_netlify_pass(tmp_path, monkeypatch):
+    """§ 4.3 step 5: a Netlify site's press reads the pass filed under its
+    Netlify account, never the GitHub key."""
+    folder = _folder(tmp_path)
+    _on_netlify_site(folder)
+    asked = []
+    monkeypatch.setattr(credentials, "read",
+                        lambda kind, where, account: asked.append(account) or "a pass")
+    saved, key = publishing.settings_and_key(folder, lambda step: step())
+    assert (saved.host, key, asked) == ("netlify", "a pass", ["netlify"])

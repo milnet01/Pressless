@@ -33,6 +33,7 @@ from pressless import (  # noqa: E402
     github_signin,
     google_signin,
     https,
+    netlify_signin,
     settings,
     sites,
     store,
@@ -137,6 +138,7 @@ def disarm(set_attribute=setattr) -> None:
     set_attribute(fetch, "_connect", _refuse)
     set_attribute(google_signin, "available", lambda: False)
     set_attribute(github_signin, "available", lambda: False)
+    set_attribute(netlify_signin, "available", lambda: False)   # PRESS-0354
 
 
 PRACTICE_WHAT = "failure.practice.what"

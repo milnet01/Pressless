@@ -1119,6 +1119,7 @@ def test_netlify_undo_restores_and_toggles(tmp_path, restore_updates):
     assert len(fake.deploys) == made
     assert result.demoted == ("harbour",)
     assert "harbour" in store.list_slugs(folder, draft=True)
+    assert result.put_back and "with your next publish" in undo._summary(result)
 
     undo.undo(folder, settings.load(folder), KEY, transport=fake)
     assert fake.live == second

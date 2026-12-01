@@ -27,6 +27,7 @@ from pressless import (
     editor,
     github_setup,
     hosts,
+    netlify_setup,
     pressing,
     progress,
     publisher,
@@ -335,6 +336,10 @@ class Preview:
     pages: dict[str, str]   # each HTML page it would write: its path, and its title
     added: int              # the other files it would write
     removed: int            # every file it would delete
+    # PRESS-0354 § 4.5: how often a host with a limit was published to lately,
+    # in words, and whether that is near the limit; "" where there is none.
+    allowance: str = ""
+    warn: bool = False
 
 
 def preview(folder: Path, saved: settings.Settings, key: str, *,
@@ -363,9 +368,29 @@ def preview(folder: Path, saved: settings.Settings, key: str, *,
         # The source copy holds HTML too, but no page a reader opens.
         pages = {path: _title(into / path, path) for path in planned.uploaded
                  if path.endswith(".html") and not path.startswith(builder.SOURCE_COPY)}
-        return Preview(pages, len(planned.uploaded) - len(pages), len(planned.removed))
+        return Preview(pages, len(planned.uploaded) - len(pages), len(planned.removed),
+                       *_allowance(saved, key, transport))
     finally:
         shutil.rmtree(scratch, ignore_errors=True)
+
+
+ALLOWANCE_WARNING = 15     # publishes in 30 days from which the preview warns
+
+
+def _allowance(saved: settings.Settings, key: str,
+               transport: publisher.Transport | None) -> tuple[str, bool]:
+    """PRESS-0354 § 4.5: the count's line and whether it warns. A count that
+    fails is said, and the preview carries on; publishing is never refused."""
+    try:
+        count = hosts.for_site(saved).recent_publishes(saved, key, transport)
+    except publisher.PublishError:
+        return say("publishing.allowance.unknown"), False
+    if count is None:
+        return "", False
+    said = say_count(count, "publishing.allowance_one", "publishing.allowance")
+    if count >= ALLOWANCE_WARNING:
+        return f"{said} {say('publishing.allowance.warning')}", True
+    return said, False
 
 
 def _title(page: Path, path: str) -> str:
@@ -482,8 +507,17 @@ def settings_and_key(folder: Path, gathered: Callable) -> tuple[settings.Setting
     where the press runs so the key never reaches its caller (PRESS-0337
     § 4.7). Every press reads them through here."""
     saved = gathered(lambda: settings.load(folder))
-    return saved, github_setup.token(folder, saved.credentials.store,
-                                     saved.credentials.github_account)
+    return saved, key_for(folder, saved)
+
+
+def key_for(folder: Path, saved: settings.Settings) -> str:
+    """The key the site's host takes: GitHub's key or sign-in, or the Netlify
+    pass (PRESS-0354 § 4.3 step 5)."""
+    if saved.host == "netlify":
+        return netlify_setup.token(folder, saved.credentials.store,
+                                   saved.credentials.netlify_account or "")
+    return github_setup.token(folder, saved.credentials.store,
+                              saved.credentials.github_account)
 
 
 def press_preview(folder: Path, *, entry: str | None = None,
@@ -532,6 +566,7 @@ def _plan(face: Face, folder: Path, request: Request,
     return Reply(json.dumps({
         "failure": None, "pages": sorted(shown.pages.values()),
         "added": shown.added, "removed": shown.removed,
+        "allowance": shown.allowance, "warn": shown.warn,
     }).encode("utf-8"), "application/json")
 
 

@@ -282,6 +282,12 @@ window.presslessPlan = window.presslessPlan || ((plan, options = {}) => new Prom
     box.append(options.nothing ? options.nothing.content.cloneNode(true)
       : make("p", say("script.plan.nothing")));
   }
+  if (plan.allowance) {   // PRESS-0354 § 4.5: a host's publish limit
+    const allowance = make("p", plan.allowance);
+    allowance.classList.add("allowance");
+    if (plan.warn) allowance.classList.add("warning");
+    box.append(allowance);
+  }
   const go = make("button", say(options.go || "script.plan.go"));
   const wait = make("button", say(options.wait || "script.plan.wait"));
   go.type = wait.type = "button";

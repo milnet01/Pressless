@@ -31,7 +31,6 @@ from pressless import (
     editor,
     editor_scripts,
     files,
-    github_setup,
     languages,
     marks,
     menu,
@@ -1283,8 +1282,7 @@ def reshape(folder: Path, name: str, to: str, *, renaming: bool,
         hint = gathered(lambda: reshape_hint(folder, name, to, renaming, saved))
         if hint is not None:
             raise NameRefused(hint)
-        key = github_setup.token(folder, saved.credentials.store,
-                                 saved.credentials.github_account)
+        key = publishing.key_for(folder, saved)
         changes = _Changes(folder)
         try:
             if renaming:

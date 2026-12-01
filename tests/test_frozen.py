@@ -185,7 +185,8 @@ def test_settings_writes_the_frozen_keys(tmp_path):
     assert set(held) == {
         "version", "site_folder", "repository", "site_address", "daily_prompt_filter",
         "untouchable", "credentials", "analytics_property_id", "measurement_id", "votes",
-        "youtube_channel",
+        "youtube_channel", "host", "netlify_site",
     }
     assert set(held["credentials"]) == {
-        "store", "github_account", "google_account", "youtube_account"}
+        "store", "github_account", "google_account", "youtube_account",
+        "netlify_account"}

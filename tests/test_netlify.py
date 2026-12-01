@@ -214,7 +214,7 @@ class FakeNetlify:
             return 422, {"code": 422, "message": "Validation failed",
                          "errors": {"subdomain": ["must be unique"]}}
         self.taken.add(sent["name"])
-        return 201, {"id": "new-site", "name": sent["name"],
+        return 201, {"id": SITE, "name": sent["name"],
                      "ssl_url": f"https://{sent['name']}.netlify.app"}
 
 
@@ -453,7 +453,7 @@ def test_create_site(tmp_path: Path) -> None:
     shows as any other failure."""
     fake = FakeNetlify()
     made = netlify.create_site("sea-notes", "a made up pass", fake)
-    assert made["id"] == "new-site"
+    assert made["id"] == SITE
     sent = json.loads(fake.requests[-1][2])
     assert sent == {"name": "sea-notes",
                     "processing_settings": {"html": {"pretty_urls": False}}}

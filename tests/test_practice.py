@@ -19,6 +19,7 @@ from pressless import (
     google_signin,
     https,
     insights,
+    netlify_signin,
     publisher,
     settings,
     updater,
@@ -160,10 +161,12 @@ def test_every_could_not_reach_failure_is_reworded(monkeypatch):
         assert "practice copy" in said.what, kind
 
 
-def test_both_sign_ins_are_switched_off(monkeypatch):
+def test_every_sign_in_is_switched_off(monkeypatch):
+    monkeypatch.setattr(netlify_signin, "CLIENT_ID", "a made up client")
     _practice().disarm(monkeypatch.setattr)
     assert google_signin.available() is False
     assert github_signin.available() is False
+    assert netlify_signin.available() is False
 
 
 @pytest.fixture

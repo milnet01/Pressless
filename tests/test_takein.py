@@ -526,7 +526,8 @@ def test_the_screen_says_what_stays_behind(tmp_path, monkeypatch):
 # Every Settings field, by who fills it after a take-in: setup itself, or the
 # person, in Settings. The second kind the site step must name, and where the
 # Builder reads one, say that the next publish leaves it off the site.
-MADE_BY_SETUP = {"site_folder", "repository", "site_address", "untouchable", "credentials"}
+MADE_BY_SETUP = {"site_folder", "repository", "site_address", "untouchable", "credentials",
+                 "host", "netlify_site"}     # PRESS-0354: a take-in is a GitHub site's
 SET_AGAIN = {"daily_prompt_filter": "Daily Prompt filter",
              "analytics_property_id": "Analytics property",
              "measurement_id": "measurement id",

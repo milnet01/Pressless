@@ -172,6 +172,8 @@ body.face { all: unset; display: block; margin: 0; background: var(--paper); col
   border-inline-start: 5px solid var(--alert); border-radius: 12px;
   box-shadow: 0 4px 18px var(--shadow); }
 .face .notices { padding: 0; }
+.face .allowance.warning { border-inline-start: 5px solid var(--alert);
+  padding-inline-start: .7rem; font-weight: 600; }
 .face .notices > li { border-inline-start-color: var(--amber); }
 .face .failure p, .face .notices p { margin: .2rem 0; }
 .face .failure .what, .face .notices .what { font-weight: 600; }

@@ -22,6 +22,9 @@ from pathlib import Path
 
 import pytest
 from _face_session import Browser
+from test_netlify import SITE as NETLIFY_SITE
+from test_netlify_signin import PASS as NETLIFY_PASS
+from test_netlify_signin import _Netlify, _return
 
 from pressless import (
     builder,
@@ -32,6 +35,8 @@ from pressless import (
     github_setup,
     github_signin,
     look_screen,
+    netlify,
+    netlify_signin,
     overview,
     publisher,
     settings,
@@ -191,11 +196,13 @@ def _answers(**changes: str) -> dict[str, str]:
 # PRESS-0212: first run is a wizard. These walk it as a person would.
 
 FIRST_RUN = {"account": "owner", "repository": "owner.github.io", "key": SENTINEL_KEY,
-             "site_name": "A Journal", "site_description": "", "start": "", "look": ""}
+             "site_name": "A Journal", "site_description": "", "start": "", "look": "",
+             "host": "github", "netlify_name": "sea-notes"}
 STEP_FIELDS = {"welcome": (), "account": ("account",), "repository": ("repository",),
                "key": ("key",), "pages": (),
                "site": ("site_name", "site_description", "start", "look"),
-               "signin": ("account",), "install": ()}
+               "signin": ("account",), "install": (),
+               "host": ("host",), "netlify": (), "name": ("netlify_name",)}
 
 
 def _step(page: str) -> str | None:
@@ -2120,3 +2127,50 @@ def test_a_new_site_keeps_the_screens_language(tmp_path, monkeypatch):
         _first_run(browser, start="starter")
     assert codes == ["fr"]
     assert store.read_identity(tmp_path).language == "fr"
+
+
+# ---------------------------------------------------------- PRESS-0354 INV-16 ---
+
+
+def test_wizard_steps_with_and_without_netlify(tmp_path, monkeypatch):
+    """PRESS-0354 INV-16: without a registered Netlify app, the steps are
+    PRESS-0231 INV-10's; with one, `host` follows welcome, GitHub's path is
+    otherwise today's, and Netlify's is welcome, host, netlify, name, site.
+    Breaks when either list differs."""
+    _Store(monkeypatch)
+    for name in ("without", "github", "netlify"):
+        (tmp_path / name).mkdir()
+    with _setup_page(tmp_path / "without", _GitHub(pages="off")) as browser:
+        seen, _ = _walk(browser)
+    assert seen == ["welcome", "account", "repository", "key", "pages", "site"]
+
+    monkeypatch.setattr(netlify_signin, "CLIENT_ID", "a-made-up-client")
+    with _setup_page(tmp_path / "github", _GitHub(pages="off")) as browser:
+        seen, done = _walk(browser)
+    assert seen == ["welcome", "host", "account", "repository", "key", "pages", "site"]
+    assert "Setup is done." in done
+
+    _Store(monkeypatch, saved_key=NETLIFY_PASS)
+    waiting: list[netlify_signin.Waiting] = []
+    real = netlify_signin.Waiting
+    monkeypatch.setattr(netlify_signin, "Waiting",
+                        lambda **kwargs: waiting.append(real(**kwargs)) or waiting[-1])
+    fake = _Netlify()
+    folder = tmp_path / "netlify"
+    with _setup_page(folder, fake) as browser:
+        page, seen = browser.get()[1], []
+        while (step := _step(page)) is not None:
+            seen.append(step)
+            after = _next(browser, page, host="netlify")
+            if step == "netlify" and _step(after) == step:
+                _return(waiting[-1], state=waiting[-1].state, access_token=NETLIFY_PASS)
+                after = _next(browser, after, host="netlify")
+            assert _step(after) != step, after
+            page = after
+    assert seen == ["welcome", "host", "netlify", "name", "site"]
+    assert "Setup is done." in page, page
+    saved = settings.load(folder)
+    assert (saved.host, saved.netlify_site, saved.repository) == ("netlify", NETLIFY_SITE, "")
+    assert saved.credentials.netlify_account == sites.account("netlify", folder)
+    assert saved.site_address == "https://sea-notes.netlify.app"
+    assert all(url.startswith(netlify.API) for _, url, _ in fake.requests)
