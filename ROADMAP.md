@@ -10116,8 +10116,8 @@ A site can be published to a free host other than GitHub Pages.
   seen failing first (against stubs, or by a mutation). Owed before it
   ships: § 7's by-hand run against a real Netlify account (sign in,
   publish, publish unchanged, Undo twice, move a GitHub test site, add a
-  custom address on a test subdomain); the new words in every language;
-  the manual's pages for it; a CHANGELOG entry.
+  custom address on a test subdomain). The words in every language, the
+  manual's pages and the CHANGELOG entry landed 2026-12-01.
   **Layman:** You could put your site on a free host other than GitHub, such as Netlify.
   Kind: feature.
   Source: user-request-2026-11-13.
