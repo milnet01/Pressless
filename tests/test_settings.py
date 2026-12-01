@@ -376,8 +376,11 @@ _SETTINGS_FIELDS = {
     "measurement_id",   # PRESS-0199 § 4.1
     "votes",            # PRESS-0211 § 4.1
     "youtube_channel",  # PRESS-0081 § 4.1
+    "host",             # PRESS-0354 § 4.1
+    "netlify_site",     # PRESS-0354 § 4.1
 }
-_CREDENTIALS_FIELDS = {"store", "github_account", "google_account", "youtube_account"}
+_CREDENTIALS_FIELDS = {"store", "github_account", "google_account", "youtube_account",
+                       "netlify_account"}
 
 
 def test_field_names_are_the_documented_set():
@@ -1396,3 +1399,51 @@ def test_retired_site_name_answers_none_for_what_is_no_name(tmp_path, on_disk):
     assert settings_module.retired_site_name(tmp_path) is None
     (tmp_path / FILE_NAME).write_bytes(b"\xff{not json")
     assert settings_module.retired_site_name(tmp_path) is None
+
+
+# ---------------------------------------------------------- PRESS-0354 ----
+
+
+def test_host_defaults_to_github(tmp_path):
+    """PRESS-0354 INV-1: a file written before Netlify loads as a GitHub site,
+    and loading rewrites nothing. Breaks when `host` becomes required."""
+    before = json.dumps(_valid_mapping())
+    (tmp_path / FILE_NAME).write_text(before)
+    loaded = load(tmp_path)
+    assert loaded.host == "github"
+    assert loaded.netlify_site is None
+    assert loaded.credentials.netlify_account is None
+    assert (tmp_path / FILE_NAME).read_text() == before
+
+
+def test_netlify_site_needs_its_id_and_account(tmp_path):
+    """PRESS-0354 INV-1: `check` refuses a Netlify site lacking its site id or
+    its keyring account, and takes one with both, with or without a GitHub
+    repository. Breaks when a Netlify file with `netlify_site: null` passes."""
+    netlify = _valid_mapping(host="netlify", netlify_site="3970e0fe-8564-4903",
+                             repository="")
+    netlify["credentials"] = dict(netlify["credentials"], netlify_account="netlify-1")
+    _write(tmp_path, netlify)
+    loaded = load(tmp_path)
+    assert (loaded.host, loaded.netlify_site) == ("netlify", "3970e0fe-8564-4903")
+    assert loaded.credentials.netlify_account == "netlify-1"
+    moved = dataclasses.replace(loaded, repository="owner/owner.github.io")
+    settings_module.check(moved)
+
+    for broken, key in (
+        (dataclasses.replace(loaded, netlify_site=None), "netlify_site"),
+        (dataclasses.replace(loaded, netlify_site="a/../b"), "netlify_site"),
+        (dataclasses.replace(loaded, credentials=dataclasses.replace(
+            loaded.credentials, netlify_account=None)), "credentials"),
+        (dataclasses.replace(loaded, host="gitlab"), "host"),
+        (dataclasses.replace(loaded, host="github"), "repository"),
+    ):
+        with pytest.raises(settings_module.SettingsError) as refused:
+            settings_module.check(broken)
+        assert refused.value.key == key, broken
+
+    save(tmp_path, moved)
+    written = json.loads((tmp_path / FILE_NAME).read_text(encoding="utf-8"))
+    assert written["host"] == "netlify"
+    assert written["credentials"]["netlify_account"] == "netlify-1"
+    assert load(tmp_path) == moved

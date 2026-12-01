@@ -60,6 +60,11 @@ _VOTES_SHAPES = {
 # address is joined into sitemap.xml and robots.txt (PRESS-0008 §4.9), where a
 # query, a fragment, a "%" or whitespace carries an address the site does not
 # serve. A pattern rather than a parse, because INV-1 keeps urllib out.
+# PRESS-0354 § 4.1. Netlify's site id goes into every API path, so its shape
+# keeps a separator or a dot segment out of one.
+HOSTS = ("github", "netlify")
+_NETLIFY_SITE = re.compile(r"[A-Za-z0-9][A-Za-z0-9-]{0,63}")
+
 _SITE_ADDRESS = re.compile(
     r"https?://[A-Za-z0-9.-]+(?::[0-9]{1,5})?(?:/[A-Za-z0-9._~-]+)*/?"
 )
@@ -74,6 +79,7 @@ class Credentials:
     google_account: str | None    # the keyring account name, or the file's key
                                   # name; None where the dashboard was declined
     youtube_account: str | None = None   # PRESS-0081 § 4.1; optional on load
+    netlify_account: str | None = None   # PRESS-0354 § 4.1; optional on load
 
 
 @dataclass(frozen=True)
@@ -90,7 +96,7 @@ class Votes:
 @dataclass(frozen=True)
 class Settings:
     site_folder: Path             # where the Builder writes the finished site
-    repository: str               # "owner/name" on GitHub
+    repository: str               # "owner/name" on GitHub; "" for a site only on Netlify
     site_address: str             # its absolute address, joined into the sitemap
     daily_prompt_filter: str      # fnmatch glob, matched per tag (§4.2)
     untouchable: tuple[str, ...]  # repository-root entries the Publisher leaves alone
@@ -103,6 +109,10 @@ class Settings:
     votes: Votes | None = None
     # PRESS-0081 § 4.1: "@handle" or "UC..."; optional on load.
     youtube_channel: str | None = None
+    # PRESS-0354 § 4.1: where the site is published, and its Netlify site id
+    # (never a secret). A file written before Netlify loads as GitHub.
+    host: str = "github"
+    netlify_site: str | None = None
 
 
 def root_key(name: str) -> str:
@@ -216,6 +226,9 @@ def load(folder: Path) -> Settings:
     votes = _optional(raw, "votes", dict)
     youtube_account = _optional(credentials, "youtube_account", str, "credentials.")
     youtube_channel = _optional(raw, "youtube_channel", str)
+    netlify_account = _optional(credentials, "netlify_account", str, "credentials.")
+    host = _optional(raw, "host", str) or "github"
+    netlify_site = _optional(raw, "netlify_site", str)
 
     loaded = Settings(
         site_folder=Path(site_folder),
@@ -228,6 +241,7 @@ def load(folder: Path) -> Settings:
             github_account=github_account,
             google_account=google_account,
             youtube_account=youtube_account,
+            netlify_account=netlify_account,
         ),
         analytics_property_id=analytics_property_id,
         measurement_id=measurement_id,
@@ -238,6 +252,8 @@ def load(folder: Path) -> Settings:
             recaptcha_key=_optional(votes, "recaptcha_key", str, "votes."),
         ),
         youtube_channel=youtube_channel,
+        host=host,
+        netlify_site=netlify_site,
     )
     check(loaded)
     return loaded
@@ -279,13 +295,27 @@ def check(settings: Settings) -> None:
         raise SettingsError(
             "site_folder is not an absolute path", "site_folder"
         )
+    if settings.host not in HOSTS:
+        raise SettingsError(f"host is {settings.host!r}, not one of "
+                            f"{' or '.join(repr(h) for h in HOSTS)}", "host")
+    if settings.host == "netlify":
+        # PRESS-0354 § 4.1: the id names the site in every request, and the
+        # account names its pass in the keyring.
+        if settings.netlify_site is None or not _NETLIFY_SITE.fullmatch(
+                settings.netlify_site):
+            raise SettingsError("netlify_site is not a Netlify site id", "netlify_site")
+        if settings.credentials.netlify_account is None:
+            raise SettingsError("credentials.netlify_account is missing for a "
+                                "Netlify site", "credentials")
     owner, _, name = settings.repository.partition("/")
+    # A site set up on Netlify has no GitHub copy; a moved one names it.
+    github_copy = settings.host == "github" or settings.repository != ""
     # "/" is not a name character, so a second slash is refused too.
     # "." and ".." are made of name characters, but in the API URL they are dot
     # segments, which resolve to a different path than the one typed
     # (PRESS-0171).
-    if (not owner or not name or not _NAME_CHARS.issuperset(owner + name)
-            or {owner, name} & {".", ".."}):
+    if github_copy and (not owner or not name or not _NAME_CHARS.issuperset(owner + name)
+                        or {owner, name} & {".", ".."}):
         raise SettingsError(
             "repository is not \"owner/name\"", "repository"
         )
@@ -369,11 +399,14 @@ def save(folder: Path, settings: Settings, *, retire: tuple[str, ...] = ()) -> N
             "github_account": settings.credentials.github_account,
             "google_account": settings.credentials.google_account,
             "youtube_account": settings.credentials.youtube_account,
+            "netlify_account": settings.credentials.netlify_account,
         },
         "analytics_property_id": settings.analytics_property_id,
         "measurement_id": settings.measurement_id,
         "votes": None if settings.votes is None else asdict(settings.votes),
         "youtube_channel": settings.youtube_channel,
+        "host": settings.host,
+        "netlify_site": settings.netlify_site,
     })
 
     # newline is named rather than left to the platform: §4.2's file is a

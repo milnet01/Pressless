@@ -4,6 +4,7 @@
 # is built in the test with zipfile.
 from __future__ import annotations
 
+import dataclasses
 import errno
 import json
 import os
@@ -648,3 +649,37 @@ def test_a_file_unpacks_under_a_name_no_longer_than_a_site(
     sitefile.open_into(target, own)
     assert len(into) == 1 and len(into[0]) <= len("site-1")
     assert _work_left(own) == []
+
+
+# ------------------------------------------------------ PRESS-0354 INV-18 ---
+
+
+def test_a_netlify_site_travels_without_its_pass(tmp_path: Path) -> None:
+    """PRESS-0354 INV-18: a site file made from a Netlify site carries `host`
+    and `netlify_site`, holds no pass, and opens with `netlify_account`
+    re-pointed to this computer's account name. Breaks when the sentinel pass
+    is in the file, or the account is not re-pointed."""
+    own = _own(tmp_path, "from")
+    site = sites.current_site(own)
+    _site(site)
+    (site / "credentials.json").write_text(json.dumps(
+        {"version": 1, "secrets": {"netlify": SENTINEL_KEY}}), encoding="utf-8")
+    held = settings.load(site)
+    settings.save(site, dataclasses.replace(
+        held, host="netlify", netlify_site="site-id-1", repository="",
+        credentials=dataclasses.replace(held.credentials, netlify_account="netlify")))
+    target = tmp_path / "saved.zip"
+    sitefile.save(site, target)
+    with zipfile.ZipFile(target) as saved:
+        assert all(SENTINEL_KEY.encode() not in saved.read(name)
+                   for name in saved.namelist())
+        carried = json.loads(saved.read("settings.json"))
+    assert (carried["host"], carried["netlify_site"]) == ("netlify", "site-id-1")
+
+    own = _own(tmp_path)
+    store.write(sites.current_site(own), _entry(), draft=True)
+    opened = sitefile.open_into(target, own)
+    assert opened.name == "site-2"   # so its account name differs from the saved one
+    loaded = settings.load(opened)
+    assert (loaded.host, loaded.netlify_site) == ("netlify", "site-id-1")
+    assert loaded.credentials.netlify_account == sites.account("netlify", opened)

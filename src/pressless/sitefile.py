@@ -298,13 +298,15 @@ def _settle(opened: Path, target: Path) -> None:
             kept["store"] = credentials.choose().store
         except (credentials.NoStore, credentials.CredentialError):
             pass   # Settings asks for the key as for any missing one
-        # Every set-up site has a GitHub account name; Google's and
-        # YouTube's are null until signed in, and stay so.
+        # Every set-up site has a GitHub account name; Google's, YouTube's
+        # and Netlify's are null until signed in, and stay so.
         kept["github_account"] = sites.account("github", target)
         if kept.get("google_account") is not None:
             kept["google_account"] = sites.account("google", target)
         if kept.get("youtube_account") is not None:
             kept["youtube_account"] = sites.account("youtube", target)
+        if kept.get("netlify_account") is not None:   # PRESS-0354 § 4.10
+            kept["netlify_account"] = sites.account("netlify", target)
     write_whole(path, json.dumps(held, indent=2) + "\n", prefix=f".{settings.FILE_NAME}.")
     settings.load(opened)
 
