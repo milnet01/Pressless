@@ -23,7 +23,7 @@ import pytest
 from _face_session import session_cookie
 from PIL import Image
 
-from pressless import builder, editor, face, marks, photographs, settings, store
+from pressless import builder, editor, face, files, marks, photographs, settings, store
 
 
 def _picture(fmt: str = "JPEG", colour: tuple[int, int, int] = (200, 30, 30)) -> bytes:
@@ -247,6 +247,30 @@ def test_the_editor_says_which_photographs_it_lacks(tmp_path):
                              "application/x-www-form-urlencoded")
     assert f'data-missing="{html.escape(json.dumps(["lack.jpg"]))}"' in page
     assert status == 200 and json.loads(text)["missing"] == ["gone.png"]
+
+
+def test_the_editor_says_which_files_it_lacks(tmp_path):
+    """PRESS-0502: the page and a save's reply carry the linked files
+    Pressless does not hold, as they carry the photographs. Breaks when
+    either leaves them out or lists a kept one."""
+    folder = _folder(tmp_path)
+    files.add(folder, "have.pdf", b"%PDF- made up")
+    entry = store.Entry(slug="dusk", title="Dusk", date=datetime(2020, 1, 2), categories=(),
+                        tags=(), body="{file: have.pdf}a{/} {file: lack.zip}b{/}", extra=())
+    store.write(folder, entry, draft=True)
+    base = hashlib.sha256(store.path_for(folder, "dusk", draft=True).read_bytes()).hexdigest()
+    with _served(folder) as (port, cookie):
+        conn = http.client.HTTPConnection("127.0.0.1", port, timeout=10)
+        conn.request("GET", "/edit?slug=dusk", headers={"Cookie": cookie})
+        page = conn.getresponse().read().decode("utf-8")
+        conn.close()
+        form = urllib.parse.urlencode({"slug": "dusk", "draft": "1", "base": base,
+                                       "title": "Dusk", "categories": "", "tags": "",
+                                       "body": "{file: gone.txt}c{/}"}).encode()
+        status, text = _post(port, cookie, "/save", form,
+                             "application/x-www-form-urlencoded")
+    assert f'data-missing-files="{html.escape(json.dumps(["lack.zip"]))}"' in page
+    assert status == 200 and json.loads(text)["missing_files"] == ["gone.txt"]
 
 
 # ------------------------------------------------------------- PRESS-0275 ---

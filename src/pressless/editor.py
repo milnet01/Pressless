@@ -691,6 +691,7 @@ def _edit(face: Face, folder: Path, lock: threading.Lock, request: Request) -> s
             base = digest(path)
             preview, preview_failure = _preview(face, folder, entry, draft=draft)
             missing = photographs.missing(folder, entry.body)
+            missing_files = files.missing(folder, entry.body)
             # PRESS-0346 § 4.1: the view asked for, which is remembered, else
             # the one remembered, else the visual view.
             asked = request.query.get("view", "")
@@ -700,7 +701,7 @@ def _edit(face: Face, folder: Path, lock: threading.Lock, request: Request) -> s
             # PRESS-0012 § 4.4: the page reads the Store too, so it is drawn
             # inside the capture.
             page = _page(folder, entry, draft, base, preview, preview_failure, missing,
-                         face.view_site(), view=MARKS if view == MARKS else VISUAL)
+                         missing_files, face.view_site(), view=MARKS if view == MARKS else VISUAL)
         except (store.StoreError, TooManyCopies) as exc:
             failure: Exception | None = exc
         else:
@@ -719,8 +720,8 @@ def _view_chosen(face: Face, folder: Path, lock: threading.Lock, request: Reques
 
 
 def _page(folder: Path, entry: store.Entry, draft: bool, base: str,
-          preview: str | None, failure: str | None, missing: list[str], visit: str,
-          *, view: str = VISUAL) -> str:
+          preview: str | None, failure: str | None, missing: list[str],
+          missing_files: list[str], visit: str, *, view: str = VISUAL) -> str:
     def attr(value: str) -> str:
         return html.escape(value, quote=True)
 
@@ -770,6 +771,7 @@ def _page(folder: Path, entry: store.Entry, draft: bool, base: str,
 {message_box("notices")}
 <form id="editor" data-slug="{attr(entry.slug)}" data-draft="{'1' if draft else '0'}"
  data-base="{attr(base)}" data-missing="{attr(json.dumps(missing))}"
+ data-missing-files="{attr(json.dumps(missing_files))}"
  data-on-site="{'1' if on_site else '0'}" data-view="{attr(view)}"
  data-edit="{attr(_edit_address(''))}" data-journal="{attr(JOURNAL_ADDRESS)}"
  onsubmit="return false">
@@ -1076,13 +1078,15 @@ def _save(face: Face, folder: Path, lock: threading.Lock, request: Request) -> R
             failure = None
             preview, preview_failure = _preview(face, folder, written, draft=True)
             missing = photographs.missing(folder, written.body)
+            missing_files = files.missing(folder, written.body)
     if failure is not None:
         return failed(face, notices, failure)
     # PRESS-0346 § 4.5: the body and its outline, so either view opens from
     # the reply after a switch.
     return json_reply({"slug": written.slug, "draft": True, "base": new_base, "preview": preview,
                   "failure": preview_failure, "notices": render_notices(notices),
-                  "missing": missing, "body": written.body, "outline": outline(written.body)})
+                  "missing": missing, "missing_files": missing_files, "body": written.body,
+                  "outline": outline(written.body)})
 
 
 def _photograph(face: Face, folder: Path, lock: threading.Lock, request: Request) -> Reply:
@@ -1803,7 +1807,7 @@ _EDITOR_SCRIPT = (pressing.SCRIPT + editor_scripts.LEAVING_SCRIPT
       input.value = reply.slug;
     });
     document.getElementById("notices").innerHTML = reply.notices;
-    if ("missing" in reply) showMissing(reply.missing);
+    if ("missing" in reply) showMissing(reply.missing, reply.missing_files);
     // PRESS-0182: a proof's address cannot change, so its page offers none.
     // _page always draws the field, hidden where it does not apply.
     // form.dataset.draft is still the standing the page was drawn with, until
@@ -1833,16 +1837,20 @@ _EDITOR_SCRIPT = (pressing.SCRIPT + editor_scripts.LEAVING_SCRIPT
   window.presslessPress.standing(standing);
   const stop = window.presslessStop(() => { stopped = true; });
 
-  // PRESS-0016: a photograph this entry names that Pressless does not have.
-  // A press still stops on it; this says so while he writes.
+  // PRESS-0016: a photograph this entry names that Pressless does not have,
+  // and PRESS-0502: a file its file marks name. A press still stops on
+  // either; this says so while he writes.
   const missingLine = document.getElementById("photograph-missing");
-  function showMissing(names) {
-    missingLine.hidden = names.length === 0;
-    missingLine.textContent = names.length === 0 ? "" :
-      say(names.length === 1 ? "script.editor.missing_one" : "script.editor.missing_many",
-          {names: names.join(", ")});
+  function showMissing(photos, kept) {
+    const said = [[photos, "script.editor.missing_one", "script.editor.missing_many"],
+                  [kept, "script.editor.missing_file_one", "script.editor.missing_file_many"]]
+      .filter(([names]) => names.length > 0)
+      .map(([names, one, many]) => say(names.length === 1 ? one : many,
+                                       {names: names.join(", ")}));
+    missingLine.hidden = said.length === 0;
+    missingLine.textContent = said.join(" ");
   }
-  showMissing(JSON.parse(form.dataset.missing));
+  showMissing(JSON.parse(form.dataset.missing), JSON.parse(form.dataset.missingFiles));
 
   const send = window.presslessSend({
     address: "/save", posting, fields, stop,

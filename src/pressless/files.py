@@ -11,7 +11,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from pressless import builder, photographs, store
+from pressless import builder, marks, photographs, store
 
 FALLBACK = "file"   # the name of a file whose own name leaves nothing
 
@@ -47,3 +47,9 @@ def add(folder: Path, filename: str, data: bytes) -> str:
     plain = photographs.plain_name(filename, (suffix,), FALLBACK)
     return photographs.keep(lambda name: store.file_path_for(folder, name), data,
                             lambda staged: plain)
+
+
+def missing(folder: Path, body: str) -> list[str]:
+    """The files `body`'s file marks name that Pressless does not keep, sorted
+    (PRESS-0502), as photographs.missing is for photographs."""
+    return sorted(set(marks.file_names(marks.parse(body))) - set(store.list_files(folder)))

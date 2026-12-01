@@ -110,3 +110,13 @@ def test_names_follow_the_photograph_rule(tmp_path):
     assert long == "x" * 60 + ".txt"
     assert sorted(_kept(tmp_path)) == sorted(
         ["my-song.mp3", "my-song-2.mp3", "file.mp3", "con-2.pdf", long])
+
+
+def test_missing_names_only_the_files_it_lacks(tmp_path):
+    """PRESS-0502: the files an entry's file marks name that are not kept,
+    sorted, each once. Breaks when a kept file or a photograph is listed."""
+    files.add(tmp_path, "have.pdf", b"%PDF- made up")
+    body = ("See {file: have.pdf}this{/}, {file: lack.zip}that{/} and"
+            " {file: also.txt}more{/}.\n{photo: none.jpg}\n{file: lack.zip}again{/}")
+    assert files.missing(tmp_path, body) == ["also.txt", "lack.zip"]
+    assert files.missing(tmp_path, "No files.") == []

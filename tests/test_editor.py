@@ -992,7 +992,8 @@ const element = (key) => made[key] || (made[key] = {
   remove() {}, appendChild() {}, focus() {}, setSelectionRange() {}, click() {},
 });
 const form = element("#editor");
-form.dataset = {slug: "old", draft: "1", base: "b1", missing: "[]", onSite: "0"};
+form.dataset = {slug: "old", draft: "1", base: "b1", missing: "[]", missingFiles: "[]",
+                onSite: "0"};
 form.elements = new Proxy({}, {get: (_, name) => element("field " + name)});
 globalThis.window = globalThis;
 window.addEventListener = () => {};
@@ -1400,6 +1401,32 @@ def test_an_edit_during_an_address_change_is_saved_at_the_new_address(tmp_path):
     saves = [post["fields"] for post in posts if post["address"] == "/save"]
     assert saves and saves[-1]["slug"] == "new" and saves[-1]["base"] == "b2"
     assert saves[-1]["body"] == "typed while the address changed"
+
+
+# The warning line, read once the script has drawn the page.
+_MISSING_HARNESS = _STAND_IN + """
+form.dataset.missing = '["a.jpg"]';
+form.dataset.missingFiles = '["b.pdf", "c.zip"]';
+globalThis.say = (key, slots) => key + (slots ? " " + slots.names : "");
+globalThis.fetch = () => new Promise(() => {});
+%s
+const line = element("#photograph-missing");
+process.stdout.write(JSON.stringify({hidden: line.hidden, text: line.textContent}));
+"""
+
+
+@pytest.mark.skipif(_NODE is None, reason="needs node to run the page's script")
+def test_the_warning_names_missing_photographs_and_files(tmp_path):
+    """PRESS-0502: the line under the press row says which photographs and
+    which linked files Pressless lacks, a sentence each, counted apart.
+    Breaks when the files are dropped or worded as photographs."""
+    harness = tmp_path / "missing.js"
+    harness.write_text(_MISSING_HARNESS % editor._EDITOR_SCRIPT, encoding="utf-8")
+    run = subprocess.run([_NODE, str(harness)], capture_output=True,  # noqa: S603
+                         check=True, timeout=30)
+    assert json.loads(run.stdout) == {
+        "hidden": False,
+        "text": "script.editor.missing_one a.jpg script.editor.missing_file_many b.pdf, c.zip"}
 
 
 # ------------------------------------------------------------- PRESS-0344 ---

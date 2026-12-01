@@ -680,6 +680,14 @@ _WORDS: dict[str, str] = {
         "Missing photographs: {names}. Add each with Add a photograph, or fix the names, "
         "before you press."
     ),
+    "script.editor.missing_file_one": (
+        "Missing file: {names}. Upload it in a page's video, music or download section, or"
+        " fix its name, before you press."
+    ),
+    "script.editor.missing_file_many": (
+        "Missing files: {names}. Upload each in a page's video, music or download section,"
+        " or fix the names, before you press."
+    ),
     "script.editor.saving": "Saving",
     "script.editor.saved": "Saved",
     # The Look screen's warnings (look_screen.py), worded there and by its script.

@@ -286,7 +286,7 @@ unchanged.
 | When | What happens |
 |---|---|
 | A name outside § 4.1's grammar — `{file: ../x}y{/}` | Literal text (INV-1). The writer sees his own characters in the preview. |
-| The named file is not in `files/` | A preview links to a 404. A publish stops with a sentence naming the file (INV-5). § 15 asks whether the editor should also flag it as he writes. |
+| The named file is not in `files/` | A preview links to a 404. A publish stops with a sentence naming the file (INV-5). The editor flags it as he writes (PRESS-0502). |
 | `file_src` raises | Marks does not catch it, as with `photo_src` (PRESS-0004 § 6). |
 | A body rendered with no `file_src` holds a file mark | `ValueError` (INV-3). It is a programming error. No user route reaches it once § 4.3's callers pass one. |
 | A Store name holding `}` | Import keeps the words plain and lists them (INV-8). The writer cannot write such a mark either. He can rename the file. |
@@ -326,7 +326,8 @@ Each test is to be seen failing before the code exists (`testing.md`
   queued.
 - Typing on a paragraph holding a file link in the visual view, and a
   panel control to add one — deferred; not yet queued.
-- The editor flagging a named file it lacks as he writes — § 15 asks.
+- The editor flagging a named file it lacks as he writes — PRESS-0502
+  builds it.
 - The maintainer's archive run (PRESS-0007). Its lookups answer for every
   held attachment, and nothing here changes it.
 
@@ -401,4 +402,5 @@ keeps its plain-words links. Import does not revisit them.
    missing photograph?** (`photographs.missing`, the
    `#photograph-missing` line.) Recommendation: yes, as a follow-up item.
    PRESS-0016's decision was "flagged as he writes; a press still stops on
-   it". This spec gives files only the stop.
+   it". This spec gives files only the stop. **Answered 2026-12-01: yes;
+   PRESS-0502 builds it.**
