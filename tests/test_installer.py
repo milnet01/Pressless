@@ -421,7 +421,12 @@ def _helper_case(tmp_path: Path, *, staged_program: bool) -> tuple[Path, Path, P
 
 def _until(done, seconds: float = 30.0) -> None:
     deadline = time.monotonic() + seconds
-    while not done() and time.monotonic() < deadline:
+    while time.monotonic() < deadline:
+        try:
+            if done():
+                return
+        except PermissionError:   # Windows: the helper is still writing update.log
+            pass
         time.sleep(0.1)
 
 
