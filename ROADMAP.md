@@ -10351,6 +10351,9 @@ A site can be published to a free host other than GitHub Pages.
   counting forms, Hebrew's three, arrows turned. Layout check clean; box
   check only the 18 known send-log boxes; screenshots mirrored; gate
   green. Owed before shipping: Gemini's second opinion.
+  2026-12-02: Arabic's second opinion is complete (GPT-OSS 120B, Gemini's
+  credit still spent): 13 fixes in b0ea18b, 3 manual fixes in fe75956.
+  Left: Hebrew's second opinion.
   **Layman:** Pressless can be used in Arabic and Hebrew, with its screens laid out right to left.
   Kind: feature.
   Source: user-request-2026-11-30.
