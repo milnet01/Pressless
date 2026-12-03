@@ -124,7 +124,7 @@
   ],
   "assistant.next.credential": [
    "f4d3d78f",
-   "Se o chaveiro de quem escreve estiver bloqueado, a pessoa o desbloqueia e depois peça de novo; se não, informa isso de novo nas Configurações do Pressless. Se continuar acontecendo, pode enviar {log} para quem ajuda essa pessoa."
+   "Se o chaveiro de quem escreve estiver bloqueado, a pessoa o desbloqueia e pede de novo; se não, informa isso de novo nas Configurações do Pressless. Se continuar acontecendo, pode enviar {log} para quem ajuda essa pessoa."
   ],
   "assistant.next.nothing_to_publish": [
    "69522758",
@@ -140,7 +140,7 @@
   ],
   "assistant.next.takeover": [
    "46936a2b",
-   "Quem escreve clica em Publicar no Pressless e segue Passar o seu site para o Pressless, que diz primeiro o que muda; depois peça para publicar de novo."
+   "Quem escreve clica em Publicar no Pressless e segue Passar o seu site para o Pressless, que diz primeiro o que muda; depois pede de novo para publicar."
   ],
   "assistant.next.too_large": [
    "c4293322",
@@ -148,7 +148,7 @@
   ],
   "assistant.next.unfetchable": [
    "befb1dc5",
-   "{log} cita o arquivo. Quem escreve muda o nome dele no site e publica; depois peça de novo."
+   "{log} cita o arquivo. Quem escreve muda o nome dele no site e publica; depois pede de novo."
   ],
   "assistant.next.unforeseen": [
    "09842849",
@@ -1780,11 +1780,11 @@
   ],
   "domain.change.gap": [
    "4ff78d25",
-   "O seu endereço antigo vai redirecionar para {domain}. Até quem vendeu o seu domínio ter os registros abaixo, o seu site não pode ser acessado, então deixe-os prontos para digitar logo em seguida."
+   "O seu endereço antigo vai redirecionar para {domain}. Enquanto quem vendeu o seu domínio ainda não tiver os registros abaixo, o seu site não poderá ser acessado, então deixe-os prontos para digitar logo em seguida."
   ],
   "domain.change.gap.netlify": [
    "d6dedb0e",
-   "O endereço .netlify.app do seu site continua funcionando. Até quem vendeu o seu domínio ter os registros abaixo, {domain} não abre o seu site."
+   "O endereço .netlify.app do seu site continua funcionando. Enquanto quem vendeu o seu domínio ainda não tiver os registros abaixo, {domain} não abre o seu site."
   ],
   "domain.change.netlify": [
    "cccf9834",
@@ -3060,7 +3060,7 @@
   ],
   "failure.unforeseen.what": [
    "3a35733a",
-   "Algo deu errado e o Pressless não esperava."
+   "Algo deu errado que o Pressless não esperava."
   ],
   "failure.unnamed_secret": [
    "dca0d328",
@@ -3768,7 +3768,7 @@
   ],
   "import.gaps.how": [
    "dc8a1199",
-   "Se puder, baixe do seu provedor de hospedagem a pasta <b>wp-content/uploads</b> como um único arquivo ZIP: o Gerenciador de Arquivos da maioria dos provedores consegue compactar uma pasta e baixá-la. Depois escolha esse ZIP aqui, e o Pressless pega nele o que está faltando. Ou clique em Avançar para seguir sem eles; cada um é listado no fim."
+   "Se puder, baixe do seu provedor de hospedagem a pasta <b>wp-content/uploads</b> como um único arquivo ZIP: o gerenciador de arquivos da maioria dos provedores consegue compactar uma pasta e baixá-la. Depois escolha esse ZIP aqui, e o Pressless pega nele o que está faltando. Ou clique em Avançar para seguir sem eles; cada um é listado no fim."
   ],
   "import.gaps.list.many": [
    "a43304cc",
@@ -3940,7 +3940,7 @@
   ],
   "jpegxl.line": [
    "334e81e8",
-   "Fotos JPEG XL: ainda não adicionado."
+   "Fotos JPEG XL: ainda não adicionadas."
   ],
   "jpegxl.no_connection": [
    "ad13ac93",
@@ -3956,7 +3956,7 @@
   ],
   "jpegxl.ready": [
    "15422327",
-   "Fotos JPEG XL: pronto."
+   "Fotos JPEG XL: prontas."
   ],
   "jpegxl.rejected": [
    "1481ac92",
@@ -3972,7 +3972,7 @@
   ],
   "languages.offer": [
    "dd7d8951",
-   "O Pressless não conseguiu saber o idioma do seu computador. Escolha um:"
+   "O Pressless não conseguiu identificar o idioma do seu computador. Escolha um:"
   ],
   "look.extra_note": [
    "c283ab80",
@@ -4604,7 +4604,7 @@
   ],
   "notice.publishing.takeover_kept": [
    "ab9b83b0",
-   "O Pressless não conseguiu anotar que a saída do GitHub Actions está concluída, então a sua próxima publicação leva você de volta a ela. Clique lá mais uma vez para terminar."
+   "O Pressless não conseguiu anotar que a saída do GitHub Actions está concluída, então a sua próxima publicação leva você de volta a ela. Clique nela mais uma vez para terminar."
   ],
   "notice.settings.not_private": [
    "9827a6cb",
@@ -5668,7 +5668,7 @@
   ],
   "setup.cannot_finish": [
    "52812e2c",
-   "A configuração não consegue terminar neste computador."
+   "Não é possível concluir a configuração neste computador."
   ],
   "setup.done": [
    "d5a378c4",
@@ -5828,7 +5828,7 @@
   ],
   "setup.help.site_address.named": [
    "0ff3494b",
-   "Um repositório chamado <b>seu-nome.github.io</b> fica em https://seu-nome.github.io. Qualquer outro nome fica em https://seu-nome.github.io/<i>o-nome</i>/. Se você deu ao seu site um domínio próprio em <b>Domínio personalizado (Custom domain)</b> nessa página, digite esse no lugar."
+   "Um repositório chamado <b>seu-nome.github.io</b> fica em https://seu-nome.github.io. Qualquer outro nome fica em https://seu-nome.github.io/<i>o-nome</i>/. Se você deu ao seu site um domínio próprio em <b>Domínio personalizado (Custom domain)</b> nessa página, digite-o no lugar."
   ],
   "setup.help.site_description": [
    "50d940f5",
@@ -5876,7 +5876,7 @@
   ],
   "setup.hint.key_not_granted": [
    "9be0608c",
-   "Esta chave não acessa esse repositório. No GitHub, edite a chave e escolha o repositório do seu site em Repository access."
+   "Esta chave não acessa esse repositório. No GitHub, edite a chave e escolha o repositório do seu site em Acesso ao repositório (Repository access)."
   ],
   "setup.hint.made_elsewhere": [
    "1bce5cca",
@@ -5920,7 +5920,7 @@
   ],
   "setup.hint.not_public": [
    "18a10e42",
-   "O GitHub não mostra nenhum repositório público com esse nome. Confira a grafia e se você escolheu Public ao criá-lo."
+   "O GitHub não mostra nenhum repositório público com esse nome. Confira a grafia e se você escolheu Público (Public) ao criá-lo."
   ],
   "setup.hint.other_account": [
    "942815db",
@@ -6004,7 +6004,7 @@
   ],
   "setup.install.3": [
    "ac4ea87e",
-   "Em <b>Para estes repositórios (for these repositories)</b>, deixe <b>Todos os repositórios (All repositories)</b> escolhido. O Pressless restringe isso no fim."
+   "Em <b>Para estes repositórios (For these repositories)</b>, deixe <b>Todos os repositórios (All repositories)</b> escolhido. O Pressless restringe isso no fim."
   ],
   "setup.install.4": [
    "4d18a292",
@@ -6140,7 +6140,7 @@
   ],
   "setup.new_key.5": [
    "a2b102d9",
-   "Em <b>Permissões do repositório (Repository permissions)</b>, defina <b>Conteúdo (Contents)</b>, <b>Pages</b> e <b>Administração (Administration)</b>, cada um, como <b>Leitura e gravação (Read and write)</b>. O Pressless precisa de Administration para colocar o seu site no ar."
+   "Em <b>Permissões do repositório (Repository permissions)</b>, defina <b>Conteúdo (Contents)</b>, <b>Pages</b> e <b>Administração (Administration)</b>, cada um, como <b>Leitura e gravação (Read and write)</b>. O Pressless precisa de Administração (Administration) para colocar o seu site no ar."
   ],
   "setup.new_key.6": [
    "a2d8db20",
@@ -6180,7 +6180,7 @@
   ],
   "setup.pages": [
    "49266583",
-   "Clique em Avançar, e o Pressless confere o seu site com o GitHub. Se ele ainda não estiver na web, o Pressless o coloca no ar, e tudo o que já estiver no lar do seu site também vai para a web. Um site que já está na web continua como está."
+   "Clique em Avançar, e o Pressless confere o seu site com o GitHub. Se ele ainda não estiver na web, o Pressless o coloca no ar, e tudo o que já estiver na pasta raiz do seu site também vai para a web. Um site que já está na web continua como está."
   ],
   "setup.pages.happening": [
    "5719890f",
@@ -6212,7 +6212,7 @@
   ],
   "setup.privacy.failed": [
    "04c085ed",
-   "As suas configurações foram salvas, mas a página Privacidade ou o link para ela não pôde ser adicionado. Salvar de novo tenta mais uma vez."
+   "As suas configurações foram salvas, mas não foi possível adicionar a página Privacidade nem o link para ela. Salvar de novo tenta mais uma vez."
   ],
   "setup.privacy.link": [
    "2a059c6a",
@@ -6316,7 +6316,7 @@
   ],
   "setup.shortcuts.icon_removed": [
    "8af7b672",
-   "O ícone do Pressless saiu da sua área de trabalho."
+   "O ícone do Pressless foi removido da sua área de trabalho."
   ],
   "setup.shortcuts.menu": [
    "b6510faf",
@@ -6664,7 +6664,7 @@
   ],
   "sites_screen.backups.about": [
    "9eb6bbe3",
-   "Todo dia o Pressless salva cada site em um arquivo sozinho e guarda as sete últimas de cada um. Uma cópia de segurança em outro disco, em um pendrive ou em uma pasta na nuvem fica a salvo mesmo que este computador se perca."
+   "Todo dia o Pressless salva cada site em um arquivo separado e guarda as sete últimas cópias de cada um. Uma cópia de segurança em outro disco, em um pendrive ou em uma pasta na nuvem fica a salvo mesmo que este computador se perca."
   ],
   "sites_screen.backups.chosen": [
    "299e603d",
@@ -6724,7 +6724,7 @@
   ],
   "sites_screen.move.carry": [
    "77c69ecd",
-   "Copie os arquivos para um pendrive ou para uma pasta na nuvem que os dois computadores alcancem. Depois baixe o Pressless no computador novo e inicie-o."
+   "Copie os arquivos para um pendrive ou para uma pasta na nuvem que os dois computadores acessem. Depois baixe o Pressless no computador novo e abra-o."
   ],
   "sites_screen.move.open": [
    "aa1034d0",
@@ -6928,7 +6928,7 @@
   ],
   "templates.about": [
    "ea0a0d5b",
-   "O modelo <strong>{name}</strong>. Ele nunca é colocado no\nseu site como uma página; algo novo pode começar a partir dele."
+   "O modelo <strong>{name}</strong>. Ele nunca é colocado no\nseu site como uma página; você pode começar algo novo a partir dele."
   ],
   "templates.bin": [
    "d753b8bf",
@@ -7128,7 +7128,7 @@
   ],
   "themes.wasteland": [
    "5a2b4539",
-   "Terminal do ermo"
+   "Terminal pós-apocalíptico"
   ],
   "themes.winter_is_near": [
    "068894ae",
@@ -7240,7 +7240,7 @@
   ],
   "updating.not_reopened": [
    "180977cd",
-   "O Pressless foi atualizado para a versão {version}, mas não conseguiu abrir de novo sozinho. Feche a janela dele e inicie-o de novo."
+   "O Pressless foi atualizado para a versão {version}, mas não conseguiu abrir sozinho de novo. Feche a janela dele e abra de novo."
   ],
   "updating.offer": [
    "4fd99886",

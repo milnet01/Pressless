@@ -165,7 +165,7 @@ torno de uma foto ou uma entrada simples de diário.
 == making-a-template | Criar ou mudar o seu próprio modelo
 1. Clique em Diário na barra.
 2. Em Os seus modelos, digite um nome na caixa Nome e clique em Novo modelo. Para mudar um, clique no nome dele.
-3. Digite o título e as palavras com que toda entrada começada a partir dele deve começar.
+3. Digite o título e as palavras com que toda entrada criada a partir dele deve começar.
 4. Clique em Salvar.
 
 Descartar este modelo o remove. Um modelo nunca é colocado no seu site.
@@ -237,7 +237,7 @@ picture menu.png | Os links do menu, cada um com uma caixa Texto, uma caixa Vai 
 5. Clique em Publicar no site para publicar o menu.
 
 Não há Navegação em Partes de todas as páginas? Clique ali em Adicionar um
-menu. Ele liga as páginas que já estão no seu site.
+menu. Ele cria links para as páginas que já estão no seu site.
 
 == header-and-footer | Mudar o cabeçalho ou o rodapé
 O cabeçalho é o topo de todas as páginas do seu site, e o rodapé é a parte de
