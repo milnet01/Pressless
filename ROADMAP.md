@@ -10285,6 +10285,8 @@ A site can be published to a free host other than GitHub Pages.
   eight languages, nothing to look at. Still owed before shipping:
   Gemini's second opinion (FreeLLMAPI's Gemini routes out of credits
   until about 2026-12-01; the web in Chrome is the other road).
+  2026-12-03: pt's second opinion done (2966f48): 29 fixes, about 60
+  suggestions rejected. it and nl still running.
   **Layman:** Pressless can be used in Portuguese, Italian and Dutch.
   Kind: feature.
   Source: user-request-2026-11-30.
