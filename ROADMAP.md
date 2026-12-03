@@ -10339,7 +10339,7 @@ A site can be published to a free host other than GitHub Pages.
   Source: user-request-2026-11-30.
   Lanes: Face, Editor, Setup.
 
-- 📋 [PRESS-0500] **Right-to-left screens, then Arabic and Hebrew.**
+- ✅ [PRESS-0500] **Right-to-left screens, then Arabic and Hebrew.**
   Asked for by the user 2026-11-30. The app's pages and the published
   pages say dir="rtl" for these languages, and every screen's layout
   mirrors; Arabic also has six plural forms, so this follows the
@@ -10357,6 +10357,9 @@ A site can be published to a free host other than GitHub Pages.
   2026-12-02: Arabic's second opinion is complete (GPT-OSS 120B, Gemini's
   credit still spent): 13 fixes in b0ea18b, 3 manual fixes in fe75956.
   Left: Hebrew's second opinion.
+  2026-12-03: Hebrew's second opinion is complete (Gemini, and DeepSeek
+  for the manual part Gemini refused): 9 fixes in 2917b4f, 2 manual fixes
+  in cdc1158. Nothing left.
   **Layman:** Pressless can be used in Arabic and Hebrew, with its screens laid out right to left.
   Kind: feature.
   Source: user-request-2026-11-30.
