@@ -19,7 +19,7 @@
   ],
   "assistant.about": [
    "832ce931",
-   "Claude 같은 이 컴퓨터의 AI 앱이 Pressless를 통해 사이트를 쓰고 고칠 수 있어요. Pressless에서 예를 누르기 전에는 아무것도 게시되거나, 되돌려지거나, 휴지통으로 가지 않아요. AI 앱은 키, 설정, 페이지의 코드에는 접근할 수 없어요."
+   "Claude 같은 이 컴퓨터의 AI 앱이 Pressless를 통해 사이트를 쓰고 고칠 수 있어요. Pressless에서 예를 누르기 전에는 아무것도 게시되거나, 되돌려지거나, 휴지통으로 가지 않아요. AI 앱은 키, 설정, 페이지 코드에는 접근할 수 없어요."
   ],
   "assistant.app.claude_code": [
    "246ef8c1",
@@ -2143,7 +2143,7 @@
   ],
   "editor.panel.colour.picked": [
    "b0043728",
-   "원하는 색:"
+   "아무 색:"
   ],
   "editor.panel.colour.use": [
    "a2b26ff7",
@@ -2427,7 +2427,7 @@
   ],
   "failure.files.NotAllowed.next": [
    "b8c81905",
-   "MP3, Ogg, WAV, M4A, MP4, WebM, PDF, ZIP 또는 일반 텍스트 파일을 그 종류에 맞는 확장자로 이름 붙여서 고르세요."
+   "MP3, Ogg, WAV, M4A, MP4, WebM, PDF, ZIP 또는 일반 텍스트 파일을 고르세요. 파일 이름은 그 종류에 맞는 확장자로 끝나야 해요."
   ],
   "failure.files.NotAllowed.what": [
    "8bb26fa2",
@@ -2691,7 +2691,7 @@
   ],
   "failure.netlify.UnsendablePath.next": [
    "05e82923",
-   "아래 자세한 내용에 나온 파일의 이름을 바꾼 다음 사이트에 올리기를 다시 클릭하세요."
+   "아래 세부 정보에 나온 파일의 이름을 바꾼 다음 사이트에 올리기를 다시 클릭하세요."
   ],
   "failure.netlify.UnsendablePath.what": [
    "20eb2824",
@@ -2823,7 +2823,7 @@
   ],
   "failure.publisher.RemoteStateMissing.what": [
    "a49acd0b",
-   "Pressless가 GitHub에서 필요로 하는 것이 없었어요."
+   "Pressless가 GitHub에서 필요한 항목이 없었어요."
   ],
   "failure.publisher.RepositoryMissing.next": [
    "fd060be7",
@@ -2883,7 +2883,7 @@
   ],
   "failure.publisher.TooLarge.what": [
    "bcfe21c5",
-   "게시하려는 것 중에 GitHub가 받아 주는 크기보다 큰 것이 있어요."
+   "게시하려는 항목 중에 GitHub가 받아 주는 크기보다 큰 것이 있어요."
   ],
   "failure.publisher.UnfetchablePath.next": [
    "fab9c9ab",
@@ -3079,7 +3079,7 @@
   ],
   "failure.updater.DownloadEndedEarly.what": [
    "56b98f51",
-   "다운로드가 끝나기 전에 멈췄어요."
+   "다운로드가 중간에 멈췄어요."
   ],
   "failure.updater.DownloadFailed.next": [
    "8704c9b4",
@@ -3095,7 +3095,7 @@
   ],
   "failure.updater.NotWritable.what": [
    "1d081379",
-   "Pressless가 실행되는 폴더를 바꿀 수 없어서 새 버전을 저장할 수 없어요."
+   "Pressless가 실행되는 폴더를 바꿀 권한이 없어서 새 버전을 저장할 수 없어요."
   ],
   "failure.updater.UpdateRejected.next": [
    "4c1823b8",
@@ -3239,7 +3239,7 @@
   ],
   "github_setup.how.3": [
    "53fb70b5",
-   "GitHub 페이지에서 <b>승인(Authorize)</b>를 클릭하세요."
+   "GitHub 페이지에서 <b>승인(Authorize)</b>을 클릭하세요."
   ],
   "github_setup.how.4": [
    "ab21827c",
@@ -3383,7 +3383,7 @@
   ],
   "google_setup.unverified": [
    "64e8c90d",
-   "Google이 아직 Pressless를 확인하고 있어서, 이 앱이 확인되지 않았다고 나올 거예요. Pressless는 방문자 수만 읽어요. 계속하려면 <strong>고급(Advanced)</strong>을 클릭한 다음 <strong>Pressless(으)로 이동(Go to Pressless)</strong>을 클릭하세요."
+   "Google이 아직 Pressless를 확인하고 있어서, 이 앱이 확인되지 않았다고 나올 거예요. Pressless는 방문자 수만 읽어요. 계속하려면 <strong>고급(Advanced)</strong>을 클릭한 다음 <strong>Pressless로 이동(Go to Pressless)</strong>을 클릭하세요."
   ],
   "google_setup.use": [
    "f86b5282",
@@ -3463,15 +3463,15 @@
   ],
   "import.export.1": [
    "90374d51",
-   "<b>도구</b>, <b>내보내기</b>를 차례로 고르세요."
+   "<b>도구(Tools)</b>, <b>내보내기(Export)</b>를 차례로 고르세요."
   ],
   "import.export.2": [
    "1ebc2690",
-   "<b>모든 콘텐츠</b>를 고르세요."
+   "<b>모든 콘텐츠(All content)</b>를 고르세요."
   ],
   "import.export.3": [
    "59d8bd83",
-   "<b>내보내기 파일 다운로드</b>를 누르세요. 브라우저가 .xml로 끝나는 파일을 저장해요."
+   "<b>내보내기 파일 다운로드(Download Export File)</b>를 누르세요. 브라우저가 .xml로 끝나는 파일을 저장해요."
   ],
   "import.export.choose": [
    "1e8f4771",
@@ -3947,7 +3947,7 @@
   ],
   "jpegxl.no_decoder": [
    "5d310a82",
-   "이 컴퓨터에서는 JPEG XL 사진을 읽을 수 없어요. Pressless의 디코더는 Windows와, 64비트 Intel 또는 AMD의 Linux에서 실행돼요."
+   "이 컴퓨터에서는 JPEG XL 사진을 읽을 수 없어요. Pressless의 디코더는 Windows와 64비트 Intel 또는 AMD Linux에서 실행돼요."
   ],
   "jpegxl.not_writable": [
    "7c1f60df",
@@ -4915,7 +4915,7 @@
   ],
   "page_hint.privacy_remove": [
    "03b0bd55",
-   "사이트에서 방문자를 세거나 좋아요와 싫어요 버튼이 있는 동안에는 개인정보 페이지가 남아 있어요."
+   "사이트에서 방문자 수를 세거나 좋아요와 싫어요 버튼이 있는 동안에는 개인정보 페이지가 남아 있어요."
   ],
   "page_hint.privacy_rename": [
    "7b088b06",
@@ -5027,7 +5027,7 @@
   ],
   "publishing.ready": [
    "a134c216",
-   "이제 하던 곳에서 다시 게시하세요. 시작 사이트가 {repository}의 사이트를 대신하게 돼요."
+   "이제 하던 곳에서 다시 게시하세요. 시작 사이트가 {repository}에 있는 사이트를 대신하게 돼요."
   ],
   "publishing.ready.heading": [
    "5e14676a",
@@ -5175,7 +5175,7 @@
   ],
   "report.what": [
    "b5ef92b1",
-   "GitHub의 Pressless 페이지에 새 이슈를 열고, 짧은 양식을 미리 채워 둬요: 쓰고 있는 Pressless, 실행 중인 시스템, 그리고 답해 줄 질문 세 개예요. 그 밖에는 아무것도 보내지 않고, 제출하기 전에 모두 읽고 바꿀 수 있어요."
+   "GitHub의 Pressless 페이지에 새 이슈를 열고, 짧은 양식을 미리 채워 둬요: 쓰고 있는 Pressless, 실행 중인 시스템, 그리고 내가 답할 질문 세 개예요. 그 밖에는 아무것도 보내지 않고, 제출하기 전에 모두 읽고 바꿀 수 있어요."
   ],
   "restarting.ask": [
    "6d878e2f",
@@ -5331,7 +5331,7 @@
   ],
   "script.look.no_preview": [
    "d2f46949",
-   "미리 보기에 마지막 변경 내용을 보여 줄 수 없어요. 고른 것은 그대로 있고, 저장하면 남아요."
+   "미리 보기에 마지막 변경 내용을 보여 줄 수 없어요. 고른 것은 그대로 있고, 저장하면 유지돼요."
   ],
   "script.look.warning": [
    "4d9e62a6",
@@ -5419,7 +5419,7 @@
   ],
   "script.press.published": [
    "3b1e53b9",
-   "게시했어요. 몇 분 안에 사이트에 나타나요."
+   "게시됨. 몇 분 안에 사이트에 나타나요."
   ],
   "script.press.publishing": [
    "8689979a",
@@ -5475,7 +5475,7 @@
   ],
   "script.visual.caption_linked": [
    "d44678b2",
-   "이 설명에는 링크가 들어 있어요. 링크가 남도록 코드 보기에서 바꾸세요."
+   "이 설명에는 링크가 들어 있어요. 링크가 유지되도록 코드 보기에서 바꾸세요."
   ],
   "script.visual.end": [
    "941ec19a",
@@ -5999,7 +5999,7 @@
   ],
   "setup.install.2": [
    "83eadfbb",
-   "GitHub가 사용자를 고르라고 하면 <b>{account}</b> 옆의 <b>계속(Continue)</b>를 클릭하세요."
+   "GitHub가 사용자를 고르라고 하면 <b>{account}</b> 옆의 <b>계속(Continue)</b>을 클릭하세요."
   ],
   "setup.install.3": [
    "ac4ea87e",
@@ -6007,7 +6007,7 @@
   ],
   "setup.install.4": [
    "4d18a292",
-   "<b>설치(Install)</b>을 클릭한 다음 여기로 돌아와서 <b>다음</b>을 누르세요."
+   "<b>설치(Install)</b>를 클릭한 다음 여기로 돌아와서 <b>다음</b>을 누르세요."
   ],
   "setup.install.already": [
    "758303b8",
@@ -6015,7 +6015,7 @@
   ],
   "setup.install.happening": [
    "a77c1b3c",
-   "Pressless는 GitHub에 있는 자체 앱 Pressless App을 통해 일하고, 이 앱은 허락한 저장소에만 접근해요. 저장소는 GitHub에서 사이트가 들어 있는 폴더예요. 다음에 Pressless가 사이트의 저장소를 만들고, 마지막에 앱이 그 저장소에만 접근하게 하는 방법을 알려 드려요."
+   "Pressless는 GitHub에 있는 자체 앱 Pressless App을 통해 일하고, 이 앱은 허락한 저장소에만 접근해요. 저장소는 GitHub에서 사이트가 들어 있는 폴더예요. 다음에 Pressless가 사이트의 저장소를 만들고, 마지막에 앱이 그 저장소에만 접근하게 하는 방법을 알려 줘요."
   ],
   "setup.key": [
    "5b5a0c9e",
@@ -6123,7 +6123,7 @@
   ],
   "setup.new_key.1": [
    "e7612ac1",
-   "GitHub 오른쪽 위의 내 사진을 클릭한 다음 <b>설정(Settings)</b>를 클릭하세요."
+   "GitHub 오른쪽 위의 내 사진을 클릭한 다음 <b>설정(Settings)</b>을 클릭하세요."
   ],
   "setup.new_key.2": [
    "1ff5c047",
@@ -6219,7 +6219,7 @@
   ],
   "setup.privacy.page": [
    "bed484e7",
-   "이제 사이트에 방문자에 대해 무엇을 기록하는지 알려 주는 개인정보 페이지가 있어요. 내 페이지에서 열고, 사람들이 연락할 방법을 적어 주세요."
+   "이제 사이트에 방문자에 대해 무엇을 기록하는지 알려 주는 개인정보 페이지가 있어요. 내 페이지에서 열고, 방문자가 연락할 방법을 적어 주세요."
   ],
   "setup.repository": [
    "ac7eb37f",
@@ -6727,7 +6727,7 @@
   ],
   "sites_screen.move.open": [
    "aa1034d0",
-   "새 컴퓨터에서 사이트 화면으로 가서 파일마다 사이트 파일 열기를 사용하세요. 게시 키는 파일에 절대 들어가지 않으니, 사이트가 열릴 때마다 설정에서 입력하세요."
+   "새 컴퓨터에서 사이트 화면으로 가서 파일마다 사이트 파일 열기를 사용하세요. 게시 키는 파일에 절대 들어가지 않으니, 사이트가 열리면 설정에서 한 번 입력하세요."
   ],
   "sites_screen.move.save": [
    "ceb734ba",
@@ -6843,7 +6843,7 @@
   ],
   "starter.privacy": [
    "54a57c31",
-   "개인정보"
+   "개인정보 처리방침"
   ],
   "starter.privacy.counted": [
    "a9e8897a",
@@ -6851,7 +6851,7 @@
   ],
   "starter.privacy.counting": [
    "79964aa6",
-   "이 사이트는 Google이 운영하는 서비스인 Google Analytics로 방문을 세요. Google Analytics는 방문을 서로 구별하려고 브라우저에 저장되는 작은 파일인 쿠키를 사용해요."
+   "이 사이트는 Google이 운영하는 서비스인 Google Analytics로 방문 수를 집계해요. Google Analytics는 방문을 서로 구별하려고 브라우저에 저장되는 작은 파일인 쿠키를 사용해요."
   ],
   "starter.privacy.policy": [
    "fcdfae96",
@@ -6867,7 +6867,7 @@
   ],
   "starter.privacy.title": [
    "9cc8e601",
-   "개인정보 — {name}"
+   "개인정보 처리방침 — {name}"
   ],
   "starter.privacy.votes": [
    "d4ef51df",
