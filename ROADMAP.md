@@ -10331,6 +10331,9 @@ A site can be published to a free host other than GitHub Pages.
   a folded table's headings); box check flags the same 18 send-log boxes
   as English; gate green. zh-hans names TW, HK and MO plainly (user,
   2026-11-30). Owed before shipping: Gemini's second opinion.
+  2026-12-03: Korean's second opinion is complete (Gemini and DeepSeek
+  in the browser): about 35 fixes in 8fb6e66. Left: Simplified and
+  Traditional Chinese and Japanese.
   **Layman:** Pressless can be used in Chinese, Japanese and Korean.
   Kind: feature.
   Source: user-request-2026-11-30.
