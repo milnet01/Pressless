@@ -1835,7 +1835,7 @@
   ],
   "domain.hint.certificate_failed": [
    "bcb86cb8",
-   "GitHub 无法制作证书。请检查你的域名商那里只有上一步显示的记录，然后稍等，再点一次“下一步”。"
+   "GitHub 无法制作证书。请检查你的域名商那里是否只有上一步显示的记录，然后稍等，再点一次“下一步”。"
   ],
   "domain.hint.certificate_wait": [
    "10f9fd83",
@@ -2883,7 +2883,7 @@
   ],
   "failure.publisher.TooLarge.what": [
    "bcfe21c5",
-   "你要发布的某个内容超出了 GitHub 接受的大小。"
+   "你要发布的某个内容超出了 GitHub 允许的大小。"
   ],
   "failure.publisher.UnfetchablePath.next": [
    "fab9c9ab",
@@ -2927,7 +2927,7 @@
   ],
   "failure.publishing.TakeoverOwed.next": [
    "b1442736",
-   "点击下面的链接，把它切换到 Pressless。你会先看到会发生哪些变化。"
+   "点击下面的链接，把它切换到 Pressless。你会先看到将发生哪些变化。"
   ],
   "failure.publishing.TakeoverOwed.what": [
    "bb3a951a",
@@ -3535,7 +3535,7 @@
   ],
   "import.fetch.why.parent": [
    "57b5e5e9",
-   "它的地址跑到了网站之外"
+   "它的地址超出了网站范围"
   ],
   "import.fetch.why.port": [
    "86292a9f",
@@ -3711,7 +3711,7 @@
   ],
   "import.folder.why.script": [
    "3f26aa83",
-   "没有页面以 Pressless 能放进页面内部的方式使用这个脚本"
+   "没有页面以 Pressless 能内嵌到页面中的方式使用这个脚本"
   ],
   "import.folder.why.segment": [
    "403b1edc",
@@ -3767,7 +3767,7 @@
   ],
   "import.gaps.how": [
    "dc8a1199",
-   "如果可以，请从你的网站主机把 <b>wp-content/uploads</b> 文件夹下载为一个 ZIP 文件：大多数主机的文件管理器都能压缩并下载文件夹。然后在这里选择那个 ZIP 文件，Pressless 会从中取出缺少的内容。或者点击“下一步”，不带它们继续；最后会逐一列出。"
+   "如果可以，请从你的网站主机把 <b>wp-content/uploads</b> 文件夹下载为一个 ZIP 文件：大多数主机的文件管理器都能压缩并下载文件夹。然后在这里选择那个 ZIP 文件，Pressless 会从中取出缺少的内容。或者点击“下一步”，先不管它们，继续；最后会逐一列出。"
   ],
   "import.gaps.list.many": [
    "a43304cc",
@@ -3819,7 +3819,7 @@
   ],
   "import.media.wait": [
    "dde03850",
-   "Pressless 还在复制。请等到它说已经完成。"
+   "Pressless 还在复制。请等到它显示已完成。"
   ],
   "import.offer": [
    "94356e3e",
@@ -3895,7 +3895,7 @@
   ],
   "import.report.title": [
    "1776f776",
-   "你的网站已进入 Pressless"
+   "你的网站已导入 Pressless"
   ],
   "import.report.unfetched": [
    "e35892ce",
@@ -3963,7 +3963,7 @@
   ],
   "languages.follow": [
    "e2332d2a",
-   "跟随电脑"
+   "跟随系统"
   ],
   "languages.label": [
    "a4fe6526",
@@ -3991,7 +3991,7 @@
   ],
   "look_screen.back": [
    "a008eb46",
-   "把这个推送到网站，会恢复它自己的样式表。Pressless 会在回收站中保留当前样式代码的副本。"
+   "把这个外观推送到网站，会恢复它自己的样式表。Pressless 会在回收站中保留当前样式代码的副本。"
   ],
   "look_screen.bin": [
    "b3893164",
@@ -4135,7 +4135,7 @@
   ],
   "look_screen.replaces": [
    "d05dc3a7",
-   "把这个推送到网站，会用根据这些选项生成的样式代码替换当前的样式代码。Pressless 会在回收站中保留当前样式代码的副本。"
+   "把这个外观推送到网站，会用根据这些选项生成的样式代码替换当前的样式代码。Pressless 会在回收站中保留当前样式代码的副本。"
   ],
   "look_screen.restart": [
    "b1cbeef3",
@@ -4439,7 +4439,7 @@
   ],
   "move.done.dns": [
    "1b902b7d",
-   "请把你的地址的 DNS 记录改成下面这些。"
+   "请把你网站的 DNS 记录改成下面这些。"
   ],
   "move.done.github": [
    "dd76b2a7",
@@ -4447,7 +4447,7 @@
   ],
   "move.explain": [
    "18ea9ccd",
-   "Pressless 可以把这个网站发布到 Netlify，而不是 GitHub。你登录 Netlify，在那里给网站起名，Pressless 就会发布它。"
+   "Pressless 可以把这个网站发布到 Netlify，而不是发布到 GitHub。你登录 Netlify，在那里给网站起名，Pressless 就会发布它。"
   ],
   "move.github_stays": [
    "e0f8fe70",
@@ -4603,7 +4603,7 @@
   ],
   "notice.publishing.takeover_kept": [
    "ab9b83b0",
-   "Pressless 无法记下已经完成从 GitHub Actions 的切换，所以下次发布时会把你带回那里。在那里再推送一次即可完成。"
+   "Pressless 无法记下已经完成从 GitHub Actions 的切换，所以下次发布时会把你带回那里。在那里再点击一次即可完成。"
   ],
   "notice.settings.not_private": [
    "9827a6cb",
@@ -4899,7 +4899,7 @@
   ],
   "page_hint.forwarded": [
    "f24e9067",
-   "一个已重命名页面的旧地址会从这里跳转过去。请换个名称。"
+   "这个名称是某个已重命名页面的旧地址，它会从这里跳转。请换个名称。"
   ],
   "page_hint.home": [
    "e4233998",
@@ -5851,11 +5851,11 @@
   ],
   "setup.hint.add_to_app": [
    "f73a10d7",
-   "Pressless 已经创建了仓库，但 Pressless 应用还无法访问它。在 GitHub 上点击你的头像，然后点击 Settings，再点 Applications。点击 Pressless App 旁边的 Configure，点击 Select repositories，选中 {repository}，然后点击 Save。之后再点一次“下一步”。"
+   "Pressless 已经创建了仓库，但 Pressless 应用还无法访问它。在 GitHub 上点击你的头像，然后点击 设置（Settings），再点 应用（Applications）。点击 Pressless App 旁边的 配置（Configure），点击 选择仓库（Select repositories），选中 {repository}，然后点击 保存（Save）。之后再点一次“下一步”。"
   ],
   "setup.hint.app_cannot_reach": [
    "ed150a81",
-   "Pressless 应用无法访问这个仓库。在 GitHub 上点击你的头像，然后点击 Settings，再点 Applications，确认 Pressless App 的安装范围包括这个仓库。之后再点一次“下一步”。"
+   "Pressless 应用无法访问这个仓库。在 GitHub 上点击你的头像，然后点击 设置（Settings），再点 应用（Applications），确认 Pressless App 的安装范围包括这个仓库。之后再点一次“下一步”。"
   ],
   "setup.hint.choose_host": [
    "c492c471",
@@ -6127,7 +6127,7 @@
   ],
   "setup.new_key.2": [
    "1ff5c047",
-   "在左侧列表的最下方，点击 <b>开发者设置（Developer settings）</b>，然后是 <b>个人访问令牌（Personal access tokens）</b>，再点 <b>细粒度令牌（Fine-grained tokens）</b>。"
+   "在左侧列表的最下方，点击 <b>开发者设置（Developer settings）</b>，再点 <b>个人访问令牌（Personal access tokens）</b>，再点 <b>细粒度令牌（Fine-grained tokens）</b>。"
   ],
   "setup.new_key.3": [
    "0e2c490e",
@@ -6139,7 +6139,7 @@
   ],
   "setup.new_key.5": [
    "a2b102d9",
-   "在 <b>仓库权限（Repository permissions）</b> 下，把 <b>内容（Contents）</b>、<b>Pages</b> 和 <b>管理（Administration）</b> 都设为 <b>读取和写入（Read and write）</b>。Pressless 需要 Administration 权限来开启你的网站。"
+   "在 <b>仓库权限（Repository permissions）</b> 下，把 <b>内容（Contents）</b>、<b>Pages</b> 和 <b>管理（Administration）</b> 都设为 <b>读取和写入（Read and write）</b>。Pressless 需要管理（Administration）权限来开启你的网站。"
   ],
   "setup.new_key.6": [
    "a2d8db20",
@@ -6147,7 +6147,7 @@
   ],
   "setup.new_repository": [
    "5a37d17f",
-   "Pressless 现在会在 GitHub 上为你的网站建一个家。它的名称决定你网站的地址。"
+   "Pressless 现在会在 GitHub 上为你的网站创建存放位置。它的名称决定你网站的地址。"
   ],
   "setup.new_repository.1": [
    "696c612a",
@@ -6167,7 +6167,7 @@
   ],
   "setup.new_repository.happening": [
    "cc93ef31",
-   "这个家就是一个仓库：GitHub 上存放你网站的文件夹。Pressless 会把它设为 Public（公开），因为 GitHub 只免费托管公开仓库中的网站。"
+   "这个存放位置就是一个仓库：GitHub 上存放你网站的文件夹。Pressless 会把它设为 Public（公开），因为 GitHub 只免费托管公开仓库中的网站。"
   ],
   "setup.new_repository.named": [
    "39156c52",
@@ -6179,7 +6179,7 @@
   ],
   "setup.pages": [
    "49266583",
-   "点击“下一步”，Pressless 会在 GitHub 上检查你的网站。如果它还没有上线，Pressless 会开启它，你网站的家中已有的内容也会一起上线。已经上线的网站会保持原样。"
+   "点击“下一步”，Pressless 会在 GitHub 上检查你的网站。如果它还没有上线，Pressless 会开启它，你网站仓库中已有的内容也会一起上线。已经上线的网站会保持原样。"
   ],
   "setup.pages.happening": [
    "5719890f",
@@ -6447,7 +6447,7 @@
   ],
   "setup.step.repository": [
    "e934e6e2",
-   "网站的家"
+   "网站的存放位置"
   ],
   "setup.step.site": [
    "5af93124",
@@ -6495,7 +6495,7 @@
   ],
   "setup.takein.never.drafts": [
    "8c4bc8a8",
-   "你的草稿。GitHub 上从来没有它们，因为它们从未发布过。"
+   "你的草稿。GitHub 上从来不会保存它们，因为它们从未发布过。"
   ],
   "setup.takein.never.originals": [
    "638dbdb7",
@@ -6923,7 +6923,7 @@
   ],
   "takeover.stale": [
    "659f2614",
-   "Pressless 会删除 CNAME 文件，其中写的域名不是这个网站使用的。"
+   "Pressless 会删除 CNAME 文件，其中写着一个这个网站不使用的域名。"
   ],
   "templates.about": [
    "ea0a0d5b",
@@ -7579,7 +7579,7 @@
   ],
   "youtube.some": [
    "0752ea06",
-   "显示了读取到的 {read} 个中的 {shown} 个，频道共有 {total} 个。"
+   "显示 {shown} 个（共读取 {read} 个，频道共有 {total} 个）。"
   ],
   "youtube.source": [
    "eba3bcc2",
@@ -7611,7 +7611,7 @@
   ],
   "youtube.table": [
    "3872f607",
-   "你观看次数最多的视频"
+   "你频道中观看次数最多的视频"
   ],
   "youtube.terms": [
    "1901aa79",
