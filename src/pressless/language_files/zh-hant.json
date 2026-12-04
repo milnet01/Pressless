@@ -2623,7 +2623,7 @@
   ],
   "failure.menu.Unusual.what": [
    "af84b27c",
-   "Pressless 無法編輯排列方式和你的選單一樣的選單。"
+   "Pressless 無法編輯像你這樣排列的選單。"
   ],
   "failure.netlify.DeployFailed.what": [
    "c696ac4b",
@@ -2915,7 +2915,7 @@
   ],
   "failure.publishing.KeptFolderBuilt.what": [
    "306da5a1",
-   "你的網站現在會產生 {folder}，而「設定」要求保留 GitHub 上原本的 {folder}，所以發佈時會漏掉你的新檔案。"
+   "你的網站現在會產生 {folder}，而「設定」讓 GitHub 上的 {folder} 保持原樣，所以發佈時會漏掉你的新檔案。"
   ],
   "failure.publishing.NothingToPublish.next": [
    "7e324b55",
@@ -2927,7 +2927,7 @@
   ],
   "failure.publishing.TakeoverOwed.next": [
    "b1442736",
-   "請點選下面的連結，把它改由 Pressless 處理。變更之前會先告訴你會改變什麼。"
+   "請點選下面的連結，把它改由 Pressless 處理。你會先看到將有哪些變更。"
   ],
   "failure.publishing.TakeoverOwed.what": [
    "bb3a951a",
@@ -3579,7 +3579,7 @@
   ],
   "import.folder.counts": [
    "3d4857a9",
-   "Pressless 找到了 {pages}、{photographs}和 {files}。"
+   "Pressless 找到了 {pages}、{photographs} 和 {files}。"
   ],
   "import.folder.current_marks": [
    "573c5d29",
@@ -3799,7 +3799,7 @@
   ],
   "import.media.counts": [
    "0b20c718",
-   "你的匯出檔包含 {posts}、{pages}和 {files}。"
+   "你的匯出檔包含 {posts}、{pages} 和 {files}。"
   ],
   "import.media.done": [
    "5f99519b",
@@ -3807,7 +3807,7 @@
   ],
   "import.media.fetching": [
    "d06e32f7",
-   "Pressless 正在從你的舊網站複製它們：目前已完成 {done} / {total}。請不要關閉這個頁面；如果 Pressless 關閉了，下次會從這裡繼續。"
+   "Pressless 正在從你的舊網站複製這些內容：目前已完成 {done} / {total}。請不要關閉這個頁面；如果 Pressless 關閉了，下次會從這裡繼續。"
   ],
   "import.media.missing": [
    "5aef11ef",
@@ -3835,11 +3835,11 @@
   ],
   "import.report.counts": [
    "d60f6022",
-   "{published}、{drafts}、{comments}、{photographs}和 {files}。"
+   "{published}、{drafts}、{comments}、{photographs} 和 {files}。"
   ],
   "import.report.counts.folder": [
    "885f596d",
-   "{photographs}和 {files}。"
+   "{photographs} 和 {files}。"
   ],
   "import.report.dropped": [
    "7b407092",
@@ -3991,7 +3991,7 @@
   ],
   "look_screen.back": [
    "a008eb46",
-   "把這個發佈到網站，會讓網站恢復它自己的樣式表。Pressless 會在回收筒中保留一份目前樣式程式碼的副本。"
+   "把這個發佈到網站，會讓網站恢復原本的樣式表。Pressless 會在回收筒中保留一份目前樣式程式碼的副本。"
   ],
   "look_screen.bin": [
    "b3893164",
@@ -4095,7 +4095,7 @@
   ],
   "look_screen.extra.own_about": [
    "4755b1e0",
-   "給懂 CSS 的人：它會加在你網站自己的樣式表之後。"
+   "給懂 CSS 的人：它會加在你網站原本的樣式表之後。"
   ],
   "look_screen.font.humanist": [
    "679370d4",
@@ -4127,7 +4127,7 @@
   ],
   "look_screen.own_colours": [
    "eac98611",
-   "使用這個版面配置自己的顏色"
+   "使用這個版面配置原本的顏色"
   ],
   "look_screen.preview_title": [
    "d00c21c9",
@@ -4135,19 +4135,19 @@
   ],
   "look_screen.replaces": [
    "d05dc3a7",
-   "把這個發佈到網站，會用根據這些選項產生的樣式程式碼取代網站目前的樣式程式碼。Pressless 會在回收筒中保留一份目前樣式的副本。"
+   "把這個發佈到網站，會用依照這些選項產生的樣式程式碼取代網站目前的樣式程式碼。Pressless 會在回收筒中保留一份目前樣式的副本。"
   ],
   "look_screen.restart": [
    "b1cbeef3",
-   "在這裡選擇版面配置，會從它自己的顏色和字型重新開始。"
+   "在這裡選擇版面配置，會從該版面配置原本的顏色和字型重新開始。"
   ],
   "look_screen.route": [
    "df81de8b",
-   "網站的樣式方式"
+   "網站樣式的設定方式"
   ],
   "look_screen.route.own": [
    "813b0220",
-   "保留它自己的樣式表，並在上面加入 CSS"
+   "保留網站原本的樣式表，並在上面加入 CSS"
   ],
   "look_screen.route.pressless": [
    "b0545604",
@@ -4551,7 +4551,7 @@
   ],
   "notice.page_editor.code_only": [
    "883f03e3",
-   "Pressless 找不到這個頁面可在頁面上編輯的主要部分，所以會以程式碼開啟。"
+   "Pressless 找不到這個頁面中可在頁面上編輯的主要部分，所以會以程式碼開啟。"
   ],
   "notice.page_editor.furniture_code_only": [
    "f8d01dc5",
@@ -4603,7 +4603,7 @@
   ],
   "notice.publishing.takeover_kept": [
    "ab9b83b0",
-   "Pressless 無法記下已完成從 GitHub Actions 的轉換，所以下次發佈時會帶你回到那裡。請在那裡再按一次來完成。"
+   "Pressless 無法記下已完成不再使用 GitHub Actions 的切換，所以下次發佈時會帶你回到那裡。請在那裡再按一次來完成。"
   ],
   "notice.settings.not_private": [
    "9827a6cb",
@@ -4619,7 +4619,7 @@
   ],
   "notice.store.twin": [
    "d1a4edf9",
-   "{twin} 和 {target} 指的是同一篇文章，但不是 Pressless 會讀取的檔案；這次移動後資料夾裡會同時有這兩個檔案，而 {twin} 只能透過重新命名才能使用"
+   "{twin} 和 {target} 指的是同一篇文章，但不是 Pressless 會讀取的檔案；這次移動後資料夾裡會同時有這兩個檔案，而 {twin} 只能透過重新命名來使用"
   ],
   "notice.undo.look_kept": [
    "9440d3d3",
@@ -4899,7 +4899,7 @@
   ],
   "page_hint.forwarded": [
    "f24e9067",
-   "某個重新命名過的頁面，其舊網址會從那裡轉址。請選擇其他名稱。"
+   "這個名稱是某個已重新命名頁面的舊網址，會從這裡轉址。請選擇其他名稱。"
   ],
   "page_hint.home": [
    "e4233998",
@@ -5099,7 +5099,7 @@
   ],
   "publishing.takeover.done.earlier": [
    "bbf100ac",
-   "先前的一次發佈已經發佈了這個網站。"
+   "先前已經發佈過這個網站。"
   ],
   "publishing.takeover.done.file": [
    "a0b4d87f",
@@ -5335,7 +5335,7 @@
   ],
   "script.look.warning": [
    "4d9e62a6",
-   "在{scheme}中不易閱讀：{background}上的{text}對比為 {ratio}:1，低於 4.5:1。"
+   "在{scheme}模式下不易閱讀：{background}上的{text}對比度為 {ratio}:1，低於 4.5:1。"
   ],
   "script.manual.found": [
    "0f76bd3e",
@@ -5563,7 +5563,7 @@
   ],
   "script.visual.move.below": [
    "ad9341ca",
-   "欄位下方"
+   "這些欄的下方"
   ],
   "script.visual.move.column": [
    "e9a03bca",
@@ -5803,7 +5803,7 @@
   ],
   "setup.help.measurement_id.2": [
    "79104a28",
-   "按一下左下角的齒輪<b>管理（Admin）</b>。"
+   "按一下左下角的齒輪，也就是<b>管理（Admin）</b>。"
   ],
   "setup.help.measurement_id.3": [
    "34eb63d7",
@@ -5839,7 +5839,7 @@
   ],
   "setup.help.site_language": [
    "8be30159",
-   "Pressless 在你網站上寫的文字所使用的語言，例如日期和「較舊 →」。這些畫面會保留它們自己的語言，在「更多」中選擇。"
+   "Pressless 在你網站上寫的文字所使用的語言，例如日期和「較舊 →」。這些畫面則使用自己的語言，可在「更多」中選擇。"
   ],
   "setup.help.site_name": [
    "5194ca7e",
@@ -5907,7 +5907,7 @@
   ],
   "setup.hint.no_pages_write": [
    "05f5ce77",
-   "這把金鑰無法開啟 GitHub Pages。請在 GitHub 上編輯金鑰，在 「存放庫權限（Repository permissions）」下方把 Pages 和「管理（Administration）」設為「讀取與寫入（Read and write）」，然後再按一次「下一步」。"
+   "這把金鑰無法開啟 GitHub Pages。請在 GitHub 上編輯金鑰，在「存放庫權限（Repository permissions）」下方把 Pages 和「管理（Administration）」設為「讀取與寫入（Read and write）」，然後再按一次「下一步」。"
   ],
   "setup.hint.no_such_repository": [
    "8fe6ccf9",
@@ -6367,7 +6367,7 @@
   ],
   "setup.sign_up.2": [
    "d61a6c56",
-   "輸入你的電子郵件地址、密碼和使用者名稱，然後依照 GitHub 的步驟操作。GitHub 會寄一組代碼到你的信箱，確認那是你的信箱。"
+   "輸入你的電子郵件地址、密碼和使用者名稱，然後依照 GitHub 的步驟操作。GitHub 會寄一組驗證碼到你的信箱，確認那是你的信箱。"
   ],
   "setup.sign_up.3": [
    "d34536d5",
@@ -7299,7 +7299,7 @@
   ],
   "usage.unavailable": [
    "244bbe61",
-   "這份 Pressless 無法使用使用情況報告，所以不會傳送任何東西。"
+   "這份 Pressless 不支援使用情況報告，所以不會傳送任何東西。"
   ],
   "usage.yes": [
    "c7f45be5",
