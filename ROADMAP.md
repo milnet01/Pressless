@@ -10338,6 +10338,8 @@ A site can be published to a free host other than GitHub Pages.
   Traditional Chinese and Japanese.
   2026-12-03: zh-hans's second opinion done (90d4570): 27 fixes; Journal
   stays 日记 (日志 already means log files). zh-hant and ja still running.
+  2026-12-04: zh-hant's second opinion done (edcae69): 33 fixes; 存放庫
+  stays (consistent). ja still running.
   **Layman:** Pressless can be used in Chinese, Japanese and Korean.
   Kind: feature.
   Source: user-request-2026-11-30.
