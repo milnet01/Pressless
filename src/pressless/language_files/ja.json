@@ -2867,7 +2867,7 @@
   ],
   "failure.publisher.SiteWouldBeEmptied.what": [
    "6eb52f00",
-   "今公開するとサイトが空になってしまうため、Pressless は中止しました。"
+   "今公開するとサイトが空になってしまうため、Pressless は公開を中止しました。"
   ],
   "failure.publisher.StrayFile.next": [
    "927f5f8e",
@@ -2887,7 +2887,7 @@
   ],
   "failure.publisher.UnfetchablePath.next": [
    "fab9c9ab",
-   "サイト上の下に示したファイルの名前を変えて公開してから、もう一度お試しください。"
+   "下に示すサイト上のファイルの名前を変えて公開してから、もう一度お試しください。"
   ],
   "failure.publisher.UnfetchablePath.what": [
    "bd4cd389",
@@ -2923,7 +2923,7 @@
   ],
   "failure.publishing.NothingToPublish.what": [
    "6dd87fa3",
-   "今公開するとサイトに記事が一つもなくなるため、Pressless は中止しました。"
+   "今公開するとサイトに記事が一つもなくなるため、Pressless は公開を中止しました。"
   ],
   "failure.publishing.TakeoverOwed.next": [
    "b1442736",
@@ -2939,7 +2939,7 @@
   ],
   "failure.publishing.WouldReplaceASite.what": [
    "66b01a4b",
-   "GitHub のリポジトリにはすでにウェブサイトがあり、スターターサイトを公開するとそれが置き換わってしまうため、Pressless は中止しました。"
+   "GitHub のリポジトリにはすでにウェブサイトがあり、スターターサイトを公開するとそれが置き換わってしまうため、Pressless は公開を中止しました。"
   ],
   "failure.secret.github_sign_in": [
    "8feb3d43",
@@ -3007,7 +3007,7 @@
   ],
   "failure.store.DanglingReply.what": [
    "37fd8092",
-   "返信の相手のコメントが見つからないため、何も保存しませんでした。"
+   "返信先のコメントが見つからないため、何も保存しませんでした。"
   ],
   "failure.store.EntryNotFound.next": [
    "ee32bee4",
@@ -3323,7 +3323,7 @@
   ],
   "google_setup.not_forgotten": [
    "bdf3c5b3",
-   "Pressless は以前のプロパティの訪問者の数値をこのコンピューターから消去できませんでした。そのため次に Google に問い合わせるまで、ダッシュボードにそれがこのプロパティの数値として表示されることがあります。"
+   "Pressless は以前のプロパティの訪問者の数値をこのコンピューターから消去できませんでした。そのため次に Google に問い合わせるまで、ダッシュボードに以前の数値がこのプロパティのものとして表示されることがあります。"
   ],
   "google_setup.not_removed": [
    "e86972b4",
@@ -3427,7 +3427,7 @@
   ],
   "import.count.held.one": [
    "af2d7ecf",
-   "写真とファイル{count}個"
+   "写真またはファイル{count}個"
   ],
   "import.count.pages.many": [
    "d46e57d6",
@@ -4415,7 +4415,7 @@
   ],
   "mark.years_since": [
    "c8c6cebe",
-   "ある日付から何年たったか。公開するたびに計算されます。"
+   "ある日付から満何年たったか。公開するたびに計算されます。"
   ],
   "mark.years_since.example": [
    "0388bfb8",
