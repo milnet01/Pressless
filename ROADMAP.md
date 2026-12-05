@@ -10314,6 +10314,8 @@ A site can be published to a free host other than GitHub Pages.
   the Google service labels (uk mixes English and guessed Ukrainian).
   2026-12-05: uk's second opinion done (f101fa0): 7 fixes. ru and pl
   still running.
+  2026-12-05: ru's second opinion done (d65b092): 14 fixes. pl still
+  running.
   **Layman:** Pressless can be used in Russian, Polish and Ukrainian, and counts things correctly in them.
   Kind: feature.
   Source: user-request-2026-11-30.
