@@ -10296,7 +10296,7 @@ A site can be published to a free host other than GitHub Pages.
   Source: user-request-2026-11-30.
   Lanes: Face, Editor, Setup.
 
-- 📋 [PRESS-0498] **Counting words take more than two forms, then Russian, Polish and Ukrainian.**
+- ✅ [PRESS-0498] **Counting words take more than two forms, then Russian, Polish and Ukrainian.**
   Asked for by the user 2026-11-30. say_count knows two forms (one,
   other); these languages need three or more (Russian: 1 file, 2-4
   files, 5 files each differ). PRESS-0241 § 9 deferred plural rules
@@ -10316,6 +10316,8 @@ A site can be published to a free host other than GitHub Pages.
   still running.
   2026-12-05: ru's second opinion done (d65b092): 14 fixes. pl still
   running.
+  2026-12-05: pl's second opinion done (2c9be22): 14 fixes. All three
+  languages have had their second opinion.
   **Layman:** Pressless can be used in Russian, Polish and Ukrainian, and counts things correctly in them.
   Kind: feature.
   Source: user-request-2026-11-30.
