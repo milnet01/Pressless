@@ -170,7 +170,7 @@ coupletten, een bericht rond één foto, of een gewoon dagboekbericht.
 == making-a-template | Je eigen sjabloon maken of wijzigen
 1. Klik op Dagboek in de balk.
 2. Typ onder Je sjablonen een naam in het vak Naam en klik op Nieuw sjabloon. Om er een te wijzigen, klik je op de naam.
-3. Typ de titel en de woorden waarmee elk bericht dat ermee begint moet beginnen.
+3. Typ de titel en de woorden waarmee elk bericht uit dit sjabloon moet beginnen.
 4. Klik op Opslaan.
 
 Dit sjabloon in de prullenbak gooien verwijdert het. Een sjabloon komt nooit

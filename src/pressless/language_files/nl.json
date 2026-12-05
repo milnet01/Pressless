@@ -1511,7 +1511,7 @@
   ],
   "dashboard.unknown_country": [
    "6460bed6",
-   "Ergens waar Google het niet van kon zien"
+   "Ergens waar Google het niet kon zien"
   ],
   "dashboard.updated": [
    "ac49c7bf",
@@ -2739,7 +2739,7 @@
   ],
   "failure.paths.FolderUnusable.what": [
    "315082f2",
-   "Pressless kon de map Pressless-data niet aanmaken of er niets in schrijven."
+   "Pressless kon de map Pressless-data niet aanmaken of er niet in schrijven."
   ],
   "failure.paths.NotPackaged.next": [
    "7ce1618e",
@@ -3323,7 +3323,7 @@
   ],
   "google_setup.not_forgotten": [
    "bdf3c5b3",
-   "Pressless kon de bezoekerscijfers van de vorige property niet van deze computer wissen, dus het dashboard toont ze misschien als die van deze tot het Google weer vraagt."
+   "Pressless kon de bezoekerscijfers van de vorige property niet van deze computer wissen, dus het dashboard toont ze misschien nog als die van deze totdat Google er weer om vraagt."
   ],
   "google_setup.not_removed": [
    "e86972b4",
@@ -3347,7 +3347,7 @@
   ],
   "google_setup.privacy_failed": [
    "92435822",
-   "Bezoekers tellen staat aan, maar de pagina Privacy of de link ernaar kon niet worden toegevoegd. Bij het opslaan van Instellingen wordt het nog eens geprobeerd."
+   "Het tellen van bezoekers staat aan, maar de pagina Privacy of de link ernaar kon niet worden toegevoegd. Bij het opslaan van Instellingen wordt het nog eens geprobeerd."
   ],
   "google_setup.reading": [
    "a6e97bd0",
@@ -3767,7 +3767,7 @@
   ],
   "import.gaps.how": [
    "dc8a1199",
-   "Als het kan, download dan de map <b>wp-content/uploads</b> van je webhost als één ZIP-bestand: bij de meeste hosts kan Bestandsbeheer een map comprimeren en downloaden. Kies dat ZIP-bestand dan hier, en Pressless haalt eruit wat ontbreekt. Of klik op Volgende om zonder door te gaan; elk ervan staat aan het eind in de lijst."
+   "Als het kan, download dan de map <b>wp-content/uploads</b> van je webhost als één ZIP-bestand: bij de meeste hosts kan Bestandsbeheer een map comprimeren en downloaden. Kies dat ZIP-bestand dan hier, en Pressless haalt eruit wat ontbreekt. Of klik op Volgende om zonder ze verder te gaan; elk ervan staat aan het eind in de lijst."
   ],
   "import.gaps.list.many": [
    "a43304cc",
@@ -3831,7 +3831,7 @@
   ],
   "import.report.about": [
    "7edf5467",
-   "Dit is wat er is meegekomen, en alles wat niet zoals het was is meegekomen. Het wordt ook bewaard in de importmap, als report.txt."
+   "Dit is wat er is meegekomen, en alles wat niet precies zo is meegekomen. Het wordt ook bewaard in de importmap, als report.txt."
   ],
   "import.report.counts": [
    "d60f6022",
@@ -4559,11 +4559,11 @@
   ],
   "notice.page_editor.kept_copy": [
    "11f4425e",
-   "Je wijzigingen zijn gepubliceerd, maar hun wachtende kopie is blijven staan. Je kunt hem weggooien."
+   "Je wijzigingen zijn gepubliceerd, maar de wachtende kopie is blijven staan. Je kunt hem weggooien."
   ],
   "notice.page_editor.kept_copy_unknown": [
    "33d1142b",
-   "Pressless kan niet zien of je wijzigingen zijn gepubliceerd, en hun wachtende kopie is blijven staan. Je kunt hem weggooien."
+   "Pressless kan niet zien of je wijzigingen zijn gepubliceerd, en de wachtende kopie is blijven staan. Je kunt hem weggooien."
   ],
   "notice.page_editor.menu_code_only": [
    "b52a0c7c",
@@ -6015,7 +6015,7 @@
   ],
   "setup.install.happening": [
    "a77c1b3c",
-   "Pressless werkt via een eigen app op GitHub, Pressless App, die alleen bij de repositories komt die je toestaat. Een repository is de map op GitHub waarin een site staat. Pressless maakt hierna de repository van je site en vertelt je aan het eind hoe je de app alleen bij die ene toegang geeft."
+   "Pressless werkt via een eigen app op GitHub, Pressless App, die alleen bij de repository's komt die je toestaat. Een repository is de map op GitHub waarin een site staat. Pressless maakt hierna de repository van je site en vertelt je aan het eind hoe je de app alleen bij die ene toegang geeft."
   ],
   "setup.key": [
    "5b5a0c9e",
@@ -6179,7 +6179,7 @@
   ],
   "setup.pages": [
    "49266583",
-   "Klik op Volgende en Pressless controleert je site bij GitHub. Staat hij nog niet op het web, dan zet Pressless hem aan, en alles wat al in het thuis van je site staat komt ook op het web. Een site die al op het web staat, blijft zoals hij is."
+   "Klik op Volgende en Pressless controleert je site bij GitHub. Staat hij nog niet op het web, dan zet Pressless hem aan, en alles wat al in de map van je site staat komt ook op het web. Een site die al op het web staat, blijft zoals hij is."
   ],
   "setup.pages.happening": [
    "5719890f",
@@ -6535,7 +6535,7 @@
   ],
   "setup.welcome.beside": [
    "3bc24a27",
-   "Sommige stappen gebeuren op de eigen pagina's van GitHub. Houd deze pagina ernaast open. Sluit je Pressless halverwege, dan begint het opnieuw waar je was gebleven."
+   "Sommige stappen gebeuren op de eigen pagina's van GitHub. Houd deze pagina ernaast open. Sluit Pressless halverwege, dan begint het opnieuw waar je was gebleven."
   ],
   "setup.welcome.moving": [
    "f14a1101",
@@ -7347,7 +7347,7 @@
   ],
   "votes_setup.check.anonymous": [
    "faad4ebd",
-   "Google weigerde een anoniem aanmelden. Zet de aanmeldmethode Anonymous aan (stap 4)."
+   "Google weigerde een anoniem aanmelden. Zet de aanmeldmethode Anoniem (Anonymous) aan (stap 4)."
   ],
   "votes_setup.check.busy": [
    "d33997f8",
