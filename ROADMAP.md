@@ -10310,6 +10310,8 @@ A site can be published to a free host other than GitHub Pages.
   check clean; box check only the 18 known send-log boxes; gate green.
   Owed before shipping: the Gemini second opinion, which also settles
   the Google service labels (uk mixes English and guessed Ukrainian).
+  2026-12-05: uk's second opinion done (f101fa0): 7 fixes. ru and pl
+  still running.
   **Layman:** Pressless can be used in Russian, Polish and Ukrainian, and counts things correctly in them.
   Kind: feature.
   Source: user-request-2026-11-30.
