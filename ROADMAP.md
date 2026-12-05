@@ -10269,7 +10269,7 @@ A site can be published to a free host other than GitHub Pages.
   Source: localwebservermanager message 2026-11-28.
   Lanes: Launcher.
 
-- 📋 [PRESS-0497] **Portuguese, Italian and Dutch.**
+- ✅ [PRESS-0497] **Portuguese, Italian and Dutch.**
   Asked for by the user 2026-11-30. Each as PRESS-0241's four were:
   the table, the manual and the captions, made with
   scripts/translations.py, read by hand, Gemini's second opinion, then
@@ -10289,6 +10289,8 @@ A site can be published to a free host other than GitHub Pages.
   suggestions rejected. it and nl still running.
   2026-12-05: nl's second opinion done (47c2e1d): 13 fixes. it still
   running.
+  2026-12-05: it's second opinion done (2346d89): 28 fixes. All three
+  languages have had their second opinion.
   **Layman:** Pressless can be used in Portuguese, Italian and Dutch.
   Kind: feature.
   Source: user-request-2026-11-30.
