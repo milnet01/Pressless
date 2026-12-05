@@ -10315,7 +10315,7 @@ A site can be published to a free host other than GitHub Pages.
   Source: user-request-2026-11-30.
   Lanes: Face, Editor, Setup.
 
-- 📋 [PRESS-0499] **Chinese, Japanese and Korean.**
+- ✅ [PRESS-0499] **Chinese, Japanese and Korean.**
   Asked for by the user 2026-11-30. Two forms or one, so the counting
   machinery may take them. To check: the screens' fonts show the
   characters on Linux and Windows, line breaking without spaces, and
@@ -10342,6 +10342,8 @@ A site can be published to a free host other than GitHub Pages.
   stays 日记 (日志 already means log files). zh-hant and ja still running.
   2026-12-04: zh-hant's second opinion done (edcae69): 33 fixes; 存放庫
   stays (consistent). ja still running.
+  2026-12-05: ja's second opinion done (dd9692f): 11 fixes. All four
+  languages have had their second opinion.
   **Layman:** Pressless can be used in Chinese, Japanese and Korean.
   Kind: feature.
   Source: user-request-2026-11-30.
