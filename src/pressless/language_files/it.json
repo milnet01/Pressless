@@ -155,7 +155,7 @@
   ],
   "assistant.next.unsendable": [
    "92dfb32b",
-   "{log} indica il file. Chi scrive lo rinomina nel sito e pubblica di nuovo."
+   "{log} indica il file. Chi scrive lo rinomina sul sito e pubblica di nuovo."
   ],
   "assistant.next.would_replace": [
    "992dcafe",
@@ -243,7 +243,7 @@
   ],
   "assistant.still_working": [
    "38bd395c",
-   "Pressless ha impiegato troppo a rispondere, e potrebbe stare ancora lavorando. Controlla con site_overview, o con request_status per una richiesta, prima di riprovare."
+   "Pressless ha impiegato troppo tempo a rispondere, e potrebbe stare ancora lavorando. Controlla con site_overview, o con request_status per una richiesta, prima di riprovare."
   ],
   "assistant.switch_off": [
    "73b18d52",
@@ -1431,7 +1431,7 @@
   ],
   "dashboard.count.none": [
    "4bfdbbf9",
-   "Nessuno ha letto il tuo sito {window}, per quanto Google può dire."
+   "Nessuno ha letto il tuo sito {window}, per quanto ne sa Google."
   ],
   "dashboard.count.one": [
    "473234ed",
@@ -1511,7 +1511,7 @@
   ],
   "dashboard.unknown_country": [
    "6460bed6",
-   "Un posto che Google non ha saputo dire"
+   "Un posto che Google non ha saputo identificare"
   ],
   "dashboard.updated": [
    "ac49c7bf",
@@ -2399,7 +2399,7 @@
   ],
   "failure.editor.ChangedElsewhere.what": [
    "c16d3e94",
-   "Questa voce è stata modificata in un'altra finestra o fuori da Pressless, quindi Pressless non ci ha salvato sopra."
+   "Questa voce è stata modificata in un'altra finestra o fuori da Pressless, quindi Pressless non l'ha sovrascritta."
   ],
   "failure.editor.TooManyCopies.next": [
    "67292a1b",
@@ -2427,7 +2427,7 @@
   ],
   "failure.files.NotAllowed.next": [
    "b8c81905",
-   "Scegli un file MP3, Ogg, WAV, M4A, MP4, WebM, PDF, ZIP o di solo testo, con il nome che termina come si addice al suo tipo."
+   "Scegli un file MP3, Ogg, WAV, M4A, MP4, WebM, PDF, ZIP o di solo testo, con un nome che termina con l'estensione giusta per il suo tipo."
   ],
   "failure.files.NotAllowed.what": [
    "8bb26fa2",
@@ -2547,7 +2547,7 @@
   ],
   "failure.installer.InstallFailed.what": [
    "53de59ca",
-   "Pressless non è riuscito a mettere a posto la nuova versione. Questa versione è ancora installata."
+   "Pressless non è riuscito a installare la nuova versione. Questa versione è ancora installata."
   ],
   "failure.installer.UpdateError.next": [
    "0081b8ae",
@@ -2939,7 +2939,7 @@
   ],
   "failure.publishing.WouldReplaceASite.what": [
    "66b01a4b",
-   "Il tuo repository GitHub contiene già un sito web, e pubblicando il tuo sito di partenza lo sostituiresti, quindi Pressless si è fermato."
+   "Il tuo repository GitHub contiene già un sito web, e pubblicare il tuo sito di partenza lo sostituirebbe, quindi Pressless si è fermato."
   ],
   "failure.secret.github_sign_in": [
    "8feb3d43",
@@ -3523,7 +3523,7 @@
   ],
   "import.fetch.why.not_found": [
    "842ad00e",
-   "il nome del vecchio sito non si è trovato"
+   "il nome del vecchio sito non è stato trovato"
   ],
   "import.fetch.why.not_web": [
    "86aaf4e2",
@@ -3679,11 +3679,11 @@
   ],
   "import.folder.up": [
    "5db71ae7",
-   "contiene le parole {{{{UP}}}}, che Pressless riempie con la strada per risalire alla radice del sito"
+   "contiene le parole {{{{UP}}}}, che Pressless sostituisce con il percorso per risalire alla radice del sito"
   ],
   "import.folder.why.cname": [
    "01f497cc",
-   "indica quale indirizzo web serve GitHub, e resta su GitHub"
+   "indica quale indirizzo web è gestito da GitHub e resta su GitHub"
   ],
   "import.folder.why.deep": [
    "71bd5cbb",
@@ -3707,7 +3707,7 @@
   ],
   "import.folder.why.lost": [
    "49f54f84",
-   "GitHub lo servirebbe a ogni indirizzo mancante, dove il rimando di un vecchio indirizzo si ricaricherebbe all'infinito"
+   "GitHub lo fornirebbe a ogni indirizzo mancante, dove il rimando di un vecchio indirizzo si ricaricherebbe all'infinito"
   ],
   "import.folder.why.script": [
    "3f26aa83",
@@ -3855,7 +3855,7 @@
   ],
   "import.report.moved": [
    "da71dcaf",
-   "{path} ora è la pagina {name}. Il suo vecchio indirizzo rimanda a lei."
+   "{path} ora è la pagina {name}. Il suo vecchio indirizzo rimanda a essa."
   ],
   "import.report.other_menus": [
    "92a1b068",
@@ -3891,7 +3891,7 @@
   ],
   "import.report.sheet_for_some": [
    "49622ea1",
-   "{path} era usato solo da alcune pagine. Ora le sue regole raggiungono ogni pagina."
+   "{path} era usato solo da alcune pagine. Ora le sue regole si applicano a ogni pagina."
   ],
   "import.report.title": [
    "1776f776",
@@ -4083,7 +4083,7 @@
   ],
   "look_screen.effects.about": [
    "84859946",
-   "Un visitatore che ha chiesto al suo computer meno movimento non ne vede nessuno."
+   "Un visitatore che ha chiesto al suo computer di ridurre il movimento non ne vede nessuno."
   ],
   "look_screen.extra": [
    "7551db76",
@@ -4587,7 +4587,7 @@
   ],
   "notice.publishing.import_kept": [
    "c7aba2f0",
-   "Pressless non è riuscito a segnare che il tuo sito è ora pubblicato, quindi Completa la configurazione continuerà a elencare il metterlo sul web fino alla prossima pubblicazione."
+   "Pressless non è riuscito a segnare che il tuo sito è ora pubblicato, quindi Completa la configurazione continuerà a elencare la pubblicazione sul web fino alla prossima pubblicazione."
   ],
   "notice.publishing.kept_copy": [
    "5b858eb6",
@@ -4603,7 +4603,7 @@
   ],
   "notice.publishing.takeover_kept": [
    "ab9b83b0",
-   "Pressless non è riuscito a segnare che il passaggio da GitHub Actions è completato, quindi alla prossima pubblicazione ti rimanderà lì. Premi di nuovo lì per finire."
+   "Pressless non è riuscito a segnare che il passaggio da GitHub Actions è completato, quindi alla prossima pubblicazione ti rimanderà lì. Premi ancora quel pulsante per finire."
   ],
   "notice.settings.not_private": [
    "9827a6cb",
@@ -4899,7 +4899,7 @@
   ],
   "page_hint.forwarded": [
    "f24e9067",
-   "Il vecchio indirizzo di una pagina rinominata porta da lì. Scegli un altro nome."
+   "Il vecchio indirizzo di una pagina rinominata reindirizza da lì. Scegli un altro nome."
   ],
   "page_hint.home": [
    "e4233998",
@@ -5667,7 +5667,7 @@
   ],
   "setup.cannot_finish": [
    "52812e2c",
-   "La configurazione non può finire su questo computer."
+   "La configurazione non può essere completata su questo computer."
   ],
   "setup.done": [
    "d5a378c4",
@@ -6179,7 +6179,7 @@
   ],
   "setup.pages": [
    "49266583",
-   "Premi Avanti e Pressless controlla il tuo sito con GitHub. Se non è ancora sul web, Pressless lo accende, e anche tutto ciò che c'è già nella casa del tuo sito va sul web. Un sito già sul web resta com'è."
+   "Premi Avanti e Pressless controlla il tuo sito con GitHub. Se non è ancora sul web, Pressless lo accende, e anche tutto ciò che c'è già nella cartella principale del tuo sito va sul web. Un sito già sul web resta com'è."
   ],
   "setup.pages.happening": [
    "5719890f",
@@ -6519,7 +6519,7 @@
   ],
   "setup.takeover.limits": [
    "5ff4f221",
-   "Pressless può trovare solo ciò che raggiunge un link, quindi una pagina a cui non rimanda nulla non è stata scaricata. Una pagina che uno script costruisce nel browser è arrivata come il guscio vuoto di quello script. Controlla le tue pagine prima della tua prima pubblicazione."
+   "Pressless può trovare solo ciò che un link raggiunge, quindi una pagina a cui non rimanda nulla non è stata scaricata. Una pagina che uno script costruisce nel browser è arrivata come il guscio vuoto di quello script. Controlla le tue pagine prima della tua prima pubblicazione."
   ],
   "setup.takeover.owed": [
    "ebb02d2c",
@@ -6927,7 +6927,7 @@
   ],
   "templates.about": [
    "ea0a0d5b",
-   "Il modello <strong>{name}</strong>. Non viene mai messo sul tuo sito\ncome pagina; puoi partire da lui per iniziare qualcosa di nuovo."
+   "Il modello <strong>{name}</strong>. Non viene mai messo sul tuo sito\ncome pagina; puoi partire da questo per iniziare qualcosa di nuovo."
   ],
   "templates.bin": [
    "d753b8bf",

@@ -35,7 +35,7 @@ picture your-writing.png | La schermata Il tuo sito, con un riquadro per ogni pa
 3. Oppure clicca una parte nella barra: Pagine, Diario, Aspetto, File o Visitatori.
 
 Le pagine sono pagine come Home e Chi sono. Il diario contiene le tue voci:
-Bozze sono solo su questo computer, e Sul tuo sito elenca le voci che hai
+Le bozze sono solo su questo computer, e Sul tuo sito elenca le voci che hai
 pubblicato. Il menu, l'intestazione e il piè di pagina sono parti di ogni pagina.
 
 == finishing-setup | Completare la configurazione
@@ -166,7 +166,7 @@ attorno a una foto, o una semplice voce di diario.
 == making-a-template | Creare o modificare un tuo modello
 1. Clicca Diario nella barra.
 2. Sotto I tuoi modelli, scrivi un nome nella casella Nome e clicca Nuovo modello. Per modificarne uno, clicca il suo nome.
-3. Scrivi il titolo e le parole con cui deve iniziare ogni voce partita da esso.
+3. Scrivi il titolo e le parole con cui deve iniziare ogni voce creata a partire da esso.
 4. Clicca Salva.
 
 Metti nel cestino questo modello lo rimuove. Un modello non viene mai messo sul tuo sito.
@@ -236,7 +236,7 @@ picture menu.png | I link del menu, ognuno con una casella Parole, una casella P
 4. Clicca Aggiungi un link per averne uno nuovo.
 5. Clicca Pubblica sul sito per pubblicare il menu.
 
-Non c'è Navigazione sotto Parti di ogni pagina? Clicca lì Aggiungi un menu. Collega
+Non c'è Navigazione sotto Parti di ogni pagina? Clicca Aggiungi un menu. Collega
 le pagine già presenti sul tuo sito.
 
 == header-and-footer | Cambiare l'intestazione o il piè di pagina
@@ -420,7 +420,7 @@ Il sito mantiene il suo aspetto e i suoi indirizzi.
 == theme | Cambiare l'aspetto di Pressless stesso: chiaro, scuro o ad alto contrasto
 1. Clicca Altro nella barra.
 picture more.png | Altro aperto, con Suggerisci o segnala un problema, Rapporti d'uso, Informazioni e gli elenchi Tema e Dimensione del testo.
-2. Scegli un tema nell'elenco Tema. Segui il mio computer usa chiaro o scuro come è impostato il tuo computer.
+2. Scegli un tema nell'elenco Tema. Segui il mio computer usa il chiaro o lo scuro a seconda di come è impostato il tuo computer.
 
 Questo cambia Pressless solo sul tuo schermo, mai il tuo sito.
 
@@ -456,7 +456,7 @@ Funziona quando Pressless viene eseguito dal file che hai scaricato.
 Un'app di IA sul tuo computer, come Claude, può scrivere e modificare il tuo
 sito tramite Pressless. È spenta finché non la accendi.
 
-1. Clicca Il tuo sito nella barra, poi Assistente IA, vicino alla cima.
+1. Clicca Il tuo sito nella barra, poi Assistente IA, in alto.
 2. Clicca Accendi.
 picture ai-helper.png | La parte alta della schermata Assistente IA, con la scritta Spento: nessuna app di IA può collegarsi, e il pulsante Accendi.
 3. Per Claude Desktop, clicca Collega Claude Desktop, poi chiudi del tutto Claude Desktop e riavvialo. Per un'altra app, segui i passi sulla schermata.
@@ -498,7 +498,7 @@ hai chiuso ogni scheda di Pressless.
 1. Clicca l'icona di Pressless per aprire Pressless nel tuo browser.
 2. Cliccala con il tasto destro per Apri Pressless, Riavvia e Ferma Pressless.
 
-Ferma Pressless lo ferma come fa chiudere la sua finestra. Alcuni desktop Linux
+Ferma Pressless lo ferma come quando chiudi la sua finestra. Alcuni desktop Linux
 non mostrano icone vicino all'orologio.
 
 == version | Scoprire quale versione hai
