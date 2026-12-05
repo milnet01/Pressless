@@ -295,19 +295,19 @@ Liczby są przechowywane w Twojej własnej, darmowej bazie danych Firebase od Go
 
 == publishing-key | Ponowne logowanie do serwisu GitHub lub Netlify albo zmiana klucza publikowania
 1. Kliknij Ustawienia na pasku, a potem GitHub.
-2. Kliknij Zaloguj się ponownie do serwisu GitHub i postępuj zgodnie z ekranem. Albo wklej nowy klucz w polu Twój klucz publikowania.
+2. Kliknij Zaloguj się ponownie do serwisu GitHub i postępuj zgodnie ze wskazówkami na ekranie. Albo wklej nowy klucz w polu Twój klucz publikowania.
 3. Kliknij Sprawdź repozytorium ponownie i zapisz.
 
 Zostaw pole klucza puste, aby zachować klucz, który Pressless już ma.
 
-W witrynie w serwisie Netlify kliknij Ustawienia na pasku, potem Netlify, potem Zaloguj się ponownie do serwisu Netlify i postępuj zgodnie z ekranem.
+W witrynie w serwisie Netlify kliknij Ustawienia na pasku, potem Netlify, potem Zaloguj się ponownie do serwisu Netlify i postępuj zgodnie ze wskazówkami na ekranie.
 
 == netlify | Przenoszenie witryny do serwisu Netlify
 Witrynę z serwisu GitHub można przenieść do serwisu Netlify, innego bezpłatnego hostingu. Plan bezpłatny serwisu Netlify pozwala na około 20 publikacji miesięcznie na całym Twoim koncie, mniej, gdy Twoja witryna ma duży ruch. Jeśli limit się wyczerpie, Netlify wyłączy wszystkie witryny na koncie aż do następnego miesiąca. W serwisie Netlify ramka z nagłówkiem Zanim Twoja witryna się zmieni mówi, ile razy publikowano w ciągu ostatnich 30 dni.
 
 1. Kliknij Ustawienia na pasku, a potem GitHub.
 2. Kliknij Przenieś tę witrynę do serwisu Netlify.
-3. Przejdź jej kroki, klikając Dalej: zaloguj się do serwisu Netlify, wybierz tam nazwę swojej witryny, a Pressless opublikuje witrynę w serwisie Netlify.
+3. Wykonaj jej kroki, klikając Dalej: zaloguj się do serwisu Netlify, wybierz tam nazwę swojej witryny, a Pressless opublikuje witrynę w serwisie Netlify.
 
 Twoja witryna w serwisie GitHub pozostaje w sieci bez zmian, dopóki sam jej nie usuniesz. Jeśli Twoja witryna ma własną nazwę domeny, ostatni krok pokaże, co zmienić u sprzedawcy domeny.
 
@@ -424,7 +424,7 @@ Zgłoszenie jest publiczne. Nie podawaj adresu swojej witryny, swoich tekstów a
 1. Kliknij Ustawienia na pasku, a potem Ten komputer.
 2. Kliknij Uruchom ponownie Pressless, a potem Uruchom ponownie.
 
-Otwarte karty Pressless będą kontynuować, gdy wróci, a karta, z której nastąpiło ponowne uruchomienie, przejdzie do ekranu Twoja witryna. Wszystko, co wpisano i nie zapisano, zostanie utracone. Nowa karta otworzy się tylko wtedy, gdy żadna nie wróciła.
+Otwarte karty Pressless działają dalej, gdy program wraca, a karta, z której nastąpiło ponowne uruchomienie, przejdzie do ekranu Twoja witryna. Wszystko, co wpisano i nie zapisano, zostanie utracone. Nowa karta otworzy się tylko wtedy, gdy żadna nie wróciła.
 
 == tray-icon | Ikona Pressless przy zegarze
 Gdy Pressless działa, jego ikona jest przy zegarze: w obszarze powiadomień w systemie Windows i w zasobniku systemowym w systemie Linux. Działa nawet po zamknięciu wszystkich kart Pressless.

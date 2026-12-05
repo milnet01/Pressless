@@ -3321,7 +3321,7 @@
   ],
   "google_setup.none_found": [
    "8ec6329f",
-   "To konto Google nie widzi żadnej usługi Google Analytics. Zaloguj się kontem, które ją widzi."
+   "To konto Google nie widzi żadnej usługi Google Analytics. Zaloguj się na konto, które ją widzi."
   ],
   "google_setup.none_found.title": [
    "58ad4b86",
@@ -3785,7 +3785,7 @@
   ],
   "import.gaps.damaged": [
    "393e8288",
-   "Ten plik ZIP jest uszkodzony w połowie, więc Pressless przestał brać z niego pliki. Te, które wziął, zostały zachowane."
+   "Ten plik ZIP jest uszkodzony w połowie, więc Pressless przestał wyodrębniać z niego pliki. Te, które zdążył wyodrębnić, zostały zachowane."
   ],
   "import.gaps.filled.many": [
    "4ca9a647",
@@ -3847,7 +3847,7 @@
   ],
   "import.media.missing": [
    "5aef11ef",
-   "Nie udało się skopiować ze starej witryny: {count}. Kliknij Dalej, aby zobaczyć, czego."
+   "Nie udało się skopiować ze starej witryny: {count}. Kliknij Dalej, aby zobaczyć, które."
   ],
   "import.media.retry": [
    "fb63b71f",
@@ -4522,7 +4522,7 @@
   ],
   "netlify_setup.back.working": [
    "3bf21a3a",
-   "Kończę Twoje logowanie…"
+   "Kończenie Twojego logowania…"
   ],
   "netlify_setup.how": [
    "2d905377",
@@ -4658,7 +4658,7 @@
   ],
   "notice.store.twin": [
    "d1a4edf9",
-   "{twin} wskazuje ten sam wpis co {target} i nie jest plikiem, który czyta Pressless; po tym przeniesieniu folder zawiera oba, a do {twin} można dotrzeć tylko, zmieniając jego nazwę"
+   "{twin} wskazuje ten sam wpis co {target} i nie jest plikiem, który czyta Pressless; po tym przeniesieniu folder zawiera oba, a do {twin} można dotrzeć tylko zmieniając jego nazwę"
   ],
   "notice.undo.look_kept": [
    "9440d3d3",
@@ -5384,7 +5384,7 @@
   ],
   "script.file_box.unreachable": [
    "ca9944b0",
-   "Pressless nie może połączyć się sam ze sobą, więc plik nie został wysłany. Nic się nie zmieniło. Sprawdź, czy Pressless nadal działa, a potem spróbuj ponownie."
+   "Pressless nie mógł połączyć się ze sobą, więc plik nie został wysłany. Nic się nie zmieniło. Sprawdź, czy Pressless nadal działa, a potem spróbuj ponownie."
   ],
   "script.file_box.unreadable": [
    "e72cc64e",
@@ -5517,7 +5517,7 @@
   ],
   "script.sendlog.unreachable": [
    "25bb1978",
-   "Pressless nie może połączyć się sam ze sobą. Twój dziennik zdarzeń nie został wysłany."
+   "Pressless nie mógł połączyć się ze sobą. Twój dziennik zdarzeń nie został wysłany."
   ],
   "script.sites.opening": [
    "c926c2c5",
@@ -5541,7 +5541,7 @@
   ],
   "script.undo.unreachable": [
    "478fff3b",
-   "Pressless nie może połączyć się sam ze sobą. Twoja witryna nie została zmieniona."
+   "Pressless nie mógł połączyć się ze sobą. Twoja witryna nie została zmieniona."
   ],
   "script.visual.ask_link": [
    "4127c879",
@@ -5881,11 +5881,11 @@
   ],
   "setup.help.measurement_id.2": [
    "79104a28",
-   "Kliknij <b>Administracja</b> (Admin) (koło zębate w lewym dolnym rogu)."
+   "Kliknij <b>Administracja</b> (Admin), koło zębate w lewym dolnym rogu."
   ],
   "setup.help.measurement_id.3": [
    "34eb63d7",
-   "W części <b>Zbieranie i modyfikowanie danych</b> (Data collection and modification) kliknij <b>Strumienie danych</b> (Data streams), a potem strumień swojej witryny. Jeśli go nie ma, kliknij <b>Dodaj strumień</b> (Add stream), potem <b>Sieć</b> (Web), i wpisz adres swojej witryny."
+   "W części <b>Zbieranie i modyfikowanie danych</b> (Data collection and modification) kliknij <b>Strumienie danych</b> (Data streams), a potem strumień swojej witryny. Jeśli go nie ma, kliknij <b>Dodaj strumień</b> (Add stream), potem <b>Sieć</b> (Web) i wpisz adres swojej witryny."
   ],
   "setup.help.measurement_id.4": [
    "e70ce3b9",
@@ -5953,7 +5953,7 @@
   ],
   "setup.hint.key_not_granted": [
    "9be0608c",
-   "Ten klucz nie ma dostępu do tego repozytorium. W serwisie GitHub edytuj klucz i wybierz repozytorium swojej witryny w części Repository access."
+   "Ten klucz nie ma dostępu do tego repozytorium. W serwisie GitHub edytuj klucz i wybierz repozytorium swojej witryny w części Dostęp do repozytorium (Repository access)."
   ],
   "setup.hint.made_elsewhere": [
    "1bce5cca",
@@ -5969,7 +5969,7 @@
   ],
   "setup.hint.netlify_name": [
    "d82e9bc1",
-   "Używaj tylko małych liter, cyfr i myślników, nie zaczynaj ani nie kończ myślnikiem, najwyżej 63 znaków."
+   "Używaj tylko małych liter, cyfr i myślników, nie zaczynaj ani nie kończ myślnikiem, najwyżej 63 znaki."
   ],
   "setup.hint.netlify_taken": [
    "4ef18c18",
@@ -5981,7 +5981,7 @@
   ],
   "setup.hint.no_pages_read": [
    "8019e313",
-   "Ten klucz nie widzi GitHub Pages. W serwisie GitHub edytuj klucz i ustaw Pages na Read and write w części Repository permissions."
+   "Ten klucz nie widzi GitHub Pages. W serwisie GitHub edytuj klucz i ustaw Pages na Odczyt i zapis (Read and write) w części Uprawnienia repozytorium (Repository permissions)."
   ],
   "setup.hint.no_pages_write": [
    "05f5ce77",
@@ -6193,7 +6193,7 @@
   ],
   "setup.netlify_name.explain": [
    "3ab1c821",
-   "Adres Twojej witryny będzie tą nazwą, po której następuje .netlify.app. Używaj małych liter, cyfr i myślników."
+   "Adres Twojej witryny będzie się składał z tej nazwy i końcówki .netlify.app. Używaj małych liter, cyfr i myślników."
   ],
   "setup.netlify_name.label": [
    "dcd1d522",
@@ -7047,7 +7047,7 @@
   ],
   "templates.photograph.body": [
    "569e395d",
-   "{{photo: twoje-zdjecie.jpg | Podpis do zdjęcia}}\n\nKilka zdań o tym zdjęciu."
+   "{{photo: your-photograph.jpg | Podpis do zdjęcia}}\n\nKilka zdań o tym zdjęciu."
   ],
   "templates.poem": [
    "3af49622",
@@ -7240,13 +7240,13 @@
   "undo.demoted_many": [
    "a23760ac",
    {
-    "few": "{count} wpisy znów są szkicami",
-    "many": "{count} wpisów znów jest szkicami"
+    "few": "{count} znów są szkicami",
+    "many": "{count} znów jest szkicami"
    }
   ],
   "undo.demoted_one": [
    "6eef5137",
-   "{count} wpis znów jest szkicem"
+   "{count} znów jest szkicem"
   ],
   "undo.entries": [
    "d06542eb",
@@ -7258,13 +7258,13 @@
   "undo.kept_many": [
    "e44c9638",
    {
-    "few": "Twoje własne wersje {count} wpisów zachowane jako szkice",
-    "many": "Twoje własne wersje {count} wpisów zachowane jako szkice"
+    "few": "Twoje własne wersje ({count}) zachowane jako szkice",
+    "many": "Twoje własne wersje ({count}) zachowane jako szkice"
    }
   ],
   "undo.kept_one": [
    "fa733e32",
-   "Twoja własna wersja {count} wpisu zachowana jako szkic"
+   "Twoja własna wersja ({count}) zachowana jako szkic"
   ],
   "undo.next_publish": [
    "1c1f5c60",
