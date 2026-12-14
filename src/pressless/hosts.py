@@ -43,6 +43,11 @@ class Host(Protocol):
         """How many times the site was published lately, where the host
         limits it; None where it does not."""
 
+    def kept_private(self, saved: Settings, key: str,
+                     transport: publisher.Transport | None) -> bool:
+        """Whether the host shows visitors a sign-in or password page in
+        place of the site (PRESS-0503)."""
+
 
 class GitHub:
     """Today's publisher, unchanged."""
@@ -66,6 +71,9 @@ class GitHub:
 
     def recent_publishes(self, saved, key, transport):
         return None
+
+    def kept_private(self, saved, key, transport):
+        return False
 
 
 def for_site(saved: Settings) -> Host:

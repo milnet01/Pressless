@@ -227,6 +227,13 @@ the map. Neither lists `pressless-files.json`, and neither depends on
 `create_site(name, key)` sends `POST /sites` with
 `{"name": name, "processing_settings": {"html": {"pretty_urls": false}}}`, so
 files are served as built. A 422 naming `subdomain` means the name is taken.
+It then sends `PATCH /sites/{id}` with `{"sso_login": false}`: an account
+may keep every new site behind Netlify's team login, and this site exists to
+be public. A failed `PATCH` still answers the site, and § 4.5's preview names
+it private.
+
+While a publish uploads, the progress gauge says "Sending your site to
+Netlify"; a wait names no host.
 
 ### 4.5 The count
 
@@ -241,6 +248,12 @@ count raises a `PublishError`; the preview catches it, shows "Pressless
 could not ask Netlify how many publishes are left", and carries on. `None`
 means only that the host has no limit.
 
+The preview also asks `kept_private`: one `GET /sites/{id}`, true where
+`sso_login` or `has_password` is true. Then the line takes the warning style
+and adds that Netlify is keeping the site private, and where to change it
+(Site configuration, Access & security, Visitor access). A failed read adds
+nothing. GitHub's `kept_private` is false and sends nothing.
+
 ### 4.6 Undo on Netlify
 
 1. `GET /sites/{id}` gives the live deploy, D.
@@ -251,7 +264,10 @@ means only that the host has no limit.
    `deploy_ssl_url`, which must end `.netlify.app`. A 404 for the list is
    `PreviousGone` where `GET /deploys/{P}` also answers 404 (Netlify has
    deleted P), and `NoPreviousState` where it does not (P was not made by
-   Pressless). `Fetched.commit` is P's id.
+   Pressless). `Fetched.commit` is P's id. A 401 or 403 from P's address is
+   `SitePrivate`: the site is private on Netlify, and no API serves an
+   earlier deploy's files, so Undo cannot read past it. Only the API's 401
+   asks the person to sign in again.
 4. Reconcile the Store as today (PRESS-0015 § 4).
 5. `step_back`: `POST /sites/{id}/deploys/{P}/restore`, P being
    `fetched.commit`. A 200 or 201 is success; Netlify answered 200. A refusal is definite, and the Store is
@@ -281,12 +297,17 @@ Netlify's steps are `welcome`, `[reports]`, `host`, `netlify`, `name`,
 the progress file (`wizards/setup.json`) so a retry reuses it. Settings are
 written last, at `site` (PRESS-0212 INV-7).
 
+Where `host` is offered, `welcome` names both hosts and asks for no GitHub
+account; GitHub's sign-in step asks for one. On Netlify's path, `site`'s
+last line and the done page name Netlify.
+
 ### 4.8 Moving a GitHub site, `/move/netlify`
 
 Offered in Settings' `connection` section on a GitHub site, where
 `netlify_signin.available()`. On a Netlify site that section is named
 Netlify and holds only the link to sign in again; it asks for no
 repository or key (`test_a_netlify_sites_settings_name_netlify_not_github`).
+Its Settings sections save with a plain Save, as they check no repository.
 
 1. **Explain.** The free plan's limit; that the GitHub copy stays live and
    unchanged until the person removes it; the files Pressless did not make,
@@ -320,6 +341,9 @@ an apex whose only address is `75.2.60.5`, and a subdomain whose addresses
 equal those `<name>.netlify.app` resolves to. HTTPS is Netlify's: the wizard
 checks that `https://<domain>/` answers, then sends `{"force_ssl": true}`, and
 writes no `CNAME` file.
+
+The line before a records table says "this one" for one record and "these"
+for more. Netlify's line naming "the records below" comes before the table.
 Source: https://docs.netlify.com/domains-https/custom-domains/
 Source: https://developers.netlify.com/guides/adding-your-domain-using-netlify-api
 
@@ -463,6 +487,41 @@ carries an arrow.
   *Breaks when:* the body lacks `pretty_urls: false`, or the 422 shows as any
   other failure.
 
+- **INV-20** — `create_site` sends `PATCH /sites/{id}` with
+  `{"sso_login": false}` after the site is made, and a failed `PATCH` still
+  answers the site.
+  *Test:* `tests/test_netlify.py::test_a_new_site_has_team_login_switched_off`.
+  *Breaks when:* no `PATCH` follows the `POST`, or its failure loses the site.
+
+- **INV-21** — `kept_private` is true where `sso_login` or `has_password` is
+  true, from one `GET`, and the preview then warns, naming where to change it.
+  *Test:* `tests/test_netlify.py::test_a_private_site_is_told_apart`,
+  `tests/test_publishing.py::test_a_private_netlify_site_is_named_in_the_preview`.
+  *Breaks when:* a private site goes unnamed, or a public one is named.
+
+- **INV-22** — A 401 or 403 from a deploy's own address is `SitePrivate`,
+  never `SignInRefused`, and Undo then changes no Store file.
+  *Test:* `tests/test_undo.py::test_netlify_undo_on_a_private_site_says_it_is_private`.
+  *Breaks when:* it reads as a refused sign-in, or the Store changes.
+
+- **INV-23** — Before the host is chosen, and on Netlify's path, no step
+  speaks as if the site were GitHub's: the welcome names both hosts, and the
+  GitHub account is asked for on GitHub's sign-in step; the site step, the
+  done page, Settings' save button and the publish gauge name Netlify or no
+  host.
+  *Test:* `tests/test_setup.py::test_wizard_steps_with_and_without_netlify`,
+  `::test_the_github_account_is_asked_for_on_githubs_path`,
+  `::test_a_netlify_sites_settings_name_netlify_not_github`,
+  `tests/test_netlify.py::test_the_gauge_names_netlify`.
+  *Breaks when:* any of them names GitHub on a Netlify site.
+
+- **INV-24** — The line before a records table says "this one" or "these" as
+  its rows number, and Netlify's verify line precedes the table.
+  *Test:* `tests/test_domain.py::test_the_records_line_counts_its_rows`,
+  `::test_netlify_domain_never_asks_github`.
+  *Breaks when:* two records are called one, or the verify line follows the
+  table.
+
 ## 6. Failure modes
 
 | What breaks | What the person sees | State after |
@@ -476,6 +535,8 @@ carries an arrow.
 | The connection drops after the last upload | the unknown-outcome sentence | files left as published |
 | Credits run out | Netlify's own "Site not available" page | Pressless cannot tell; § 4.5 warned |
 | The previous deploy is gone | "Netlify no longer keeps the earlier version" | nothing changed |
+| The site is private (team login or a visitor password) | the preview's warning, naming Visitor access | publishing unchanged |
+| Undo on a private site | "Netlify is keeping your site private", naming Visitor access | nothing changed |
 | The move fails at any step | the step's sentence | Settings unchanged; the Netlify site stays, reused next time |
 
 ## 7. Tests
@@ -484,12 +545,12 @@ carries an arrow.
 |---|---|
 | `tests/test_settings.py` | INV-1 |
 | `tests/test_netlify_signin.py` | INV-2, INV-3, INV-4 |
-| `tests/test_netlify.py` | INV-5, INV-6, INV-7, INV-8, INV-9, INV-10, INV-11, INV-19 |
-| `tests/test_publishing.py` | INV-11 (the warning) |
-| `tests/test_undo.py` | INV-12, INV-13, INV-14 |
+| `tests/test_netlify.py` | INV-5, INV-6, INV-7, INV-8, INV-9, INV-10, INV-11, INV-19, INV-20, INV-21, INV-23 |
+| `tests/test_publishing.py` | INV-11 (the warning), INV-21 |
+| `tests/test_undo.py` | INV-12, INV-13, INV-14, INV-22 |
 | `tests/test_netlify_setup.py` | INV-15 |
-| `tests/test_setup.py` | INV-16 |
-| `tests/test_domain.py` | INV-17 |
+| `tests/test_setup.py` | INV-16, INV-23 |
+| `tests/test_domain.py` | INV-17, INV-24 |
 | `tests/test_sitefile.py` | INV-18 |
 
 `tests/test_netlify.py` gets
@@ -534,7 +595,7 @@ move a GitHub test site, add a custom address on a test subdomain.
 
 | Rule | What catches a breach |
 |------|----------------------|
-| INV-1 to INV-19 | the tests § 5 names |
+| INV-1 to INV-24 | the tests § 5 names |
 | § 4.3 step 2: the fragment is cleared | **nothing** — a browser behaviour no unit test drives; the by-hand run in § 7 looks at the address bar |
 | § 4.4: Netlify serves files as built | Partial: `create_site` sends `pretty_urls: false` (INV-19); that Netlify honours it, only the by-hand run |
 | § 4.6: a restore costs no credit | **nothing** — Netlify's statement, which Pressless cannot observe |

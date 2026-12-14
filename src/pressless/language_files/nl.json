@@ -1877,6 +1877,10 @@
    "bdabd056",
    "{domain} is een deel van {bought}. Log in waar je {bought} hebt gekocht, open de DNS-instellingen en voeg dit ene toe. Verwijder elk ander record met de naam {part}, want het kan het beveiligde adres laten mislukken:"
   ],
+  "domain.records.part.many": [
+   "bf641c41",
+   "{domain} is een deel van {bought}. Log in waar je {bought} hebt gekocht, open de DNS-instellingen en voeg elk hiervan toe. Verwijder elk ander record met de naam {part}, want het kan het beveiligde adres laten mislukken:"
+  ],
   "domain.records.type": [
    "baaddf70",
    "Type"
@@ -1888,6 +1892,10 @@
   "domain.records.whole": [
    "a0fcce1a",
    "Log in waar je {domain} hebt gekocht, open de DNS-instellingen en voeg elk hiervan toe. Verwijder elk ander A- of AAAA-record met de naam @, want het kan het beveiligde adres laten mislukken:"
+  ],
+  "domain.records.whole.one": [
+   "de49f8be",
+   "Log in waar je {domain} hebt gekocht, open de DNS-instellingen en voeg dit ene toe. Verwijder elk ander A- of AAAA-record met de naam @, want het kan het beveiligde adres laten mislukken:"
   ],
   "domain.records.www": [
    "4ecab56c",
@@ -2680,6 +2688,14 @@
   "failure.netlify.SignInAgain.what": [
    "a427ea13",
    "Netlify accepteerde de login van Pressless niet."
+  ],
+  "failure.netlify.SitePrivate.next": [
+   "78818a81",
+   "Er is niets gewijzigd. Om de site openbaar te maken, open je hem op Netlify, dan Site configuration, dan Access & security, dan Visitor access. Probeer het daarna opnieuw."
+  ],
+  "failure.netlify.SitePrivate.what": [
+   "2ad6b470",
+   "Netlify houdt je site privé, dus Pressless kan de eerdere versie om naar terug te gaan niet lezen."
   ],
   "failure.netlify.Unexpected.what": [
    "ae5e08d1",
@@ -4969,6 +4985,10 @@
    "cacd2f5e",
    "Je site naar GitHub sturen"
   ],
+  "progress.sending.netlify": [
+   "8b62fe2b",
+   "Je site naar Netlify sturen"
+  ],
   "progress.size_of": [
    "a8168903",
    "{size} van {whole}"
@@ -4986,8 +5006,8 @@
    "De nieuwe versie downloaden"
   ],
   "progress.waiting": [
-   "090cb4fd",
-   "Het uurlijkse tegoed van GitHub is op; verder over {left}."
+   "92889148",
+   "Pressless heeft zijn tegoed voorlopig op; verder over {left}."
   ],
   "publishing.allowance": [
    "03991155",
@@ -5024,6 +5044,10 @@
   "publishing.nothing.heading": [
    "c7a8ce9a",
    "Niets te vervangen"
+  ],
+  "publishing.private": [
+   "a7ec7502",
+   "Netlify houdt deze site privé, dus bezoekers zien in plaats daarvan een inlog- of wachtwoordpagina. Om hem openbaar te maken, open je de site op Netlify, dan Site configuration, dan Access & security, dan Visitor access."
   ],
   "publishing.ready": [
    "a134c216",
@@ -5693,6 +5717,10 @@
    "657cea78",
    "Je login bij GitHub wordt bewaard in {store}."
   ],
+  "setup.done.kept_sign_in.netlify": [
+   "43e2fed6",
+   "Je login bij Netlify wordt bewaard in {store}."
+  ],
   "setup.done.left_alone": [
    "e1932b2a",
    "Pressless laat deze dingen op je site met rust:"
@@ -6229,6 +6257,10 @@
    "bd10af12",
    "Controleer de repository opnieuw en sla op"
   ],
+  "setup.save.netlify": [
+   "1509f561",
+   "Opslaan"
+  ],
   "setup.section.address": [
    "a1143188",
    "Het adres van je site"
@@ -6401,6 +6433,10 @@
    "6ff88876",
    "Klik op Volgende om alles een laatste keer met GitHub te controleren en af te ronden."
   ],
+  "setup.site.finish.netlify": [
+   "fc7102a6",
+   "Klik op Volgende om alles op te slaan en af te ronden."
+  ],
   "setup.starter.box": [
    "9c91ac53",
    "Begin met een startsite: een startpagina, een pagina Over, een menu, een kop en een voet, klaar om te wijzigen."
@@ -6536,6 +6572,14 @@
   "setup.welcome.beside": [
    "3bc24a27",
    "Sommige stappen gebeuren op de eigen pagina's van GitHub. Houd deze pagina ernaast open. Sluit Pressless halverwege, dan begint het opnieuw waar je was gebleven."
+  ],
+  "setup.welcome.beside.hosts": [
+   "c28b7bc1",
+   "Sommige stappen gebeuren op de eigen pagina's van je host. Houd deze pagina ernaast open. Sluit Pressless halverwege, dan begint het opnieuw waar je was gebleven."
+  ],
+  "setup.welcome.hosts": [
+   "734e6b3f",
+   "Pressless publiceert je site op een gratis host, GitHub of Netlify, die je zo meteen kiest. Deze stappen helpen je om alles klaar te maken, één scherm tegelijk. Je hebt een e-mailadres en ongeveer een kwartier nodig."
   ],
   "setup.welcome.moving": [
    "f14a1101",

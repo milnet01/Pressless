@@ -1883,6 +1883,10 @@
    "bdabd056",
    "{domain} הוא חלק מ-{bought}. יש להיכנס לאתר שבו קנית את {bought}, לפתוח את הגדרות ה-DNS שלו, ולהוסיף את הרשומה הזו. יש להסיר כל רשומה אחרת עם השם {part}, כי היא יכולה למנוע מהכתובת המאובטחת לעבוד:"
   ],
+  "domain.records.part.many": [
+   "bf641c41",
+   "{domain} הוא חלק מ-{bought}. יש להיכנס לאתר שבו קנית את {bought}, לפתוח את הגדרות ה-DNS שלו, ולהוסיף כל אחת מאלה. יש להסיר כל רשומה אחרת עם השם {part}, כי היא יכולה למנוע מהכתובת המאובטחת לעבוד:"
+  ],
   "domain.records.type": [
    "baaddf70",
    "סוג"
@@ -1894,6 +1898,10 @@
   "domain.records.whole": [
    "a0fcce1a",
    "יש להיכנס לאתר שבו קנית את {domain}, לפתוח את הגדרות ה-DNS שלו, ולהוסיף כל אחת מאלה. יש להסיר כל רשומת A או AAAA אחרת עם השם @, כי היא יכולה למנוע מהכתובת המאובטחת לעבוד:"
+  ],
+  "domain.records.whole.one": [
+   "de49f8be",
+   "יש להיכנס לאתר שבו קנית את {domain}, לפתוח את הגדרות ה-DNS שלו, ולהוסיף את הרשומה הזו. יש להסיר כל רשומת A או AAAA אחרת עם השם @, כי היא יכולה למנוע מהכתובת המאובטחת לעבוד:"
   ],
   "domain.records.www": [
    "4ecab56c",
@@ -2686,6 +2694,14 @@
   "failure.netlify.SignInAgain.what": [
    "a427ea13",
    "Netlify לא קיבל את הכניסה של Pressless."
+  ],
+  "failure.netlify.SitePrivate.next": [
+   "78818a81",
+   "שום דבר לא השתנה. כדי להפוך את האתר לציבורי, יש לפתוח אותו ב-Netlify, ואז Site configuration, ואז Access & security, ואז Visitor access. אחר כך יש לנסות שוב."
+  ],
+  "failure.netlify.SitePrivate.what": [
+   "2ad6b470",
+   "Netlify שומר את האתר שלך פרטי, ולכן Pressless לא יכול לקרוא את הגרסה הקודמת כדי לחזור אליה."
   ],
   "failure.netlify.Unexpected.what": [
    "ae5e08d1",
@@ -5029,6 +5045,10 @@
    "cacd2f5e",
    "שולח את האתר שלך ל-GitHub"
   ],
+  "progress.sending.netlify": [
+   "8b62fe2b",
+   "שולח את האתר שלך ל-Netlify"
+  ],
   "progress.size_of": [
    "a8168903",
    "{size} מתוך {whole}"
@@ -5046,8 +5066,8 @@
    "מוריד את הגרסה החדשה"
   ],
   "progress.waiting": [
-   "090cb4fd",
-   "המכסה השעתית של GitHub נוצלה; ממשיך בעוד {left}."
+   "92889148",
+   "Pressless ניצל את המכסה שלו לעת עתה; ממשיך בעוד {left}."
   ],
   "publishing.allowance": [
    "03991155",
@@ -5087,6 +5107,10 @@
   "publishing.nothing.heading": [
    "c7a8ce9a",
    "אין מה להחליף"
+  ],
+  "publishing.private": [
+   "a7ec7502",
+   "Netlify שומר את האתר הזה פרטי, ולכן מבקרים רואים במקומו דף כניסה או דף סיסמה. כדי להפוך אותו לציבורי, יש לפתוח את האתר ב-Netlify, ואז Site configuration, ואז Access & security, ואז Visitor access."
   ],
   "publishing.ready": [
    "a134c216",
@@ -5771,6 +5795,10 @@
    "657cea78",
    "הכניסה שלך ל-GitHub שמורה ב-{store}."
   ],
+  "setup.done.kept_sign_in.netlify": [
+   "43e2fed6",
+   "הכניסה שלך ל-Netlify שמורה ב-{store}."
+  ],
   "setup.done.left_alone": [
    "e1932b2a",
    "Pressless לא ייגע באלה באתר שלך:"
@@ -6307,6 +6335,10 @@
    "bd10af12",
    "בדיקה חוזרת של המאגר ושמירה"
   ],
+  "setup.save.netlify": [
+   "1509f561",
+   "שמירה"
+  ],
   "setup.section.address": [
    "a1143188",
    "הכתובת של האתר שלך"
@@ -6479,6 +6511,10 @@
    "6ff88876",
    "יש ללחוץ על \"הבא\" כדי לבדוק הכול מול GitHub פעם אחרונה ולסיים."
   ],
+  "setup.site.finish.netlify": [
+   "fc7102a6",
+   "יש ללחוץ על \"הבא\" כדי לשמור הכול ולסיים."
+  ],
   "setup.starter.box": [
    "9c91ac53",
    "להתחיל עם אתר התחלה: דף בית, דף אודות, תפריט, כותרת עליונה וכותרת תחתונה, מוכנים לשינוי."
@@ -6614,6 +6650,14 @@
   "setup.welcome.beside": [
    "3bc24a27",
    "חלק מהשלבים קורים בדפים של GitHub עצמו. כדאי להשאיר את הדף הזה פתוח לידם. אם סוגרים את Pressless באמצע, הוא ממשיך מהמקום שבו עצרת."
+  ],
+  "setup.welcome.beside.hosts": [
+   "c28b7bc1",
+   "חלק מהשלבים קורים בדפים של שירות האחסון עצמו. כדאי להשאיר את הדף הזה פתוח לידם. אם סוגרים את Pressless באמצע, הוא ממשיך מהמקום שבו עצרת."
+  ],
+  "setup.welcome.hosts": [
+   "734e6b3f",
+   "Pressless מפרסם את האתר שלך באחסון חינמי, GitHub או Netlify, שאותו בוחרים עוד רגע. השלבים האלה מלווים אותך בהכנה, מסך אחר מסך. צריך כתובת אימייל וכרבע שעה."
   ],
   "setup.welcome.moving": [
    "f14a1101",

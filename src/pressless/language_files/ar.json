@@ -1889,6 +1889,10 @@
    "bdabd056",
    "{domain} جزء من {bought}. سجّل الدخول حيث اشتريت {bought}، وافتح إعدادات DNS الخاصة به، وأضف هذا السجل. أزِل أي سجل آخر بالاسم {part}، لأنه قد يمنع العنوان الآمن من العمل:"
   ],
+  "domain.records.part.many": [
+   "bf641c41",
+   "{domain} جزء من {bought}. سجّل الدخول حيث اشتريت {bought}، وافتح إعدادات DNS الخاصة به، وأضف كلًّا من هذه. أزِل أي سجل آخر بالاسم {part}، لأنه قد يمنع العنوان الآمن من العمل:"
+  ],
   "domain.records.type": [
    "baaddf70",
    "النوع"
@@ -1900,6 +1904,10 @@
   "domain.records.whole": [
    "a0fcce1a",
    "سجّل الدخول حيث اشتريت {domain}، وافتح إعدادات DNS الخاصة به، وأضف كلًّا من هذه. أزِل أي سجل A أو AAAA آخر بالاسم @، لأنه قد يمنع العنوان الآمن من العمل:"
+  ],
+  "domain.records.whole.one": [
+   "de49f8be",
+   "سجّل الدخول حيث اشتريت {domain}، وافتح إعدادات DNS الخاصة به، وأضف هذا السجل. أزِل أي سجل A أو AAAA آخر بالاسم @، لأنه قد يمنع العنوان الآمن من العمل:"
   ],
   "domain.records.www": [
    "4ecab56c",
@@ -2692,6 +2700,14 @@
   "failure.netlify.SignInAgain.what": [
    "a427ea13",
    "لم يقبل Netlify تسجيل دخول Pressless."
+  ],
+  "failure.netlify.SitePrivate.next": [
+   "78818a81",
+   "لم يتغير شيء. لجعل الموقع عامًا، افتحه على Netlify، ثم Site configuration، ثم Access & security، ثم Visitor access. ثم حاول مجددًا."
+  ],
+  "failure.netlify.SitePrivate.what": [
+   "2ad6b470",
+   "يُبقي Netlify موقعك خاصًا، لذا لا يستطيع Pressless قراءة النسخة الأقدم للرجوع إليها."
   ],
   "failure.netlify.Unexpected.what": [
    "ae5e08d1",
@@ -5089,6 +5105,10 @@
    "cacd2f5e",
    "جارٍ إرسال موقعك إلى GitHub"
   ],
+  "progress.sending.netlify": [
+   "8b62fe2b",
+   "جارٍ إرسال موقعك إلى Netlify"
+  ],
   "progress.size_of": [
    "a8168903",
    "{size} من {whole}"
@@ -5106,8 +5126,8 @@
    "جارٍ تنزيل الإصدار الجديد"
   ],
   "progress.waiting": [
-   "090cb4fd",
-   "استُنفدت حصة GitHub لهذه الساعة؛ سيُستأنف العمل بعد {left}."
+   "92889148",
+   "استنفد Pressless حصته مؤقتًا؛ سيُستأنف العمل بعد {left}."
   ],
   "publishing.allowance": [
    "03991155",
@@ -5150,6 +5170,10 @@
   "publishing.nothing.heading": [
    "c7a8ce9a",
    "لا شيء لاستبداله"
+  ],
+  "publishing.private": [
+   "a7ec7502",
+   "يُبقي Netlify هذا الموقع خاصًا، فيرى الزوار صفحة تسجيل دخول أو كلمة مرور بدلًا منه. لجعله عامًا، افتح الموقع على Netlify، ثم Site configuration، ثم Access & security، ثم Visitor access."
   ],
   "publishing.ready": [
    "a134c216",
@@ -5849,6 +5873,10 @@
    "657cea78",
    "تسجيل دخولك إلى GitHub محفوظ في {store}."
   ],
+  "setup.done.kept_sign_in.netlify": [
+   "43e2fed6",
+   "تسجيل دخولك إلى Netlify محفوظ في {store}."
+  ],
   "setup.done.left_alone": [
    "e1932b2a",
    "لن يمس Pressless هذه على موقعك:"
@@ -6385,6 +6413,10 @@
    "bd10af12",
    "التحقق من المستودع مجددًا والحفظ"
   ],
+  "setup.save.netlify": [
+   "1509f561",
+   "حفظ"
+  ],
   "setup.section.address": [
    "a1143188",
    "عنوان موقعك"
@@ -6557,6 +6589,10 @@
    "6ff88876",
    "انقر «التالي» للتحقق من كل شيء مع GitHub مرة أخيرة ثم الانتهاء."
   ],
+  "setup.site.finish.netlify": [
+   "fc7102a6",
+   "انقر «التالي» لحفظ كل شيء والانتهاء."
+  ],
   "setup.starter.box": [
    "9c91ac53",
    "ابدأ بموقع مبدئي: صفحة رئيسية، وصفحة «حول»، وقائمة، وترويسة، وتذييل، جاهز لتغييره."
@@ -6692,6 +6728,14 @@
   "setup.welcome.beside": [
    "3bc24a27",
    "تجري بعض الخطوات في صفحات GitHub نفسها. أبقِ هذه الصفحة مفتوحة بجانبها. إن أغلقت Pressless في منتصف الطريق، يبدأ مجددًا من حيث توقفت."
+  ],
+  "setup.welcome.beside.hosts": [
+   "c28b7bc1",
+   "تجري بعض الخطوات في صفحات المضيف نفسه. أبقِ هذه الصفحة مفتوحة بجانبها. إن أغلقت Pressless في منتصف الطريق، يبدأ مجددًا من حيث توقفت."
+  ],
+  "setup.welcome.hosts": [
+   "734e6b3f",
+   "ينشر Pressless موقعك على مضيف مجاني، GitHub أو Netlify، تختاره بعد قليل. ترشدك هذه الخطوات خلال تجهيزه، شاشة بعد شاشة. تحتاج إلى عنوان بريد إلكتروني ونحو خمس عشرة دقيقة."
   ],
   "setup.welcome.moving": [
    "f14a1101",

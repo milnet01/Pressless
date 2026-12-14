@@ -2158,9 +2158,10 @@ def test_wizard_steps_with_and_without_netlify(tmp_path, monkeypatch):
     fake = _Netlify()
     folder = tmp_path / "netlify"
     with _setup_page(folder, fake) as browser:
-        page, seen = browser.get()[1], []
+        page, seen, pages = browser.get()[1], [], {}
         while (step := _step(page)) is not None:
             seen.append(step)
+            pages[step] = page
             after = _next(browser, page, host="netlify")
             if step == "netlify" and _step(after) == step:
                 _return(waiting[-1], state=waiting[-1].state, access_token=NETLIFY_PASS)
@@ -2169,11 +2170,35 @@ def test_wizard_steps_with_and_without_netlify(tmp_path, monkeypatch):
             page = after
     assert seen == ["welcome", "host", "netlify", "name", "site"]
     assert "Setup is done." in page, page
+    # PRESS-0503: before the host is chosen, and on Netlify's path, no step
+    # speaks as if the site were GitHub's.
+    assert words.say("setup.welcome.hosts") in pages["welcome"]
+    assert words.say("setup.welcome") not in pages["welcome"]
+    assert words.say("setup.site.finish.netlify") in pages["site"]
+    assert words.say("setup.site.finish") not in pages["site"]
+    assert "Your Netlify sign-in is kept in" in page and "Your GitHub sign-in" not in page
     saved = settings.load(folder)
     assert (saved.host, saved.netlify_site, saved.repository) == ("netlify", NETLIFY_SITE, "")
     assert saved.credentials.netlify_account == sites.account("netlify", folder)
     assert saved.site_address == "https://sea-notes.netlify.app"
     assert all(url.startswith(netlify.API) for _, url, _ in fake.requests)
+
+
+def test_the_github_account_is_asked_for_on_githubs_path(tmp_path, monkeypatch):
+    """PRESS-0503: where Netlify is offered, the welcome step names both
+    hosts and asks for no GitHub account; GitHub's sign-in step asks for it.
+    Breaks when the welcome says a GitHub account is needed before the host
+    is chosen."""
+    _app(monkeypatch)
+    monkeypatch.setattr(netlify_signin, "CLIENT_ID", "a-made-up-client")
+    _Store(monkeypatch, saved_key=FIRST_REFRESH)
+    with _setup_page(tmp_path, _SignInGitHub(pages="off"), clock=_Clock()) as browser:
+        welcome = browser.get()[1]
+        signin = _walk_to(browser, "signin")
+    assert _step(welcome) == "welcome"
+    assert words.say("setup.account.need") not in welcome
+    assert words.say("setup.welcome.hosts") in welcome
+    assert words.say("setup.account.need") in signin
 
 
 def test_a_netlify_sites_settings_name_netlify_not_github(tmp_path, monkeypatch):
@@ -2188,9 +2213,13 @@ def test_a_netlify_sites_settings_name_netlify_not_github(tmp_path, monkeypatch)
     with _setup_page(tmp_path, _GitHub()) as browser:
         overview = browser.get("/setup")[1]
         section = browser.get("/setup/connection")[1]
+        address = browser.get("/setup/address")[1]
     netlify_name = words.say("setup.section.connection.netlify")
     assert f">{netlify_name}</a></h2>" in overview
     assert f">{words.say('setup.section.connection')}</a></h2>" not in overview
     assert f"<h1>{netlify_name}</h1>" in section
     assert 'name="repository"' not in section and 'name="key"' not in section
     assert words.say("setup.netlify_again") in section
+    # PRESS-0503: a Netlify site's save checks no repository.
+    assert f">{words.say('setup.save.netlify')}</button>" in address
+    assert words.say("setup.save") not in address

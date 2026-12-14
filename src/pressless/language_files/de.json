@@ -1877,6 +1877,10 @@
    "bdabd056",
    "{domain} gehört zu {bought}. Melde dich dort an, wo du {bought} gekauft hast, öffne die DNS-Einstellungen und füge diesen einen hinzu. Entferne jeden anderen Eintrag mit dem Namen {part}, denn er kann die sichere Adresse lahmlegen:"
   ],
+  "domain.records.part.many": [
+   "bf641c41",
+   "{domain} gehört zu {bought}. Melde dich dort an, wo du {bought} gekauft hast, öffne die DNS-Einstellungen und füge jeden dieser Einträge hinzu. Entferne jeden anderen Eintrag mit dem Namen {part}, denn er kann die sichere Adresse lahmlegen:"
+  ],
   "domain.records.type": [
    "baaddf70",
    "Typ"
@@ -1888,6 +1892,10 @@
   "domain.records.whole": [
    "a0fcce1a",
    "Melde dich dort an, wo du {domain} gekauft hast, öffne die DNS-Einstellungen und füge jeden dieser Einträge hinzu. Entferne jeden anderen A- oder AAAA-Eintrag mit dem Namen @, denn er kann die sichere Adresse lahmlegen:"
+  ],
+  "domain.records.whole.one": [
+   "de49f8be",
+   "Melde dich dort an, wo du {domain} gekauft hast, öffne die DNS-Einstellungen und füge diesen einen hinzu. Entferne jeden anderen A- oder AAAA-Eintrag mit dem Namen @, denn er kann die sichere Adresse lahmlegen:"
   ],
   "domain.records.www": [
    "4ecab56c",
@@ -2680,6 +2688,14 @@
   "failure.netlify.SignInAgain.what": [
    "a427ea13",
    "Netlify hat die Anmeldung von Pressless nicht akzeptiert."
+  ],
+  "failure.netlify.SitePrivate.next": [
+   "78818a81",
+   "Es wurde nichts geändert. Um die Website öffentlich zu machen, öffne sie bei Netlify, dann Site configuration, dann Access & security, dann Visitor access. Versuche es dann noch einmal."
+  ],
+  "failure.netlify.SitePrivate.what": [
+   "2ad6b470",
+   "Netlify hält deine Website privat, daher kann Pressless die frühere Version, zu der es zurückgehen soll, nicht lesen."
   ],
   "failure.netlify.Unexpected.what": [
    "ae5e08d1",
@@ -4969,6 +4985,10 @@
    "cacd2f5e",
    "Deine Website wird an GitHub gesendet"
   ],
+  "progress.sending.netlify": [
+   "8b62fe2b",
+   "Deine Website wird an Netlify gesendet"
+  ],
   "progress.size_of": [
    "a8168903",
    "{size} von {whole}"
@@ -4986,8 +5006,8 @@
    "Die neue Version wird heruntergeladen"
   ],
   "progress.waiting": [
-   "090cb4fd",
-   "Das stündliche Kontingent von GitHub ist aufgebraucht; es geht in {left} weiter."
+   "92889148",
+   "Pressless hat sein Kontingent vorerst aufgebraucht; es geht in {left} weiter."
   ],
   "publishing.allowance": [
    "03991155",
@@ -5024,6 +5044,10 @@
   "publishing.nothing.heading": [
    "c7a8ce9a",
    "Nichts zu ersetzen"
+  ],
+  "publishing.private": [
+   "a7ec7502",
+   "Netlify hält diese Website privat, daher sehen Besucher statt ihr eine Anmelde- oder Passwortseite. Um sie öffentlich zu machen, öffne die Website bei Netlify, dann Site configuration, dann Access & security, dann Visitor access."
   ],
   "publishing.ready": [
    "a134c216",
@@ -5693,6 +5717,10 @@
    "657cea78",
    "Deine GitHub-Anmeldung liegt in {store}."
   ],
+  "setup.done.kept_sign_in.netlify": [
+   "43e2fed6",
+   "Deine Netlify-Anmeldung liegt in {store}."
+  ],
   "setup.done.left_alone": [
    "e1932b2a",
    "Pressless lässt diese auf deiner Website in Ruhe:"
@@ -6229,6 +6257,10 @@
    "bd10af12",
    "Das Repository noch einmal prüfen und speichern"
   ],
+  "setup.save.netlify": [
+   "1509f561",
+   "Speichern"
+  ],
   "setup.section.address": [
    "a1143188",
    "Die Adresse deiner Website"
@@ -6401,6 +6433,10 @@
    "6ff88876",
    "Klicke auf Weiter, um mit GitHub noch ein letztes Mal alles zu prüfen und fertig zu werden."
   ],
+  "setup.site.finish.netlify": [
+   "fc7102a6",
+   "Klicke auf Weiter, um alles zu speichern und fertig zu werden."
+  ],
   "setup.starter.box": [
    "9c91ac53",
    "Mit einer Starter-Website beginnen: eine Startseite, eine Seite Über mich, ein Menü, eine Kopfzeile und eine Fußzeile, bereit zum Ändern."
@@ -6536,6 +6572,14 @@
   "setup.welcome.beside": [
    "3bc24a27",
    "Einige Schritte finden auf den eigenen Seiten von GitHub statt. Lass diese Seite daneben geöffnet. Wenn du Pressless mittendrin schließt, beginnt es wieder dort, wo du aufgehört hast."
+  ],
+  "setup.welcome.beside.hosts": [
+   "c28b7bc1",
+   "Einige Schritte finden auf den eigenen Seiten deines Anbieters statt. Lass diese Seite daneben geöffnet. Wenn du Pressless mittendrin schließt, beginnt es wieder dort, wo du aufgehört hast."
+  ],
+  "setup.welcome.hosts": [
+   "734e6b3f",
+   "Pressless veröffentlicht deine Website bei einem kostenlosen Anbieter, GitHub oder Netlify, den du gleich auswählst. Diese Schritte führen dich Bildschirm für Bildschirm durch die Vorbereitung. Du brauchst eine E-Mail-Adresse und etwa eine Viertelstunde."
   ],
   "setup.welcome.moving": [
    "f14a1101",

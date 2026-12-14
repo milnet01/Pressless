@@ -1883,6 +1883,10 @@
    "bdabd056",
    "{domain} jest częścią {bought}. Zaloguj się tam, gdzie kupiono {bought}, otwórz ustawienia DNS i dodaj ten rekord. Usuń każdy inny rekord o nazwie {part}, bo może on zablokować bezpieczny adres:"
   ],
+  "domain.records.part.many": [
+   "bf641c41",
+   "{domain} jest częścią {bought}. Zaloguj się tam, gdzie kupiono {bought}, otwórz ustawienia DNS i dodaj każdy z tych rekordów. Usuń każdy inny rekord o nazwie {part}, bo może on zablokować bezpieczny adres:"
+  ],
   "domain.records.type": [
    "baaddf70",
    "Typ"
@@ -1894,6 +1898,10 @@
   "domain.records.whole": [
    "a0fcce1a",
    "Zaloguj się tam, gdzie kupiono {domain}, otwórz ustawienia DNS i dodaj każdy z tych rekordów. Usuń każdy inny rekord A lub AAAA o nazwie @, bo może on zablokować bezpieczny adres:"
+  ],
+  "domain.records.whole.one": [
+   "de49f8be",
+   "Zaloguj się tam, gdzie kupiono {domain}, otwórz ustawienia DNS i dodaj ten rekord. Usuń każdy inny rekord A lub AAAA o nazwie @, bo może on zablokować bezpieczny adres:"
   ],
   "domain.records.www": [
    "4ecab56c",
@@ -2686,6 +2694,14 @@
   "failure.netlify.SignInAgain.what": [
    "a427ea13",
    "Netlify nie przyjął logowania Pressless."
+  ],
+  "failure.netlify.SitePrivate.next": [
+   "78818a81",
+   "Nic nie zostało zmienione. Aby upublicznić witrynę, otwórz ją w serwisie Netlify, a potem Site configuration, Access & security i Visitor access. Następnie spróbuj ponownie."
+  ],
+  "failure.netlify.SitePrivate.what": [
+   "2ad6b470",
+   "Serwis Netlify utrzymuje Twoją witrynę jako prywatną, więc Pressless nie może odczytać wcześniejszej wersji, do której miałby wrócić."
   ],
   "failure.netlify.Unexpected.what": [
    "ae5e08d1",
@@ -5029,6 +5045,10 @@
    "cacd2f5e",
    "Wysyłanie Twojej witryny do serwisu GitHub"
   ],
+  "progress.sending.netlify": [
+   "8b62fe2b",
+   "Wysyłanie Twojej witryny do serwisu Netlify"
+  ],
   "progress.size_of": [
    "a8168903",
    "{size} z {whole}"
@@ -5046,8 +5066,8 @@
    "Pobieranie nowej wersji"
   ],
   "progress.waiting": [
-   "090cb4fd",
-   "Godzinny limit serwisu GitHub został wyczerpany; dalsza praca za {left}."
+   "92889148",
+   "Pressless na razie wyczerpał swój limit; dalsza praca za {left}."
   ],
   "publishing.allowance": [
    "03991155",
@@ -5087,6 +5107,10 @@
   "publishing.nothing.heading": [
    "c7a8ce9a",
    "Nie ma czego zastępować"
+  ],
+  "publishing.private": [
+   "a7ec7502",
+   "Serwis Netlify utrzymuje tę witrynę jako prywatną, więc odwiedzający widzą zamiast niej stronę logowania lub hasła. Aby ją upublicznić, otwórz witrynę w serwisie Netlify, a potem Site configuration, Access & security i Visitor access."
   ],
   "publishing.ready": [
    "a134c216",
@@ -5771,6 +5795,10 @@
    "657cea78",
    "Twoje logowanie do serwisu GitHub jest przechowywane w: {store}."
   ],
+  "setup.done.kept_sign_in.netlify": [
+   "43e2fed6",
+   "Twoje logowanie do serwisu Netlify jest przechowywane w: {store}."
+  ],
   "setup.done.left_alone": [
    "e1932b2a",
    "Pressless nie będzie ruszać tych elementów w Twojej witrynie:"
@@ -6307,6 +6335,10 @@
    "bd10af12",
    "Sprawdź repozytorium ponownie i zapisz"
   ],
+  "setup.save.netlify": [
+   "1509f561",
+   "Zapisz"
+  ],
   "setup.section.address": [
    "a1143188",
    "Adres Twojej witryny"
@@ -6479,6 +6511,10 @@
    "6ff88876",
    "Kliknij Dalej, aby ostatni raz sprawdzić wszystko w serwisie GitHub i zakończyć."
   ],
+  "setup.site.finish.netlify": [
+   "fc7102a6",
+   "Kliknij Dalej, aby wszystko zapisać i zakończyć."
+  ],
   "setup.starter.box": [
    "9c91ac53",
    "Zacznij od witryny startowej: strony głównej, strony O mnie, menu, nagłówka i stopki, gotowych do zmiany."
@@ -6614,6 +6650,14 @@
   "setup.welcome.beside": [
    "3bc24a27",
    "Niektóre kroki odbywają się na stronach serwisu GitHub. Trzymaj tę stronę otwartą obok nich. Jeśli zamkniesz Pressless w połowie, zacznie od miejsca, w którym przerwano."
+  ],
+  "setup.welcome.beside.hosts": [
+   "c28b7bc1",
+   "Niektóre kroki odbywają się na stronach Twojego hostingu. Trzymaj tę stronę otwartą obok nich. Jeśli zamkniesz Pressless w połowie, zacznie od miejsca, w którym przerwano."
+  ],
+  "setup.welcome.hosts": [
+   "734e6b3f",
+   "Pressless publikuje Twoją witrynę na bezpłatnym hostingu, GitHub lub Netlify, który wybierzesz za chwilę. Te kroki przeprowadzą Cię przez przygotowania, ekran po ekranie. Potrzebujesz adresu e-mail i około piętnastu minut."
   ],
   "setup.welcome.moving": [
    "f14a1101",

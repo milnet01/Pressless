@@ -13,7 +13,7 @@ from pathlib import Path
 
 import pytest
 
-from pressless import netlify, publisher, settings
+from pressless import face, netlify, progress, publisher, settings
 
 SITE = "site-1"
 API = netlify.API
@@ -51,6 +51,7 @@ class FakeNetlify:
         self.ends_in_error = False
         self.clock = NOW - timedelta(days=1)
         self.taken: set[str] = set()
+        self.site_fields: dict = {}     # what GET /sites/{id} adds, PATCH changes
 
     # -- seeding ---------------------------------------------------------
 
@@ -112,6 +113,9 @@ class FakeNetlify:
             rest = pieces[2:]
             if method == "GET" and rest == []:
                 return 200, self._site()
+            if method == "PATCH" and rest == []:
+                self.site_fields.update(json.loads(body))
+                return 200, self._site()
             if method == "GET" and rest == ["files"]:
                 return 200, [{"id": p, "path": p, "sha": s}
                              for p, s in sorted(self.live_files().items())]
@@ -134,7 +138,8 @@ class FakeNetlify:
     def _site(self) -> dict:
         live = self.deploys.get(self.live) if self.live else None
         return {"id": SITE, "name": "sea", "ssl_url": "https://sea.netlify.app",
-                "published_deploy": self._public(live) if live else None}
+                "published_deploy": self._public(live) if live else None,
+                **self.site_fields}
 
     def _new(self, files: dict[str, str]) -> dict:
         self.clock += timedelta(minutes=1)
@@ -454,7 +459,7 @@ def test_create_site(tmp_path: Path) -> None:
     fake = FakeNetlify()
     made = netlify.create_site("sea-notes", "a made up pass", fake)
     assert made["id"] == SITE
-    sent = json.loads(fake.requests[-1][2])
+    sent = json.loads(next(body for method, _, body in fake.requests if method == "POST"))
     assert sent == {"name": "sea-notes",
                     "processing_settings": {"html": {"pretty_urls": False}}}
     with pytest.raises(netlify.NameTaken):
@@ -463,6 +468,56 @@ def test_create_site(tmp_path: Path) -> None:
     with pytest.raises(publisher.PublishError) as other:
         netlify.create_site("x" * 70, "a made up pass", fake)
     assert not isinstance(other.value, netlify.NameTaken)
+
+
+# ---------------------------------------------------------------- PRESS-0503 ---
+
+
+def test_a_new_site_has_team_login_switched_off() -> None:
+    """PRESS-0503: create_site switches Netlify's team login off on the site
+    it made, which exists to be public; a refused switch still answers the
+    site. Breaks when no PATCH follows the POST, or its failure loses the
+    site."""
+    fake = FakeNetlify()
+    fake.site_fields["sso_login"] = True        # the account keeps every site behind it
+    made = netlify.create_site("sea-notes", "a made up pass", fake)
+    assert made["id"] == SITE
+    method, url, body = fake.writes()[-1]
+    assert (method, url, json.loads(body)) == ("PATCH", f"{API}/sites/{SITE}",
+                                               {"sso_login": False})
+    assert fake.site_fields["sso_login"] is False
+
+    fake = FakeNetlify()
+    fake.fail = lambda method, url, _: (403, {"message": "no"}) if method == "PATCH" else None
+    assert netlify.create_site("sea-notes", "a made up pass", fake)["id"] == SITE
+
+
+@pytest.mark.parametrize(("fields", "private"), [
+    ({}, False), ({"sso_login": False, "has_password": False}, False),
+    ({"sso_login": True}, True), ({"has_password": True}, True)])
+def test_a_private_site_is_told_apart(tmp_path: Path, fields: dict, private: bool) -> None:
+    """PRESS-0503: a site behind team login or a visitor password is private,
+    read with one GET. Breaks when either is missed, or a public site reads
+    as private."""
+    fake = FakeNetlify()
+    fake.site_fields.update(fields)
+    assert HOST.kept_private(_saved(tmp_path), "a made up pass", fake) is private
+    assert [(method, url) for method, url, _ in fake.requests] == [
+        ("GET", f"{API}/sites/{SITE}")]
+
+
+def test_the_gauge_names_netlify(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    """PRESS-0503: publishing to Netlify reports its own words, and a wait
+    names no host. Breaks when the gauge says GitHub on a Netlify publish."""
+    saved = _saved(tmp_path)
+    said: list[str] = []
+    monkeypatch.setattr(netlify.progress, "count", lambda key, *_: said.append(key))
+    _build(saved.site_folder, {"a.html": b"<p>a</p>"})
+    _publish(saved, FakeNetlify())
+    assert "progress.sending.netlify" in said and "progress.sending" not in said
+    shown = face.progress_said(progress.Counted("progress.sending.netlify", 1, 2,
+                                                seconds_left=61))["said"]
+    assert "Netlify" in shown and "GitHub" not in shown
 
 
 def test_a_rejected_pass_asks_to_sign_in_again(tmp_path: Path) -> None:

@@ -23,6 +23,7 @@ from test_setup import _Browser, _step
 from test_takein import KEY, REPOSITORY, _published, _Repository
 
 from pressless import credentials, domain, face, publisher, publishing, settings, takeover
+from pressless.words import say
 
 GITHUB_A = ["185.199.108.153", "185.199.109.153", "185.199.110.153", "185.199.111.153"]
 OWN = "www.example.org"
@@ -361,6 +362,8 @@ def test_netlify_domain_never_asks_github(tmp_path, monkeypatch):
         browser = _Browser(served)
         change = _post(browser, "name", domain=OWN)
         assert "sea.netlify.app" in change and domain.NETLIFY_CHALLENGE in change
+        # PRESS-0503: the line naming the records comes before their table.
+        assert change.index(say("domain.change.verify.netlify")) < change.index("<table>")
         assert not any(address in change for address in GITHUB_A)
         assert fake.changes == []
         shown = _next(browser, change)
@@ -384,3 +387,18 @@ def test_netlify_records_for_a_whole_name():
     assert domain.NETLIFY_APEX in whole and "netlify-challenge" not in whole
     part = domain.records("blog.example.org", "", netlify_name="sea", challenge="abc")
     assert "sea.netlify.app" in part and "abc" in part and domain.NETLIFY_APEX not in part
+
+
+@pytest.mark.parametrize(("name", "netlify_name", "rows", "said"), [
+    ("blog.example.org", None, 1, "add this one"),
+    ("blog.example.org", "sea", 2, "add each of these"),
+    ("example.org", None, len(GITHUB_A), "add each of these"),
+    ("example.org", "sea", 1, "add this one")])
+def test_the_records_line_counts_its_rows(name, netlify_name, rows, said):
+    """PRESS-0503: the line before the table says "this one" for one record
+    and "these" for more. Breaks when a Netlify subdomain's two records are
+    called one, or Netlify's single apex record is called several."""
+    shown = domain.records(name, "owner/owner.github.io", netlify_name=netlify_name,
+                           challenge="abc")
+    assert shown.count("<tr><td>") == rows
+    assert said in shown

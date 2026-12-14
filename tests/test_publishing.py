@@ -942,6 +942,24 @@ def test_the_netlify_warning_starts_at_15(tmp_path, published, warns):
     assert all(method == "GET" for method, _, _ in fake.requests)
 
 
+@pytest.mark.parametrize(("fields", "private"), [
+    ({"sso_login": True}, True), ({"has_password": True}, True), ({"sso_login": False}, False)])
+def test_a_private_netlify_site_is_named_in_the_preview(tmp_path, fields, private):
+    """PRESS-0503: the preview warns where Netlify keeps the site private,
+    behind team login or a visitor password, and says where to change it.
+    Breaks when a private site goes unnamed, or a public one is named."""
+    folder = _folder(tmp_path)
+    saved = _on_netlify_site(folder)
+    store.write(folder, _entry("seaside"), draft=False)
+    fake = netlify_fake.FakeNetlify()
+    fake.site_fields.update(fields)
+    shown = publishing.preview(folder, saved, KEY, transport=fake)
+    assert ("Netlify is keeping this site private" in shown.allowance) is private
+    assert ("Visitor access" in shown.allowance) is private
+    assert shown.warn is private
+    assert all(method == "GET" for method, _, _ in fake.requests)
+
+
 def test_a_failed_count_is_said_and_the_preview_carries_on(tmp_path):
     """§ 4.5: a count Netlify does not answer is said; the preview still shows."""
     folder = _folder(tmp_path)

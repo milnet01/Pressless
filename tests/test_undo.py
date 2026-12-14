@@ -1184,3 +1184,28 @@ def test_netlify_nothing_to_undo(tmp_path, case):
         assert not isinstance(refused.value, netlify.PreviousGone)
     assert fake.writes() == []
     assert _files_under(folder) == before
+
+
+@pytest.mark.parametrize("status", [401, 403])
+def test_netlify_undo_on_a_private_site_says_it_is_private(tmp_path, status):
+    """PRESS-0503: where Netlify keeps the site private, the earlier deploy's
+    own address refuses Undo's download, and Undo says the site is private,
+    never that the sign-in was refused. Breaks when it reads as SignInRefused,
+    or changes a Store file."""
+    folder = _folder(tmp_path)
+    _on_netlify(folder)
+    fake = netlify_fake.FakeNetlify()
+    _publish_netlify(folder, fake, "seaside")
+    _publish_netlify(folder, fake, "harbour")
+    fake.fail = lambda method, url, _: ((status, {"message": "Login Redirect"})
+                                        if not url.startswith(netlify_fake.API) else None)
+    before = _files_under(folder)
+    fake.requests.clear()
+
+    with pytest.raises(netlify.SitePrivate) as refused:
+        undo.undo(folder, settings.load(folder), KEY, transport=fake)
+    assert not isinstance(refused.value, publisher.SignInRefused)
+    assert fake.writes() == []
+    assert _files_under(folder) == before
+    sentence = face.sentence_for(refused.value, publishing=False)
+    assert "private" in sentence.what and "Visitor access" in sentence.next

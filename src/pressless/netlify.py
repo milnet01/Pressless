@@ -31,6 +31,7 @@ READY_WITHIN = 300.0        # how long a deploy may take to go live
 COUNT_DAYS = 30             # the window the count covers (§ 4.5)
 PER_PAGE = 100              # deploys asked for per page
 DEPLOY_HOSTS = ".netlify.app"   # where an earlier deploy may be downloaded from
+SENDING = "progress.sending.netlify"    # the gauge's words while a publish uploads
 
 
 class UnsendablePath(publisher.Refused):
@@ -47,6 +48,12 @@ class PreviousGone(publisher.NoPreviousState):
 
 class NameTaken(publisher.PublishError):
     """Another Netlify site already has the name."""
+
+
+class SitePrivate(publisher.Refused):
+    """A deploy's own address refused Pressless (401 or 403): Netlify keeps
+    the site private, behind team login or a visitor password, and no API
+    serves an earlier deploy's files past that (PRESS-0503)."""
 
 
 # Netlify's own kind of each publisher failure. The Face words a failure by
@@ -108,7 +115,7 @@ class Netlify:
                 transport: publisher.Transport | None) -> publisher.Outcome:
         """§ 4.4 steps 1 to 7. `message` is GitHub's; Netlify keeps none."""
         built = _built(folder, saved.untouchable)
-        session = _Session(transport, key, waits_for_reset="progress.sending")
+        session = _Session(transport, key, waits_for_reset=SENDING)
         site = saved.netlify_site
         live = _live_files(session, site)
         sent = _sent_map(built, live, saved.untouchable)
@@ -210,12 +217,21 @@ class Netlify:
                                                   since=since)
                    if _when(deploy.get("created_at")) >= since)
 
+    def kept_private(self, saved: Settings, key: str,
+                     transport: publisher.Transport | None) -> bool:
+        """PRESS-0503: whether Netlify shows visitors a sign-in or password
+        page in place of the site, by team login or a visitor password."""
+        shown = _Session(transport, key).json("GET", f"{API}/sites/{saved.netlify_site}")
+        return isinstance(shown, dict) and (shown.get("sso_login") is True
+                                            or shown.get("has_password") is True)
+
 
 def create_site(name: str, key: str, transport: publisher.Transport | None = None) -> dict:
     """§ 4.4: a new Netlify site serving files as built, answered with at
-    least its `id` and `ssl_url`. Raises NameTaken where the name is another
-    site's."""
-    status, made = _Session(transport, key).call(
+    least its `id` and `ssl_url`, with team login switched off, as the site
+    exists to be public. Raises NameTaken where the name is another site's."""
+    session = _Session(transport, key)
+    status, made = session.call(
         "POST", f"{API}/sites", passing={422},
         payload={"name": name, "processing_settings": {"html": {"pretty_urls": False}}})
     if status == 422:
@@ -225,6 +241,10 @@ def create_site(name: str, key: str, transport: publisher.Transport | None = Non
     site = _parse(made)
     _field(site, "id", "the new site")
     _field(site, "ssl_url", "the new site's address")
+    try:
+        session.json("PATCH", f"{API}/sites/{site['id']}", payload={"sso_login": False})
+    except publisher.PublishError:
+        pass    # the site is made; the publish preview names it private (PRESS-0503)
     return site
 
 
@@ -306,7 +326,7 @@ def _upload(session: _Session, deploy_id: str, required: list[str], full: dict[s
     for path in sorted(full):
         first.setdefault(full[path], path)
     for index, sha in enumerate(required):
-        progress.count("progress.sending", index, len(required))
+        progress.count(SENDING, index, len(required))
         path = first.get(sha)
         if path is None or (path != FILE_LIST and path not in built):
             raise Unexpected("Netlify asked for a file Pressless did not send")
@@ -321,7 +341,7 @@ def _upload(session: _Session, deploy_id: str, required: list[str], full: dict[s
                 raise publisher._changed(path)
         session.call("PUT", f"{API}/deploys/{deploy_id}/files/{urllib.parse.quote(path)}",
                      data=data, unknown=index == len(required) - 1)
-    progress.count("progress.sending", len(required), len(required))
+    progress.count(SENDING, len(required), len(required))
 
 
 def _wait_for(session: _Session, deploy_id: str, wanted: set[str],
@@ -482,7 +502,7 @@ class _Session:
                 raise OutcomeUnknown(
                     f"Netlify answered {status} to {where}, so whether it was applied "
                     f"is unknown")
-            raise _failure(status, where)
+            raise _failure(status, where, api=url.startswith(API + "/"))
 
     def _wait_for_reset(self, seconds: float) -> None:
         """A spent allowance, counted down where the progress record shows
@@ -498,9 +518,12 @@ class _Session:
             self._waiting(None, self._waits_for_reset)
 
 
-def _failure(status: int, where: str) -> publisher.PublishError:
-    """The typed failure for a status. A 401 is a pass to sign in again for
-    (§ 4.3 step 5)."""
+def _failure(status: int, where: str, *, api: bool) -> publisher.PublishError:
+    """The typed failure for a status. From the API, a 401 is a pass to sign
+    in again for (§ 4.3 step 5); from a deploy's own address, which the pass
+    never reaches, a 401 or 403 is a private site (PRESS-0503)."""
+    if not api and status in (401, 403):
+        return SitePrivate(f"Netlify keeps the site private: {where} answered {status}")
     if status == 401:
         return SignInAgain(f"Netlify refused the sign-in for {where}")
     if status == 403:

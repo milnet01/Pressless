@@ -20,7 +20,9 @@ The `[Unreleased]` block stays at the top, always, even when empty.
   Settings; its GitHub copy stays online until you remove it. Undo
   and your own domain name work on Netlify too. Netlify's free plan
   allows about 20 publishes a month, so before each publish Pressless
-  says how many you have made in the last 30 days.
+  says how many you have made in the last 30 days. A site Pressless
+  makes on Netlify is open to everyone, and the preview tells you if
+  Netlify is keeping one private.
 
 - **Entries link the files Pressless keeps** (PRESS-0483)
   A new mark, `{file: song.mp3}listen here{/}`, links an entry to a

@@ -317,6 +317,8 @@ SENTENCES: dict[type[Exception], Sentence] = {
                                   "failure.netlify.UnsendablePath.next"),
     netlify.DeployFailed: _keys("failure.netlify.DeployFailed.what", "failure.again"),
     netlify.NameTaken: _keys("failure.netlify.NameTaken.what", "failure.netlify.NameTaken.next"),
+    netlify.SitePrivate: _keys("failure.netlify.SitePrivate.what",
+                               "failure.netlify.SitePrivate.next"),
     netlify_signin.PortTaken: _keys("failure.netlify_signin.PortTaken.what",
                                     "failure.netlify_signin.PortTaken.next"),
     netlify_signin.NotFinished: _keys("failure.netlify_signin.NotFinished.what",

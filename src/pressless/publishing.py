@@ -379,10 +379,26 @@ ALLOWANCE_WARNING = 15     # publishes in 30 days from which the preview warns
 
 def _allowance(saved: settings.Settings, key: str,
                transport: publisher.Transport | None) -> tuple[str, bool]:
-    """PRESS-0354 § 4.5: the count's line and whether it warns. A count that
-    fails is said, and the preview carries on; publishing is never refused."""
+    """PRESS-0354 § 4.5's count line, and PRESS-0503's warning where the host
+    keeps the site private; whether the line warns. A read that fails leaves
+    its part out or says so, and the preview carries on; publishing is never
+    refused."""
+    host = hosts.for_site(saved)
+    said, warn = _count_line(host, saved, key, transport)
     try:
-        count = hosts.for_site(saved).recent_publishes(saved, key, transport)
+        private = host.kept_private(saved, key, transport)
+    except publisher.PublishError:
+        private = False     # the count's line already says when the host did not answer
+    if private:
+        return " ".join(filter(None, (said, say("publishing.private")))), True
+    return said, warn
+
+
+def _count_line(host: hosts.Host, saved: settings.Settings, key: str,
+                transport: publisher.Transport | None) -> tuple[str, bool]:
+    """§ 4.5: the count's line and whether it warns; a count that fails is said."""
+    try:
+        count = host.recent_publishes(saved, key, transport)
     except publisher.PublishError:
         return say("publishing.allowance.unknown"), False
     if count is None:

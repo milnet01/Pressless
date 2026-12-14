@@ -1877,6 +1877,10 @@
    "bdabd056",
    "{domain}은(는) {bought}의 일부예요. {bought}을(를) 산 곳에 로그인해서 DNS 설정을 열고 이 항목을 추가하세요. 이름이 {part}인 다른 레코드는 보안 주소가 작동하지 않게 할 수 있으니 지우세요:"
   ],
+  "domain.records.part.many": [
+   "bf641c41",
+   "{domain}은(는) {bought}의 일부예요. {bought}을(를) 산 곳에 로그인해서 DNS 설정을 열고 아래 항목을 하나씩 추가하세요. 이름이 {part}인 다른 레코드는 보안 주소가 작동하지 않게 할 수 있으니 지우세요:"
+  ],
   "domain.records.type": [
    "baaddf70",
    "유형"
@@ -1888,6 +1892,10 @@
   "domain.records.whole": [
    "a0fcce1a",
    "{domain}을(를) 산 곳에 로그인해서 DNS 설정을 열고 아래 항목을 하나씩 추가하세요. 이름이 @인 다른 A 또는 AAAA 레코드는 보안 주소가 작동하지 않게 할 수 있으니 지우세요:"
+  ],
+  "domain.records.whole.one": [
+   "de49f8be",
+   "{domain}을(를) 산 곳에 로그인해서 DNS 설정을 열고 이 항목을 추가하세요. 이름이 @인 다른 A 또는 AAAA 레코드는 보안 주소가 작동하지 않게 할 수 있으니 지우세요:"
   ],
   "domain.records.www": [
    "4ecab56c",
@@ -2680,6 +2688,14 @@
   "failure.netlify.SignInAgain.what": [
    "a427ea13",
    "Netlify가 Pressless의 로그인을 받아 주지 않았어요."
+  ],
+  "failure.netlify.SitePrivate.next": [
+   "78818a81",
+   "아무것도 바뀌지 않았어요. 사이트를 공개하려면 Netlify에서 사이트를 열고 Site configuration, Access & security, Visitor access 순서로 들어가세요. 그런 다음 다시 해 보세요."
+  ],
+  "failure.netlify.SitePrivate.what": [
+   "2ad6b470",
+   "Netlify가 사이트를 비공개로 두고 있어서, Pressless가 되돌아갈 이전 버전을 읽을 수 없어요."
   ],
   "failure.netlify.Unexpected.what": [
    "ae5e08d1",
@@ -4969,6 +4985,10 @@
    "cacd2f5e",
    "사이트를 GitHub에 보내는 중"
   ],
+  "progress.sending.netlify": [
+   "8b62fe2b",
+   "사이트를 Netlify에 보내는 중"
+  ],
   "progress.size_of": [
    "a8168903",
    "{whole} 중 {size}"
@@ -4986,8 +5006,8 @@
    "새 버전을 내려받는 중"
   ],
   "progress.waiting": [
-   "090cb4fd",
-   "GitHub의 시간당 허용량을 다 썼어요. {left} 뒤에 이어서 해요."
+   "92889148",
+   "Pressless가 지금 쓸 수 있는 허용량을 다 썼어요. {left} 뒤에 이어서 해요."
   ],
   "publishing.allowance": [
    "03991155",
@@ -5024,6 +5044,10 @@
   "publishing.nothing.heading": [
    "c7a8ce9a",
    "바꿀 것이 없어요"
+  ],
+  "publishing.private": [
+   "a7ec7502",
+   "Netlify가 이 사이트를 비공개로 두고 있어서, 방문자에게는 사이트 대신 로그인 또는 비밀번호 페이지가 보여요. 공개하려면 Netlify에서 사이트를 열고 Site configuration, Access & security, Visitor access 순서로 들어가세요."
   ],
   "publishing.ready": [
    "a134c216",
@@ -5693,6 +5717,10 @@
    "657cea78",
    "GitHub 로그인 정보는 {store}에 보관돼요."
   ],
+  "setup.done.kept_sign_in.netlify": [
+   "43e2fed6",
+   "Netlify 로그인 정보는 {store}에 보관돼요."
+  ],
   "setup.done.left_alone": [
    "e1932b2a",
    "Pressless는 사이트에서 다음을 건드리지 않아요:"
@@ -6229,6 +6257,10 @@
    "bd10af12",
    "저장소를 다시 확인하고 저장"
   ],
+  "setup.save.netlify": [
+   "1509f561",
+   "저장"
+  ],
   "setup.section.address": [
    "a1143188",
    "사이트 주소"
@@ -6401,6 +6433,10 @@
    "6ff88876",
    "다음을 누르면 마지막으로 GitHub에서 모든 것을 확인하고 마쳐요."
   ],
+  "setup.site.finish.netlify": [
+   "fc7102a6",
+   "다음을 누르면 모든 것을 저장하고 마쳐요."
+  ],
   "setup.starter.box": [
    "9c91ac53",
    "시작 사이트로 시작하기: 홈 페이지, 소개 페이지, 메뉴, 머리글, 바닥글이 준비되어 있어서 바로 고칠 수 있어요."
@@ -6536,6 +6572,14 @@
   "setup.welcome.beside": [
    "3bc24a27",
    "일부 단계는 GitHub 페이지에서 진행돼요. 이 페이지를 옆에 열어 두세요. 중간에 Pressless를 닫아도 멈춘 곳에서 다시 시작해요."
+  ],
+  "setup.welcome.beside.hosts": [
+   "c28b7bc1",
+   "일부 단계는 호스팅 서비스의 페이지에서 진행돼요. 이 페이지를 옆에 열어 두세요. 중간에 Pressless를 닫아도 멈춘 곳에서 다시 시작해요."
+  ],
+  "setup.welcome.hosts": [
+   "734e6b3f",
+   "Pressless는 사이트를 무료 호스팅인 GitHub나 Netlify에 게시해요. 어느 쪽인지는 곧 고르게 돼요. 이 단계들은 한 화면씩 준비 과정을 안내해요. 이메일 주소와 15분 정도의 시간이 필요해요."
   ],
   "setup.welcome.moving": [
    "f14a1101",

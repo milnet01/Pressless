@@ -156,10 +156,14 @@ def records(domain: str, repository: str, *, netlify_name: str | None = None,
     if part == "www":
         return (f"<p>{say('domain.records.www', domain=e(domain), bought=e(whole))}</p>"
                 + _table([_record_row("CNAME", "www", host), *apex, *own]))
+    # The line before the table says "this one" or "these" as its rows number (PRESS-0503).
     if not part:
-        return (f"<p>{say('domain.records.whole', domain=e(domain))}</p>" + _table(apex))
-    return (f"<p>{say('domain.records.part', domain=e(domain), bought=e(whole), part=e(part))}"
-            "</p>" + _table([_record_row("CNAME", part, host), *own]))
+        key = "domain.records.whole" if len(apex) > 1 else "domain.records.whole.one"
+        return f"<p>{say(key, domain=e(domain))}</p>" + _table(apex)
+    rows = [_record_row("CNAME", part, host), *own]
+    key = "domain.records.part.many" if len(rows) > 1 else "domain.records.part"
+    return (f"<p>{say(key, domain=e(domain), bought=e(whole), part=e(part))}</p>"
+            + _table(rows))
 
 
 def _addresses(name: str, resolve: fetch.Resolve) -> set[str]:
@@ -257,9 +261,10 @@ def _steps(face: Face, folder: Path, transport: publisher.Transport | None,
         on = host()
         rows = "".join(f"<li>{_words(on, key, domain=e(domain))}</li>" for key in (
             "domain.change.address", "domain.change.file", "domain.change.gap"))
+        # Netlify's verify line names "the records below", so it comes before them.
         return (f"<p>{_words(on, 'domain.change')}</p><ul>{rows}</ul>"
-                + f"<p>{say('domain.change.ready')}</p>" + shown_records(answers)
                 + f"<p>{_words(on, 'domain.change.verify')}</p>"
+                + f"<p>{say('domain.change.ready')}</p>" + shown_records(answers)
                 + f"<p>{say('domain.change.next')}</p>")
 
     def check_change(answers: wizard.Answers):

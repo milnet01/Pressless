@@ -209,6 +209,14 @@ _WORDS: dict[str, str] = {
     "failure.netlify.DeployFailed.what": "Netlify refused the publish.",
     "failure.netlify.NameTaken.what": "That name is taken on Netlify.",
     "failure.netlify.NameTaken.next": "Choose another name.",
+    "failure.netlify.SitePrivate.what": (
+        "Netlify is keeping your site private, so Pressless cannot read the earlier version "
+        "to go back to."
+    ),
+    "failure.netlify.SitePrivate.next": (
+        "Nothing was changed. To make the site public, open it on Netlify, then Site "
+        "configuration, then Access & security, then Visitor access. Then try again."
+    ),
     "failure.netlify_signin.PortTaken.what": (
         "Another program is using the port Netlify returns to."
     ),
@@ -533,6 +541,7 @@ _WORDS: dict[str, str] = {
     "progress.size_of": "{size} of {whole}",
     "progress.downloading": "Downloading your site",
     "progress.sending": "Sending your site to GitHub",
+    "progress.sending.netlify": "Sending your site to Netlify",
     "progress.building": "Building your pages",
     "progress.checking": "Checking which files have changed",
     "progress.bringing": "Bringing your site in",
@@ -540,7 +549,7 @@ _WORDS: dict[str, str] = {
     "progress.photographs": "Making your photographs ready for the web",
     "progress.packing": "Packing the site file",
     "progress.unpacking": "Unpacking the site file",
-    "progress.waiting": "GitHub's hourly allowance is used up; carrying on in {left}.",
+    "progress.waiting": "Pressless has used up its allowance for now; carrying on in {left}.",
     # The box before a press (pressing.py, PRESS-0345).
     "script.press.checking": "Checking what will change on your site…",
     "script.plan.title": "Before your site changes",
@@ -558,6 +567,12 @@ _WORDS: dict[str, str] = {
     ),
     "publishing.allowance.unknown": (
         "Pressless could not ask Netlify how many publishes are left."
+    ),
+    # PRESS-0503: where Netlify keeps the site from its visitors.
+    "publishing.private": (
+        "Netlify is keeping this site private, so visitors see a sign-in or password page "
+        "instead of it. To make it public, open the site on Netlify, then Site "
+        "configuration, then Access & security, then Visitor access."
     ),
     "script.plan.pages": "These pages will change:",
     "script.plan.added_one": "{count} other file will be added or changed.",
@@ -1279,6 +1294,16 @@ _WORDS: dict[str, str] = {
         "Some steps happen on GitHub's own pages. Keep this page open beside them. If you "
         "close Pressless partway, it starts again where you left off."
     ),
+    # PRESS-0503: the welcome where the host is chosen after it.
+    "setup.welcome.hosts": (
+        "Pressless publishes your site on a free host, GitHub or Netlify, which you choose "
+        "in a moment. These steps take you through getting it ready, one screen at a time. "
+        "You need an email address and about fifteen minutes."
+    ),
+    "setup.welcome.beside.hosts": (
+        "Some steps happen on your host's own pages. Keep this page open beside them. If "
+        "you close Pressless partway, it starts again where you left off."
+    ),
     "setup.welcome.moving": (
         "Moving Pressless from another computer? Use Open a site file on the Sites screen "
         "for each site you saved there, instead of these steps."
@@ -1411,6 +1436,7 @@ _WORDS: dict[str, str] = {
         "before it shows."
     ),
     "setup.site.finish": "Press Next to check everything with GitHub one last time and finish.",
+    "setup.site.finish.netlify": "Press Next to save everything and finish.",
     "setup.takein": "This repository already holds a site Pressless made. Pressless found:",
     "setup.takein.name": "The site's name: {name}",
     "setup.takein.entries": "Published entries: {count}",
@@ -1510,6 +1536,17 @@ _WORDS: dict[str, str] = {
         "{domain} is a part of {bought}. Log in where you bought {bought}, open its DNS "
         "settings, and add this one. Remove any other record with the name {part}, because "
         "it can stop the secure address working:"
+    ),
+    # PRESS-0503: the same, for a whole name with one record and a part with several.
+    "domain.records.whole.one": (
+        "Log in where you bought {domain}, open its DNS settings, and add this one. "
+        "Remove any other A or AAAA record with the name @, because it can stop the secure "
+        "address working:"
+    ),
+    "domain.records.part.many": (
+        "{domain} is a part of {bought}. Log in where you bought {bought}, open its DNS "
+        "settings, and add each of these. Remove any other record with the name {part}, "
+        "because it can stop the secure address working:"
     ),
     "domain.set": (
         "GitHub now knows your site belongs at {domain}. Enter these at your domain seller now:"
@@ -1808,6 +1845,7 @@ _WORDS: dict[str, str] = {
     ),
     "setup.key_kept": "Leave the key box empty to keep the key Pressless already has.",
     "setup.save": "Check the repository again and save",
+    "setup.save.netlify": "Save",
     # Settings' sections (setup.py, PRESS-0353 § 4.5): each one's name, and
     # the line saying what it holds.
     "setup.section.site": "Your site's name and pictures",
@@ -1878,6 +1916,7 @@ _WORDS: dict[str, str] = {
     "setup.done.nothing_left_alone": "Pressless found nothing on your site it must leave alone.",
     "setup.done.kept_key": "Your publishing key is kept in {store}.",
     "setup.done.kept_sign_in": "Your GitHub sign-in is kept in {store}.",
+    "setup.done.kept_sign_in.netlify": "Your Netlify sign-in is kept in {store}.",
     "setup.done.in_a_file": (
         "No keyring was found on this computer, so it is kept in a file only your account "
         "can read, in the Pressless-data folder."

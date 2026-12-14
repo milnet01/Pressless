@@ -757,7 +757,9 @@ def _form(values: dict[str, str], hints: dict[str, str], *,
             f'<p class="nav"><a href="/setup">{say("face.settings")}</a></p>')
     action = "/setup" if section is None else f"/setup/{section}"
     form = (f'<form method="post" action="{action}">' + held
-            + f'<p><button type="submit">{say("setup.save")}</button></p></form>'
+            # A Netlify site's save asks no repository anything (PRESS-0503).
+            + f'<p><button type="submit">{say("setup.save" if github else "setup.save.netlify")}'
+              '</button></p></form>'
             if held else "")
     return (
         back + f"<h1>{heading}</h1>" + form
@@ -1034,7 +1036,10 @@ def _done(final: settings.Settings, choice: credentials.Choice | None,
     )
     stored = ""
     if choice is not None:
-        held = "setup.done.kept_sign_in" if signed_in else "setup.done.kept_key"
+        held = "setup.done.kept_key"
+        if signed_in:
+            held = ("setup.done.kept_sign_in.netlify" if final.host == "netlify"
+                    else "setup.done.kept_sign_in")
         stored = f"<p>{say(held, store=e(choice.name))}</p>"
         if choice.store == "file":
             stored += f"<p>{say('setup.done.in_a_file')}</p>"
@@ -1562,9 +1567,12 @@ def _first_run_wizard(face: Face, folder: Path, transport: publisher.Transport |
         wizard.Step("host", "setup.step.host", ("host",), _show_host, check_host),
         *netlify_setup.steps(face, folder, transport, when=on_netlify),
     ) if netlify_offered else ())
+
+    def welcome(answers: wizard.Answers, hint: wizard.Hint | None) -> str:
+        return _show_welcome(answers, hint, hosts=netlify_offered)
     if signing_in:
         return wizard.Wizard("setup", (
-            wizard.Step("welcome", "setup.step.welcome", (), _show_welcome_signing_in),
+            wizard.Step("welcome", "setup.step.welcome", (), welcome),
             *reports, *on_netlify_path,
             wizard.Step("signin", "github_setup.title", ("account", "reuse"),
                         lambda answers, hint: _show_signin(
@@ -1577,7 +1585,7 @@ def _first_run_wizard(face: Face, folder: Path, transport: publisher.Transport |
             pages, site,
         ), folder, "/setup")
     return wizard.Wizard("setup", (
-        wizard.Step("welcome", "setup.step.welcome", (), _show_welcome),
+        wizard.Step("welcome", "setup.step.welcome", (), welcome),
         *reports, *on_netlify_path,
         wizard.Step("account", "setup.step.account", ("account",), _show_account,
                     check_account, when=on_github),
@@ -1588,9 +1596,13 @@ def _first_run_wizard(face: Face, folder: Path, transport: publisher.Transport |
     ), folder, "/setup")
 
 
-def _show_welcome(answers: wizard.Answers, hint: wizard.Hint | None) -> str:
-    # PRESS-0278: before anything is published.
-    return (f"<p>{say('setup.welcome')}</p><p>{say('setup.welcome.beside')}</p>"
+def _show_welcome(answers: wizard.Answers, hint: wizard.Hint | None, *,
+                  hosts: bool = False) -> str:
+    """With `hosts`, the host is chosen later, so the words name both
+    (PRESS-0503). PRESS-0278: before anything is published."""
+    keys = (("setup.welcome.hosts", "setup.welcome.beside.hosts") if hosts
+            else ("setup.welcome", "setup.welcome.beside"))
+    return (f"<p>{say(keys[0])}</p><p>{say(keys[1])}</p>"
             f"<p>{say('about.independent')}</p>"
             # PRESS-0221: a site saved on another computer opens there instead.
             f'<p>{say("setup.welcome.moving")} '
@@ -1640,14 +1652,10 @@ def _show_account(answers: wizard.Answers, hint: wizard.Hint | None) -> str:
             + wizard.field("account", say("setup.field.account"), answers, hint))
 
 
-def _show_welcome_signing_in(answers: wizard.Answers, hint: wizard.Hint | None) -> str:
-    return (_show_welcome(answers, hint)
-            + f"<p>{say('setup.account.need')}</p>" + _sign_up())
-
-
 def _show_signin(answers: wizard.Answers, hint: wizard.Hint | None,
                  sign_in: github_setup.SignIn, offers: dict[str, str]) -> str:
-    own = (github_setup.how()
+    # PRESS-0503: on GitHub's path, not before the host is chosen.
+    own = (f"<p>{say('setup.account.need')}</p>" + _sign_up() + github_setup.how()
            + f"<p>{say('setup.signin.account')}</p>"
            + wizard.field("account", say("setup.field.account"), answers, hint)
            + sign_in.shown())
@@ -1853,9 +1861,11 @@ def _show_site(folder: Path, answers: wizard.Answers, hint: wizard.Hint | None) 
         ticked = answers.get("start", "starter") == "starter"
         box = _starter_box(ticked, answers.get("look", ""))
     link = _site_link(answers.get("site_address", ""))
+    # Netlify's save asks no host anything (PRESS-0503).
+    finish = "setup.site.finish.netlify" if on_netlify(answers) else "setup.site.finish"
     return (f"<p>{say('setup.site', link=link)}</p>"
             + wizard.field("site_name", say("setup.field.site_name"), answers, hint)
             + wizard.field("site_description", say("setup.field.site_description"),
                            answers, hint)
             + box
-            + f"<p>{say('setup.site.finish')}</p>")
+            + f"<p>{say(finish)}</p>")
