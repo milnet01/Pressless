@@ -3868,6 +3868,14 @@ it decides how pages, the menu and the look are held.
   tray's Restart keeps the tab where it was, and Settings' Restart moves
   it to Your site, with no new tab either way, as at 1.2.0; the vault
   held the same entries before and after.
+  1.3.0, 2026-12-14. Every by-hand check passed on the draft, by a helper
+  on the Windows box: the zip starts from a desktop task with its console
+  window; --self-check reports WinVaultKeyring; a real publish put
+  draft-1-3-0-check live on pressless-test-3 (200); Send my log filed its
+  issue (closed); Edge and Chrome render; the tray's Restart keeps the
+  tab, Settings' Restart moves it to Your site, no new tab either way;
+  Arabic turns the screens right-to-left; the vault held the same entries
+  before and after. Then signed and published with all six files.
   **Layman:** Some checks that only a person can do were never done; they are owed before the next release.
   Kind: test.
   Source: review residue 2026-09-21, from the three items' own shipped notes.
