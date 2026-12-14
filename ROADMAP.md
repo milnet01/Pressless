@@ -1,6 +1,6 @@
 <!-- ants-roadmap-format: 1 -->
 <!-- Generated from the Ants Terminal roadmap store. Edit it with roadmap_log; hand edits are discarded by the next write. -->
-<!-- ants-roadmap-id-high-water: PRESS=503 -->
+<!-- ants-roadmap-id-high-water: PRESS=504 -->
 # Pressless — Roadmap
 
 > What is planned, in progress and shipped. [CHANGELOG.md](CHANGELOG.md)
@@ -10431,7 +10431,25 @@ A site can be published to a free host other than GitHub Pages.
   Kind: fix.
   Source: hand-run-2026-12-14.
 
-## 1.4.0 — music figures
+## 1.4.0 — Pressless from openSUSE's Build Service
+
+- 📋 [PRESS-0504] **Pressless installs from openSUSE's Build Service, built from source.**
+  The user asked for Pressless on OBS, built from source with openSUSE's
+  own libraries (decided 2026-12-14). Today paths.artefact_path refuses
+  any run that is not the AppImage or the Windows build, so an RPM
+  install cannot start. Needed: an "installed by a package" mode (data
+  in the home folder, the self-updater and shortcut offer off,
+  --self-check passing), and Google sign-in plus usage reports saying
+  they are not in this build, since their keys are never in the source.
+  Then packaging/obs/ after Groundwork's layout (obs_scm from the tag,
+  noarch, osc vc), project home:milnet:pressless. Tumbleweed carries
+  every dependency at or above the floors; Leap 16.0 unchecked.
+  design.md's "never the home folder" rule changes for this mode.
+  **Layman:** openSUSE users can install Pressless with their normal package manager.
+  Kind: package.
+  Source: user-request-2026-12-14.
+
+## 1.5.0 — music figures
 
 No new sign. It widens S11 to the music services, where they publish
 
