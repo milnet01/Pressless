@@ -6,8 +6,8 @@
  "thousands": ".",
  "words": {
   "about.independent": [
-   "db462f93",
-   "Pressless es un proyecto independiente. No lo hacen GitHub, Google ni WordPress, ni está afiliado a ellos ni respaldado por ellos. Eres responsable de lo que publiques, y de cumplir los términos de uso de GitHub Pages, que aloja tu sitio."
+   "1b207dd0",
+   "Pressless es un proyecto independiente. No lo hacen GitHub, Netlify, Google ni WordPress, ni está afiliado a ellos ni respaldado por ellos. Eres responsable de lo que publiques, y de cumplir los términos de uso del servicio que aloja tu sitio, como GitHub Pages o Netlify."
   ],
   "about.licence": [
    "1a5d3feb",
@@ -5705,21 +5705,29 @@
    "a514cc23",
    "Tu sitio entró. Esto es lo que pasó:"
   ],
-  "setup.done.in_a_file": [
-   "fce09c97",
-   "No se encontró ningún llavero en este ordenador, así que se guarda en un archivo que solo puede leer tu cuenta, en la carpeta Pressless-data."
-  ],
   "setup.done.kept_key": [
    "291dca5b",
    "Tu clave de publicación se guarda en {store}."
+  ],
+  "setup.done.kept_key.file": [
+   "15dd4da3",
+   "No se encontró ningún llavero en este ordenador, así que tu clave de publicación se guarda en un archivo que solo puede leer tu cuenta, en la carpeta Pressless-data."
   ],
   "setup.done.kept_sign_in": [
    "657cea78",
    "Tu inicio de sesión en GitHub se guarda en {store}."
   ],
+  "setup.done.kept_sign_in.file": [
+   "fdbbba26",
+   "No se encontró ningún llavero en este ordenador, así que tu inicio de sesión en GitHub se guarda en un archivo que solo puede leer tu cuenta, en la carpeta Pressless-data."
+  ],
   "setup.done.kept_sign_in.netlify": [
    "43e2fed6",
    "Tu inicio de sesión en Netlify se guarda en {store}."
+  ],
+  "setup.done.kept_sign_in.netlify.file": [
+   "1162ac8d",
+   "No se encontró ningún llavero en este ordenador, así que tu inicio de sesión en Netlify se guarda en un archivo que solo puede leer tu cuenta, en la carpeta Pressless-data."
   ],
   "setup.done.left_alone": [
    "e1932b2a",

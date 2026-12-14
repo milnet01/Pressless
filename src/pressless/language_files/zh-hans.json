@@ -6,8 +6,8 @@
  "thousands": ",",
  "words": {
   "about.independent": [
-   "db462f93",
-   "Pressless 是一个独立项目。它不是由 GitHub、Google 或 WordPress 开发的，与它们没有关联，也没有得到它们的认可。你要对自己发布的内容负责，并遵守托管你网站的 GitHub Pages 的使用条款。"
+   "1b207dd0",
+   "Pressless 是一个独立项目。它不是由 GitHub、Netlify、Google 或 WordPress 开发的，与它们没有关联，也没有得到它们的认可。你要对自己发布的内容负责，并遵守托管你网站的服务（例如 GitHub Pages 或 Netlify）的使用条款。"
   ],
   "about.licence": [
    "1a5d3feb",
@@ -5705,21 +5705,29 @@
    "a514cc23",
    "你的网站已导入。以下是带过来的内容："
   ],
-  "setup.done.in_a_file": [
-   "fce09c97",
-   "这台电脑上没有找到密钥环，所以它保存在 Pressless-data 文件夹中一个只有你的账户能读取的文件里。"
-  ],
   "setup.done.kept_key": [
    "291dca5b",
    "你的发布密钥保存在{store}中。"
+  ],
+  "setup.done.kept_key.file": [
+   "15dd4da3",
+   "这台电脑上没有找到密钥环，所以你的发布密钥保存在 Pressless-data 文件夹中一个只有你的账户能读取的文件里。"
   ],
   "setup.done.kept_sign_in": [
    "657cea78",
    "你的 GitHub 登录信息保存在{store}中。"
   ],
+  "setup.done.kept_sign_in.file": [
+   "fdbbba26",
+   "这台电脑上没有找到密钥环，所以你的 GitHub 登录信息保存在 Pressless-data 文件夹中一个只有你的账户能读取的文件里。"
+  ],
   "setup.done.kept_sign_in.netlify": [
    "43e2fed6",
    "你的 Netlify 登录信息保存在{store}中。"
+  ],
+  "setup.done.kept_sign_in.netlify.file": [
+   "1162ac8d",
+   "这台电脑上没有找到密钥环，所以你的 Netlify 登录信息保存在 Pressless-data 文件夹中一个只有你的账户能读取的文件里。"
   ],
   "setup.done.left_alone": [
    "e1932b2a",

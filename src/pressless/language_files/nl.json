@@ -6,8 +6,8 @@
  "thousands": ".",
  "words": {
   "about.independent": [
-   "db462f93",
-   "Pressless is een onafhankelijk project. Het wordt niet gemaakt door GitHub, Google of WordPress, is er niet aan verbonden en wordt er niet door onderschreven. Je bent verantwoordelijk voor wat je publiceert en voor het naleven van de gebruiksvoorwaarden van GitHub Pages, dat je site host."
+   "1b207dd0",
+   "Pressless is een onafhankelijk project. Het wordt niet gemaakt door GitHub, Netlify, Google of WordPress, is er niet aan verbonden en wordt er niet door onderschreven. Je bent verantwoordelijk voor wat je publiceert en voor het naleven van de gebruiksvoorwaarden van de dienst die je site host, zoals GitHub Pages of Netlify."
   ],
   "about.licence": [
    "1a5d3feb",
@@ -5705,21 +5705,29 @@
    "a514cc23",
    "Je site is binnengehaald. Dit is meegekomen:"
   ],
-  "setup.done.in_a_file": [
-   "fce09c97",
-   "Er is op deze computer geen sleutelbos gevonden, dus hij wordt bewaard in een bestand dat alleen jouw account kan lezen, in de map Pressless-data."
-  ],
   "setup.done.kept_key": [
    "291dca5b",
    "Je publicatiesleutel wordt bewaard in {store}."
+  ],
+  "setup.done.kept_key.file": [
+   "15dd4da3",
+   "Er is op deze computer geen sleutelbos gevonden, dus je publicatiesleutel wordt bewaard in een bestand dat alleen jouw account kan lezen, in de map Pressless-data."
   ],
   "setup.done.kept_sign_in": [
    "657cea78",
    "Je login bij GitHub wordt bewaard in {store}."
   ],
+  "setup.done.kept_sign_in.file": [
+   "fdbbba26",
+   "Er is op deze computer geen sleutelbos gevonden, dus je login bij GitHub wordt bewaard in een bestand dat alleen jouw account kan lezen, in de map Pressless-data."
+  ],
   "setup.done.kept_sign_in.netlify": [
    "43e2fed6",
    "Je login bij Netlify wordt bewaard in {store}."
+  ],
+  "setup.done.kept_sign_in.netlify.file": [
+   "1162ac8d",
+   "Er is op deze computer geen sleutelbos gevonden, dus je login bij Netlify wordt bewaard in een bestand dat alleen jouw account kan lezen, in de map Pressless-data."
   ],
   "setup.done.left_alone": [
    "e1932b2a",

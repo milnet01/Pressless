@@ -1036,13 +1036,15 @@ def _done(final: settings.Settings, choice: credentials.Choice | None,
     )
     stored = ""
     if choice is not None:
-        held = "setup.done.kept_key"
-        if signed_in:
-            held = ("setup.done.kept_sign_in.netlify" if final.host == "netlify"
-                    else "setup.done.kept_sign_in")
-        stored = f"<p>{say(held, store=e(choice.name))}</p>"
-        if choice.store == "file":
-            stored += f"<p>{say('setup.done.in_a_file')}</p>"
+        # A file store gets a whole sentence: its own name is "file".
+        held, in_file = "setup.done.kept_key", "setup.done.kept_key.file"
+        if signed_in and final.host == "netlify":
+            held, in_file = ("setup.done.kept_sign_in.netlify",
+                             "setup.done.kept_sign_in.netlify.file")
+        elif signed_in:
+            held, in_file = "setup.done.kept_sign_in", "setup.done.kept_sign_in.file"
+        stored = (f"<p>{say(in_file)}</p>" if choice.store == "file"
+                  else f"<p>{say(held, store=e(choice.name))}</p>")
     started = (f"<p>{say('setup.done.starter')}</p><p>{say('setup.starter.publish')}</p>"
                if filled else "")
     # PRESS-0125 § 4.1: where the starter was not filled and the Store holds

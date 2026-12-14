@@ -6,8 +6,8 @@
  "thousands": ",",
  "words": {
   "about.independent": [
-   "db462f93",
-   "Pressless הוא פרויקט עצמאי. הוא לא נוצר על ידי GitHub,‏ Google או WordPress, לא קשור אליהן ולא מקבל את חסותן. האחריות על מה שמתפרסם, ועל עמידה בתנאי השימוש של GitHub Pages, שמארח את האתר שלך, היא שלך."
+   "1b207dd0",
+   "Pressless הוא פרויקט עצמאי. הוא לא נוצר על ידי GitHub,‏ Netlify,‏ Google או WordPress, לא קשור אליהן ולא מקבל את חסותן. האחריות על מה שמתפרסם, ועל עמידה בתנאי השימוש של השירות שמארח את האתר שלך, כמו GitHub Pages או Netlify, היא שלך."
   ],
   "about.licence": [
    "1a5d3feb",
@@ -5783,21 +5783,29 @@
    "a514cc23",
    "האתר שלך נכנס. זה מה שהועבר:"
   ],
-  "setup.done.in_a_file": [
-   "fce09c97",
-   "לא נמצא מחזיק מפתחות במחשב הזה, ולכן הוא שמור בקובץ שרק החשבון שלך יכול לקרוא, בתיקייה Pressless-data."
-  ],
   "setup.done.kept_key": [
    "291dca5b",
    "מפתח הפרסום שלך שמור ב-{store}."
+  ],
+  "setup.done.kept_key.file": [
+   "15dd4da3",
+   "לא נמצא מחזיק מפתחות במחשב הזה, ולכן מפתח הפרסום שלך שמור בקובץ שרק החשבון שלך יכול לקרוא, בתיקייה Pressless-data."
   ],
   "setup.done.kept_sign_in": [
    "657cea78",
    "הכניסה שלך ל-GitHub שמורה ב-{store}."
   ],
+  "setup.done.kept_sign_in.file": [
+   "fdbbba26",
+   "לא נמצא מחזיק מפתחות במחשב הזה, ולכן הכניסה שלך ל-GitHub שמורה בקובץ שרק החשבון שלך יכול לקרוא, בתיקייה Pressless-data."
+  ],
   "setup.done.kept_sign_in.netlify": [
    "43e2fed6",
    "הכניסה שלך ל-Netlify שמורה ב-{store}."
+  ],
+  "setup.done.kept_sign_in.netlify.file": [
+   "1162ac8d",
+   "לא נמצא מחזיק מפתחות במחשב הזה, ולכן הכניסה שלך ל-Netlify שמורה בקובץ שרק החשבון שלך יכול לקרוא, בתיקייה Pressless-data."
   ],
   "setup.done.left_alone": [
    "e1932b2a",

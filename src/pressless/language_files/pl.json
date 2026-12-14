@@ -6,8 +6,8 @@
  "thousands": " ",
  "words": {
   "about.independent": [
-   "db462f93",
-   "Pressless to niezależny projekt. Nie jest tworzony, powiązany ani popierany przez GitHub, Google ani WordPress. Odpowiadasz za to, co publikujesz, oraz za przestrzeganie warunków korzystania z GitHub Pages, które udostępnia Twoją witrynę."
+   "1b207dd0",
+   "Pressless to niezależny projekt. Nie jest tworzony, powiązany ani popierany przez GitHub, Netlify, Google ani WordPress. Odpowiadasz za to, co publikujesz, oraz za przestrzeganie warunków korzystania z usługi, która udostępnia Twoją witrynę, takiej jak GitHub Pages lub Netlify."
   ],
   "about.licence": [
    "1a5d3feb",
@@ -5783,21 +5783,29 @@
    "a514cc23",
    "Twoja witryna została przeniesiona. Oto co przeszło:"
   ],
-  "setup.done.in_a_file": [
-   "fce09c97",
-   "Na tym komputerze nie znaleziono pęku kluczy, więc jest przechowywane w pliku, który może odczytać tylko Twoje konto, w folderze Pressless-data."
-  ],
   "setup.done.kept_key": [
    "291dca5b",
    "Twój klucz publikowania jest przechowywany w: {store}."
+  ],
+  "setup.done.kept_key.file": [
+   "15dd4da3",
+   "Na tym komputerze nie znaleziono pęku kluczy, więc Twój klucz publikowania jest przechowywany w pliku, który może odczytać tylko Twoje konto, w folderze Pressless-data."
   ],
   "setup.done.kept_sign_in": [
    "657cea78",
    "Twoje logowanie do serwisu GitHub jest przechowywane w: {store}."
   ],
+  "setup.done.kept_sign_in.file": [
+   "fdbbba26",
+   "Na tym komputerze nie znaleziono pęku kluczy, więc Twoje logowanie do serwisu GitHub jest przechowywane w pliku, który może odczytać tylko Twoje konto, w folderze Pressless-data."
+  ],
   "setup.done.kept_sign_in.netlify": [
    "43e2fed6",
    "Twoje logowanie do serwisu Netlify jest przechowywane w: {store}."
+  ],
+  "setup.done.kept_sign_in.netlify.file": [
+   "1162ac8d",
+   "Na tym komputerze nie znaleziono pęku kluczy, więc Twoje logowanie do serwisu Netlify jest przechowywane w pliku, który może odczytać tylko Twoje konto, w folderze Pressless-data."
   ],
   "setup.done.left_alone": [
    "e1932b2a",

@@ -1917,9 +1917,18 @@ _WORDS: dict[str, str] = {
     "setup.done.kept_key": "Your publishing key is kept in {store}.",
     "setup.done.kept_sign_in": "Your GitHub sign-in is kept in {store}.",
     "setup.done.kept_sign_in.netlify": "Your Netlify sign-in is kept in {store}.",
-    "setup.done.in_a_file": (
-        "No keyring was found on this computer, so it is kept in a file only your account "
-        "can read, in the Pressless-data folder."
+    # Where no keyring answers, in whole sentences: the file store's own name is "file".
+    "setup.done.kept_key.file": (
+        "No keyring was found on this computer, so your publishing key is kept in a file "
+        "only your account can read, in the Pressless-data folder."
+    ),
+    "setup.done.kept_sign_in.file": (
+        "No keyring was found on this computer, so your GitHub sign-in is kept in a file "
+        "only your account can read, in the Pressless-data folder."
+    ),
+    "setup.done.kept_sign_in.netlify.file": (
+        "No keyring was found on this computer, so your Netlify sign-in is kept in a file "
+        "only your account can read, in the Pressless-data folder."
     ),
     "setup.onward": "Go to your site",
     # PRESS-0125: the Import wizard. Each report line's values come from the
@@ -2616,8 +2625,9 @@ _WORDS: dict[str, str] = {
     "about.version": "This is Pressless {version}.",
     "about.independent": (
         "Pressless is an independent project. It is not made by, affiliated with or endorsed "
-        "by GitHub, Google or WordPress. You are responsible for what you publish, and for "
-        "following the terms of use of GitHub Pages, which hosts your site."
+        "by GitHub, Netlify, Google or WordPress. You are responsible for what you publish, and "
+        "for following the terms of use of the host your site is on, such as GitHub Pages or "
+        "Netlify."
     ),
     "about.licence": (
         "It is free to use, change and share, under the MIT licence. Its source is on <a "

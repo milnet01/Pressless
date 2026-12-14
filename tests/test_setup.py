@@ -2223,3 +2223,20 @@ def test_a_netlify_sites_settings_name_netlify_not_github(tmp_path, monkeypatch)
     # PRESS-0503: a Netlify site's save checks no repository.
     assert f">{words.say('setup.save.netlify')}</button>" in address
     assert words.say("setup.save") not in address
+
+
+@pytest.mark.parametrize("host, signed_in, held", [
+    ("github", False, "setup.done.kept_key.file"),
+    ("github", True, "setup.done.kept_sign_in.file"),
+    ("netlify", True, "setup.done.kept_sign_in.netlify.file"),
+])
+def test_a_secret_kept_in_a_file_is_said_in_one_sentence(host, signed_in, held):
+    """The done page says a file holds the key or sign-in in a whole sentence.
+    Breaks when the store's own name is set into a sentence: the file store's
+    name is "file", which read "Your Netlify sign-in is kept in file"."""
+    from test_builder import _settings
+
+    final = dataclasses.replace(_settings(), host=host)
+    page = setup._done(final, credentials.Choice("file", "file"), signed_in=signed_in)
+    assert words.say(held) in page
+    assert "kept in file" not in page
