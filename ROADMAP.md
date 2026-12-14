@@ -10470,7 +10470,7 @@ A site can be published to a free host other than GitHub Pages.
   Kind: package.
   Source: user-request-2026-12-14.
 
-- 📋 [PRESS-0507] **Pressless is on Flathub.**
+- 🚫 [PRESS-0507] **Pressless is on Flathub.**
   The user asked (2026-12-14) to publish on as many Linux distributions
   as possible, built from source like PRESS-0504, whose package-install
   mode it needs.
@@ -10478,6 +10478,7 @@ A site can be published to a free host other than GitHub Pages.
   after perch's; Flathub reviews a new app by a pull request, which
   takes days to weeks. The keyring reaches the host through the
   Secret portal.
+  Dropped 2026-12-14 (user): Flathub does not accept apps made with AI.
   **Layman:** Most Linux users can install Pressless from Flathub.
   Kind: package.
   Source: user-request-2026-12-14.
