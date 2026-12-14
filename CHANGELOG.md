@@ -12,6 +12,10 @@ The `[Unreleased]` block stays at the top, always, even when empty.
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-12-14
+
+**Theme:** A home other than GitHub
+
 ### Added
 
 - **Publish your site to Netlify** (PRESS-0354)
