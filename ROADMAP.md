@@ -1,6 +1,6 @@
 <!-- ants-roadmap-format: 1 -->
 <!-- Generated from the Ants Terminal roadmap store. Edit it with roadmap_log; hand edits are discarded by the next write. -->
-<!-- ants-roadmap-id-high-water: PRESS=504 -->
+<!-- ants-roadmap-id-high-water: PRESS=508 -->
 # Pressless — Roadmap
 
 > What is planned, in progress and shipped. [CHANGELOG.md](CHANGELOG.md)
@@ -10431,7 +10431,7 @@ A site can be published to a free host other than GitHub Pages.
   Kind: fix.
   Source: hand-run-2026-12-14.
 
-## 1.4.0 — Pressless from openSUSE's Build Service
+## 1.4.0 — Pressless from Linux package managers
 
 - 📋 [PRESS-0504] **Pressless installs from openSUSE's Build Service, built from source.**
   The user asked for Pressless on OBS, built from source with openSUSE's
@@ -10446,6 +10446,48 @@ A site can be published to a free host other than GitHub Pages.
   every dependency at or above the floors; Leap 16.0 unchecked.
   design.md's "never the home folder" rule changes for this mode.
   **Layman:** openSUSE users can install Pressless with their normal package manager.
+  Kind: package.
+  Source: user-request-2026-12-14.
+
+- 📋 [PRESS-0505] **Fedora, Debian and Ubuntu packages come from the same OBS project.**
+  The user asked (2026-12-14) to publish on as many Linux distributions
+  as possible, built from source like PRESS-0504, whose package-install
+  mode it needs.
+  OBS builds .rpm for Fedora and .deb for Debian and Ubuntu beside
+  openSUSE: one spec plus a debian/ folder; check each release's Python
+  and library versions against the floors.
+  **Layman:** Fedora, Debian and Ubuntu users can install Pressless from a package.
+  Kind: package.
+  Source: user-request-2026-12-14.
+
+- 📋 [PRESS-0506] **Arch users install Pressless from the AUR.**
+  The user asked (2026-12-14) to publish on as many Linux distributions
+  as possible, built from source like PRESS-0504, whose package-install
+  mode it needs.
+  A PKGBUILD built from the tag, after perch's and demoreel's
+  packaging/aur; publishing needs an AUR account's SSH key.
+  **Layman:** Arch Linux users can install Pressless the usual Arch way.
+  Kind: package.
+  Source: user-request-2026-12-14.
+
+- 📋 [PRESS-0507] **Pressless is on Flathub.**
+  The user asked (2026-12-14) to publish on as many Linux distributions
+  as possible, built from source like PRESS-0504, whose package-install
+  mode it needs.
+  A Flatpak manifest built from source with its Python modules vendored,
+  after perch's; Flathub reviews a new app by a pull request, which
+  takes days to weeks. The keyring reaches the host through the
+  Secret portal.
+  **Layman:** Most Linux users can install Pressless from Flathub.
+  Kind: package.
+  Source: user-request-2026-12-14.
+
+- 📋 [PRESS-0508] **Pressless is in the Snap Store.**
+  The user asked (2026-12-14) to publish on as many Linux distributions
+  as possible, built from source like PRESS-0504, whose package-install
+  mode it needs.
+  Needs the user to make a Snapcraft account and register the name.
+  **Layman:** Ubuntu users who use snaps can install Pressless.
   Kind: package.
   Source: user-request-2026-12-14.
 
