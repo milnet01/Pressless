@@ -1,6 +1,6 @@
 <!-- ants-roadmap-format: 1 -->
 <!-- Generated from the Ants Terminal roadmap store. Edit it with roadmap_log; hand edits are discarded by the next write. -->
-<!-- ants-roadmap-id-high-water: PRESS=502 -->
+<!-- ants-roadmap-id-high-water: PRESS=503 -->
 # Pressless — Roadmap
 
 > What is planned, in progress and shipped. [CHANGELOG.md](CHANGELOG.md)
@@ -10412,6 +10412,14 @@ A site can be published to a free host other than GitHub Pages.
   Kind: feature.
   Source: user-request-2026-12-01.
   Lanes: Editor.
+
+- 📋 [PRESS-0503] **A Netlify site Pressless makes is public, and a private one is named as private.**
+  Found 2026-12-14 in PRESS-0354's by-hand run. A Netlify account can keep every site behind Netlify's team login (account-wide "sso_login"). Then a site Pressless made answers visitors 401 "Login Redirect", while publish and the move report it live; and Undo, which reads the earlier deploy's files from that deploy's own address, gets a 401 and tells the person to sign in again.
+  Fix: a site Pressless creates has team login switched off (it exists to be public); the publish preview warns where the site is still private (team login or a visitor password); a 401 from a deploy address is its own failure, saying the site is private, never "sign in again". Netlify has no API that serves an older deploy's files, so Undo cannot read past the protection.
+  Same run, wording that names GitHub on the Netlify path: the welcome step's "You need a GitHub account"; the last step's "check everything with GitHub"; "Your GitHub sign-in is kept in"; the progress gauge's "Sending your site to GitHub" (reported by the user); GitHub-named waiting words.
+  **Layman:** Your Netlify site can be seen by everyone, and Pressless tells you if Netlify is hiding it.
+  Kind: fix.
+  Source: hand-run-2026-12-14.
 
 ## 1.4.0 — music figures
 
