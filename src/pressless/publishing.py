@@ -385,10 +385,12 @@ def _allowance(saved: settings.Settings, key: str,
     refused."""
     host = hosts.for_site(saved)
     said, warn = _count_line(host, saved, key, transport)
+    if said == say("publishing.allowance.unknown"):
+        return said, warn   # the host did not answer: not asked twice, nor waited on twice
     try:
         private = host.kept_private(saved, key, transport)
     except publisher.PublishError:
-        private = False     # the count's line already says when the host did not answer
+        private = False     # the warning is left out; the publish is never refused
     if private:
         return " ".join(filter(None, (said, say("publishing.private")))), True
     return said, warn

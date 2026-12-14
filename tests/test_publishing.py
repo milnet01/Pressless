@@ -972,6 +972,21 @@ def test_a_failed_count_is_said_and_the_preview_carries_on(tmp_path):
     assert not shown.warn and shown.pages
 
 
+def test_a_failed_count_asks_netlify_nothing_more(tmp_path):
+    """PRESS-0503: where the count went unanswered, the private-site check is
+    not sent, so a Netlify that is slowing Pressless down is not waited on
+    twice. Breaks when the site's own record is read after a failed count."""
+    folder = _folder(tmp_path)
+    saved = _on_netlify_site(folder)
+    store.write(folder, _entry("seaside"), draft=False)
+    fake = netlify_fake.FakeNetlify()
+    fake.fail = lambda method, url, _: (500, {}) if "state=ready" in url else None
+    publishing.preview(folder, saved, KEY, transport=fake)
+    site = f"/sites/{saved.netlify_site}"
+    assert not [url for method, url, _ in fake.requests
+                if method == "GET" and url.split("?")[0].endswith(site)]
+
+
 def test_a_github_preview_says_nothing_of_a_limit(tmp_path):
     """§ 4.5: GitHub has no limit to show."""
     folder = _folder(tmp_path)
