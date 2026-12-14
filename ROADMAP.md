@@ -10095,7 +10095,7 @@ Every valid finding of the review of the code changed since 1.0.0-4: review-code
 
 A site can be published to a free host other than GitHub Pages.
 
-- 🚧 [PRESS-0354] **A site can be published to another free host, such as Netlify.**
+- ✅ [PRESS-0354] **A site can be published to another free host, such as Netlify.**
   The user, 2026-11-13: later, add other free website hosts, Netlify
   named as the example. After 1.0.0.
   Open, for the design step: which hosts, how sign-in and the
@@ -10118,6 +10118,13 @@ A site can be published to a free host other than GitHub Pages.
   publish, publish unchanged, Undo twice, move a GitHub test site, add a
   custom address on a test subdomain). The words in every language, the
   manual's pages and the CHANGELOG entry landed 2026-12-01.
+  Hand run (spec § 7), 2026-12-14, on a real Netlify account with
+  throwaway sites: sign-in; publish; publish with nothing changed makes
+  no deploy; Undo twice toggles back and forth; a GitHub site moved to
+  Netlify leaves its GitHub copy untouched; a custom address took about
+  7 minutes to get its certificate, then answered 200. Netlify's team
+  login made new sites private, which the run found and PRESS-0503
+  fixed; a third site made on the fixed code was public with no help.
   **Layman:** You could put your site on a free host other than GitHub, such as Netlify.
   Kind: feature.
   Source: user-request-2026-11-13.
@@ -10413,10 +10420,13 @@ A site can be published to a free host other than GitHub Pages.
   Source: user-request-2026-12-01.
   Lanes: Editor.
 
-- 📋 [PRESS-0503] **A Netlify site Pressless makes is public, and a private one is named as private.**
+- ✅ [PRESS-0503] **A Netlify site Pressless makes is public, and a private one is named as private.**
   Found 2026-12-14 in PRESS-0354's by-hand run. A Netlify account can keep every site behind Netlify's team login (account-wide "sso_login"). Then a site Pressless made answers visitors 401 "Login Redirect", while publish and the move report it live; and Undo, which reads the earlier deploy's files from that deploy's own address, gets a 401 and tells the person to sign in again.
   Fix: a site Pressless creates has team login switched off (it exists to be public); the publish preview warns where the site is still private (team login or a visitor password); a 401 from a deploy address is its own failure, saying the site is private, never "sign in again". Netlify has no API that serves an older deploy's files, so Undo cannot read past the protection.
   Same run, wording that names GitHub on the Netlify path: the welcome step's "You need a GitHub account"; the last step's "check everything with GitHub"; "Your GitHub sign-in is kept in"; the progress gauge's "Sending your site to GitHub" (reported by the user); GitHub-named waiting words.
+  Proven 2026-12-14 by hand: a site made on the fixed code came out
+  with team login off and answered 200 to anyone; the publish gauge
+  named Netlify. Commits 7ad83a9, a786b29, a9fd4e6.
   **Layman:** Your Netlify site can be seen by everyone, and Pressless tells you if Netlify is hiding it.
   Kind: fix.
   Source: hand-run-2026-12-14.
